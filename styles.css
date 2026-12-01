@@ -590,3 +590,168 @@ body:has(#featbar:not([hidden])){--featbar-h:48px}
   .featbar{font-size:.82rem}
   #credit{font-size:9px;max-width:min(48%,480px)}
 }
+
+
+/* ===== review/large-screens: scale type, chrome, and measure on wide desktops ===== */
+/* html stays 16px so rem (and the 64px headline cap of 4rem) do not inflate. */
+html{font-size:16px}
+@media (min-width:1920px){
+  :root{
+    --content:min(1600px,88vw);
+    --nav-h:clamp(75px,calc(75px + (100vw - 1920px) * .0083),91px);
+    --s1:10px;
+    --s2:18px;
+    --s3:28px;
+    --s4:36px;
+    --s5:56px;
+    --s6:72px;
+    --s7:108px;
+    --r:18px;
+  }
+  body:has(#featbar:not([hidden])){--featbar-h:clamp(48px,calc(48px + (100vw - 1920px) * .0042),56px)}
+  body{
+    font-size:clamp(16px,calc(16px + (100vw - 1920px) * .00156),19px);
+  }
+  .wrap{
+    max-width:var(--content);
+    padding-left:clamp(32px,2.4vw,64px);
+    padding-right:clamp(32px,2.4vw,64px);
+  }
+  .navin{min-height:clamp(72px,calc(72px + (100vw - 1920px) * .0083),88px)}
+  .nav nav a,.navdd-btn{
+    font-size:clamp(15px,calc(15px + (100vw - 1920px) * .00156),18px);
+  }
+  .brand{font-size:clamp(1.1rem,calc(1.1rem + (100vw - 1920px) * .0008),1.25rem)}
+  .mark{width:clamp(34px,calc(34px + (100vw - 1920px) * .0052),44px);height:clamp(34px,calc(34px + (100vw - 1920px) * .0052),44px);font-size:clamp(.8rem,.85rem,1rem)}
+  .featbar{font-size:clamp(.95rem,calc(.95rem + (100vw - 1920px) * .0006),1.05rem)}
+  .featbar-in{min-height:clamp(44px,calc(44px + (100vw - 1920px) * .0052),52px)}
+  .btn,
+  .btn.primary,
+  .btn-req,
+  .btn-sm,
+  button.btn{
+    height:clamp(44px,calc(44px + (100vw - 1920px) * .0052),54px);
+    min-height:clamp(44px,calc(44px + (100vw - 1920px) * .0052),54px);
+    font-size:clamp(15px,calc(15px + (100vw - 1920px) * .00156),18px);
+    padding:0 clamp(20px,calc(20px + (100vw - 1920px) * .00625),32px);
+  }
+  .text-link,.links a,.more a{
+    height:auto;
+    min-height:0;
+    padding:0;
+  }
+  .eyebrow{
+    font-size:clamp(.75rem,calc(.75rem + (100vw - 1920px) * .00078),.875rem);
+    margin-bottom:clamp(12px,1vw,20px);
+  }
+  .lead,.hero .lead,.gl .lead,.sol-hero .lead{
+    font-size:clamp(1.125rem,calc(1.125rem + (100vw - 1920px) * .00078),1.35rem);
+    max-width:42em;
+  }
+  /* Headlines stay at the 64px CSS cap. Feel larger via measure and spacing, not font size. */
+  h1,.hero h1,.gl h1,.sol-hero h1,.pagehead h1{
+    font-size:64px;
+    margin-bottom:clamp(24px,1.6vw,40px);
+  }
+  h2{
+    font-size:clamp(2.5rem,calc(2.5rem + (100vw - 1920px) * .0008),2.75rem); /* 40–44px, under 64 */
+    margin-bottom:clamp(24px,1.4vw,36px);
+  }
+  h3{font-size:clamp(1.125rem,calc(1.125rem + (100vw - 1920px) * .0005),1.25rem)}
+  .herotext,.gl .herotext,.hero.fl .herotext{
+    max-width:min(920px,42vw);
+  }
+  .cta{gap:clamp(12px,1vw,20px);margin-top:clamp(28px,2vw,44px)}
+  .card,.how li,.build .bx,.work .pad,.partner-list li{
+    padding:clamp(22px,1.3vw,32px);
+  }
+  .grid2,.grid3,.grid4,.featured,.more-row,.sol-grid,.how,.host-plans{
+    gap:clamp(20px,1.3vw,32px);
+  }
+  .band{padding:clamp(96px,6vw,120px) 0}
+  .sol-hero,.pagehead{
+    padding:clamp(64px,5vw,96px) 0 clamp(72px,5.5vw,108px);
+  }
+  .sol-hero h1{max-width:20ch}
+  .sol-band{padding-top:clamp(56px,4vw,80px)}
+  .reqform{max-width:min(880px,100%)}
+}
+@media (min-width:1920px) and (max-height:800px){
+  /* keep short-laptop compact nav even if width is ultrawide */
+  :root{--nav-h:63px}
+  body:has(#featbar:not([hidden])){--featbar-h:40px}
+  .navin{min-height:60px}
+  .featbar-in{min-height:36px}
+}
+
+
+/* ===== review/large-screens: edge-aligned nav and hero on desktop ===== */
+/* Logo and hero copy share a modest side gutter; nav actions stay on the right. */
+@media (min-width:1280px){
+  :root{--page-gutter:clamp(24px,4vw,96px)}
+  .wrap{
+    width:100%;
+    max-width:2200px;
+    margin-left:0;
+    margin-right:auto;
+    padding-left:var(--page-gutter);
+    padding-right:var(--page-gutter);
+  }
+  .nav .wrap,
+  .featbar .wrap,
+  .hero .wrap,
+  .sol-hero .wrap,
+  .pagehead .wrap{
+    max-width:none;
+  }
+  .herotext,
+  .gl .herotext,
+  .hero.fl .herotext{
+    max-width:min(720px,54%);
+  }
+}
+@media (min-width:1920px){
+  .herotext,
+  .gl .herotext,
+  .hero.fl .herotext{
+    max-width:min(920px,42vw);
+  }
+}
+
+
+/* ===== trust proof points under the landing hero CTAs ===== */
+.hero .trust{
+  list-style:none;
+  margin:clamp(16px,2.2vh,28px) 0 0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:.55em 1.35em;
+  max-width:100%;
+}
+.hero .trust li{
+  position:relative;
+  margin:0;
+  padding-left:1.05em;
+  color:#cdd7e6;
+  font-size:clamp(.8125rem,.75rem + .15vw,.9375rem);
+  font-weight:500;
+  line-height:1.35;
+}
+.hero .trust li:before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.48em;
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:#c9a227;
+}
+@media (min-width:640px) and (max-height:800px){
+  .hero .trust{margin-top:clamp(10px,1.6vh,18px);gap:.4em 1.1em}
+  .hero .trust li{font-size:.8125rem}
+}
+@media (min-width:640px) and (max-height:700px){
+  .hero .trust{margin-top:.6em}
+}
