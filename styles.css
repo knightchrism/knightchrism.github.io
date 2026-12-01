@@ -268,3 +268,215 @@ fieldset.field{border:0;padding:0}.radios{display:flex;gap:var(--s3);flex-wrap:w
 @media (max-width:900px){.spotin{grid-template-columns:1fr}.spot-stats{grid-template-columns:1fr}}
 .foot p.insured{grid-column:1/-1;margin:0;font-size:.8rem;color:#8fa0b8;letter-spacing:.01em}.foot p.insured::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:#c9a227;margin-right:8px;vertical-align:middle}
 .insured{font-size:.8rem;opacity:.85}
+
+/* ===== review/clean-buttons: shared primary / secondary / text-link system ===== */
+.btn,
+.btn.primary,
+.btn-req,
+.btn-sm,
+button.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 44px;
+  min-height: 44px;
+  padding: 0 20px;
+  border-radius: 10px;
+  border: 1px solid #c9a227;
+  background: #c9a227;
+  background-image: none;
+  color: #0b1f3a !important;
+  font-family: var(--ui, inherit);
+  font-size: .9375rem;
+  font-weight: 600;
+  letter-spacing: .01em;
+  line-height: 1;
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  box-shadow: none;
+  appearance: none;
+  -webkit-appearance: none;
+  filter: none;
+  transform: none;
+  transition: transform .15s ease, filter .15s ease, background-color .15s ease, border-color .15s ease, color .15s ease;
+}
+.btn:hover,
+.btn.primary:hover,
+.btn-req:hover,
+.btn-sm:hover,
+button.btn:hover,
+.pricing .quote .btn-req:hover,
+.pricing .dark .btn-req:hover,
+.btn-req:hover,
+.pricing .quote .btn:hover {
+  background: #c9a227;
+  background-image: none;
+  border-color: #c9a227;
+  color: #0b1f3a !important;
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  box-shadow: none;
+}
+.btn:active,
+.btn.primary:active,
+.btn-req:active,
+.btn-sm:active,
+button.btn:active {
+  transform: translateY(0);
+  filter: brightness(.96);
+}
+.btn:disabled,
+.btn[disabled] {
+  opacity: .5;
+  cursor: not-allowed;
+  filter: none;
+  transform: none;
+  pointer-events: none;
+}
+.btn-ghost,
+.btn-call {
+  background: transparent;
+  background-image: none;
+  color: #0b1f3a !important;
+  border: 1px solid rgba(11, 31, 58, .28);
+  filter: none;
+  box-shadow: none;
+}
+.btn-ghost:hover,
+.btn-call:hover,
+.pricing .quote .btn-call:hover {
+  background: rgba(201, 162, 39, .1);
+  background-image: none;
+  color: #c9a227 !important;
+  border-color: #c9a227;
+  filter: none;
+  transform: translateY(-1px);
+  box-shadow: none;
+}
+.hero .btn-ghost,
+.band.navy .btn-ghost,
+.pagehead .btn-ghost,
+.spot .btn-ghost,
+.pricing .quote .btn-ghost,
+.pricing .quote .btn-call,
+.pricing .dark .btn-ghost,
+.pricing .dark .btn-call {
+  color: #fff !important;
+  border-color: rgba(255, 255, 255, .35);
+}
+.hero .btn-ghost:hover,
+.band.navy .btn-ghost:hover,
+.pagehead .btn-ghost:hover,
+.spot .btn-ghost:hover,
+.pricing .quote .btn-ghost:hover,
+.pricing .quote .btn-call:hover,
+.pricing .dark .btn-ghost:hover,
+.pricing .dark .btn-call:hover {
+  color: #c9a227 !important;
+  border-color: #c9a227;
+  background: rgba(201, 162, 39, .12);
+  filter: none;
+}
+.btn:focus-visible,
+.btn-ghost:focus-visible,
+.btn-req:focus-visible,
+.btn-call:focus-visible,
+.btn-sm:focus-visible,
+button.btn:focus-visible,
+.text-link:focus-visible,
+.links a:focus-visible,
+.more a:focus-visible {
+  outline: 2px solid #c9a227;
+  outline-offset: 2px;
+}
+.btn:focus:not(:focus-visible),
+.btn-ghost:focus:not(:focus-visible),
+.btn-req:focus:not(:focus-visible),
+.btn-call:focus:not(:focus-visible) {
+  outline: none;
+}
+.btn-req,
+.svc .req .btn {
+  display: flex;
+  width: 100%;
+}
+.reqform .btn {
+  border: 1px solid #c9a227;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.text-link,
+.links a,
+.more a {
+  display: inline;
+  height: auto;
+  min-height: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  background-image: none;
+  box-shadow: none;
+  color: #0b1f3a;
+  font-weight: 600;
+  text-decoration: none;
+  filter: none;
+  transform: none;
+}
+.text-link:hover,
+.links a:hover,
+.more a:hover {
+  color: #c9a227;
+  background: none;
+  filter: none;
+  transform: none;
+}
+.band.navy .text-link,
+.band.navy .links a,
+.band.navy .more a,
+.pagehead .text-link,
+.pagehead .more a {
+  color: #fff;
+}
+.band.navy .text-link:hover,
+.band.navy .links a:hover,
+.band.navy .more a:hover,
+.pagehead .text-link:hover,
+.pagehead .more a:hover {
+  color: #c9a227;
+}
+@media (max-width: 759.98px) {
+  .nav.has-toggle nav .btn-sm {
+    display: flex;
+    width: 100%;
+    margin-top: 12px;
+    padding: 0 20px;
+    border: 1px solid #c9a227;
+    border-bottom: 1px solid #c9a227;
+    text-align: center;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .btn,
+  .btn-ghost,
+  .btn-req,
+  .btn-call,
+  .btn-sm,
+  button.btn {
+    transition: none;
+  }
+  .btn:hover,
+  .btn-ghost:hover,
+  .btn-req:hover,
+  .btn-call:hover,
+  .btn-sm:hover,
+  button.btn:hover,
+  .btn:active,
+  .btn-ghost:active,
+  .btn-req:active {
+    transform: none;
+  }
+}
