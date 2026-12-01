@@ -4,4 +4,4 @@ Third-party components bundled in this repository remain under their own
 licenses, which are kept with them:
 - MapLibre GL JS (assets/globe/vendor/maplibre-gl.js, .css): BSD-3-Clause, see the notice in the file header
 - Leaflet (assets/vendor/leaflet/): BSD 2-Clause, see assets/vendor/leaflet/LICENSE
-- Inter and Plus Jakarta Sans fonts (assets/fonts/): SIL Open Font License 1.1, see assets/fonts/LICENSE-FONTS.txt
+- Inter and Space Grotesk fonts (assets/fonts/): SIL Open Font License 1.1, see assets/fonts/LICENSE-FONTS.txt
