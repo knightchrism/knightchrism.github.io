@@ -717,3 +717,41 @@ html{font-size:16px}
     max-width:min(920px,42vw);
   }
 }
+
+
+/* ===== trust proof points under the landing hero CTAs ===== */
+.hero .trust{
+  list-style:none;
+  margin:clamp(16px,2.2vh,28px) 0 0;
+  padding:0;
+  display:flex;
+  flex-wrap:wrap;
+  gap:.55em 1.35em;
+  max-width:100%;
+}
+.hero .trust li{
+  position:relative;
+  margin:0;
+  padding-left:1.05em;
+  color:#cdd7e6;
+  font-size:clamp(.8125rem,.75rem + .15vw,.9375rem);
+  font-weight:500;
+  line-height:1.35;
+}
+.hero .trust li:before{
+  content:"";
+  position:absolute;
+  left:0;
+  top:.48em;
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:#c9a227;
+}
+@media (min-width:640px) and (max-height:800px){
+  .hero .trust{margin-top:clamp(10px,1.6vh,18px);gap:.4em 1.1em}
+  .hero .trust li{font-size:.8125rem}
+}
+@media (min-width:640px) and (max-height:700px){
+  .hero .trust{margin-top:.6em}
+}
