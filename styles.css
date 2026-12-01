@@ -683,3 +683,37 @@ html{font-size:16px}
   .navin{min-height:60px}
   .featbar-in{min-height:36px}
 }
+
+
+/* ===== review/large-screens: edge-aligned nav and hero on desktop ===== */
+/* Logo and hero copy share a modest side gutter; nav actions stay on the right. */
+@media (min-width:1280px){
+  :root{--page-gutter:clamp(24px,4vw,96px)}
+  .wrap{
+    width:100%;
+    max-width:2200px;
+    margin-left:0;
+    margin-right:auto;
+    padding-left:var(--page-gutter);
+    padding-right:var(--page-gutter);
+  }
+  .nav .wrap,
+  .featbar .wrap,
+  .hero .wrap,
+  .sol-hero .wrap,
+  .pagehead .wrap{
+    max-width:none;
+  }
+  .herotext,
+  .gl .herotext,
+  .hero.fl .herotext{
+    max-width:min(720px,54%);
+  }
+}
+@media (min-width:1920px){
+  .herotext,
+  .gl .herotext,
+  .hero.fl .herotext{
+    max-width:min(920px,42vw);
+  }
+}
