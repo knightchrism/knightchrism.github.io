@@ -540,3 +540,53 @@ a.sol-card .text-link{margin-top:auto;padding-top:12px}
 .navdd.open .navdd-chev{transform:none}
 a.sol-card:hover{transform:none}
 }
+
+/* ===== review/screen-fit: fill laptop/desktop viewports without overflowing ===== */
+:root{
+  --nav-h:75px; /* sticky nav min-height 72px + 3px gold border */
+  --featbar-h:0px;
+  --content:1280px;
+}
+body:has(#featbar:not([hidden])){--featbar-h:48px}
+.wrap{max-width:var(--content);padding-left:clamp(20px,3vw,48px);padding-right:clamp(20px,3vw,48px)}
+@media (min-width:760px){
+  .navin{flex-wrap:nowrap;min-height:72px}
+}
+.navdd-panel{max-width:min(440px,calc(100vw - 24px))}
+#dd-panel-work:not([hidden]){min-width:min(560px,calc(100vw - 24px));max-width:min(640px,calc(100vw - 24px))}
+@media (min-width:640px){
+  .hero.fl,.hero.fl.gl{
+    align-items:center;
+    box-sizing:border-box;
+    min-height:calc(100vh - var(--nav-h) - var(--featbar-h));
+    min-height:calc(100svh - var(--nav-h) - var(--featbar-h));
+    height:calc(100vh - var(--nav-h) - var(--featbar-h));
+    height:calc(100svh - var(--nav-h) - var(--featbar-h));
+    height:calc(100dvh - var(--nav-h) - var(--featbar-h));
+    max-height:calc(100vh - var(--nav-h) - var(--featbar-h));
+    max-height:calc(100svh - var(--nav-h) - var(--featbar-h));
+    max-height:calc(100dvh - var(--nav-h) - var(--featbar-h));
+    padding:clamp(16px,3.5vh,64px) 0 clamp(16px,4vh,64px);
+    overflow:hidden;
+  }
+}
+@media (min-width:640px) and (max-height:800px){
+  :root{--nav-h:63px}
+  body:has(#featbar:not([hidden])){--featbar-h:40px}
+  .navin{min-height:60px}
+  .featbar{font-size:.88rem}
+  .featbar-in{min-height:36px;padding-top:2px;padding-bottom:2px}
+  .gl .globe-ui{bottom:36px}
+}
+@media (min-width:640px) and (max-height:700px){
+  .hero.fl h1,.hero.fl.gl h1,.gl h1{
+    font-size:clamp(1.85rem,7.2vh,3.5rem); /* still <= 64px */
+    margin-bottom:.4em;
+  }
+  .hero .lead,.gl .lead{font-size:clamp(.95rem,2.1vh,1.15rem)}
+  .hero .cta,.gl .cta{margin-top:.85em}
+  .glegend{padding:6px 8px;font-size:10px;min-width:132px}
+  .glegend small.gill{display:none}
+  .featbar{font-size:.82rem}
+  #credit{font-size:9px;max-width:min(48%,480px)}
+}

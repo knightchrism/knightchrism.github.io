@@ -338,7 +338,17 @@ map.on('load', () => {
     anchor = map.getCenter().toArray();
     requestAnimationFrame(tick);
   };
-  let rt; addEventListener('resize', () => { clearTimeout(rt); rt = setTimeout(() => { if (!settled || focused) return; ({ Z, FL } = fitFL()); map.jumpTo({ center: FL, zoom: Z }); anchor = FL; }, 250); });
+  const refit = () => {
+    if (!settled || focused) return;
+    if (typeof map.resize === 'function') map.resize();
+    ({ Z, FL } = fitFL());
+    map.jumpTo({ center: FL, zoom: Z });
+    anchor = FL;
+  };
+  let rt; const scheduleRefit = () => { clearTimeout(rt); rt = setTimeout(refit, 250); };
+  addEventListener('resize', scheduleRefit);
+  const globeEl = document.getElementById('globe');
+  if (globeEl && typeof ResizeObserver === 'function') new ResizeObserver(scheduleRefit).observe(globeEl);
   if (reduce) map.once('idle', settle);
   else { map.flyTo({ center: FL, zoom: Z, duration: 4500, essential: false }); map.once('moveend', () => { map.once('idle', settle); setTimeout(settle, 3000); }); }
 });
