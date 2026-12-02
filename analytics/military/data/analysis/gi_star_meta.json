@@ -1,0 +1,19 @@
+{
+  "method": "Point counts on a pointy-top hex grid with 250 km centre-to-centre spacing in EPSG:6933 (equal area). Empty first-ring neighbours are kept so unoccupied hexes can be cold spots. Getis-Ord Gi* (esda.G_Local, star=True) with a 500 km binary distance band. p-values are the conditional permutation p-values from esda; significance is Benjamini–Hochberg FDR at 0.05.",
+  "nEvents": 2506,
+  "nHexes": 1476,
+  "nOccupied": 461,
+  "spacingKm": 250,
+  "distanceBandKm": 500,
+  "fdrAlpha": 0.05,
+  "classCounts": {
+    "not significant": 1399,
+    "cold": 32,
+    "hot": 45
+  },
+  "caveats": [
+    "A hex is a count of event points, not of conflicts or fatalities. Country-centroid points pile many operations onto one hex.",
+    "The 250 km scale is a documented choice for a worldwide map; a finer grid would fragment the same pattern.",
+    "Gi* flags spatial clustering of the inherited extract, not a complete catalogue of post-1945 fighting."
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "method": "Share of events whose modern terrain_class is 'urban' (ESA WorldCover 2021 plus the project's terrain rules). For each decade, the share is bootstrapped with 1000 resamples of that decade's events (NumPy Generator seed=42), and the band is the 2.5th–97.5th percentile. Precise points are location precision 'battlefield' or 'exact_feature'; coarse points are 'locality' or 'country'.",
+  "caveats": [
+    "Land cover and the urban terrain class describe the 2021 surface, not the battlefield year. City growth can make older events look urban today.",
+    "Locality and country points are often town or capital centroids, which are systematically more urban than a battlefield point.",
+    "The extract is the inherited 1960–present Wikidata slice, not a complete census of conflicts, so a trend can also reflect changing coverage."
+  ],
+  "nEvents": 2506,
+  "nPrecise": 1201,
+  "nCoarse": 1305,
+  "nUrban": 988,
+  "series": {
+    "all": [
+      {
+        "n": 311,
+        "share": 0.3311897106109325,
+        "ciLow": 0.2829581993569132,
+        "ciHigh": 0.37942122186495175,
+        "nBoot": 1000,
+        "decade": 1960
+      },
+      {
+        "n": 237,
+        "share": 0.37130801687763715,
+        "ciLow": 0.3080168776371308,
+        "ciHigh": 0.43037974683544306,
+        "nBoot": 1000,
+        "decade": 1970
+      },
+      {
+        "n": 180,
+        "share": 0.2777777777777778,
+        "ciLow": 0.21666666666666667,
+        "ciHigh": 0.3445833333333332,
+        "nBoot": 1000,
+        "decade": 1980
+      },
+      {
+        "n": 270,
+        "share": 0.3814814814814815,
+        "ciLow": 0.32222222222222224,
+        "ciHigh": 0.43703703703703706,
+        "nBoot": 1000,
+        "decade": 1990
+      },
+      {
+        "n": 375,
+        "share": 0.42133333333333334,
+        "ciLow": 0.3732666666666667,
+        "ciHigh": 0.472,
+        "nBoot": 1000,
+        "decade": 2000
+      },
+      {
+        "n": 697,
+        "share": 0.4332855093256815,
+        "ciLow": 0.39598278335724535,
+        "ciHigh": 0.46915351506456243,
+        "nBoot": 1000,
+        "decade": 2010
+      },
+      {
+        "n": 436,
+        "share": 0.42201834862385323,
+        "ciLow": 0.37844036697247707,
+        "ciHigh": 0.4633600917431192,
+        "nBoot": 1000,
+        "decade": 2020
+      }
+    ],
+    "precise": [
+      {
+        "n": 114,
+        "share": 0.2807017543859649,
+        "ciLow": 0.20175438596491227,
+        "ciHigh": 0.35964912280701755,
+        "nBoot": 1000,
+        "decade": 1960
+      },
+      {
+        "n": 105,
+        "share": 0.34285714285714286,
+        "ciLow": 0.2571428571428571,
+        "ciHigh": 0.4288095238095236,
+        "nBoot": 1000,
+        "decade": 1970
+      },
+      {
+        "n": 89,
+        "share": 0.23595505617977527,
+        "ciLow": 0.14606741573033707,
+        "ciHigh": 0.3146067415730337,
+        "nBoot": 1000,
+        "decade": 1980
+      },
+      {
+        "n": 135,
+        "share": 0.4,
+        "ciLow": 0.31833333333333336,
+        "ciHigh": 0.48148148148148145,
+        "nBoot": 1000,
+        "decade": 1990
+      },
+      {
+        "n": 140,
+        "share": 0.4785714285714286,
+        "ciLow": 0.4,
+        "ciHigh": 0.5642857142857143,
+        "nBoot": 1000,
+        "decade": 2000
+      },
+      {
+        "n": 430,
+        "share": 0.4883720930232558,
+        "ciLow": 0.4418604651162791,
+        "ciHigh": 0.5395348837209303,
+        "nBoot": 1000,
+        "decade": 2010
+      },
+      {
+        "n": 188,
+        "share": 0.5425531914893617,
+        "ciLow": 0.4734042553191489,
+        "ciHigh": 0.6223404255319149,
+        "nBoot": 1000,
+        "decade": 2020
+      }
+    ],
+    "coarse": [
+      {
+        "n": 197,
+        "share": 0.3604060913705584,
+        "ciLow": 0.29441624365482233,
+        "ciHigh": 0.43147208121827413,
+        "nBoot": 1000,
+        "decade": 1960
+      },
+      {
+        "n": 132,
+        "share": 0.3939393939393939,
+        "ciLow": 0.3106060606060606,
+        "ciHigh": 0.47746212121212106,
+        "nBoot": 1000,
+        "decade": 1970
+      },
+      {
+        "n": 91,
+        "share": 0.31868131868131866,
+        "ciLow": 0.21978021978021978,
+        "ciHigh": 0.4175824175824176,
+        "nBoot": 1000,
+        "decade": 1980
+      },
+      {
+        "n": 135,
+        "share": 0.362962962962963,
+        "ciLow": 0.28888888888888886,
+        "ciHigh": 0.4444444444444444,
+        "nBoot": 1000,
+        "decade": 1990
+      },
+      {
+        "n": 235,
+        "share": 0.3872340425531915,
+        "ciLow": 0.32340425531914896,
+        "ciHigh": 0.44680851063829785,
+        "nBoot": 1000,
+        "decade": 2000
+      },
+      {
+        "n": 267,
+        "share": 0.3445692883895131,
+        "ciLow": 0.29204119850187266,
+        "ciHigh": 0.4008426966292134,
+        "nBoot": 1000,
+        "decade": 2010
+      },
+      {
+        "n": 248,
+        "share": 0.33064516129032256,
+        "ciLow": 0.2701612903225806,
+        "ciHigh": 0.3870967741935484,
+        "nBoot": 1000,
+        "decade": 2020
+      }
+    ]
+  },
+  "finding": {
+    "compare": "1960s vs 2010s (the 2010s are the largest late decade in the extract)",
+    "all": {
+      "from": 1960,
+      "to": 2010,
+      "shareFrom": 0.3311897106109325,
+      "shareTo": 0.4332855093256815,
+      "delta": 0.102095798714749,
+      "laterCiExceedsEarlierCi": true,
+      "cisOverlap": false,
+      "nFrom": 311,
+      "nTo": 697
+    },
+    "precise": {
+      "from": 1960,
+      "to": 2010,
+      "shareFrom": 0.2807017543859649,
+      "shareTo": 0.4883720930232558,
+      "delta": 0.2076703386372909,
+      "laterCiExceedsEarlierCi": true,
+      "cisOverlap": false,
+      "nFrom": 114,
+      "nTo": 430
+    },
+    "coarse": {
+      "from": 1960,
+      "to": 2010,
+      "shareFrom": 0.3604060913705584,
+      "shareTo": 0.3445692883895131,
+      "delta": -0.015836802981045284,
+      "laterCiExceedsEarlierCi": false,
+      "cisOverlap": true,
+      "nFrom": 197,
+      "nTo": 267
+    }
+  },
+  "seed": 42,
+  "nBoot": 1000
+}

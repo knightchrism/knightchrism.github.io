@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org; connect-src 'self' https://tiles.openfreemap.org; font-src 'self'; worker-src 'self' blob:; child-src blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#0b1f3a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Weather anomalies · GeoKnight GIS</title>
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="css/dashboards.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="https://geoknightgis.com/"><span class="mark" aria-hidden="true">GK</span> GeoKnight <b>GIS</b></a>
+      <nav aria-label="Dashboards"></nav>
+    </div>
+  </header>
+  <div class="banner"><div class="wrap">Example dashboards. Commercial-safe sources only. <span id="data-as-of"></span></div></div>
+  <main id="main" class="wrap">
+    <p id="page-error" class="callout warn" hidden></p>
+    <section class="pagehead">
+      <p class="eyebrow">Weather · anomalies</p>
+      <h1>ERA5 against a 1991–2020 climatology</h1>
+      <p class="lead">For a documented random sample of day-precision events, the stored ERA5 event window is scored against the same calendar window in the 1991–2020 climatology at the 0.25° cell. Z-scores are not “unusual for the decade of the fight” — they are unusual relative to a modern baseline.</p>
+    </section>
+    <div class="callout" id="sample-note"></div>
+    <div class="kpis">
+      <div class="kpi" id="kpi-n"><b>—</b><span>Events with a climatology</span><small></small></div>
+      <div class="kpi" id="kpi-temp"><b>—</b><span>Mean temperature z-score</span><small></small></div>
+      <div class="kpi" id="kpi-precip"><b>—</b><span>Mean precipitation z-score</span><small></small></div>
+      <div class="kpi" id="kpi-warm"><b>—</b><span>Warmer than climatology</span><small></small></div>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h2>Temperature z-score</h2>
+        <div class="chart-box" id="chart-ztemp"></div>
+      </div>
+      <div class="card">
+        <h2>Precipitation z-score</h2>
+        <div class="chart-box" id="chart-zprecip"></div>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Sample map</h2>
+      <div id="map" class="map" role="img" aria-label="Map of sampled events coloured by temperature z-score"></div>
+      <p class="method" id="wx-method"></p>
+    </div>
+  </main>
+  <footer class="foot" id="site-footer"></footer>
+  <script src="vendor/maplibre-gl.js"></script>
+  <script src="vendor/echarts.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/weather.js"></script>
+</body>
+</html>

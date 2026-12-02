@@ -1,0 +1,3166 @@
+{
+  "title": "Takur Ghar viewshed and line of sight",
+  "dem": {
+    "name": "Copernicus DEM GLO-30 (COP-DEM_GLO-30-DGED)",
+    "tile": "Copernicus_DSM_COG_10_N33_00_E069_00",
+    "source": "https://copernicus-dem-30m.s3.amazonaws.com/",
+    "license": "Copernicus DEM licence; free use with attribution to the European Union / Copernicus.",
+    "sampleSpacingM": 30
+  },
+  "observer": {
+    "lon": 69.213889,
+    "lat": 33.342222,
+    "elev_m": 3181.3,
+    "height_agl_m": 2.0,
+    "note": "GLO-30 local maximum within ~1.2 km of the Wikidata P625 point for the Battle of Takur Ghar (Q4872492: 69.21361, 33.34278, GLO-30 elevation 3174.1 m). The official HLZ was 'a small saddle atop Takur Ghar' (DoD Executive Summary, 24 May 2002); this observer is the DEM peak near that point, not a surveyed saddle coordinate."
+  },
+  "parameters": {
+    "observerHeightAglM": 2.0,
+    "targetHeightAglM": 1.7,
+    "maxDistanceM": 25000,
+    "crsForViewshed": "EPSG:32642",
+    "curvatureCoefficient": 0.85714,
+    "algorithm": "gdal_viewshed (NORMAL mode) on a bilinear 30 m UTM 42N warp of the GLO-30 tile"
+  },
+  "targets": [
+    {
+      "id": "marzak_official_offset",
+      "name": "2 km due west (official Marzak bearing)",
+      "lon": 69.192383,
+      "lat": 33.342222,
+      "elev_m": 2605.3,
+      "distance_m": 2002.0,
+      "los_clear_profile": true,
+      "blocked_at_m": null,
+      "in_viewshed": false,
+      "source": "DoD Executive Summary, 24 May 2002: Takur Ghar 'offered excellent visibility into Marzak, two kilometers to the West.'",
+      "caveat": "Placed 2 km due west of the GLO-30 peak. This is the official distance and bearing, not a surveyed village coordinate.",
+      "los_rule": "Ground must exceed the straight-line LOS by more than 2 m, ignoring the first 90 m (3 GLO-30 cells) to avoid the observer-cell artefact.",
+      "viewshed_5x5_visible_cells": 0,
+      "viewshed_5x5_size": 25
+    },
+    {
+      "id": "west_ridge_dem",
+      "name": "Western ridge crest (DEM stand-in for 'the Whale')",
+      "lon": 69.139155,
+      "lat": 33.303505,
+      "elev_m": 2700.8,
+      "offset_east_m": -6950,
+      "offset_north_m": -4310,
+      "distance_m": 8176.9,
+      "los_clear_profile": true,
+      "blocked_at_m": null,
+      "in_viewshed": true,
+      "source": "DoD Executive Summary, 24 May 2002: the mountaintop 'provided an unobstructed view of the “Whale” on the other side of the valley.'",
+      "caveat": "No official surveyed coordinate for the Whale is used. This point is the highest GLO-30 cell 6–14 km west of the peak and within 8 km north or south — a terrain-derived stand-in for the western wall of the Shah-i-Kot, labelled as such.",
+      "los_rule": "Ground must exceed the straight-line LOS by more than 2 m, ignoring the first 90 m (3 GLO-30 cells) to avoid the observer-cell artefact.",
+      "viewshed_5x5_visible_cells": 16,
+      "viewshed_5x5_size": 25
+    }
+  ],
+  "profiles": {
+    "marzak_official_offset": [
+      {
+        "dist_m": 0.0,
+        "lon": 69.213889,
+        "lat": 33.342222,
+        "elev_m": 3181.3,
+        "los_m": 3183.3,
+        "blocked": false,
+        "intrusion_m": -2.0
+      },
+      {
+        "dist_m": 29.9,
+        "lon": 69.213568,
+        "lat": 33.342222,
+        "elev_m": 3176.1,
+        "los_m": 3174.7,
+        "blocked": false,
+        "intrusion_m": 1.4
+      },
+      {
+        "dist_m": 59.8,
+        "lon": 69.213247,
+        "lat": 33.342222,
+        "elev_m": 3169.2,
+        "los_m": 3166.1,
+        "blocked": false,
+        "intrusion_m": 3.1
+      },
+      {
+        "dist_m": 89.6,
+        "lon": 69.212926,
+        "lat": 33.342222,
+        "elev_m": 3160.5,
+        "los_m": 3157.5,
+        "blocked": false,
+        "intrusion_m": 3.0
+      },
+      {
+        "dist_m": 119.5,
+        "lon": 69.212605,
+        "lat": 33.342222,
+        "elev_m": 3140.2,
+        "los_m": 3148.9,
+        "blocked": false,
+        "intrusion_m": -8.7
+      },
+      {
+        "dist_m": 149.4,
+        "lon": 69.212284,
+        "lat": 33.342222,
+        "elev_m": 3126.5,
+        "los_m": 3140.3,
+        "blocked": false,
+        "intrusion_m": -13.8
+      },
+      {
+        "dist_m": 179.3,
+        "lon": 69.211963,
+        "lat": 33.342222,
+        "elev_m": 3112.1,
+        "los_m": 3131.7,
+        "blocked": false,
+        "intrusion_m": -19.6
+      },
+      {
+        "dist_m": 209.2,
+        "lon": 69.211642,
+        "lat": 33.342222,
+        "elev_m": 3097.9,
+        "los_m": 3123.1,
+        "blocked": false,
+        "intrusion_m": -25.2
+      },
+      {
+        "dist_m": 239.0,
+        "lon": 69.211321,
+        "lat": 33.342222,
+        "elev_m": 3083.1,
+        "los_m": 3114.5,
+        "blocked": false,
+        "intrusion_m": -31.4
+      },
+      {
+        "dist_m": 268.9,
+        "lon": 69.211,
+        "lat": 33.342222,
+        "elev_m": 3068.1,
+        "los_m": 3105.9,
+        "blocked": false,
+        "intrusion_m": -37.8
+      },
+      {
+        "dist_m": 298.8,
+        "lon": 69.210679,
+        "lat": 33.342222,
+        "elev_m": 3038.9,
+        "los_m": 3097.3,
+        "blocked": false,
+        "intrusion_m": -58.4
+      },
+      {
+        "dist_m": 328.7,
+        "lon": 69.210358,
+        "lat": 33.342222,
+        "elev_m": 3026.2,
+        "los_m": 3088.7,
+        "blocked": false,
+        "intrusion_m": -62.5
+      },
+      {
+        "dist_m": 358.6,
+        "lon": 69.210037,
+        "lat": 33.342222,
+        "elev_m": 3016.3,
+        "los_m": 3080.1,
+        "blocked": false,
+        "intrusion_m": -63.8
+      },
+      {
+        "dist_m": 388.5,
+        "lon": 69.209716,
+        "lat": 33.342223,
+        "elev_m": 3006.6,
+        "los_m": 3071.5,
+        "blocked": false,
+        "intrusion_m": -64.9
+      },
+      {
+        "dist_m": 418.3,
+        "lon": 69.209395,
+        "lat": 33.342223,
+        "elev_m": 2997.1,
+        "los_m": 3062.9,
+        "blocked": false,
+        "intrusion_m": -65.8
+      },
+      {
+        "dist_m": 448.2,
+        "lon": 69.209074,
+        "lat": 33.342223,
+        "elev_m": 2988.9,
+        "los_m": 3054.3,
+        "blocked": false,
+        "intrusion_m": -65.4
+      },
+      {
+        "dist_m": 478.1,
+        "lon": 69.208753,
+        "lat": 33.342223,
+        "elev_m": 2979.4,
+        "los_m": 3045.7,
+        "blocked": false,
+        "intrusion_m": -66.3
+      },
+      {
+        "dist_m": 508.0,
+        "lon": 69.208432,
+        "lat": 33.342223,
+        "elev_m": 2966.5,
+        "los_m": 3037.1,
+        "blocked": false,
+        "intrusion_m": -70.6
+      },
+      {
+        "dist_m": 537.9,
+        "lon": 69.208111,
+        "lat": 33.342223,
+        "elev_m": 2962.5,
+        "los_m": 3028.5,
+        "blocked": false,
+        "intrusion_m": -66.0
+      },
+      {
+        "dist_m": 567.7,
+        "lon": 69.20779,
+        "lat": 33.342223,
+        "elev_m": 2964.5,
+        "los_m": 3019.9,
+        "blocked": false,
+        "intrusion_m": -55.4
+      },
+      {
+        "dist_m": 597.6,
+        "lon": 69.207469,
+        "lat": 33.342223,
+        "elev_m": 2972.3,
+        "los_m": 3011.3,
+        "blocked": false,
+        "intrusion_m": -39.0
+      },
+      {
+        "dist_m": 627.5,
+        "lon": 69.207148,
+        "lat": 33.342223,
+        "elev_m": 2975.0,
+        "los_m": 3002.7,
+        "blocked": false,
+        "intrusion_m": -27.7
+      },
+      {
+        "dist_m": 657.4,
+        "lon": 69.206827,
+        "lat": 33.342223,
+        "elev_m": 2969.7,
+        "los_m": 2994.1,
+        "blocked": false,
+        "intrusion_m": -24.4
+      },
+      {
+        "dist_m": 687.3,
+        "lon": 69.206506,
+        "lat": 33.342223,
+        "elev_m": 2944.9,
+        "los_m": 2985.5,
+        "blocked": false,
+        "intrusion_m": -40.6
+      },
+      {
+        "dist_m": 717.1,
+        "lon": 69.206185,
+        "lat": 33.342223,
+        "elev_m": 2933.0,
+        "los_m": 2976.9,
+        "blocked": false,
+        "intrusion_m": -43.9
+      },
+      {
+        "dist_m": 747.0,
+        "lon": 69.205864,
+        "lat": 33.342223,
+        "elev_m": 2922.5,
+        "los_m": 2968.3,
+        "blocked": false,
+        "intrusion_m": -45.8
+      },
+      {
+        "dist_m": 776.9,
+        "lon": 69.205543,
+        "lat": 33.342223,
+        "elev_m": 2908.1,
+        "los_m": 2959.7,
+        "blocked": false,
+        "intrusion_m": -51.6
+      },
+      {
+        "dist_m": 806.8,
+        "lon": 69.205222,
+        "lat": 33.342223,
+        "elev_m": 2892.5,
+        "los_m": 2951.1,
+        "blocked": false,
+        "intrusion_m": -58.6
+      },
+      {
+        "dist_m": 836.7,
+        "lon": 69.204901,
+        "lat": 33.342223,
+        "elev_m": 2879.8,
+        "los_m": 2942.4,
+        "blocked": false,
+        "intrusion_m": -62.6
+      },
+      {
+        "dist_m": 866.5,
+        "lon": 69.20458,
+        "lat": 33.342223,
+        "elev_m": 2861.7,
+        "los_m": 2933.9,
+        "blocked": false,
+        "intrusion_m": -72.2
+      },
+      {
+        "dist_m": 896.4,
+        "lon": 69.204259,
+        "lat": 33.342223,
+        "elev_m": 2853.5,
+        "los_m": 2925.3,
+        "blocked": false,
+        "intrusion_m": -71.8
+      },
+      {
+        "dist_m": 926.3,
+        "lon": 69.203938,
+        "lat": 33.342223,
+        "elev_m": 2848.6,
+        "los_m": 2916.7,
+        "blocked": false,
+        "intrusion_m": -68.1
+      },
+      {
+        "dist_m": 956.2,
+        "lon": 69.203617,
+        "lat": 33.342223,
+        "elev_m": 2845.8,
+        "los_m": 2908.0,
+        "blocked": false,
+        "intrusion_m": -62.2
+      },
+      {
+        "dist_m": 986.1,
+        "lon": 69.203296,
+        "lat": 33.342223,
+        "elev_m": 2836.2,
+        "los_m": 2899.4,
+        "blocked": false,
+        "intrusion_m": -63.2
+      },
+      {
+        "dist_m": 1015.9,
+        "lon": 69.202975,
+        "lat": 33.342223,
+        "elev_m": 2825.0,
+        "los_m": 2890.9,
+        "blocked": false,
+        "intrusion_m": -65.9
+      },
+      {
+        "dist_m": 1045.8,
+        "lon": 69.202654,
+        "lat": 33.342223,
+        "elev_m": 2813.9,
+        "los_m": 2882.3,
+        "blocked": false,
+        "intrusion_m": -68.4
+      },
+      {
+        "dist_m": 1075.7,
+        "lon": 69.202333,
+        "lat": 33.342223,
+        "elev_m": 2787.3,
+        "los_m": 2873.6,
+        "blocked": false,
+        "intrusion_m": -86.3
+      },
+      {
+        "dist_m": 1105.6,
+        "lon": 69.202012,
+        "lat": 33.342223,
+        "elev_m": 2778.6,
+        "los_m": 2865.0,
+        "blocked": false,
+        "intrusion_m": -86.4
+      },
+      {
+        "dist_m": 1135.5,
+        "lon": 69.201691,
+        "lat": 33.342223,
+        "elev_m": 2770.1,
+        "los_m": 2856.4,
+        "blocked": false,
+        "intrusion_m": -86.3
+      },
+      {
+        "dist_m": 1165.4,
+        "lon": 69.20137,
+        "lat": 33.342223,
+        "elev_m": 2759.3,
+        "los_m": 2847.8,
+        "blocked": false,
+        "intrusion_m": -88.5
+      },
+      {
+        "dist_m": 1195.2,
+        "lon": 69.201049,
+        "lat": 33.342223,
+        "elev_m": 2751.1,
+        "los_m": 2839.2,
+        "blocked": false,
+        "intrusion_m": -88.1
+      },
+      {
+        "dist_m": 1225.1,
+        "lon": 69.200728,
+        "lat": 33.342223,
+        "elev_m": 2738.2,
+        "los_m": 2830.6,
+        "blocked": false,
+        "intrusion_m": -92.4
+      },
+      {
+        "dist_m": 1255.0,
+        "lon": 69.200407,
+        "lat": 33.342223,
+        "elev_m": 2703.7,
+        "los_m": 2822.0,
+        "blocked": false,
+        "intrusion_m": -118.3
+      },
+      {
+        "dist_m": 1284.9,
+        "lon": 69.200086,
+        "lat": 33.342223,
+        "elev_m": 2694.2,
+        "los_m": 2813.4,
+        "blocked": false,
+        "intrusion_m": -119.2
+      },
+      {
+        "dist_m": 1314.8,
+        "lon": 69.199766,
+        "lat": 33.342223,
+        "elev_m": 2692.9,
+        "los_m": 2804.8,
+        "blocked": false,
+        "intrusion_m": -111.9
+      },
+      {
+        "dist_m": 1344.6,
+        "lon": 69.199445,
+        "lat": 33.342223,
+        "elev_m": 2692.2,
+        "los_m": 2796.2,
+        "blocked": false,
+        "intrusion_m": -104.0
+      },
+      {
+        "dist_m": 1374.5,
+        "lon": 69.199124,
+        "lat": 33.342223,
+        "elev_m": 2694.7,
+        "los_m": 2787.6,
+        "blocked": false,
+        "intrusion_m": -92.9
+      },
+      {
+        "dist_m": 1404.4,
+        "lon": 69.198803,
+        "lat": 33.342223,
+        "elev_m": 2700.2,
+        "los_m": 2779.0,
+        "blocked": false,
+        "intrusion_m": -78.8
+      },
+      {
+        "dist_m": 1434.3,
+        "lon": 69.198482,
+        "lat": 33.342223,
+        "elev_m": 2704.6,
+        "los_m": 2770.4,
+        "blocked": false,
+        "intrusion_m": -65.8
+      },
+      {
+        "dist_m": 1464.2,
+        "lon": 69.198161,
+        "lat": 33.342223,
+        "elev_m": 2700.4,
+        "los_m": 2761.8,
+        "blocked": false,
+        "intrusion_m": -61.4
+      },
+      {
+        "dist_m": 1494.0,
+        "lon": 69.19784,
+        "lat": 33.342223,
+        "elev_m": 2688.2,
+        "los_m": 2753.2,
+        "blocked": false,
+        "intrusion_m": -65.0
+      },
+      {
+        "dist_m": 1523.9,
+        "lon": 69.197519,
+        "lat": 33.342223,
+        "elev_m": 2675.1,
+        "los_m": 2744.6,
+        "blocked": false,
+        "intrusion_m": -69.5
+      },
+      {
+        "dist_m": 1553.8,
+        "lon": 69.197198,
+        "lat": 33.342223,
+        "elev_m": 2663.3,
+        "los_m": 2736.0,
+        "blocked": false,
+        "intrusion_m": -72.7
+      },
+      {
+        "dist_m": 1583.7,
+        "lon": 69.196877,
+        "lat": 33.342223,
+        "elev_m": 2653.7,
+        "los_m": 2727.4,
+        "blocked": false,
+        "intrusion_m": -73.7
+      },
+      {
+        "dist_m": 1613.6,
+        "lon": 69.196556,
+        "lat": 33.342223,
+        "elev_m": 2645.2,
+        "los_m": 2718.8,
+        "blocked": false,
+        "intrusion_m": -73.6
+      },
+      {
+        "dist_m": 1643.4,
+        "lon": 69.196235,
+        "lat": 33.342222,
+        "elev_m": 2636.8,
+        "los_m": 2710.2,
+        "blocked": false,
+        "intrusion_m": -73.4
+      },
+      {
+        "dist_m": 1673.3,
+        "lon": 69.195914,
+        "lat": 33.342222,
+        "elev_m": 2634.1,
+        "los_m": 2701.6,
+        "blocked": false,
+        "intrusion_m": -67.5
+      },
+      {
+        "dist_m": 1703.2,
+        "lon": 69.195593,
+        "lat": 33.342222,
+        "elev_m": 2628.9,
+        "los_m": 2693.0,
+        "blocked": false,
+        "intrusion_m": -64.1
+      },
+      {
+        "dist_m": 1733.1,
+        "lon": 69.195272,
+        "lat": 33.342222,
+        "elev_m": 2624.4,
+        "los_m": 2684.4,
+        "blocked": false,
+        "intrusion_m": -60.0
+      },
+      {
+        "dist_m": 1763.0,
+        "lon": 69.194951,
+        "lat": 33.342222,
+        "elev_m": 2624.4,
+        "los_m": 2675.8,
+        "blocked": false,
+        "intrusion_m": -51.4
+      },
+      {
+        "dist_m": 1792.9,
+        "lon": 69.19463,
+        "lat": 33.342222,
+        "elev_m": 2627.9,
+        "los_m": 2667.2,
+        "blocked": false,
+        "intrusion_m": -39.3
+      },
+      {
+        "dist_m": 1822.7,
+        "lon": 69.194309,
+        "lat": 33.342222,
+        "elev_m": 2628.5,
+        "los_m": 2658.6,
+        "blocked": false,
+        "intrusion_m": -30.1
+      },
+      {
+        "dist_m": 1852.6,
+        "lon": 69.193988,
+        "lat": 33.342222,
+        "elev_m": 2643.1,
+        "los_m": 2650.0,
+        "blocked": false,
+        "intrusion_m": -6.9
+      },
+      {
+        "dist_m": 1882.5,
+        "lon": 69.193667,
+        "lat": 33.342222,
+        "elev_m": 2642.5,
+        "los_m": 2641.4,
+        "blocked": false,
+        "intrusion_m": 1.1
+      },
+      {
+        "dist_m": 1912.4,
+        "lon": 69.193346,
+        "lat": 33.342222,
+        "elev_m": 2630.8,
+        "los_m": 2632.8,
+        "blocked": false,
+        "intrusion_m": -2.0
+      },
+      {
+        "dist_m": 1942.3,
+        "lon": 69.193025,
+        "lat": 33.342222,
+        "elev_m": 2619.5,
+        "los_m": 2624.2,
+        "blocked": false,
+        "intrusion_m": -4.7
+      },
+      {
+        "dist_m": 1972.1,
+        "lon": 69.192704,
+        "lat": 33.342222,
+        "elev_m": 2610.8,
+        "los_m": 2615.6,
+        "blocked": false,
+        "intrusion_m": -4.8
+      },
+      {
+        "dist_m": 2002.0,
+        "lon": 69.192383,
+        "lat": 33.342222,
+        "elev_m": 2605.3,
+        "los_m": 2607.0,
+        "blocked": false,
+        "intrusion_m": -1.7
+      }
+    ],
+    "west_ridge_dem": [
+      {
+        "dist_m": 0.0,
+        "lon": 69.213889,
+        "lat": 33.342222,
+        "elev_m": 3181.3,
+        "los_m": 3183.3,
+        "blocked": false,
+        "intrusion_m": -2.0
+      },
+      {
+        "dist_m": 30.0,
+        "lon": 69.213615,
+        "lat": 33.34208,
+        "elev_m": 3176.6,
+        "los_m": 3181.5,
+        "blocked": false,
+        "intrusion_m": -4.9
+      },
+      {
+        "dist_m": 59.9,
+        "lon": 69.213341,
+        "lat": 33.341939,
+        "elev_m": 3171.8,
+        "los_m": 3179.8,
+        "blocked": false,
+        "intrusion_m": -8.0
+      },
+      {
+        "dist_m": 89.9,
+        "lon": 69.213067,
+        "lat": 33.341797,
+        "elev_m": 3163.2,
+        "los_m": 3178.0,
+        "blocked": false,
+        "intrusion_m": -14.8
+      },
+      {
+        "dist_m": 119.8,
+        "lon": 69.212793,
+        "lat": 33.341655,
+        "elev_m": 3152.5,
+        "los_m": 3176.3,
+        "blocked": false,
+        "intrusion_m": -23.8
+      },
+      {
+        "dist_m": 149.8,
+        "lon": 69.21252,
+        "lat": 33.341514,
+        "elev_m": 3144.4,
+        "los_m": 3174.5,
+        "blocked": false,
+        "intrusion_m": -30.1
+      },
+      {
+        "dist_m": 179.7,
+        "lon": 69.212246,
+        "lat": 33.341372,
+        "elev_m": 3129.7,
+        "los_m": 3172.7,
+        "blocked": false,
+        "intrusion_m": -43.0
+      },
+      {
+        "dist_m": 209.7,
+        "lon": 69.211972,
+        "lat": 33.34123,
+        "elev_m": 3124.2,
+        "los_m": 3171.0,
+        "blocked": false,
+        "intrusion_m": -46.8
+      },
+      {
+        "dist_m": 239.6,
+        "lon": 69.211698,
+        "lat": 33.341088,
+        "elev_m": 3110.0,
+        "los_m": 3169.2,
+        "blocked": false,
+        "intrusion_m": -59.2
+      },
+      {
+        "dist_m": 269.6,
+        "lon": 69.211424,
+        "lat": 33.340947,
+        "elev_m": 3106.5,
+        "los_m": 3167.4,
+        "blocked": false,
+        "intrusion_m": -60.9
+      },
+      {
+        "dist_m": 299.5,
+        "lon": 69.21115,
+        "lat": 33.340805,
+        "elev_m": 3095.2,
+        "los_m": 3165.7,
+        "blocked": false,
+        "intrusion_m": -70.5
+      },
+      {
+        "dist_m": 329.5,
+        "lon": 69.210876,
+        "lat": 33.340663,
+        "elev_m": 3106.1,
+        "los_m": 3163.9,
+        "blocked": false,
+        "intrusion_m": -57.8
+      },
+      {
+        "dist_m": 359.4,
+        "lon": 69.210603,
+        "lat": 33.340521,
+        "elev_m": 3097.8,
+        "los_m": 3162.2,
+        "blocked": false,
+        "intrusion_m": -64.4
+      },
+      {
+        "dist_m": 389.4,
+        "lon": 69.210329,
+        "lat": 33.34038,
+        "elev_m": 3089.6,
+        "los_m": 3160.4,
+        "blocked": false,
+        "intrusion_m": -70.8
+      },
+      {
+        "dist_m": 419.3,
+        "lon": 69.210055,
+        "lat": 33.340238,
+        "elev_m": 3073.3,
+        "los_m": 3158.6,
+        "blocked": false,
+        "intrusion_m": -85.3
+      },
+      {
+        "dist_m": 449.3,
+        "lon": 69.209781,
+        "lat": 33.340096,
+        "elev_m": 3054.9,
+        "los_m": 3156.9,
+        "blocked": false,
+        "intrusion_m": -102.0
+      },
+      {
+        "dist_m": 479.2,
+        "lon": 69.209507,
+        "lat": 33.339954,
+        "elev_m": 3040.4,
+        "los_m": 3155.1,
+        "blocked": false,
+        "intrusion_m": -114.7
+      },
+      {
+        "dist_m": 509.2,
+        "lon": 69.209233,
+        "lat": 33.339813,
+        "elev_m": 3033.7,
+        "los_m": 3153.4,
+        "blocked": false,
+        "intrusion_m": -119.7
+      },
+      {
+        "dist_m": 539.1,
+        "lon": 69.208959,
+        "lat": 33.339671,
+        "elev_m": 3022.3,
+        "los_m": 3151.6,
+        "blocked": false,
+        "intrusion_m": -129.3
+      },
+      {
+        "dist_m": 569.1,
+        "lon": 69.208686,
+        "lat": 33.339529,
+        "elev_m": 3023.2,
+        "los_m": 3149.8,
+        "blocked": false,
+        "intrusion_m": -126.6
+      },
+      {
+        "dist_m": 599.0,
+        "lon": 69.208412,
+        "lat": 33.339387,
+        "elev_m": 3016.4,
+        "los_m": 3148.1,
+        "blocked": false,
+        "intrusion_m": -131.7
+      },
+      {
+        "dist_m": 629.0,
+        "lon": 69.208138,
+        "lat": 33.339246,
+        "elev_m": 3008.4,
+        "los_m": 3146.3,
+        "blocked": false,
+        "intrusion_m": -137.9
+      },
+      {
+        "dist_m": 658.9,
+        "lon": 69.207864,
+        "lat": 33.339104,
+        "elev_m": 3012.2,
+        "los_m": 3144.6,
+        "blocked": false,
+        "intrusion_m": -132.4
+      },
+      {
+        "dist_m": 688.9,
+        "lon": 69.20759,
+        "lat": 33.338962,
+        "elev_m": 2999.8,
+        "los_m": 3142.8,
+        "blocked": false,
+        "intrusion_m": -143.0
+      },
+      {
+        "dist_m": 718.8,
+        "lon": 69.207316,
+        "lat": 33.33882,
+        "elev_m": 3006.7,
+        "los_m": 3141.0,
+        "blocked": false,
+        "intrusion_m": -134.3
+      },
+      {
+        "dist_m": 748.8,
+        "lon": 69.207042,
+        "lat": 33.338679,
+        "elev_m": 3007.0,
+        "los_m": 3139.3,
+        "blocked": false,
+        "intrusion_m": -132.3
+      },
+      {
+        "dist_m": 778.7,
+        "lon": 69.206769,
+        "lat": 33.338537,
+        "elev_m": 3014.6,
+        "los_m": 3137.5,
+        "blocked": false,
+        "intrusion_m": -122.9
+      },
+      {
+        "dist_m": 808.7,
+        "lon": 69.206495,
+        "lat": 33.338395,
+        "elev_m": 3005.2,
+        "los_m": 3135.7,
+        "blocked": false,
+        "intrusion_m": -130.5
+      },
+      {
+        "dist_m": 838.7,
+        "lon": 69.206221,
+        "lat": 33.338253,
+        "elev_m": 2999.9,
+        "los_m": 3134.0,
+        "blocked": false,
+        "intrusion_m": -134.1
+      },
+      {
+        "dist_m": 868.6,
+        "lon": 69.205947,
+        "lat": 33.338112,
+        "elev_m": 2968.6,
+        "los_m": 3132.2,
+        "blocked": false,
+        "intrusion_m": -163.6
+      },
+      {
+        "dist_m": 898.6,
+        "lon": 69.205673,
+        "lat": 33.33797,
+        "elev_m": 2953.8,
+        "los_m": 3130.5,
+        "blocked": false,
+        "intrusion_m": -176.7
+      },
+      {
+        "dist_m": 928.5,
+        "lon": 69.205399,
+        "lat": 33.337828,
+        "elev_m": 2925.3,
+        "los_m": 3128.7,
+        "blocked": false,
+        "intrusion_m": -203.4
+      },
+      {
+        "dist_m": 958.5,
+        "lon": 69.205125,
+        "lat": 33.337686,
+        "elev_m": 2926.8,
+        "los_m": 3126.9,
+        "blocked": false,
+        "intrusion_m": -200.1
+      },
+      {
+        "dist_m": 988.4,
+        "lon": 69.204852,
+        "lat": 33.337545,
+        "elev_m": 2929.9,
+        "los_m": 3125.2,
+        "blocked": false,
+        "intrusion_m": -195.3
+      },
+      {
+        "dist_m": 1018.4,
+        "lon": 69.204578,
+        "lat": 33.337403,
+        "elev_m": 2946.9,
+        "los_m": 3123.4,
+        "blocked": false,
+        "intrusion_m": -176.5
+      },
+      {
+        "dist_m": 1048.3,
+        "lon": 69.204304,
+        "lat": 33.337261,
+        "elev_m": 2945.5,
+        "los_m": 3121.7,
+        "blocked": false,
+        "intrusion_m": -176.2
+      },
+      {
+        "dist_m": 1078.3,
+        "lon": 69.20403,
+        "lat": 33.337119,
+        "elev_m": 2945.5,
+        "los_m": 3119.9,
+        "blocked": false,
+        "intrusion_m": -174.4
+      },
+      {
+        "dist_m": 1108.2,
+        "lon": 69.203756,
+        "lat": 33.336977,
+        "elev_m": 2939.3,
+        "los_m": 3118.1,
+        "blocked": false,
+        "intrusion_m": -178.8
+      },
+      {
+        "dist_m": 1138.2,
+        "lon": 69.203482,
+        "lat": 33.336836,
+        "elev_m": 2924.9,
+        "los_m": 3116.4,
+        "blocked": false,
+        "intrusion_m": -191.5
+      },
+      {
+        "dist_m": 1168.1,
+        "lon": 69.203209,
+        "lat": 33.336694,
+        "elev_m": 2908.5,
+        "los_m": 3114.6,
+        "blocked": false,
+        "intrusion_m": -206.1
+      },
+      {
+        "dist_m": 1198.1,
+        "lon": 69.202935,
+        "lat": 33.336552,
+        "elev_m": 2897.0,
+        "los_m": 3112.9,
+        "blocked": false,
+        "intrusion_m": -215.9
+      },
+      {
+        "dist_m": 1228.0,
+        "lon": 69.202661,
+        "lat": 33.33641,
+        "elev_m": 2872.9,
+        "los_m": 3111.1,
+        "blocked": false,
+        "intrusion_m": -238.2
+      },
+      {
+        "dist_m": 1258.0,
+        "lon": 69.202387,
+        "lat": 33.336269,
+        "elev_m": 2864.1,
+        "los_m": 3109.3,
+        "blocked": false,
+        "intrusion_m": -245.2
+      },
+      {
+        "dist_m": 1287.9,
+        "lon": 69.202113,
+        "lat": 33.336127,
+        "elev_m": 2838.6,
+        "los_m": 3107.6,
+        "blocked": false,
+        "intrusion_m": -269.0
+      },
+      {
+        "dist_m": 1317.9,
+        "lon": 69.201839,
+        "lat": 33.335985,
+        "elev_m": 2832.5,
+        "los_m": 3105.8,
+        "blocked": false,
+        "intrusion_m": -273.3
+      },
+      {
+        "dist_m": 1347.8,
+        "lon": 69.201566,
+        "lat": 33.335843,
+        "elev_m": 2803.1,
+        "los_m": 3104.0,
+        "blocked": false,
+        "intrusion_m": -300.9
+      },
+      {
+        "dist_m": 1377.8,
+        "lon": 69.201292,
+        "lat": 33.335702,
+        "elev_m": 2799.7,
+        "los_m": 3102.3,
+        "blocked": false,
+        "intrusion_m": -302.6
+      },
+      {
+        "dist_m": 1407.7,
+        "lon": 69.201018,
+        "lat": 33.33556,
+        "elev_m": 2764.8,
+        "los_m": 3100.5,
+        "blocked": false,
+        "intrusion_m": -335.7
+      },
+      {
+        "dist_m": 1437.7,
+        "lon": 69.200744,
+        "lat": 33.335418,
+        "elev_m": 2752.3,
+        "los_m": 3098.8,
+        "blocked": false,
+        "intrusion_m": -346.5
+      },
+      {
+        "dist_m": 1467.6,
+        "lon": 69.20047,
+        "lat": 33.335276,
+        "elev_m": 2706.7,
+        "los_m": 3097.0,
+        "blocked": false,
+        "intrusion_m": -390.3
+      },
+      {
+        "dist_m": 1497.6,
+        "lon": 69.200196,
+        "lat": 33.335135,
+        "elev_m": 2677.1,
+        "los_m": 3095.2,
+        "blocked": false,
+        "intrusion_m": -418.1
+      },
+      {
+        "dist_m": 1527.5,
+        "lon": 69.199923,
+        "lat": 33.334993,
+        "elev_m": 2669.0,
+        "los_m": 3093.5,
+        "blocked": false,
+        "intrusion_m": -424.5
+      },
+      {
+        "dist_m": 1557.5,
+        "lon": 69.199649,
+        "lat": 33.334851,
+        "elev_m": 2707.3,
+        "los_m": 3091.7,
+        "blocked": false,
+        "intrusion_m": -384.4
+      },
+      {
+        "dist_m": 1587.4,
+        "lon": 69.199375,
+        "lat": 33.334709,
+        "elev_m": 2727.5,
+        "los_m": 3090.0,
+        "blocked": false,
+        "intrusion_m": -362.5
+      },
+      {
+        "dist_m": 1617.4,
+        "lon": 69.199101,
+        "lat": 33.334567,
+        "elev_m": 2758.5,
+        "los_m": 3088.2,
+        "blocked": false,
+        "intrusion_m": -329.7
+      },
+      {
+        "dist_m": 1647.4,
+        "lon": 69.198827,
+        "lat": 33.334426,
+        "elev_m": 2750.7,
+        "los_m": 3086.4,
+        "blocked": false,
+        "intrusion_m": -335.7
+      },
+      {
+        "dist_m": 1677.3,
+        "lon": 69.198554,
+        "lat": 33.334284,
+        "elev_m": 2775.3,
+        "los_m": 3084.7,
+        "blocked": false,
+        "intrusion_m": -309.4
+      },
+      {
+        "dist_m": 1707.3,
+        "lon": 69.19828,
+        "lat": 33.334142,
+        "elev_m": 2778.3,
+        "los_m": 3082.9,
+        "blocked": false,
+        "intrusion_m": -304.6
+      },
+      {
+        "dist_m": 1737.2,
+        "lon": 69.198006,
+        "lat": 33.334,
+        "elev_m": 2807.3,
+        "los_m": 3081.2,
+        "blocked": false,
+        "intrusion_m": -273.9
+      },
+      {
+        "dist_m": 1767.2,
+        "lon": 69.197732,
+        "lat": 33.333859,
+        "elev_m": 2794.6,
+        "los_m": 3079.4,
+        "blocked": false,
+        "intrusion_m": -284.8
+      },
+      {
+        "dist_m": 1797.1,
+        "lon": 69.197458,
+        "lat": 33.333717,
+        "elev_m": 2801.1,
+        "los_m": 3077.6,
+        "blocked": false,
+        "intrusion_m": -276.5
+      },
+      {
+        "dist_m": 1827.1,
+        "lon": 69.197184,
+        "lat": 33.333575,
+        "elev_m": 2803.6,
+        "los_m": 3075.9,
+        "blocked": false,
+        "intrusion_m": -272.3
+      },
+      {
+        "dist_m": 1857.0,
+        "lon": 69.196911,
+        "lat": 33.333433,
+        "elev_m": 2814.2,
+        "los_m": 3074.1,
+        "blocked": false,
+        "intrusion_m": -259.9
+      },
+      {
+        "dist_m": 1887.0,
+        "lon": 69.196637,
+        "lat": 33.333291,
+        "elev_m": 2796.8,
+        "los_m": 3072.3,
+        "blocked": false,
+        "intrusion_m": -275.5
+      },
+      {
+        "dist_m": 1916.9,
+        "lon": 69.196363,
+        "lat": 33.33315,
+        "elev_m": 2783.1,
+        "los_m": 3070.6,
+        "blocked": false,
+        "intrusion_m": -287.5
+      },
+      {
+        "dist_m": 1946.9,
+        "lon": 69.196089,
+        "lat": 33.333008,
+        "elev_m": 2769.2,
+        "los_m": 3068.8,
+        "blocked": false,
+        "intrusion_m": -299.6
+      },
+      {
+        "dist_m": 1976.8,
+        "lon": 69.195815,
+        "lat": 33.332866,
+        "elev_m": 2741.3,
+        "los_m": 3067.1,
+        "blocked": false,
+        "intrusion_m": -325.8
+      },
+      {
+        "dist_m": 2006.8,
+        "lon": 69.195542,
+        "lat": 33.332724,
+        "elev_m": 2736.3,
+        "los_m": 3065.3,
+        "blocked": false,
+        "intrusion_m": -329.0
+      },
+      {
+        "dist_m": 2036.7,
+        "lon": 69.195268,
+        "lat": 33.332583,
+        "elev_m": 2719.8,
+        "los_m": 3063.5,
+        "blocked": false,
+        "intrusion_m": -343.7
+      },
+      {
+        "dist_m": 2066.7,
+        "lon": 69.194994,
+        "lat": 33.332441,
+        "elev_m": 2714.9,
+        "los_m": 3061.8,
+        "blocked": false,
+        "intrusion_m": -346.9
+      },
+      {
+        "dist_m": 2096.6,
+        "lon": 69.19472,
+        "lat": 33.332299,
+        "elev_m": 2730.6,
+        "los_m": 3060.0,
+        "blocked": false,
+        "intrusion_m": -329.4
+      },
+      {
+        "dist_m": 2126.6,
+        "lon": 69.194446,
+        "lat": 33.332157,
+        "elev_m": 2724.5,
+        "los_m": 3058.3,
+        "blocked": false,
+        "intrusion_m": -333.8
+      },
+      {
+        "dist_m": 2156.5,
+        "lon": 69.194173,
+        "lat": 33.332015,
+        "elev_m": 2731.7,
+        "los_m": 3056.5,
+        "blocked": false,
+        "intrusion_m": -324.8
+      },
+      {
+        "dist_m": 2186.5,
+        "lon": 69.193899,
+        "lat": 33.331874,
+        "elev_m": 2719.3,
+        "los_m": 3054.7,
+        "blocked": false,
+        "intrusion_m": -335.4
+      },
+      {
+        "dist_m": 2216.4,
+        "lon": 69.193625,
+        "lat": 33.331732,
+        "elev_m": 2709.6,
+        "los_m": 3053.0,
+        "blocked": false,
+        "intrusion_m": -343.4
+      },
+      {
+        "dist_m": 2246.4,
+        "lon": 69.193351,
+        "lat": 33.33159,
+        "elev_m": 2699.8,
+        "los_m": 3051.2,
+        "blocked": false,
+        "intrusion_m": -351.4
+      },
+      {
+        "dist_m": 2276.3,
+        "lon": 69.193077,
+        "lat": 33.331448,
+        "elev_m": 2711.4,
+        "los_m": 3049.5,
+        "blocked": false,
+        "intrusion_m": -338.1
+      },
+      {
+        "dist_m": 2306.3,
+        "lon": 69.192803,
+        "lat": 33.331307,
+        "elev_m": 2702.0,
+        "los_m": 3047.7,
+        "blocked": false,
+        "intrusion_m": -345.7
+      },
+      {
+        "dist_m": 2336.2,
+        "lon": 69.19253,
+        "lat": 33.331165,
+        "elev_m": 2693.9,
+        "los_m": 3045.9,
+        "blocked": false,
+        "intrusion_m": -352.0
+      },
+      {
+        "dist_m": 2366.2,
+        "lon": 69.192256,
+        "lat": 33.331023,
+        "elev_m": 2683.7,
+        "los_m": 3044.2,
+        "blocked": false,
+        "intrusion_m": -360.5
+      },
+      {
+        "dist_m": 2396.1,
+        "lon": 69.191982,
+        "lat": 33.330881,
+        "elev_m": 2682.5,
+        "los_m": 3042.4,
+        "blocked": false,
+        "intrusion_m": -359.9
+      },
+      {
+        "dist_m": 2426.1,
+        "lon": 69.191708,
+        "lat": 33.330739,
+        "elev_m": 2687.9,
+        "los_m": 3040.6,
+        "blocked": false,
+        "intrusion_m": -352.7
+      },
+      {
+        "dist_m": 2456.1,
+        "lon": 69.191434,
+        "lat": 33.330598,
+        "elev_m": 2693.8,
+        "los_m": 3038.9,
+        "blocked": false,
+        "intrusion_m": -345.1
+      },
+      {
+        "dist_m": 2486.0,
+        "lon": 69.191161,
+        "lat": 33.330456,
+        "elev_m": 2703.6,
+        "los_m": 3037.1,
+        "blocked": false,
+        "intrusion_m": -333.5
+      },
+      {
+        "dist_m": 2516.0,
+        "lon": 69.190887,
+        "lat": 33.330314,
+        "elev_m": 2718.0,
+        "los_m": 3035.4,
+        "blocked": false,
+        "intrusion_m": -317.4
+      },
+      {
+        "dist_m": 2545.9,
+        "lon": 69.190613,
+        "lat": 33.330172,
+        "elev_m": 2733.6,
+        "los_m": 3033.6,
+        "blocked": false,
+        "intrusion_m": -300.0
+      },
+      {
+        "dist_m": 2575.9,
+        "lon": 69.190339,
+        "lat": 33.33003,
+        "elev_m": 2743.5,
+        "los_m": 3031.8,
+        "blocked": false,
+        "intrusion_m": -288.3
+      },
+      {
+        "dist_m": 2605.8,
+        "lon": 69.190066,
+        "lat": 33.329889,
+        "elev_m": 2733.5,
+        "los_m": 3030.1,
+        "blocked": false,
+        "intrusion_m": -296.6
+      },
+      {
+        "dist_m": 2635.8,
+        "lon": 69.189792,
+        "lat": 33.329747,
+        "elev_m": 2739.4,
+        "los_m": 3028.3,
+        "blocked": false,
+        "intrusion_m": -288.9
+      },
+      {
+        "dist_m": 2665.7,
+        "lon": 69.189518,
+        "lat": 33.329605,
+        "elev_m": 2727.7,
+        "los_m": 3026.6,
+        "blocked": false,
+        "intrusion_m": -298.9
+      },
+      {
+        "dist_m": 2695.7,
+        "lon": 69.189244,
+        "lat": 33.329463,
+        "elev_m": 2715.7,
+        "los_m": 3024.8,
+        "blocked": false,
+        "intrusion_m": -309.1
+      },
+      {
+        "dist_m": 2725.6,
+        "lon": 69.18897,
+        "lat": 33.329322,
+        "elev_m": 2700.6,
+        "los_m": 3023.0,
+        "blocked": false,
+        "intrusion_m": -322.4
+      },
+      {
+        "dist_m": 2755.6,
+        "lon": 69.188697,
+        "lat": 33.32918,
+        "elev_m": 2688.7,
+        "los_m": 3021.3,
+        "blocked": false,
+        "intrusion_m": -332.6
+      },
+      {
+        "dist_m": 2785.5,
+        "lon": 69.188423,
+        "lat": 33.329038,
+        "elev_m": 2679.1,
+        "los_m": 3019.5,
+        "blocked": false,
+        "intrusion_m": -340.4
+      },
+      {
+        "dist_m": 2815.5,
+        "lon": 69.188149,
+        "lat": 33.328896,
+        "elev_m": 2675.1,
+        "los_m": 3017.7,
+        "blocked": false,
+        "intrusion_m": -342.6
+      },
+      {
+        "dist_m": 2845.4,
+        "lon": 69.187875,
+        "lat": 33.328754,
+        "elev_m": 2669.8,
+        "los_m": 3016.0,
+        "blocked": false,
+        "intrusion_m": -346.2
+      },
+      {
+        "dist_m": 2875.4,
+        "lon": 69.187601,
+        "lat": 33.328613,
+        "elev_m": 2667.1,
+        "los_m": 3014.2,
+        "blocked": false,
+        "intrusion_m": -347.1
+      },
+      {
+        "dist_m": 2905.3,
+        "lon": 69.187328,
+        "lat": 33.328471,
+        "elev_m": 2663.9,
+        "los_m": 3012.5,
+        "blocked": false,
+        "intrusion_m": -348.6
+      },
+      {
+        "dist_m": 2935.3,
+        "lon": 69.187054,
+        "lat": 33.328329,
+        "elev_m": 2663.7,
+        "los_m": 3010.7,
+        "blocked": false,
+        "intrusion_m": -347.0
+      },
+      {
+        "dist_m": 2965.2,
+        "lon": 69.18678,
+        "lat": 33.328187,
+        "elev_m": 2659.1,
+        "los_m": 3008.9,
+        "blocked": false,
+        "intrusion_m": -349.8
+      },
+      {
+        "dist_m": 2995.2,
+        "lon": 69.186506,
+        "lat": 33.328045,
+        "elev_m": 2658.8,
+        "los_m": 3007.2,
+        "blocked": false,
+        "intrusion_m": -348.4
+      },
+      {
+        "dist_m": 3025.1,
+        "lon": 69.186232,
+        "lat": 33.327904,
+        "elev_m": 2652.6,
+        "los_m": 3005.4,
+        "blocked": false,
+        "intrusion_m": -352.8
+      },
+      {
+        "dist_m": 3055.1,
+        "lon": 69.185959,
+        "lat": 33.327762,
+        "elev_m": 2651.6,
+        "los_m": 3003.7,
+        "blocked": false,
+        "intrusion_m": -352.1
+      },
+      {
+        "dist_m": 3085.0,
+        "lon": 69.185685,
+        "lat": 33.32762,
+        "elev_m": 2653.1,
+        "los_m": 3001.9,
+        "blocked": false,
+        "intrusion_m": -348.8
+      },
+      {
+        "dist_m": 3115.0,
+        "lon": 69.185411,
+        "lat": 33.327478,
+        "elev_m": 2652.7,
+        "los_m": 3000.1,
+        "blocked": false,
+        "intrusion_m": -347.4
+      },
+      {
+        "dist_m": 3144.9,
+        "lon": 69.185137,
+        "lat": 33.327336,
+        "elev_m": 2656.8,
+        "los_m": 2998.4,
+        "blocked": false,
+        "intrusion_m": -341.6
+      },
+      {
+        "dist_m": 3174.9,
+        "lon": 69.184864,
+        "lat": 33.327195,
+        "elev_m": 2656.8,
+        "los_m": 2996.6,
+        "blocked": false,
+        "intrusion_m": -339.8
+      },
+      {
+        "dist_m": 3204.8,
+        "lon": 69.18459,
+        "lat": 33.327053,
+        "elev_m": 2660.8,
+        "los_m": 2994.9,
+        "blocked": false,
+        "intrusion_m": -334.1
+      },
+      {
+        "dist_m": 3234.8,
+        "lon": 69.184316,
+        "lat": 33.326911,
+        "elev_m": 2666.0,
+        "los_m": 2993.1,
+        "blocked": false,
+        "intrusion_m": -327.1
+      },
+      {
+        "dist_m": 3264.8,
+        "lon": 69.184042,
+        "lat": 33.326769,
+        "elev_m": 2670.4,
+        "los_m": 2991.3,
+        "blocked": false,
+        "intrusion_m": -320.9
+      },
+      {
+        "dist_m": 3294.7,
+        "lon": 69.183769,
+        "lat": 33.326627,
+        "elev_m": 2674.8,
+        "los_m": 2989.6,
+        "blocked": false,
+        "intrusion_m": -314.8
+      },
+      {
+        "dist_m": 3324.7,
+        "lon": 69.183495,
+        "lat": 33.326486,
+        "elev_m": 2681.7,
+        "los_m": 2987.8,
+        "blocked": false,
+        "intrusion_m": -306.1
+      },
+      {
+        "dist_m": 3354.6,
+        "lon": 69.183221,
+        "lat": 33.326344,
+        "elev_m": 2678.9,
+        "los_m": 2986.1,
+        "blocked": false,
+        "intrusion_m": -307.2
+      },
+      {
+        "dist_m": 3384.6,
+        "lon": 69.182947,
+        "lat": 33.326202,
+        "elev_m": 2681.4,
+        "los_m": 2984.3,
+        "blocked": false,
+        "intrusion_m": -302.9
+      },
+      {
+        "dist_m": 3414.5,
+        "lon": 69.182673,
+        "lat": 33.32606,
+        "elev_m": 2672.3,
+        "los_m": 2982.5,
+        "blocked": false,
+        "intrusion_m": -310.2
+      },
+      {
+        "dist_m": 3444.5,
+        "lon": 69.1824,
+        "lat": 33.325918,
+        "elev_m": 2670.2,
+        "los_m": 2980.8,
+        "blocked": false,
+        "intrusion_m": -310.6
+      },
+      {
+        "dist_m": 3474.4,
+        "lon": 69.182126,
+        "lat": 33.325776,
+        "elev_m": 2669.7,
+        "los_m": 2979.0,
+        "blocked": false,
+        "intrusion_m": -309.3
+      },
+      {
+        "dist_m": 3504.4,
+        "lon": 69.181852,
+        "lat": 33.325635,
+        "elev_m": 2670.2,
+        "los_m": 2977.2,
+        "blocked": false,
+        "intrusion_m": -307.0
+      },
+      {
+        "dist_m": 3534.3,
+        "lon": 69.181578,
+        "lat": 33.325493,
+        "elev_m": 2667.5,
+        "los_m": 2975.5,
+        "blocked": false,
+        "intrusion_m": -308.0
+      },
+      {
+        "dist_m": 3564.3,
+        "lon": 69.181305,
+        "lat": 33.325351,
+        "elev_m": 2667.2,
+        "los_m": 2973.7,
+        "blocked": false,
+        "intrusion_m": -306.5
+      },
+      {
+        "dist_m": 3594.2,
+        "lon": 69.181031,
+        "lat": 33.325209,
+        "elev_m": 2674.0,
+        "los_m": 2972.0,
+        "blocked": false,
+        "intrusion_m": -298.0
+      },
+      {
+        "dist_m": 3624.2,
+        "lon": 69.180757,
+        "lat": 33.325067,
+        "elev_m": 2682.8,
+        "los_m": 2970.2,
+        "blocked": false,
+        "intrusion_m": -287.4
+      },
+      {
+        "dist_m": 3654.1,
+        "lon": 69.180483,
+        "lat": 33.324926,
+        "elev_m": 2688.8,
+        "los_m": 2968.4,
+        "blocked": false,
+        "intrusion_m": -279.6
+      },
+      {
+        "dist_m": 3684.1,
+        "lon": 69.18021,
+        "lat": 33.324784,
+        "elev_m": 2685.2,
+        "los_m": 2966.7,
+        "blocked": false,
+        "intrusion_m": -281.5
+      },
+      {
+        "dist_m": 3714.0,
+        "lon": 69.179936,
+        "lat": 33.324642,
+        "elev_m": 2690.6,
+        "los_m": 2964.9,
+        "blocked": false,
+        "intrusion_m": -274.3
+      },
+      {
+        "dist_m": 3744.0,
+        "lon": 69.179662,
+        "lat": 33.3245,
+        "elev_m": 2694.2,
+        "los_m": 2963.2,
+        "blocked": false,
+        "intrusion_m": -269.0
+      },
+      {
+        "dist_m": 3773.9,
+        "lon": 69.179388,
+        "lat": 33.324358,
+        "elev_m": 2703.7,
+        "los_m": 2961.4,
+        "blocked": false,
+        "intrusion_m": -257.7
+      },
+      {
+        "dist_m": 3803.9,
+        "lon": 69.179114,
+        "lat": 33.324217,
+        "elev_m": 2715.0,
+        "los_m": 2959.6,
+        "blocked": false,
+        "intrusion_m": -244.6
+      },
+      {
+        "dist_m": 3833.8,
+        "lon": 69.178841,
+        "lat": 33.324075,
+        "elev_m": 2724.9,
+        "los_m": 2957.9,
+        "blocked": false,
+        "intrusion_m": -233.0
+      },
+      {
+        "dist_m": 3863.8,
+        "lon": 69.178567,
+        "lat": 33.323933,
+        "elev_m": 2724.3,
+        "los_m": 2956.1,
+        "blocked": false,
+        "intrusion_m": -231.8
+      },
+      {
+        "dist_m": 3893.7,
+        "lon": 69.178293,
+        "lat": 33.323791,
+        "elev_m": 2736.2,
+        "los_m": 2954.4,
+        "blocked": false,
+        "intrusion_m": -218.2
+      },
+      {
+        "dist_m": 3923.7,
+        "lon": 69.178019,
+        "lat": 33.323649,
+        "elev_m": 2737.3,
+        "los_m": 2952.6,
+        "blocked": false,
+        "intrusion_m": -215.3
+      },
+      {
+        "dist_m": 3953.6,
+        "lon": 69.177746,
+        "lat": 33.323507,
+        "elev_m": 2749.6,
+        "los_m": 2950.8,
+        "blocked": false,
+        "intrusion_m": -201.2
+      },
+      {
+        "dist_m": 3983.6,
+        "lon": 69.177472,
+        "lat": 33.323366,
+        "elev_m": 2745.0,
+        "los_m": 2949.1,
+        "blocked": false,
+        "intrusion_m": -204.1
+      },
+      {
+        "dist_m": 4013.5,
+        "lon": 69.177198,
+        "lat": 33.323224,
+        "elev_m": 2739.0,
+        "los_m": 2947.3,
+        "blocked": false,
+        "intrusion_m": -208.3
+      },
+      {
+        "dist_m": 4043.5,
+        "lon": 69.176924,
+        "lat": 33.323082,
+        "elev_m": 2720.8,
+        "los_m": 2945.5,
+        "blocked": false,
+        "intrusion_m": -224.7
+      },
+      {
+        "dist_m": 4073.5,
+        "lon": 69.176651,
+        "lat": 33.32294,
+        "elev_m": 2719.5,
+        "los_m": 2943.8,
+        "blocked": false,
+        "intrusion_m": -224.3
+      },
+      {
+        "dist_m": 4103.4,
+        "lon": 69.176377,
+        "lat": 33.322798,
+        "elev_m": 2718.2,
+        "los_m": 2942.0,
+        "blocked": false,
+        "intrusion_m": -223.8
+      },
+      {
+        "dist_m": 4133.4,
+        "lon": 69.176103,
+        "lat": 33.322657,
+        "elev_m": 2727.6,
+        "los_m": 2940.3,
+        "blocked": false,
+        "intrusion_m": -212.7
+      },
+      {
+        "dist_m": 4163.3,
+        "lon": 69.175829,
+        "lat": 33.322515,
+        "elev_m": 2748.0,
+        "los_m": 2938.5,
+        "blocked": false,
+        "intrusion_m": -190.5
+      },
+      {
+        "dist_m": 4193.3,
+        "lon": 69.175556,
+        "lat": 33.322373,
+        "elev_m": 2752.0,
+        "los_m": 2936.7,
+        "blocked": false,
+        "intrusion_m": -184.7
+      },
+      {
+        "dist_m": 4223.2,
+        "lon": 69.175282,
+        "lat": 33.322231,
+        "elev_m": 2771.0,
+        "los_m": 2935.0,
+        "blocked": false,
+        "intrusion_m": -164.0
+      },
+      {
+        "dist_m": 4253.2,
+        "lon": 69.175008,
+        "lat": 33.322089,
+        "elev_m": 2769.7,
+        "los_m": 2933.2,
+        "blocked": false,
+        "intrusion_m": -163.5
+      },
+      {
+        "dist_m": 4283.1,
+        "lon": 69.174734,
+        "lat": 33.321947,
+        "elev_m": 2792.5,
+        "los_m": 2931.5,
+        "blocked": false,
+        "intrusion_m": -139.0
+      },
+      {
+        "dist_m": 4313.1,
+        "lon": 69.174461,
+        "lat": 33.321806,
+        "elev_m": 2789.3,
+        "los_m": 2929.7,
+        "blocked": false,
+        "intrusion_m": -140.4
+      },
+      {
+        "dist_m": 4343.0,
+        "lon": 69.174187,
+        "lat": 33.321664,
+        "elev_m": 2798.8,
+        "los_m": 2927.9,
+        "blocked": false,
+        "intrusion_m": -129.1
+      },
+      {
+        "dist_m": 4373.0,
+        "lon": 69.173913,
+        "lat": 33.321522,
+        "elev_m": 2808.6,
+        "los_m": 2926.2,
+        "blocked": false,
+        "intrusion_m": -117.6
+      },
+      {
+        "dist_m": 4402.9,
+        "lon": 69.17364,
+        "lat": 33.32138,
+        "elev_m": 2807.6,
+        "los_m": 2924.4,
+        "blocked": false,
+        "intrusion_m": -116.8
+      },
+      {
+        "dist_m": 4432.9,
+        "lon": 69.173366,
+        "lat": 33.321238,
+        "elev_m": 2817.3,
+        "los_m": 2922.6,
+        "blocked": false,
+        "intrusion_m": -105.3
+      },
+      {
+        "dist_m": 4462.8,
+        "lon": 69.173092,
+        "lat": 33.321096,
+        "elev_m": 2808.9,
+        "los_m": 2920.9,
+        "blocked": false,
+        "intrusion_m": -112.0
+      },
+      {
+        "dist_m": 4492.8,
+        "lon": 69.172818,
+        "lat": 33.320955,
+        "elev_m": 2823.5,
+        "los_m": 2919.1,
+        "blocked": false,
+        "intrusion_m": -95.6
+      },
+      {
+        "dist_m": 4522.7,
+        "lon": 69.172545,
+        "lat": 33.320813,
+        "elev_m": 2817.5,
+        "los_m": 2917.4,
+        "blocked": false,
+        "intrusion_m": -99.9
+      },
+      {
+        "dist_m": 4552.7,
+        "lon": 69.172271,
+        "lat": 33.320671,
+        "elev_m": 2827.3,
+        "los_m": 2915.6,
+        "blocked": false,
+        "intrusion_m": -88.3
+      },
+      {
+        "dist_m": 4582.6,
+        "lon": 69.171997,
+        "lat": 33.320529,
+        "elev_m": 2814.8,
+        "los_m": 2913.8,
+        "blocked": false,
+        "intrusion_m": -99.0
+      },
+      {
+        "dist_m": 4612.6,
+        "lon": 69.171723,
+        "lat": 33.320387,
+        "elev_m": 2802.1,
+        "los_m": 2912.1,
+        "blocked": false,
+        "intrusion_m": -110.0
+      },
+      {
+        "dist_m": 4642.5,
+        "lon": 69.17145,
+        "lat": 33.320245,
+        "elev_m": 2785.5,
+        "los_m": 2910.3,
+        "blocked": false,
+        "intrusion_m": -124.8
+      },
+      {
+        "dist_m": 4672.5,
+        "lon": 69.171176,
+        "lat": 33.320104,
+        "elev_m": 2776.1,
+        "los_m": 2908.6,
+        "blocked": false,
+        "intrusion_m": -132.5
+      },
+      {
+        "dist_m": 4702.4,
+        "lon": 69.170902,
+        "lat": 33.319962,
+        "elev_m": 2755.7,
+        "los_m": 2906.8,
+        "blocked": false,
+        "intrusion_m": -151.1
+      },
+      {
+        "dist_m": 4732.4,
+        "lon": 69.170628,
+        "lat": 33.31982,
+        "elev_m": 2740.3,
+        "los_m": 2905.0,
+        "blocked": false,
+        "intrusion_m": -164.7
+      },
+      {
+        "dist_m": 4762.3,
+        "lon": 69.170355,
+        "lat": 33.319678,
+        "elev_m": 2723.2,
+        "los_m": 2903.3,
+        "blocked": false,
+        "intrusion_m": -180.1
+      },
+      {
+        "dist_m": 4792.3,
+        "lon": 69.170081,
+        "lat": 33.319536,
+        "elev_m": 2710.1,
+        "los_m": 2901.5,
+        "blocked": false,
+        "intrusion_m": -191.4
+      },
+      {
+        "dist_m": 4822.2,
+        "lon": 69.169807,
+        "lat": 33.319394,
+        "elev_m": 2699.6,
+        "los_m": 2899.8,
+        "blocked": false,
+        "intrusion_m": -200.2
+      },
+      {
+        "dist_m": 4852.2,
+        "lon": 69.169534,
+        "lat": 33.319253,
+        "elev_m": 2695.2,
+        "los_m": 2898.0,
+        "blocked": false,
+        "intrusion_m": -202.8
+      },
+      {
+        "dist_m": 4882.2,
+        "lon": 69.16926,
+        "lat": 33.319111,
+        "elev_m": 2694.3,
+        "los_m": 2896.2,
+        "blocked": false,
+        "intrusion_m": -201.9
+      },
+      {
+        "dist_m": 4912.1,
+        "lon": 69.168986,
+        "lat": 33.318969,
+        "elev_m": 2701.4,
+        "los_m": 2894.5,
+        "blocked": false,
+        "intrusion_m": -193.1
+      },
+      {
+        "dist_m": 4942.1,
+        "lon": 69.168712,
+        "lat": 33.318827,
+        "elev_m": 2688.8,
+        "los_m": 2892.7,
+        "blocked": false,
+        "intrusion_m": -203.9
+      },
+      {
+        "dist_m": 4972.0,
+        "lon": 69.168439,
+        "lat": 33.318685,
+        "elev_m": 2687.1,
+        "los_m": 2890.9,
+        "blocked": false,
+        "intrusion_m": -203.8
+      },
+      {
+        "dist_m": 5002.0,
+        "lon": 69.168165,
+        "lat": 33.318543,
+        "elev_m": 2680.4,
+        "los_m": 2889.2,
+        "blocked": false,
+        "intrusion_m": -208.8
+      },
+      {
+        "dist_m": 5031.9,
+        "lon": 69.167891,
+        "lat": 33.318402,
+        "elev_m": 2686.9,
+        "los_m": 2887.4,
+        "blocked": false,
+        "intrusion_m": -200.5
+      },
+      {
+        "dist_m": 5061.9,
+        "lon": 69.167617,
+        "lat": 33.31826,
+        "elev_m": 2679.4,
+        "los_m": 2885.7,
+        "blocked": false,
+        "intrusion_m": -206.3
+      },
+      {
+        "dist_m": 5091.8,
+        "lon": 69.167344,
+        "lat": 33.318118,
+        "elev_m": 2687.1,
+        "los_m": 2883.9,
+        "blocked": false,
+        "intrusion_m": -196.8
+      },
+      {
+        "dist_m": 5121.8,
+        "lon": 69.16707,
+        "lat": 33.317976,
+        "elev_m": 2678.5,
+        "los_m": 2882.1,
+        "blocked": false,
+        "intrusion_m": -203.6
+      },
+      {
+        "dist_m": 5151.7,
+        "lon": 69.166796,
+        "lat": 33.317834,
+        "elev_m": 2689.6,
+        "los_m": 2880.4,
+        "blocked": false,
+        "intrusion_m": -190.8
+      },
+      {
+        "dist_m": 5181.7,
+        "lon": 69.166523,
+        "lat": 33.317692,
+        "elev_m": 2679.1,
+        "los_m": 2878.6,
+        "blocked": false,
+        "intrusion_m": -199.5
+      },
+      {
+        "dist_m": 5211.6,
+        "lon": 69.166249,
+        "lat": 33.317551,
+        "elev_m": 2671.2,
+        "los_m": 2876.9,
+        "blocked": false,
+        "intrusion_m": -205.7
+      },
+      {
+        "dist_m": 5241.6,
+        "lon": 69.165975,
+        "lat": 33.317409,
+        "elev_m": 2671.2,
+        "los_m": 2875.1,
+        "blocked": false,
+        "intrusion_m": -203.9
+      },
+      {
+        "dist_m": 5271.5,
+        "lon": 69.165701,
+        "lat": 33.317267,
+        "elev_m": 2662.8,
+        "los_m": 2873.3,
+        "blocked": false,
+        "intrusion_m": -210.5
+      },
+      {
+        "dist_m": 5301.5,
+        "lon": 69.165428,
+        "lat": 33.317125,
+        "elev_m": 2650.1,
+        "los_m": 2871.6,
+        "blocked": false,
+        "intrusion_m": -221.5
+      },
+      {
+        "dist_m": 5331.4,
+        "lon": 69.165154,
+        "lat": 33.316983,
+        "elev_m": 2640.4,
+        "los_m": 2869.8,
+        "blocked": false,
+        "intrusion_m": -229.4
+      },
+      {
+        "dist_m": 5361.4,
+        "lon": 69.16488,
+        "lat": 33.316841,
+        "elev_m": 2629.8,
+        "los_m": 2868.1,
+        "blocked": false,
+        "intrusion_m": -238.3
+      },
+      {
+        "dist_m": 5391.3,
+        "lon": 69.164607,
+        "lat": 33.316699,
+        "elev_m": 2622.2,
+        "los_m": 2866.3,
+        "blocked": false,
+        "intrusion_m": -244.1
+      },
+      {
+        "dist_m": 5421.3,
+        "lon": 69.164333,
+        "lat": 33.316558,
+        "elev_m": 2617.7,
+        "los_m": 2864.5,
+        "blocked": false,
+        "intrusion_m": -246.8
+      },
+      {
+        "dist_m": 5451.2,
+        "lon": 69.164059,
+        "lat": 33.316416,
+        "elev_m": 2614.1,
+        "los_m": 2862.8,
+        "blocked": false,
+        "intrusion_m": -248.7
+      },
+      {
+        "dist_m": 5481.2,
+        "lon": 69.163785,
+        "lat": 33.316274,
+        "elev_m": 2610.4,
+        "los_m": 2861.0,
+        "blocked": false,
+        "intrusion_m": -250.6
+      },
+      {
+        "dist_m": 5511.1,
+        "lon": 69.163512,
+        "lat": 33.316132,
+        "elev_m": 2607.1,
+        "los_m": 2859.2,
+        "blocked": false,
+        "intrusion_m": -252.1
+      },
+      {
+        "dist_m": 5541.1,
+        "lon": 69.163238,
+        "lat": 33.31599,
+        "elev_m": 2610.6,
+        "los_m": 2857.5,
+        "blocked": false,
+        "intrusion_m": -246.9
+      },
+      {
+        "dist_m": 5571.0,
+        "lon": 69.162964,
+        "lat": 33.315848,
+        "elev_m": 2612.7,
+        "los_m": 2855.7,
+        "blocked": false,
+        "intrusion_m": -243.0
+      },
+      {
+        "dist_m": 5601.0,
+        "lon": 69.162691,
+        "lat": 33.315707,
+        "elev_m": 2623.0,
+        "los_m": 2854.0,
+        "blocked": false,
+        "intrusion_m": -231.0
+      },
+      {
+        "dist_m": 5630.9,
+        "lon": 69.162417,
+        "lat": 33.315565,
+        "elev_m": 2622.6,
+        "los_m": 2852.2,
+        "blocked": false,
+        "intrusion_m": -229.6
+      },
+      {
+        "dist_m": 5660.9,
+        "lon": 69.162143,
+        "lat": 33.315423,
+        "elev_m": 2623.3,
+        "los_m": 2850.4,
+        "blocked": false,
+        "intrusion_m": -227.1
+      },
+      {
+        "dist_m": 5690.9,
+        "lon": 69.16187,
+        "lat": 33.315281,
+        "elev_m": 2619.5,
+        "los_m": 2848.7,
+        "blocked": false,
+        "intrusion_m": -229.2
+      },
+      {
+        "dist_m": 5720.8,
+        "lon": 69.161596,
+        "lat": 33.315139,
+        "elev_m": 2618.9,
+        "los_m": 2846.9,
+        "blocked": false,
+        "intrusion_m": -228.0
+      },
+      {
+        "dist_m": 5750.8,
+        "lon": 69.161322,
+        "lat": 33.314997,
+        "elev_m": 2617.8,
+        "los_m": 2845.2,
+        "blocked": false,
+        "intrusion_m": -227.4
+      },
+      {
+        "dist_m": 5780.7,
+        "lon": 69.161048,
+        "lat": 33.314855,
+        "elev_m": 2613.1,
+        "los_m": 2843.4,
+        "blocked": false,
+        "intrusion_m": -230.3
+      },
+      {
+        "dist_m": 5810.7,
+        "lon": 69.160775,
+        "lat": 33.314714,
+        "elev_m": 2601.4,
+        "los_m": 2841.6,
+        "blocked": false,
+        "intrusion_m": -240.2
+      },
+      {
+        "dist_m": 5840.6,
+        "lon": 69.160501,
+        "lat": 33.314572,
+        "elev_m": 2592.2,
+        "los_m": 2839.9,
+        "blocked": false,
+        "intrusion_m": -247.7
+      },
+      {
+        "dist_m": 5870.6,
+        "lon": 69.160227,
+        "lat": 33.31443,
+        "elev_m": 2582.8,
+        "los_m": 2838.1,
+        "blocked": false,
+        "intrusion_m": -255.3
+      },
+      {
+        "dist_m": 5900.5,
+        "lon": 69.159954,
+        "lat": 33.314288,
+        "elev_m": 2578.6,
+        "los_m": 2836.4,
+        "blocked": false,
+        "intrusion_m": -257.8
+      },
+      {
+        "dist_m": 5930.5,
+        "lon": 69.15968,
+        "lat": 33.314146,
+        "elev_m": 2579.1,
+        "los_m": 2834.6,
+        "blocked": false,
+        "intrusion_m": -255.5
+      },
+      {
+        "dist_m": 5960.4,
+        "lon": 69.159406,
+        "lat": 33.314004,
+        "elev_m": 2579.1,
+        "los_m": 2832.8,
+        "blocked": false,
+        "intrusion_m": -253.7
+      },
+      {
+        "dist_m": 5990.4,
+        "lon": 69.159133,
+        "lat": 33.313862,
+        "elev_m": 2587.2,
+        "los_m": 2831.1,
+        "blocked": false,
+        "intrusion_m": -243.9
+      },
+      {
+        "dist_m": 6020.3,
+        "lon": 69.158859,
+        "lat": 33.313721,
+        "elev_m": 2587.7,
+        "los_m": 2829.3,
+        "blocked": false,
+        "intrusion_m": -241.6
+      },
+      {
+        "dist_m": 6050.3,
+        "lon": 69.158585,
+        "lat": 33.313579,
+        "elev_m": 2594.6,
+        "los_m": 2827.5,
+        "blocked": false,
+        "intrusion_m": -232.9
+      },
+      {
+        "dist_m": 6080.2,
+        "lon": 69.158311,
+        "lat": 33.313437,
+        "elev_m": 2590.7,
+        "los_m": 2825.8,
+        "blocked": false,
+        "intrusion_m": -235.1
+      },
+      {
+        "dist_m": 6110.2,
+        "lon": 69.158038,
+        "lat": 33.313295,
+        "elev_m": 2584.0,
+        "los_m": 2824.0,
+        "blocked": false,
+        "intrusion_m": -240.0
+      },
+      {
+        "dist_m": 6140.1,
+        "lon": 69.157764,
+        "lat": 33.313153,
+        "elev_m": 2585.0,
+        "los_m": 2822.3,
+        "blocked": false,
+        "intrusion_m": -237.3
+      },
+      {
+        "dist_m": 6170.1,
+        "lon": 69.15749,
+        "lat": 33.313011,
+        "elev_m": 2587.7,
+        "los_m": 2820.5,
+        "blocked": false,
+        "intrusion_m": -232.8
+      },
+      {
+        "dist_m": 6200.0,
+        "lon": 69.157217,
+        "lat": 33.312869,
+        "elev_m": 2580.9,
+        "los_m": 2818.7,
+        "blocked": false,
+        "intrusion_m": -237.8
+      },
+      {
+        "dist_m": 6230.0,
+        "lon": 69.156943,
+        "lat": 33.312727,
+        "elev_m": 2573.9,
+        "los_m": 2817.0,
+        "blocked": false,
+        "intrusion_m": -243.1
+      },
+      {
+        "dist_m": 6259.9,
+        "lon": 69.156669,
+        "lat": 33.312586,
+        "elev_m": 2570.1,
+        "los_m": 2815.2,
+        "blocked": false,
+        "intrusion_m": -245.1
+      },
+      {
+        "dist_m": 6289.9,
+        "lon": 69.156396,
+        "lat": 33.312444,
+        "elev_m": 2568.0,
+        "los_m": 2813.5,
+        "blocked": false,
+        "intrusion_m": -245.5
+      },
+      {
+        "dist_m": 6319.8,
+        "lon": 69.156122,
+        "lat": 33.312302,
+        "elev_m": 2566.5,
+        "los_m": 2811.7,
+        "blocked": false,
+        "intrusion_m": -245.2
+      },
+      {
+        "dist_m": 6349.8,
+        "lon": 69.155848,
+        "lat": 33.31216,
+        "elev_m": 2569.6,
+        "los_m": 2809.9,
+        "blocked": false,
+        "intrusion_m": -240.3
+      },
+      {
+        "dist_m": 6379.7,
+        "lon": 69.155575,
+        "lat": 33.312018,
+        "elev_m": 2572.5,
+        "los_m": 2808.2,
+        "blocked": false,
+        "intrusion_m": -235.7
+      },
+      {
+        "dist_m": 6409.7,
+        "lon": 69.155301,
+        "lat": 33.311876,
+        "elev_m": 2580.2,
+        "los_m": 2806.4,
+        "blocked": false,
+        "intrusion_m": -226.2
+      },
+      {
+        "dist_m": 6439.6,
+        "lon": 69.155027,
+        "lat": 33.311734,
+        "elev_m": 2579.3,
+        "los_m": 2804.7,
+        "blocked": false,
+        "intrusion_m": -225.4
+      },
+      {
+        "dist_m": 6469.6,
+        "lon": 69.154754,
+        "lat": 33.311593,
+        "elev_m": 2580.2,
+        "los_m": 2802.9,
+        "blocked": false,
+        "intrusion_m": -222.7
+      },
+      {
+        "dist_m": 6499.6,
+        "lon": 69.15448,
+        "lat": 33.311451,
+        "elev_m": 2577.2,
+        "los_m": 2801.1,
+        "blocked": false,
+        "intrusion_m": -223.9
+      },
+      {
+        "dist_m": 6529.5,
+        "lon": 69.154206,
+        "lat": 33.311309,
+        "elev_m": 2566.4,
+        "los_m": 2799.4,
+        "blocked": false,
+        "intrusion_m": -233.0
+      },
+      {
+        "dist_m": 6559.5,
+        "lon": 69.153933,
+        "lat": 33.311167,
+        "elev_m": 2559.1,
+        "los_m": 2797.6,
+        "blocked": false,
+        "intrusion_m": -238.5
+      },
+      {
+        "dist_m": 6589.4,
+        "lon": 69.153659,
+        "lat": 33.311025,
+        "elev_m": 2550.3,
+        "los_m": 2795.8,
+        "blocked": false,
+        "intrusion_m": -245.5
+      },
+      {
+        "dist_m": 6619.4,
+        "lon": 69.153385,
+        "lat": 33.310883,
+        "elev_m": 2544.4,
+        "los_m": 2794.1,
+        "blocked": false,
+        "intrusion_m": -249.7
+      },
+      {
+        "dist_m": 6649.3,
+        "lon": 69.153112,
+        "lat": 33.310741,
+        "elev_m": 2541.1,
+        "los_m": 2792.3,
+        "blocked": false,
+        "intrusion_m": -251.2
+      },
+      {
+        "dist_m": 6679.3,
+        "lon": 69.152838,
+        "lat": 33.310599,
+        "elev_m": 2534.9,
+        "los_m": 2790.6,
+        "blocked": false,
+        "intrusion_m": -255.7
+      },
+      {
+        "dist_m": 6709.2,
+        "lon": 69.152564,
+        "lat": 33.310458,
+        "elev_m": 2534.5,
+        "los_m": 2788.8,
+        "blocked": false,
+        "intrusion_m": -254.3
+      },
+      {
+        "dist_m": 6739.2,
+        "lon": 69.15229,
+        "lat": 33.310316,
+        "elev_m": 2523.7,
+        "los_m": 2787.0,
+        "blocked": false,
+        "intrusion_m": -263.3
+      },
+      {
+        "dist_m": 6769.1,
+        "lon": 69.152017,
+        "lat": 33.310174,
+        "elev_m": 2522.4,
+        "los_m": 2785.3,
+        "blocked": false,
+        "intrusion_m": -262.9
+      },
+      {
+        "dist_m": 6799.1,
+        "lon": 69.151743,
+        "lat": 33.310032,
+        "elev_m": 2518.7,
+        "los_m": 2783.5,
+        "blocked": false,
+        "intrusion_m": -264.8
+      },
+      {
+        "dist_m": 6829.0,
+        "lon": 69.151469,
+        "lat": 33.30989,
+        "elev_m": 2518.6,
+        "los_m": 2781.8,
+        "blocked": false,
+        "intrusion_m": -263.2
+      },
+      {
+        "dist_m": 6859.0,
+        "lon": 69.151196,
+        "lat": 33.309748,
+        "elev_m": 2523.3,
+        "los_m": 2780.0,
+        "blocked": false,
+        "intrusion_m": -256.7
+      },
+      {
+        "dist_m": 6888.9,
+        "lon": 69.150922,
+        "lat": 33.309606,
+        "elev_m": 2531.7,
+        "los_m": 2778.2,
+        "blocked": false,
+        "intrusion_m": -246.5
+      },
+      {
+        "dist_m": 6918.9,
+        "lon": 69.150648,
+        "lat": 33.309464,
+        "elev_m": 2541.6,
+        "los_m": 2776.5,
+        "blocked": false,
+        "intrusion_m": -234.9
+      },
+      {
+        "dist_m": 6948.8,
+        "lon": 69.150375,
+        "lat": 33.309323,
+        "elev_m": 2550.2,
+        "los_m": 2774.7,
+        "blocked": false,
+        "intrusion_m": -224.5
+      },
+      {
+        "dist_m": 6978.8,
+        "lon": 69.150101,
+        "lat": 33.309181,
+        "elev_m": 2558.4,
+        "los_m": 2772.9,
+        "blocked": false,
+        "intrusion_m": -214.5
+      },
+      {
+        "dist_m": 7008.7,
+        "lon": 69.149827,
+        "lat": 33.309039,
+        "elev_m": 2552.4,
+        "los_m": 2771.2,
+        "blocked": false,
+        "intrusion_m": -218.8
+      },
+      {
+        "dist_m": 7038.7,
+        "lon": 69.149554,
+        "lat": 33.308897,
+        "elev_m": 2547.0,
+        "los_m": 2769.4,
+        "blocked": false,
+        "intrusion_m": -222.4
+      },
+      {
+        "dist_m": 7068.6,
+        "lon": 69.14928,
+        "lat": 33.308755,
+        "elev_m": 2537.7,
+        "los_m": 2767.7,
+        "blocked": false,
+        "intrusion_m": -230.0
+      },
+      {
+        "dist_m": 7098.6,
+        "lon": 69.149007,
+        "lat": 33.308613,
+        "elev_m": 2537.3,
+        "los_m": 2765.9,
+        "blocked": false,
+        "intrusion_m": -228.6
+      },
+      {
+        "dist_m": 7128.5,
+        "lon": 69.148733,
+        "lat": 33.308471,
+        "elev_m": 2534.4,
+        "los_m": 2764.1,
+        "blocked": false,
+        "intrusion_m": -229.7
+      },
+      {
+        "dist_m": 7158.5,
+        "lon": 69.148459,
+        "lat": 33.308329,
+        "elev_m": 2526.3,
+        "los_m": 2762.4,
+        "blocked": false,
+        "intrusion_m": -236.1
+      },
+      {
+        "dist_m": 7188.4,
+        "lon": 69.148186,
+        "lat": 33.308188,
+        "elev_m": 2529.1,
+        "los_m": 2760.6,
+        "blocked": false,
+        "intrusion_m": -231.5
+      },
+      {
+        "dist_m": 7218.4,
+        "lon": 69.147912,
+        "lat": 33.308046,
+        "elev_m": 2528.9,
+        "los_m": 2758.9,
+        "blocked": false,
+        "intrusion_m": -230.0
+      },
+      {
+        "dist_m": 7248.3,
+        "lon": 69.147638,
+        "lat": 33.307904,
+        "elev_m": 2531.8,
+        "los_m": 2757.1,
+        "blocked": false,
+        "intrusion_m": -225.3
+      },
+      {
+        "dist_m": 7278.3,
+        "lon": 69.147365,
+        "lat": 33.307762,
+        "elev_m": 2531.8,
+        "los_m": 2755.3,
+        "blocked": false,
+        "intrusion_m": -223.5
+      },
+      {
+        "dist_m": 7308.3,
+        "lon": 69.147091,
+        "lat": 33.30762,
+        "elev_m": 2535.9,
+        "los_m": 2753.6,
+        "blocked": false,
+        "intrusion_m": -217.7
+      },
+      {
+        "dist_m": 7338.2,
+        "lon": 69.146817,
+        "lat": 33.307478,
+        "elev_m": 2540.6,
+        "los_m": 2751.8,
+        "blocked": false,
+        "intrusion_m": -211.2
+      },
+      {
+        "dist_m": 7368.2,
+        "lon": 69.146544,
+        "lat": 33.307336,
+        "elev_m": 2537.4,
+        "los_m": 2750.1,
+        "blocked": false,
+        "intrusion_m": -212.7
+      },
+      {
+        "dist_m": 7398.1,
+        "lon": 69.14627,
+        "lat": 33.307194,
+        "elev_m": 2529.5,
+        "los_m": 2748.3,
+        "blocked": false,
+        "intrusion_m": -218.8
+      },
+      {
+        "dist_m": 7428.1,
+        "lon": 69.145996,
+        "lat": 33.307052,
+        "elev_m": 2529.2,
+        "los_m": 2746.5,
+        "blocked": false,
+        "intrusion_m": -217.3
+      },
+      {
+        "dist_m": 7458.0,
+        "lon": 69.145723,
+        "lat": 33.306911,
+        "elev_m": 2524.1,
+        "los_m": 2744.8,
+        "blocked": false,
+        "intrusion_m": -220.7
+      },
+      {
+        "dist_m": 7488.0,
+        "lon": 69.145449,
+        "lat": 33.306769,
+        "elev_m": 2524.8,
+        "los_m": 2743.0,
+        "blocked": false,
+        "intrusion_m": -218.2
+      },
+      {
+        "dist_m": 7517.9,
+        "lon": 69.145175,
+        "lat": 33.306627,
+        "elev_m": 2528.8,
+        "los_m": 2741.2,
+        "blocked": false,
+        "intrusion_m": -212.4
+      },
+      {
+        "dist_m": 7547.9,
+        "lon": 69.144902,
+        "lat": 33.306485,
+        "elev_m": 2532.2,
+        "los_m": 2739.5,
+        "blocked": false,
+        "intrusion_m": -207.3
+      },
+      {
+        "dist_m": 7577.8,
+        "lon": 69.144628,
+        "lat": 33.306343,
+        "elev_m": 2539.2,
+        "los_m": 2737.7,
+        "blocked": false,
+        "intrusion_m": -198.5
+      },
+      {
+        "dist_m": 7607.8,
+        "lon": 69.144354,
+        "lat": 33.306201,
+        "elev_m": 2553.1,
+        "los_m": 2736.0,
+        "blocked": false,
+        "intrusion_m": -182.9
+      },
+      {
+        "dist_m": 7637.7,
+        "lon": 69.144081,
+        "lat": 33.306059,
+        "elev_m": 2561.4,
+        "los_m": 2734.2,
+        "blocked": false,
+        "intrusion_m": -172.8
+      },
+      {
+        "dist_m": 7667.7,
+        "lon": 69.143807,
+        "lat": 33.305917,
+        "elev_m": 2561.5,
+        "los_m": 2732.4,
+        "blocked": false,
+        "intrusion_m": -170.9
+      },
+      {
+        "dist_m": 7697.6,
+        "lon": 69.143533,
+        "lat": 33.305775,
+        "elev_m": 2573.7,
+        "los_m": 2730.7,
+        "blocked": false,
+        "intrusion_m": -157.0
+      },
+      {
+        "dist_m": 7727.6,
+        "lon": 69.14326,
+        "lat": 33.305634,
+        "elev_m": 2587.7,
+        "los_m": 2728.9,
+        "blocked": false,
+        "intrusion_m": -141.2
+      },
+      {
+        "dist_m": 7757.5,
+        "lon": 69.142986,
+        "lat": 33.305492,
+        "elev_m": 2605.5,
+        "los_m": 2727.2,
+        "blocked": false,
+        "intrusion_m": -121.7
+      },
+      {
+        "dist_m": 7787.5,
+        "lon": 69.142713,
+        "lat": 33.30535,
+        "elev_m": 2616.0,
+        "los_m": 2725.4,
+        "blocked": false,
+        "intrusion_m": -109.4
+      },
+      {
+        "dist_m": 7817.4,
+        "lon": 69.142439,
+        "lat": 33.305208,
+        "elev_m": 2617.1,
+        "los_m": 2723.6,
+        "blocked": false,
+        "intrusion_m": -106.5
+      },
+      {
+        "dist_m": 7847.4,
+        "lon": 69.142165,
+        "lat": 33.305066,
+        "elev_m": 2629.2,
+        "los_m": 2721.9,
+        "blocked": false,
+        "intrusion_m": -92.7
+      },
+      {
+        "dist_m": 7877.3,
+        "lon": 69.141892,
+        "lat": 33.304924,
+        "elev_m": 2625.7,
+        "los_m": 2720.1,
+        "blocked": false,
+        "intrusion_m": -94.4
+      },
+      {
+        "dist_m": 7907.3,
+        "lon": 69.141618,
+        "lat": 33.304782,
+        "elev_m": 2636.0,
+        "los_m": 2718.4,
+        "blocked": false,
+        "intrusion_m": -82.4
+      },
+      {
+        "dist_m": 7937.2,
+        "lon": 69.141344,
+        "lat": 33.30464,
+        "elev_m": 2628.2,
+        "los_m": 2716.6,
+        "blocked": false,
+        "intrusion_m": -88.4
+      },
+      {
+        "dist_m": 7967.2,
+        "lon": 69.141071,
+        "lat": 33.304498,
+        "elev_m": 2632.4,
+        "los_m": 2714.8,
+        "blocked": false,
+        "intrusion_m": -82.4
+      },
+      {
+        "dist_m": 7997.1,
+        "lon": 69.140797,
+        "lat": 33.304356,
+        "elev_m": 2625.8,
+        "los_m": 2713.1,
+        "blocked": false,
+        "intrusion_m": -87.3
+      },
+      {
+        "dist_m": 8027.1,
+        "lon": 69.140523,
+        "lat": 33.304215,
+        "elev_m": 2640.9,
+        "los_m": 2711.3,
+        "blocked": false,
+        "intrusion_m": -70.4
+      },
+      {
+        "dist_m": 8057.0,
+        "lon": 69.14025,
+        "lat": 33.304073,
+        "elev_m": 2645.2,
+        "los_m": 2709.6,
+        "blocked": false,
+        "intrusion_m": -64.4
+      },
+      {
+        "dist_m": 8087.0,
+        "lon": 69.139976,
+        "lat": 33.303931,
+        "elev_m": 2659.3,
+        "los_m": 2707.8,
+        "blocked": false,
+        "intrusion_m": -48.5
+      },
+      {
+        "dist_m": 8117.0,
+        "lon": 69.139703,
+        "lat": 33.303789,
+        "elev_m": 2670.3,
+        "los_m": 2706.0,
+        "blocked": false,
+        "intrusion_m": -35.7
+      },
+      {
+        "dist_m": 8146.9,
+        "lon": 69.139429,
+        "lat": 33.303647,
+        "elev_m": 2693.1,
+        "los_m": 2704.3,
+        "blocked": false,
+        "intrusion_m": -11.2
+      },
+      {
+        "dist_m": 8176.9,
+        "lon": 69.139155,
+        "lat": 33.303505,
+        "elev_m": 2700.8,
+        "los_m": 2702.5,
+        "blocked": false,
+        "intrusion_m": -1.7
+      }
+    ]
+  },
+  "visibleAreaParts": 442,
+  "caveats": [
+    "GLO-30 is a modern DSM (around 2011–2015 imagery in this product family), not a 2002 surface. Trees and any later change are in the model.",
+    "30 m posting and a bilinear warp will miss boulder-scale cover and narrow draws that mattered on the ridge.",
+    "Observer height 2 m AGL and target height 1.7 m AGL are documented assumptions, not a measured observation-post height.",
+    "Earth curvature and a standard 0.85714 refraction coefficient are applied by GDAL; weather, darkness, smoke and human eyesight are not.",
+    "A visible raster cell is not a confirmation of the official narrative, and a hidden cell is not a rebuttal of what soldiers could see from a slightly different saddle or stance."
+  ],
+  "sources": [
+    {
+      "title": "DoD Executive Summary of the Battle of Takur Ghar",
+      "date": "24 May 2002",
+      "href": "https://web.archive.org/web/20020921070228/http://www.defenselink.mil/news/May2002/d20020524takurghar.pdf"
+    }
+  ],
+  "methodDisagreement": {
+    "topic": "2 km due-west official Marzak offset",
+    "straightLineProfile": "Clear on both the native GLO-30 and the 30 m UTM warp after ignoring the first 90 m and requiring a 2 m intrusion.",
+    "gdalViewshed": "The same coordinate, and a 5×5 neighbourhood around it, is marked not visible by gdal_viewshed (NORMAL mode, curvature coefficient 0.85714, 2 m / 1.7 m heights).",
+    "note": "The two results are both shown. A disagreement at this scale can come from how the viewshed steps through raster cells versus a regularly sampled straight-line profile, and from the 3 m drop of the peak in the bilinear UTM warp (3181.3 m native vs 3178.0 m on the warp). It is not treated as a refutation of the official sentence."
+  }
+}

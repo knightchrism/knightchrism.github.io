@@ -1,0 +1,22 @@
+{
+  "url": "data/analysis/takur_viewshed.png",
+  "coordinates": [
+    [
+      68.933889,
+      33.622222
+    ],
+    [
+      69.493889,
+      33.622222
+    ],
+    [
+      69.493889,
+      33.062222
+    ],
+    [
+      68.933889,
+      33.062222
+    ]
+  ],
+  "attribution": "Viewshed on Copernicus GLO-30, 2 m observer / 1.7 m target, 25 km max."
+}

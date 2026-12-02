@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org; connect-src 'self' https://tiles.openfreemap.org; font-src 'self'; worker-src 'self' blob:; child-src blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#0b1f3a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Takur Ghar case study · GeoKnight GIS</title>
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="css/dashboards.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="https://geoknightgis.com/"><span class="mark" aria-hidden="true">GK</span> GeoKnight <b>GIS</b></a>
+      <nav aria-label="Dashboards"></nav>
+    </div>
+  </header>
+  <div class="banner"><div class="wrap">Example dashboards. Commercial-safe sources only. <span id="data-as-of"></span></div></div>
+  <main id="main" class="wrap">
+    <p id="page-error" class="callout warn" hidden></p>
+    <section class="pagehead">
+      <p class="eyebrow">Case study</p>
+      <h1>Takur Ghar inside Operation Anaconda</h1>
+      <p class="lead">Official U.S. sourced figures only. The outcome is stated in the Department of Defense’s own words, not as a 7-point score. The viewshed and lines of sight are computed on Copernicus GLO-30 from a documented observer on the ridge.</p>
+    </section>
+    <div class="kpis">
+      <div class="kpi" id="kpi-kia"><b>—</b><span>US KIA, Takur Ghar</span><small></small></div>
+      <div class="kpi" id="kpi-wia"><b>—</b><span>US WIA, Takur Ghar</span><small></small></div>
+      <div class="kpi" id="kpi-anaconda-kia"><b>—</b><span>US KIA, Operation Anaconda</span><small></small></div>
+      <div class="kpi" id="kpi-anaconda-wia"><b>—</b><span>US WIA, Operation Anaconda</span><small></small></div>
+    </div>
+    <div class="card">
+      <h2>Sourced outcome, not a rating</h2>
+      <blockquote class="quote" id="dod-quote">“secured the mountain top and inflicted serious loss on the al Qaeda”</blockquote>
+      <div id="out-official"></div>
+    </div>
+    <div class="layout" style="margin-top:16px">
+      <div class="card">
+        <h2>Viewshed from the ridge (GLO-30)</h2>
+        <div id="map" class="map tall" role="img" aria-label="Viewshed and lines of sight from Takur Ghar"></div>
+        <p class="small muted" id="takur-place"></p>
+        <p class="method" id="vs-method"></p>
+      </div>
+      <div class="card">
+        <h2>Official objective framing</h2>
+        <div id="objective-framing"></div>
+        <h2 style="margin-top:18px">Phases, 4 March (local)</h2>
+        <ol class="timeline" id="phases"></ol>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h2>Line of sight · 2 km due west</h2>
+        <p class="small muted">Official bearing and distance to Marzak, not a surveyed village point.</p>
+        <div class="chart-box profile" id="chart-los-marzak"></div>
+        <p class="n-line" id="los-marzak-note"></p>
+      </div>
+      <div class="card">
+        <h2>Line of sight · western ridge</h2>
+        <p class="small muted">DEM stand-in for “the Whale,” labelled as such.</p>
+        <div class="chart-box profile" id="chart-los-ridge"></div>
+        <p class="n-line" id="los-ridge-note"></p>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Official observations</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Event</th><th>Measure</th><th>Value</th><th>Source</th><th>Excerpt / note</th></tr></thead>
+          <tbody id="obs-body"></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="grid2">
+      <div class="card">
+        <h2>Official sources</h2>
+        <ul class="sources" id="sources"></ul>
+      </div>
+      <div class="card">
+        <h2>How to read this case</h2>
+        <ul id="case-notes"></ul>
+      </div>
+    </div>
+  </main>
+  <footer class="foot" id="site-footer"></footer>
+  <script src="vendor/maplibre-gl.js"></script>
+  <script src="vendor/echarts.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/takur.js"></script>
+</body>
+</html>

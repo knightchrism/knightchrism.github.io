@@ -1,0 +1,312 @@
+{
+  "title": "Takur Ghar inside Operation Anaconda",
+  "subtitle": "Official U.S. sourced figures only. Anything interpretive is labelled.",
+  "events": [
+    {
+      "qid": "Q1476042",
+      "name": "Operation Anaconda",
+      "type": "battle",
+      "start": "2002-03-02",
+      "end": "2002-03-18",
+      "startTimeLocal": null,
+      "endTimeLocal": null,
+      "timezone": null,
+      "dayNight": null,
+      "completeness": "core",
+      "placeName": "battle P625",
+      "precision": "battlefield",
+      "terrain": "mountain",
+      "elevationM": 2501.1,
+      "slopeDeg": 5.9,
+      "landcover": "bare/sparse vegetation",
+      "terrainMethod": "tool_dem",
+      "weather": "cold, some rain",
+      "tempC": 4.2,
+      "precipMm": 9.3,
+      "weatherMethod": "tool_era5",
+      "lon": 69.1833,
+      "lat": 33.3667
+    },
+    {
+      "qid": "Q4872492",
+      "name": "Battle of Takur Ghar",
+      "type": "battle",
+      "start": "2002-03-04",
+      "end": "2002-03-04",
+      "startTimeLocal": "01:00",
+      "endTimeLocal": "20:15",
+      "timezone": "Asia/Kabul",
+      "dayNight": "mixed",
+      "completeness": "core",
+      "placeName": "Takur Ghar (Roberts Ridge)",
+      "precision": "exact_feature",
+      "terrain": "mountain",
+      "elevationM": 3166.6,
+      "slopeDeg": 13.8,
+      "landcover": "grassland",
+      "terrainMethod": "tool_dem",
+      "weather": "freezing, dry",
+      "tempC": -5.2,
+      "precipMm": 0.0,
+      "weatherMethod": "tool_era5",
+      "lon": 69.2136,
+      "lat": 33.3428
+    }
+  ],
+  "link": [
+    {
+      "link_type_code": "part_of",
+      "from_name": "Battle of Takur Ghar",
+      "from_qid": "Q4872492",
+      "to_name": "Operation Anaconda",
+      "to_qid": "Q1476042",
+      "source_name": "DoD Executive Summary of the Battle of Takur Ghar"
+    }
+  ],
+  "sides": [
+    {
+      "wikidata_qid": "Q4872492",
+      "name": "Battle of Takur Ghar",
+      "actor": "United States",
+      "role_code": "attacker",
+      "side_label": "United States"
+    },
+    {
+      "wikidata_qid": "Q4872492",
+      "name": "Battle of Takur Ghar",
+      "actor": "al-Qaeda",
+      "role_code": "defender",
+      "side_label": "al-Qaeda"
+    },
+    {
+      "wikidata_qid": "Q1476042",
+      "name": "Operation Anaconda",
+      "actor": "United States",
+      "role_code": "attacker",
+      "side_label": "United States"
+    }
+  ],
+  "phases": [
+    {
+      "seq": 1,
+      "name": "Razor 03 insertion and fall of Petty Officer Roberts",
+      "start_date": "2002-03-04",
+      "end_date": "2002-03-04",
+      "start_time_local": "01:00",
+      "end_time_local": null,
+      "timezone": "Asia/Kabul",
+      "day_night_code": "night",
+      "notes": "NMUSAF: about 1:00 a.m. on 4 March, Razor 03 was hit; Neil Roberts fell from the helicopter.",
+      "source_name": "National Museum of the U.S. Air Force, Battle at Takur Ghar: Roberts Ridge",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196791/battle-at-takur-ghar-roberts-ridge/",
+      "license": "public-domain"
+    },
+    {
+      "seq": 2,
+      "name": "Razor 04 reinsertion and fight for the landing zone",
+      "start_date": "2002-03-04",
+      "end_date": "2002-03-04",
+      "start_time_local": null,
+      "end_time_local": null,
+      "timezone": "Asia/Kabul",
+      "day_night_code": "night",
+      "notes": "DoD summary: the team returned on a second MH-47 to recover Roberts; Chapman was killed in this phase.",
+      "source_name": "DoD Executive Summary of the Battle of Takur Ghar",
+      "url": "https://web.archive.org/web/20020921070228/http://www.defenselink.mil/news/May2002/d20020524takurghar.pdf",
+      "license": "public-domain"
+    },
+    {
+      "seq": 3,
+      "name": "Razor 01 QRF landing and day-long defence",
+      "start_date": "2002-03-04",
+      "end_date": "2002-03-04",
+      "start_time_local": "05:45",
+      "end_time_local": "20:15",
+      "timezone": "Asia/Kabul",
+      "day_night_code": "mixed",
+      "notes": "DoD summary: Razor 01 approached about 0545 local; NMUSAF: all U.S. personnel, including the seven dead, were taken off at 8:15 p.m.",
+      "source_name": "DoD Executive Summary of the Battle of Takur Ghar",
+      "url": "https://web.archive.org/web/20020921070228/http://www.defenselink.mil/news/May2002/d20020524takurghar.pdf",
+      "license": "public-domain"
+    }
+  ],
+  "observations": [
+    {
+      "wikidata_qid": "Q4872492",
+      "name": "Battle of Takur Ghar",
+      "measure_type_code": "kia",
+      "value_best": 7.0,
+      "excerpt": "Seven Americans died in the battle, and 11 were wounded.",
+      "notes": "American Forces Press Service, 23 May 2002.",
+      "reliability_code": "A",
+      "credibility_code": "1",
+      "source_name": "American Forces Press Service, The Battle of Takur Ghar (Garamone, 23 May 2002)",
+      "short_cite": "Garamone 2002, AFPS / DVIDS",
+      "url": "https://www.dvidshub.net/news/527276/battle-takur-ghar",
+      "license": "public-domain",
+      "published_on": "2002-05-23"
+    },
+    {
+      "wikidata_qid": "Q4872492",
+      "name": "Battle of Takur Ghar",
+      "measure_type_code": "kia",
+      "value_best": 7.0,
+      "excerpt": "resulting also in the death of seven U.S. servicemen",
+      "notes": "DoD Executive Summary, 24 May 2002. Confirmed by AFPS (Garamone, 23 May 2002) and NMUSAF (seven named dead).",
+      "reliability_code": "A",
+      "credibility_code": "1",
+      "source_name": "DoD Executive Summary of the Battle of Takur Ghar",
+      "short_cite": "DoD 2002, Executive Summary of the Battle of Takur Ghar (24 May 2002)",
+      "url": "https://web.archive.org/web/20020921070228/http://www.defenselink.mil/news/May2002/d20020524takurghar.pdf",
+      "license": "public-domain",
+      "published_on": "2002-05-24"
+    },
+    {
+      "wikidata_qid": "Q4872492",
+      "name": "Battle of Takur Ghar",
+      "measure_type_code": "wia",
+      "value_best": 11.0,
+      "excerpt": "Seven Americans died in the battle, and 11 were wounded.",
+      "notes": "American Forces Press Service, 23 May 2002. The DoD narrative names wounded pilots and others but does not itself total WIA; the total of 11 is taken from this official release.",
+      "reliability_code": "A",
+      "credibility_code": "1",
+      "source_name": "American Forces Press Service, The Battle of Takur Ghar (Garamone, 23 May 2002)",
+      "short_cite": "Garamone 2002, AFPS / DVIDS",
+      "url": "https://www.dvidshub.net/news/527276/battle-takur-ghar",
+      "license": "public-domain",
+      "published_on": "2002-05-23"
+    },
+    {
+      "wikidata_qid": "Q1476042",
+      "name": "Operation Anaconda",
+      "measure_type_code": "kia",
+      "value_best": 8.0,
+      "excerpt": "Eight Americans (5 U.S. Army, 2 USAF and 1 U.S. Navy SEAL) died during Operation ANACONDA and 80 were wounded. Seven of those deaths came on 4 March 2002 at the ridgeline at Takur Gar",
+      "notes": "ADA495248. This is an operation-level total, not a double-count of the Takur Ghar 7.",
+      "reliability_code": "A",
+      "credibility_code": "1",
+      "source_name": "Fleri, Freeman and Nelson, Operation Anaconda case study (ADA495248)",
+      "short_cite": "Fleri, Freeman and Nelson, Operation Anaconda case study (U.S. Army, ADA495248)",
+      "url": "https://media.defense.gov/2014/Sep/17/2001329845/-1/-1/0/anaconda%20ADA495248.pdf",
+      "license": "public-domain",
+      "published_on": null
+    },
+    {
+      "wikidata_qid": "Q1476042",
+      "name": "Operation Anaconda",
+      "measure_type_code": "wia",
+      "value_best": 80.0,
+      "excerpt": "Eight Americans ... died during Operation ANACONDA and 80 were wounded.",
+      "notes": "ADA495248.",
+      "reliability_code": "A",
+      "credibility_code": "2",
+      "source_name": "Fleri, Freeman and Nelson, Operation Anaconda case study (ADA495248)",
+      "short_cite": "Fleri, Freeman and Nelson, Operation Anaconda case study (U.S. Army, ADA495248)",
+      "url": "https://media.defense.gov/2014/Sep/17/2001329845/-1/-1/0/anaconda%20ADA495248.pdf",
+      "license": "public-domain",
+      "published_on": null
+    }
+  ],
+  "consensus": [
+    {
+      "wikidata_qid": "Q4872492",
+      "name": "Battle of Takur Ghar",
+      "measure_type_code": "kia",
+      "n_sources": 2,
+      "value_best": 7.0,
+      "value_min": 7.0,
+      "value_max": 7.0,
+      "disagreement_ratio": 0.0
+    },
+    {
+      "wikidata_qid": "Q4872492",
+      "name": "Battle of Takur Ghar",
+      "measure_type_code": "wia",
+      "n_sources": 1,
+      "value_best": 11.0,
+      "value_min": 11.0,
+      "value_max": 11.0,
+      "disagreement_ratio": 0.0
+    },
+    {
+      "wikidata_qid": "Q1476042",
+      "name": "Operation Anaconda",
+      "measure_type_code": "kia",
+      "n_sources": 1,
+      "value_best": 8.0,
+      "value_min": 8.0,
+      "value_max": 8.0,
+      "disagreement_ratio": 0.0
+    },
+    {
+      "wikidata_qid": "Q1476042",
+      "name": "Operation Anaconda",
+      "measure_type_code": "wia",
+      "n_sources": 1,
+      "value_best": 80.0,
+      "value_min": 80.0,
+      "value_max": 80.0,
+      "disagreement_ratio": 0.0
+    }
+  ],
+  "outcomeAssessments": [
+    {
+      "wikidata_qid": "Q4872492",
+      "level_code": "tactical",
+      "rating_code": null,
+      "objective_text": "Recover Petty Officer Roberts and secure the mountaintop observation post.",
+      "objective_met": null,
+      "ground_held": true,
+      "withdrew": false,
+      "is_analyst_own": false,
+      "excerpt": "secured the mountain top and inflicted serious loss on the al Qaeda",
+      "notes": "DoD Executive Summary. Ground held is recorded as true from this sentence. objective_met is left null: Roberts was not recovered alive, which the same summary records, so a single official yes/no on the original objective is not assumed.",
+      "reliability_code": "A",
+      "credibility_code": "1",
+      "source_name": "DoD Executive Summary of the Battle of Takur Ghar",
+      "short_cite": "DoD 2002, Executive Summary of the Battle of Takur Ghar (24 May 2002)",
+      "url": "https://web.archive.org/web/20020921070228/http://www.defenselink.mil/news/May2002/d20020524takurghar.pdf",
+      "license": "public-domain"
+    }
+  ],
+  "outcomeConsensus": [
+    {
+      "wikidata_qid": "Q4872492",
+      "level_code": "tactical",
+      "modal_rating_code": null,
+      "n_sources": 1,
+      "conflict_flag": true,
+      "share_ground_held": 1.0,
+      "share_objective_met": 0.0,
+      "share_withdrew": 0.0
+    }
+  ],
+  "notes": [
+    "Official fight at Takur Ghar: about 01:00 to 20:15 local (Asia/Kabul) on 4 March 2002 (NMUSAF). The inherited Wikidata start of 3 March is retained in the database as start_earliest only.",
+    "US KIA 7 and WIA 11 at Takur Ghar from official releases (DoD Executive Summary; AFPS/Garamone). Operation Anaconda totals are 8 dead and 80 wounded (ADA495248); 7 of the 8 deaths were on 4 March at Takur Ghar.",
+    "DoD: “secured the mountain top…”. Ground held is recorded as true from that sentence. objective_met is left null because Roberts was not recovered alive.",
+    "No official precise enemy strength or enemy KIA total is stored. A widely repeated “40–50 enemy killed” figure is a commander estimate and is not in this extract.",
+    "UCDP nearby-death counts exist in the database as corroboration only and are omitted here so they cannot be mistaken for battle KIA.",
+    "Terrain and weather on the map are tool-computed modern / ERA5 values, shown beside the official narrative, not as period-accurate OAKOC."
+  ],
+  "sourceLinks": [
+    {
+      "title": "DoD Executive Summary of the Battle of Takur Ghar",
+      "date": "24 May 2002",
+      "href": "https://web.archive.org/web/20020921070228/http://www.defenselink.mil/news/May2002/d20020524takurghar.pdf"
+    },
+    {
+      "title": "The Battle of Takur Ghar (AFPS / DVIDS, Jim Garamone)",
+      "date": "23 May 2002",
+      "href": "https://www.dvidshub.net/news/527276/battle-takur-ghar"
+    },
+    {
+      "title": "Battle at Takur Ghar: Roberts Ridge (NMUSAF)",
+      "href": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196791/battle-at-takur-ghar-roberts-ridge/"
+    },
+    {
+      "title": "Operation Anaconda case study (ADA495248)",
+      "href": "https://media.defense.gov/2014/Sep/17/2001329845/-1/-1/0/anaconda%20ADA495248.pdf"
+    }
+  ]
+}

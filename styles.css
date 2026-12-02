@@ -847,3 +847,22 @@ html{font-size:16px}
 @media (prefers-reduced-motion:reduce){
   .analytics-tab{transition:none}
 }
+
+.analytics-panel > p{max-width:70ch}
+.analytics-show{margin:1.15rem 0 1.35rem}
+.analytics-panel > .btn{margin-top:.25rem}
+@media (max-width:700px){
+  .analytics-show{grid-template-columns:1fr}
+}
+
+.analytics-show .shot img{
+  aspect-ratio:16/9;
+  width:100%;
+  height:auto;
+  max-height:200px;
+  object-fit:cover;
+  object-position:top;
+}
+@media (min-width:1920px){
+  .analytics-show .shot img{max-height:240px}
+}
