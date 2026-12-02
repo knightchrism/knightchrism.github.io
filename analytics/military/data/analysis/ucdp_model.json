@@ -1,0 +1,472 @@
+{
+  "method": "Logistic regression (statsmodels Logit) of whether a milhist event has a UCDP GED nearby match. The original matcher (scripts/ucdp.py) counted a match when at least one GED 26.1 / Candidate 2026 event lay within 25 km (haversine) and its date range overlapped [start − 3 days, end + 3 days] (the whole month when the milhist start is month-precise). The model is restricted to events that were actually checked: start date on or after 1989-01-01, and day or month precision. Year- and decade-precision events were not checked and are not treated as non-matches. Predictors are event type, location precision, region (Natural Earth 110 m country, coarsened UN subregion from the point), and decade. References: type=battle, precision=battlefield, region=Western Asia, decade=1990s.",
+  "nChecked": 1591,
+  "nMatch": 1076,
+  "matchShare": 0.6763042111879322,
+  "coverageStart": "1989-01-01",
+  "distanceKm": 25,
+  "dateWindowDays": 3,
+  "fit": {
+    "prsquared": 0.12764488721625034,
+    "llf": -873.86572856295,
+    "converged": true,
+    "n": 1591
+  },
+  "reference": {
+    "type": "battle",
+    "precision": "battlefield (exact_feature folded in)",
+    "region": "Western Asia",
+    "decade": "1990s"
+  },
+  "oddsRatios": [
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "const",
+      "coef": 1.216913346976952,
+      "or": 3.3767487793666047,
+      "ciLow": 2.250607596322432,
+      "ciHigh": 5.066379557940625,
+      "p": 4.132512038653697e-09,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "type_operation",
+      "coef": -0.6357967721647186,
+      "or": 0.5295134186403947,
+      "ciLow": 0.39737936076833424,
+      "ciHigh": 0.705583853117368,
+      "p": 1.4187973145361535e-05,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "type_offensive",
+      "coef": 0.164860490350585,
+      "or": 1.179228593467573,
+      "ciLow": 0.7780216547251689,
+      "ciHigh": 1.7873282410664058,
+      "p": 0.4371640101148595,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "type_siege",
+      "coef": 0.48091914329763874,
+      "or": 1.6175604890068984,
+      "ciLow": 0.8920335752289442,
+      "ciHigh": 2.933187727742983,
+      "p": 0.11325724544394915,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "type_campaign",
+      "coef": -0.1610258435620857,
+      "or": 0.8512700709719405,
+      "ciLow": 0.4138367373028179,
+      "ciHigh": 1.75107879125365,
+      "p": 0.6616939637452564,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "precision_c_locality",
+      "coef": -0.5010450698920854,
+      "or": 0.605897123883812,
+      "ciLow": 0.46791359567650614,
+      "ciHigh": 0.7845707586245885,
+      "p": 0.00014467488867419374,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "precision_c_country",
+      "coef": -2.105482722011146,
+      "or": 0.12178687087413617,
+      "ciLow": 0.06835235534146962,
+      "ciHigh": 0.21699386719326205,
+      "p": 9.028779113213979e-13,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "region_c_Southern Asia",
+      "coef": -0.18773204370260013,
+      "or": 0.8288367695117661,
+      "ciLow": 0.5605771153558651,
+      "ciHigh": 1.2254699160499953,
+      "p": 0.3467520976966296,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "region_c_Eastern Europe",
+      "coef": 0.2908636177382266,
+      "or": 1.337582149031082,
+      "ciLow": 0.8183577134783914,
+      "ciHigh": 2.186239557518204,
+      "p": 0.2459230647494941,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "region_c_Rest of Europe",
+      "coef": 0.22537964921453474,
+      "or": 1.2527982497896772,
+      "ciLow": 0.7247144258492625,
+      "ciHigh": 2.1656854047535252,
+      "p": 0.4196468029066198,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "region_c_Northern Africa",
+      "coef": -1.349639244234079,
+      "or": 0.259333799936083,
+      "ciLow": 0.16945051422916552,
+      "ciHigh": 0.39689475181133854,
+      "p": 5.100353880170529e-10,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "region_c_Sub-Saharan Africa",
+      "coef": -1.2342053074805477,
+      "or": 0.29106597843857446,
+      "ciLow": 0.2088943879558092,
+      "ciHigh": 0.40556093743565175,
+      "p": 3.0479175615531297e-13,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "region_c_Americas",
+      "coef": -1.532834089355086,
+      "or": 0.2159228546793345,
+      "ciLow": 0.10282913906161387,
+      "ciHigh": 0.45339948966155713,
+      "p": 5.1277469398618774e-05,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "region_c_Other",
+      "coef": -1.6574832096116319,
+      "or": 0.19061812275699236,
+      "ciLow": 0.10413173551706471,
+      "ciHigh": 0.34893559146957004,
+      "p": 7.743059714565201e-08,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "decade_c_1980s",
+      "coef": 0.5426758684485956,
+      "or": 1.7206048198262909,
+      "ciLow": 0.5144032033726393,
+      "ciHigh": 5.755175952636628,
+      "p": 0.37836944656377003,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "decade_c_2000s",
+      "coef": 0.2771093319277582,
+      "or": 1.3193106059219333,
+      "ciLow": 0.8737696479334915,
+      "ciHigh": 1.9920358632445727,
+      "p": 0.18746687272883755,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "decade_c_2010s",
+      "coef": 0.6576217029937017,
+      "or": 1.9301962911296737,
+      "ciLow": 1.3021223210220643,
+      "ciHigh": 2.861219458527059,
+      "p": 0.001058626433943057,
+      "n": 1591
+    },
+    {
+      "model": "logit_ucdp_match",
+      "outcome": "event",
+      "reference": {
+        "type": "battle",
+        "precision": "battlefield (exact_feature folded in)",
+        "region": "Western Asia",
+        "decade": "1990s"
+      },
+      "term": "decade_c_2020s",
+      "coef": 0.6566102468422834,
+      "or": 1.9282449692221966,
+      "ciLow": 1.2644860977723142,
+      "ciHigh": 2.940426682334473,
+      "p": 0.0022883802381570826,
+      "n": 1591
+    }
+  ],
+  "rates": {
+    "type": [
+      {
+        "key": "battle",
+        "share": 0.717827626918536,
+        "nMatch": 608,
+        "n": 847
+      },
+      {
+        "key": "operation",
+        "share": 0.524822695035461,
+        "nMatch": 222,
+        "n": 423
+      },
+      {
+        "key": "offensive",
+        "share": 0.7554347826086957,
+        "nMatch": 139,
+        "n": 184
+      },
+      {
+        "key": "siege",
+        "share": 0.8333333333333334,
+        "nMatch": 80,
+        "n": 96
+      },
+      {
+        "key": "campaign",
+        "share": 0.6585365853658537,
+        "nMatch": 27,
+        "n": 41
+      }
+    ],
+    "precision": [
+      {
+        "key": "battlefield",
+        "share": 0.7565217391304347,
+        "nMatch": 609,
+        "n": 805
+      },
+      {
+        "key": "locality",
+        "share": 0.6348074179743224,
+        "nMatch": 445,
+        "n": 701
+      },
+      {
+        "key": "country",
+        "share": 0.25882352941176473,
+        "nMatch": 22,
+        "n": 85
+      }
+    ],
+    "region": [
+      {
+        "key": "Western Asia",
+        "share": 0.7557603686635944,
+        "nMatch": 492,
+        "n": 651
+      },
+      {
+        "key": "Southern Asia",
+        "share": 0.6775956284153005,
+        "nMatch": 124,
+        "n": 183
+      },
+      {
+        "key": "Eastern Europe",
+        "share": 0.82,
+        "nMatch": 123,
+        "n": 150
+      },
+      {
+        "key": "Rest of Europe",
+        "share": 0.7358490566037735,
+        "nMatch": 78,
+        "n": 106
+      },
+      {
+        "key": "Northern Africa",
+        "share": 0.546875,
+        "nMatch": 70,
+        "n": 128
+      },
+      {
+        "key": "Sub-Saharan Africa",
+        "share": 0.5487364620938628,
+        "nMatch": 152,
+        "n": 277
+      },
+      {
+        "key": "Americas",
+        "share": 0.3902439024390244,
+        "nMatch": 16,
+        "n": 41
+      },
+      {
+        "key": "Other",
+        "share": 0.38181818181818183,
+        "nMatch": 21,
+        "n": 55
+      }
+    ],
+    "decade": [
+      {
+        "key": "1990s",
+        "share": 0.6127659574468085,
+        "nMatch": 144,
+        "n": 235
+      },
+      {
+        "key": "1980s",
+        "share": 0.4666666666666667,
+        "nMatch": 7,
+        "n": 15
+      },
+      {
+        "key": "2000s",
+        "share": 0.6130030959752322,
+        "nMatch": 198,
+        "n": 323
+      },
+      {
+        "key": "2010s",
+        "share": 0.7267080745341615,
+        "nMatch": 468,
+        "n": 644
+      },
+      {
+        "key": "2020s",
+        "share": 0.6925133689839572,
+        "nMatch": 259,
+        "n": 374
+      }
+    ]
+  },
+  "caveats": [
+    "A match is not a confirmation that UCDP recorded the same battle, and a non-match is not proof that nothing happened. UCDP GED records events with at least one fatality inside UCDP-defined conflicts.",
+    "The 25 km / ±3-day window will pick up nearby unrelated GED events, especially around city centroids and long sieges. Death sums are not shown for that reason.",
+    "Region is derived from the event point and a 1:110 m coastline, so coastal and border points can be assigned to a neighbour.",
+    "UCDP coverage begins in 1989; earlier events are out of scope for this model."
+  ],
+  "attribution": "UCDP GED 26.1 and Candidate Events 2026, CC BY 4.0; Sundberg & Melander 2013."
+}

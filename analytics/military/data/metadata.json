@@ -1,0 +1,150 @@
+{
+  "title": "milhist commercial-safe events extract",
+  "exportedAt": "2026-12-02T16:46:19.885740-05:00",
+  "exportedAtLabel": "2 December 2026, 16:46 America/New_York",
+  "dataAsOf": "2026-12-02",
+  "counts": {
+    "events": 2506,
+    "withWeather": 2071,
+    "withConflictLabel": 2186,
+    "countryPrecision": 127,
+    "sources": 10
+  },
+  "dateRange": {
+    "min": "1960-01-01",
+    "max": "2026-11-01"
+  },
+  "coverageNote": "This extract is the inherited battles_since_1960 slice now loaded in milhist (start dates 1960-01-01 to the latest event), not a complete post-1945 worldwide corpus.",
+  "commercialSafeOnly": true,
+  "excludedFamilies": [
+    "ACLED (EULA, no commercial use)",
+    "EOX Sentinel-2 cloudless (CC BY-NC-SA)",
+    "Correlates of War (no commercial use)",
+    "Global Terrorism Database (EULA)"
+  ],
+  "sources": [
+    {
+      "name": "American Forces Press Service, The Battle of Takur Ghar (Garamone, 23 May 2002)",
+      "cite": "Garamone 2002, AFPS / DVIDS",
+      "url": "https://www.dvidshub.net/news/527276/battle-takur-ghar",
+      "license": "public-domain",
+      "type": "government_release"
+    },
+    {
+      "name": "Copernicus DEM GLO-90",
+      "cite": "Copernicus DEM GLO-90 (DLR / Airbus, COPERNICUS)",
+      "url": "https://registry.opendata.aws/copernicus-dem/",
+      "license": "Copernicus license (free use with attribution)",
+      "type": "tool"
+    },
+    {
+      "name": "DoD Executive Summary of the Battle of Takur Ghar",
+      "cite": "DoD 2002, Executive Summary of the Battle of Takur Ghar (24 May 2002)",
+      "url": "https://web.archive.org/web/20020921070228/http://www.defenselink.mil/news/May2002/d20020524takurghar.pdf",
+      "license": "public-domain",
+      "type": "government_release"
+    },
+    {
+      "name": "ERA5 via Open-Meteo",
+      "cite": "Hersbach et al. 2020 / Open-Meteo",
+      "url": "https://open-meteo.com/en/docs/historical-weather-api",
+      "license": "CC-BY-4.0",
+      "type": "tool"
+    },
+    {
+      "name": "ESA WorldCover 2021 v200",
+      "cite": "ESA WorldCover 2021",
+      "url": "https://esa-worldcover.org/",
+      "license": "CC-BY-4.0",
+      "type": "tool"
+    },
+    {
+      "name": "Fleri, Freeman and Nelson, Operation Anaconda case study (ADA495248)",
+      "cite": "Fleri, Freeman and Nelson, Operation Anaconda case study (U.S. Army, ADA495248)",
+      "url": "https://media.defense.gov/2014/Sep/17/2001329845/-1/-1/0/anaconda%20ADA495248.pdf",
+      "license": "public-domain",
+      "type": "official_history"
+    },
+    {
+      "name": "Illustrative analyst assessment (seed, not a published finding)",
+      "cite": "Analyst seed (illustrative)",
+      "url": null,
+      "license": "CC0-1.0",
+      "type": "analyst"
+    },
+    {
+      "name": "National Museum of the U.S. Air Force, Battle at Takur Ghar: Roberts Ridge",
+      "cite": "NMUSAF fact sheet, Battle at Takur Ghar: Roberts Ridge",
+      "url": "https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196791/battle-at-takur-ghar-roberts-ridge/",
+      "license": "public-domain",
+      "type": "government_release"
+    },
+    {
+      "name": "UCDP GED 26.1 + Candidate Events 2026",
+      "cite": "Sundberg & Melander 2013; UCDP GED 26.1",
+      "url": "https://ucdp.uu.se/downloads/",
+      "license": "CC-BY-4.0",
+      "type": "dataset"
+    },
+    {
+      "name": "Wikidata",
+      "cite": "Wikidata",
+      "url": "https://www.wikidata.org/",
+      "license": "CC0-1.0",
+      "type": "wikidata"
+    }
+  ],
+  "attribution": [
+    "Event identity, dates and points: Wikidata (CC0).",
+    "Terrain elevation and slope: Copernicus DEM GLO-90 (Copernicus licence, free use with attribution).",
+    "Land cover: ESA WorldCover 2021 v200 (CC BY 4.0).",
+    "Weather: ERA5 via Open-Meteo (CC BY 4.0; Hersbach et al. 2020).",
+    "UCDP GED nearby-death matches (CC BY 4.0) are stored in the database as corroboration only and are not included in this public extract.",
+    "Takur Ghar / Operation Anaconda casualty figures: official U.S. government public-domain releases (DoD Executive Summary, 24 May 2002; AFPS / Garamone, 23 May 2002; NMUSAF fact sheet; ADA495248).",
+    "Basemap: OpenFreeMap, map data © OpenStreetMap contributors (ODbL).",
+    "Takur Ghar viewshed and lines of sight: Copernicus DEM GLO-30 (Copernicus licence, free use with attribution to the European Union / Copernicus).",
+    "UCDP match flag used in the corroboration model: UCDP GED 26.1 and Candidate Events 2026 (CC BY 4.0; Sundberg & Melander 2013). Nearby-death counts are not shown."
+  ],
+  "caveats": [
+    "Terrain, slope and land cover are sampled from modern layers (Copernicus DEM GLO-90, ESA WorldCover 2021). They describe today's surface, not the battlefield of the day, and are flagged is_period_accurate = false in the database.",
+    "ERA5 weather is a period-window reanalysis, not a station observation at the point of contact.",
+    "Locations are single points. Many are locality or even country centroids (see the location-precision chart). They are not footprints or front lines.",
+    "Dates come mainly from Wikidata and have mixed precision (day, month, year). A small number of inherited coarse end dates that fell before a day-precision start were repaired in the loader by moving end_date to the end of the stated period.",
+    "Conflict labels are inherited Wikidata “part of” (P361) strings. They are uneven, sometimes several conflicts joined by semicolons. Charts use the first segment (conflictPrimary) for grouping.",
+    "This extract does not include strengths, attacker–defender ratios, or outcomes for the general event set — those exist only where a sourced assessment has been entered (the Takur Ghar case study is the current example).",
+    "The Takur Ghar case study records a sourced DoD assessment (the mountaintop was secured) and leaves objective_met null; it does not assign a 7-point outcome rating.",
+    "These pages are example dashboards on a commercial-safe extract. They are not an official Department of Defense or U.S. government product."
+  ],
+  "basemap": {
+    "name": "OpenFreeMap dark",
+    "style": "https://tiles.openfreemap.org/styles/dark",
+    "attribution": "© OpenFreeMap © OpenStreetMap contributors",
+    "license": "OpenFreeMap may be used commercially; OSM data is ODbL."
+  },
+  "fields": {
+    "geojson": [
+      "name",
+      "type",
+      "start",
+      "end",
+      "startPrec",
+      "decade",
+      "conflict",
+      "conflictPrimary",
+      "precision",
+      "completeness",
+      "qid",
+      "terrain",
+      "landcover",
+      "slope",
+      "slopeBand",
+      "elev",
+      "weather",
+      "temp",
+      "tempBand",
+      "precip",
+      "precipBand",
+      "season"
+    ]
+  }
+}

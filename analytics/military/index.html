@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#0b1f3a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Military events dashboards · GeoKnight GIS</title>
+  <link rel="stylesheet" href="css/dashboards.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="https://geoknightgis.com/"><span class="mark" aria-hidden="true">GK</span> GeoKnight <b>GIS</b></a>
+      <nav aria-label="Dashboards"></nav>
+    </div>
+  </header>
+  <div class="banner"><div class="wrap">Example dashboards. Commercial-safe sources only. <span id="data-as-of"></span></div></div>
+  <main id="main" class="wrap">
+    <p id="page-error" class="callout warn" hidden></p>
+    <section class="pagehead">
+      <p class="eyebrow">Example set · commercial-safe extract</p>
+      <h1>Military events, 1960 to present</h1>
+      <p class="lead">Four static dashboards of advanced analytics on the milhist commercial-safe layer: 2,506 worldwide events, every value in this extract sourced. Nothing here uses ACLED or EOX Sentinel-2 cloudless. Open a page, or embed any of them as a standalone URL or iframe.</p>
+    </section>
+    <div class="cards">
+      <a class="pick" href="overview.html"><h2>Overview</h2><p>Getis-Ord Gi* hot spots with FDR correction, a decade-animated kernel density surface, and a logistic model of UCDP GED corroboration.</p></a>
+      <a class="pick" href="terrain.html"><h2>Terrain</h2><p>Urban-share trend with bootstrap confidence bands and a precise-versus-coarse sensitivity check, plus a multinomial logit of event type on slope, elevation and land cover.</p></a>
+      <a class="pick" href="weather.html"><h2>Weather anomalies</h2><p>ERA5 event windows scored as z-scores against a 1991–2020 same-calendar-window climatology, for a documented random sample.</p></a>
+      <a class="pick" href="takur-ghar.html"><h2>Takur Ghar</h2><p>Case study with a GLO-30 viewshed and lines of sight from the ridge, and the official DoD wording in place of a 7-point rating.</p></a>
+    </div>
+  </main>
+  <footer class="foot" id="site-footer"></footer>
+  <script src="js/common.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

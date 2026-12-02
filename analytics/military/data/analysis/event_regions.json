@@ -1,0 +1,50 @@
+{
+  "method": "Point-in-polygon against Natural Earth 110 m admin-0 countries; UN subregion coarsened to a smaller set. Coastal misses snap to the nearest country within 2.5 degrees.",
+  "n": 2506,
+  "byRegion": [
+    {
+      "key": "Western Asia",
+      "n": 817
+    },
+    {
+      "key": "Sub-Saharan Africa",
+      "n": 410
+    },
+    {
+      "key": "East & Southeast Asia",
+      "n": 323
+    },
+    {
+      "key": "Southern Asia",
+      "n": 285
+    },
+    {
+      "key": "Northern Africa",
+      "n": 209
+    },
+    {
+      "key": "Eastern Europe",
+      "n": 204
+    },
+    {
+      "key": "Rest of Europe",
+      "n": 133
+    },
+    {
+      "key": "Americas",
+      "n": 93
+    },
+    {
+      "key": "Other",
+      "n": 22
+    },
+    {
+      "key": "Oceania",
+      "n": 5
+    },
+    {
+      "key": "Central Asia",
+      "n": 5
+    }
+  ]
+}

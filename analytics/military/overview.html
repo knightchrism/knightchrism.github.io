@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.openfreemap.org; connect-src 'self' https://tiles.openfreemap.org; font-src 'self'; worker-src 'self' blob:; child-src blob:; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#0b1f3a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Overview · GeoKnight GIS</title>
+  <link rel="stylesheet" href="vendor/maplibre-gl.css">
+  <link rel="stylesheet" href="css/dashboards.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="https://geoknightgis.com/"><span class="mark" aria-hidden="true">GK</span> GeoKnight <b>GIS</b></a>
+      <nav aria-label="Dashboards"></nav>
+    </div>
+  </header>
+  <div class="banner"><div class="wrap">Example dashboards. Commercial-safe sources only. <span id="data-as-of"></span></div></div>
+  <main id="main" class="wrap">
+    <p id="page-error" class="callout warn" hidden></p>
+    <section class="pagehead">
+      <p class="eyebrow">Overview · spatial structure</p>
+      <h1>Hot spots, density and UCDP corroboration</h1>
+      <p class="lead">Getis-Ord Gi* on a 250 km hex grid, with FDR-corrected significance, and a decade-animated kernel density surface of the 2,506 commercial-safe events. Below, a logistic model of what predicts a nearby UCDP GED match — the match flag only, never a death count.</p>
+    </section>
+    <div class="kpis">
+      <div class="kpi" id="kpi-events"><b>—</b><span>Events in the extract</span><small></small></div>
+      <div class="kpi" id="kpi-hot"><b>—</b><span>FDR-significant hot hexes</span><small>Gi* , α = 0.05</small></div>
+      <div class="kpi" id="kpi-cold"><b>—</b><span>FDR-significant cold hexes</span><small>Gi* , α = 0.05</small></div>
+      <div class="kpi" id="kpi-ucdp"><b>—</b><span>UCDP match rate, 1989+</span><small>checked events only</small></div>
+    </div>
+    <div class="card">
+      <h2>Map</h2>
+      <div class="map-toolbar">
+        <div class="seg" role="group" aria-label="Map layer">
+          <button type="button" id="layer-hotspots" aria-pressed="true">Gi* hot spots</button>
+          <button type="button" id="layer-kde">Density by decade</button>
+          <button type="button" id="layer-points">Event points</button>
+        </div>
+        <div class="decade-play" id="kde-controls" hidden>
+          <button type="button" id="kde-play" class="seg" style="border-radius:999px;padding:0">Play</button>
+          <input type="range" id="kde-decade" min="1960" max="2020" step="10" value="2010">
+          <span id="kde-label">2010s</span>
+        </div>
+      </div>
+      <div id="map" class="map tall" role="img" aria-label="World map of hot spots and density"></div>
+      <ul class="legend" id="map-legend"></ul>
+      <p class="method" id="map-method"></p>
+    </div>
+    <div class="card" style="margin-top:16px">
+      <h2>What predicts a UCDP GED nearby match?</h2>
+      <p class="lead" style="margin-bottom:8px">Logistic regression on events that the original matcher actually checked: start date on or after 1 January 1989, day or month precision. A match is at least one GED event within 25 km whose dates overlap the event window ± 3 days. Odds ratios are versus battle, battlefield precision, Western Asia, and the 1990s.</p>
+      <div class="chart-box forest" id="chart-ucdp"></div>
+      <p class="n-line" id="ucdp-n"></p>
+      <p class="method" id="ucdp-method"></p>
+    </div>
+  </main>
+  <footer class="foot" id="site-footer"></footer>
+  <script src="vendor/maplibre-gl.js"></script>
+  <script src="vendor/echarts.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/analytics.js"></script>
+  <script src="js/overview.js"></script>
+</body>
+</html>

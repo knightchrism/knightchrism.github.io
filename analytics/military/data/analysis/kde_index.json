@@ -1,0 +1,30 @@
+{
+  "method": "Gaussian kernel density in EPSG:6933 (equal area) with a 300 km bandwidth (scott factor scaled so the kernel standard deviation is 300 km). Surfaces are precomputed per decade and as an all-years reference. Contours are of density, not counts.",
+  "bandwidthKm": 300,
+  "crs": "EPSG:6933",
+  "decades": [
+    "all",
+    "1960",
+    "1970",
+    "1980",
+    "1990",
+    "2000",
+    "2010",
+    "2020"
+  ],
+  "counts": {
+    "all": 2506,
+    "1960": 311,
+    "1970": 237,
+    "1980": 180,
+    "1990": 270,
+    "2000": 375,
+    "2010": 697,
+    "2020": 436
+  },
+  "caveats": [
+    "A kernel density surface is a smoothed picture of point locations in this extract, not an intensity of fighting.",
+    "Country-centroid and locality points will inflate density over capitals and towns.",
+    "The 300 km bandwidth is a documented choice; it will blur city-scale pattern and can merge neighbouring theatres."
+  ]
+}
