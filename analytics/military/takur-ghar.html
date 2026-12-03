@@ -8,7 +8,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <title>Takur Ghar case study · GeoKnight GIS</title>
+  <title>Takur Ghar · GeoKnight GIS</title>
   <link rel="stylesheet" href="vendor/maplibre-gl.css">
   <link rel="stylesheet" href="css/dashboards.css">
 </head>
@@ -20,72 +20,69 @@
       <nav aria-label="Dashboards"></nav>
     </div>
   </header>
-  <div class="banner"><div class="wrap">Example dashboards. Commercial-safe sources only. <span id="data-as-of"></span></div></div>
   <main id="main" class="wrap">
     <p id="page-error" class="callout warn" hidden></p>
     <section class="pagehead">
-      <p class="eyebrow">Case study</p>
-      <h1>Takur Ghar inside Operation Anaconda</h1>
-      <p class="lead">Official U.S. sourced figures only. The outcome is stated in the Department of Defense’s own words, not as a 7-point score. The viewshed and lines of sight are computed on Copernicus GLO-30 from a documented observer on the ridge.</p>
+      <p class="crumb"><a href="index.html">← All military dashboards</a></p>
+      <h1>Takur Ghar, March 2002</h1>
+      <p class="lead">A mountaintop fight inside Operation Anaconda in Afghanistan. Figures and the outcome come from official U.S. sources only.</p>
     </section>
-    <div class="kpis">
-      <div class="kpi" id="kpi-kia"><b>—</b><span>US KIA, Takur Ghar</span><small></small></div>
-      <div class="kpi" id="kpi-wia"><b>—</b><span>US WIA, Takur Ghar</span><small></small></div>
-      <div class="kpi" id="kpi-anaconda-kia"><b>—</b><span>US KIA, Operation Anaconda</span><small></small></div>
-      <div class="kpi" id="kpi-anaconda-wia"><b>—</b><span>US WIA, Operation Anaconda</span><small></small></div>
-    </div>
-    <div class="card">
-      <h2>Sourced outcome, not a rating</h2>
+    <div class="kpis"><div class="kpi" id="kpi-kia"><b>—</b><span>U.S. killed at Takur Ghar</span></div><div class="kpi" id="kpi-wia"><b>—</b><span>U.S. wounded at Takur Ghar</span></div><div class="kpi" id="kpi-anaconda"><b>—</b><span>Killed / wounded in all of Operation Anaconda</span></div></div>
+    <section class="card">
+      <h2>The Department of Defense summed up the outcome in one sentence</h2>
       <blockquote class="quote" id="dod-quote">“secured the mountain top and inflicted serious loss on the al Qaeda”</blockquote>
-      <div id="out-official"></div>
+      <details class="how"><summary>How this was done</summary><div class="body" id="out-official"></div></details>
+    </section>
+    <section class="card">
+      <h2 id="map-headline">The western ridge is visible from the peak; the view toward Marzak is less certain</h2>
+      <p class="sub">The gold area is everything visible from a point on the ridge. White dashed lines show the two lines of sight checked below.</p>
+      <div id="map" class="map" role="img" aria-label="Viewshed and lines of sight from Takur Ghar"></div>
+      <ul class="legend">
+        <li><i style="background:#c9a227;opacity:.6"></i>Visible from the peak</li>
+        <li><i class="dot" style="background:#c9a227;border:2px solid #fff"></i>Observer on the ridge</li>
+        <li><i class="dot" style="background:#6ab0ee;border:2px solid #fff"></i>Point checked</li>
+      </ul>
+      <p class="n-line" id="takur-place"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="vs-method"></div></details>
+    </section>
+    <div class="grid2">
+      <section class="card">
+        <h2>A straight line from the peak to the western ridge is clear</h2>
+        <p class="sub">About 8 km west. A stand-in point for the “Whale”, found from the elevation data. Heights are above sea level.</p>
+        <div class="chart-box short" id="chart-los-ridge"></div>
+        <p class="n-line" id="los-ridge-n"></p>
+        <details class="how"><summary>How this was done</summary><div class="body" id="los-ridge-note"></div></details>
+      </section>
+      <section class="card">
+        <h2>The line 2 km west is clear, but the viewshed tool marks that point as not visible</h2>
+        <p class="sub">Official bearing and distance toward Marzak, not a surveyed village point. Heights are above sea level. Both results are shown.</p>
+        <div class="chart-box short" id="chart-los-marzak"></div>
+        <p class="n-line" id="los-marzak-n"></p>
+        <details class="how"><summary>How this was done</summary><div class="body" id="los-marzak-note"></div></details>
+      </section>
     </div>
-    <div class="layout" style="margin-top:16px">
-      <div class="card">
-        <h2>Viewshed from the ridge (GLO-30)</h2>
-        <div id="map" class="map tall" role="img" aria-label="Viewshed and lines of sight from Takur Ghar"></div>
-        <p class="small muted" id="takur-place"></p>
-        <p class="method" id="vs-method"></p>
-      </div>
-      <div class="card">
-        <h2>Official objective framing</h2>
-        <div id="objective-framing"></div>
-        <h2 style="margin-top:18px">Phases, 4 March (local)</h2>
+    <div class="grid2">
+      <section class="card">
+        <h2>Why the mountaintop mattered</h2>
+        <div class="body" id="objective-framing" style="color:var(--soft)"></div>
+      </section>
+      <section class="card">
+        <h2>What happened on 4 March</h2>
         <ol class="timeline" id="phases"></ol>
-      </div>
+      </section>
     </div>
-    <div class="grid2">
-      <div class="card">
-        <h2>Line of sight · 2 km due west</h2>
-        <p class="small muted">Official bearing and distance to Marzak, not a surveyed village point.</p>
-        <div class="chart-box profile" id="chart-los-marzak"></div>
-        <p class="n-line" id="los-marzak-note"></p>
-      </div>
-      <div class="card">
-        <h2>Line of sight · western ridge</h2>
-        <p class="small muted">DEM stand-in for “the Whale,” labelled as such.</p>
-        <div class="chart-box profile" id="chart-los-ridge"></div>
-        <p class="n-line" id="los-ridge-note"></p>
-      </div>
-    </div>
-    <div class="card">
-      <h2>Official observations</h2>
-      <div class="table-wrap">
-        <table>
-          <thead><tr><th>Event</th><th>Measure</th><th>Value</th><th>Source</th><th>Excerpt / note</th></tr></thead>
-          <tbody id="obs-body"></tbody>
-        </table>
-      </div>
-    </div>
-    <div class="grid2">
-      <div class="card">
-        <h2>Official sources</h2>
-        <ul class="sources" id="sources"></ul>
-      </div>
-      <div class="card">
-        <h2>How to read this case</h2>
-        <ul id="case-notes"></ul>
-      </div>
-    </div>
+    <section class="card">
+      <h2>Official figures behind the numbers</h2>
+      <details class="how"><summary>Show the table</summary>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Event</th><th>Measure</th><th>Value</th><th>Source</th><th>Excerpt / note</th></tr></thead>
+            <tbody id="obs-body"></tbody>
+          </table>
+        </div>
+      </details>
+    </section>
+    <details class="notes" id="data-notes"></details>
   </main>
   <footer class="foot" id="site-footer"></footer>
   <script src="vendor/maplibre-gl.js"></script>

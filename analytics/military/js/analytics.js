@@ -1,26 +1,10 @@
-/* ECharts helpers for the advanced analytics pages. Brand: navy #0b1f3a, gold #c9a227. */
-const ECHARTS_THEME = {
-  color: ["#c9a227", "#4aa3e8", "#d62728", "#5dce6a", "#c08ae0", "#ff7f0e"],
-  backgroundColor: "transparent",
-  textStyle: { color: "#dbe4f3", fontFamily: "Inter, system-ui, sans-serif" },
-  title: { textStyle: { color: "#fff", fontFamily: "Space Grotesk, Inter, sans-serif", fontWeight: 700 } },
-  legend: { textStyle: { color: "#dbe4f3" } },
-  tooltip: {
-    backgroundColor: "#0b1f3a",
-    borderColor: "rgba(201,162,39,.45)",
-    textStyle: { color: "#e8eef8" }
-  },
-  categoryAxis: {
-    axisLine: { lineStyle: { color: "rgba(255,255,255,.2)" } },
-    axisLabel: { color: "#aab8cc" },
-    splitLine: { lineStyle: { color: "rgba(255,255,255,.06)" } }
-  },
-  valueAxis: {
-    axisLine: { lineStyle: { color: "rgba(255,255,255,.2)" } },
-    axisLabel: { color: "#aab8cc" },
-    splitLine: { lineStyle: { color: "rgba(255,255,255,.06)" } }
-  }
+/* ECharts helpers. Brand: navy #0b1f3a, gold #c9a227. Minimum axis text is 13px. */
+const GK = {
+  gold: "#c9a227", blue: "#6ab0ee", text: "#f2f6fc", soft: "#cbd6e8", muted: "#a9b9d1",
+  grid: "rgba(255,255,255,.12)", axis: "rgba(255,255,255,.4)", navy: "#0b1f3a",
+  fs: Math.max(13, Number(window.GK_FS) || 14)   // chart font size (px)
 };
+const FONT = "Inter, system-ui, sans-serif";
 
 const echartsBag = {};
 function echart(id) {
@@ -28,199 +12,193 @@ function echart(id) {
   if (!el || !window.echarts) return null;
   if (echartsBag[id]) echartsBag[id].dispose();
   echartsBag[id] = echarts.init(el, null, { renderer: "canvas" });
-  return echartsBag[id];
+  const chart = echartsBag[id];
+  if (!window.__gkResizeBound) {
+    window.__gkResizeBound = true;
+    window.addEventListener("resize", () => Object.values(echartsBag).forEach((c) => c.resize()));
+  }
+  return chart;
 }
 
-function pct(x, digits) {
-  if (x == null || Number.isNaN(x)) return "—";
-  return (100 * x).toFixed(digits == null ? 1 : digits) + "%";
-}
+const TOOLTIP = {
+  backgroundColor: GK.navy, borderColor: GK.gold, borderWidth: 1,
+  textStyle: { color: "#fff", fontFamily: FONT, fontSize: 14 }, confine: true
+};
+function axisText(extra) { return Object.assign({ color: GK.soft, fontFamily: FONT, fontSize: GK.fs }, extra || {}); }
 
-function urbanTrendChart(id, series) {
+/* ---------- Urban share by decade ---------- */
+function urbanTrendChart(id, series, mode) {
   const chart = echart(id);
   if (!chart) return;
   const decades = series.all.map((d) => d.decade + "s");
-  function line(name, rows, color) {
-    return {
-      name,
-      type: "line",
-      data: rows.map((d) => d.share),
-      smooth: false,
-      symbol: "circle",
-      symbolSize: 8,
-      lineStyle: { width: 2.5, color },
-      itemStyle: { color },
-    };
-  }
-  function band(name, rows, color) {
-    return {
-      name: name + " 95% band",
-      type: "line",
-      data: rows.map((d) => [d.ciLow, d.ciHigh]),
-      symbol: "none",
-      lineStyle: { opacity: 0 },
-      tooltip: { show: false },
-      areaStyle: { color, opacity: 0.16 },
-      // custom: use two lines
-    };
-  }
-  // ECharts does not take [low,high] on a line natively; use stacked area.
-  function bandPair(rows, color, name) {
+  const last = decades.indexOf("2010s") >= 0 ? decades.indexOf("2010s") : decades.length - 1;
+  function bandPair(rows, color, key) {
     return [
-      {
-        name: name + " CI floor",
-        type: "line",
-        data: rows.map((d) => d.ciLow),
-        lineStyle: { opacity: 0 },
-        stack: name + "band",
-        symbol: "none",
-        tooltip: { show: false },
-        areaStyle: { color: "rgba(0,0,0,0)" }
-      },
-      {
-        name: name + " 95% CI",
-        type: "line",
-        data: rows.map((d) => d.ciHigh - d.ciLow),
-        lineStyle: { opacity: 0 },
-        stack: name + "band",
-        symbol: "none",
-        tooltip: { show: false },
-        areaStyle: { color, opacity: 0.22 }
-      }
+      { name: key + "-lo", type: "line", data: rows.map((d) => d.ciLow), stack: key, symbol: "none", silent: true,
+        lineStyle: { opacity: 0 }, areaStyle: { color: "rgba(0,0,0,0)" }, tooltip: { show: false } },
+      { name: key + "-band", type: "line", data: rows.map((d) => d.ciHigh - d.ciLow), stack: key, symbol: "none", silent: true,
+        lineStyle: { opacity: 0 }, areaStyle: { color, opacity: 0.2 }, tooltip: { show: false } }
     ];
   }
-  const colors = { all: "#c9a227", precise: "#4aa3e8", coarse: "#d6d04a" };
-  const seriesOpt = [
-    ...bandPair(series.all, "rgba(201,162,39,1)", "All"),
-    ...bandPair(series.precise, "rgba(74,163,232,1)", "Precise"),
-    ...bandPair(series.coarse, "rgba(214,208,74,1)", "Coarse"),
-    line("All points", series.all, colors.all),
-    line("Precise (battlefield / exact)", series.precise, colors.precise),
-    line("Coarse (locality / country)", series.coarse, colors.coarse)
-  ];
+  function line(name, rows, color, labelPos) {
+    return {
+      name, type: "line", z: 5, symbol: "circle", symbolSize: 9,
+      lineStyle: { width: 3.5, color }, itemStyle: { color, borderColor: GK.navy, borderWidth: 2 },
+      data: rows.map((d, i) => ({
+        value: d.share,
+        label: { show: i === 0 || i === last, position: labelPos, offset: i === 0 ? [GK.fs * 1.4, 0] : [0, 0], color: "#fff", fontFamily: FONT, fontSize: GK.fs + 2, fontWeight: 700,
+                 formatter: () => pct(d.share) }
+      }))
+    };
+  }
+  const rowsFor = mode === "split"
+    ? [["Located precisely", series.precise, GK.gold, "top"], ["Located only to a town or country", series.coarse, GK.blue, "bottom"]]
+    : [["All events", series.all, GK.gold, "top"]];
+  const bands = [];
+  rowsFor.forEach(([n, rows, c], i) => bands.push(...bandPair(rows, c, "b" + i)));
+  const lines = rowsFor.map(([n, rows, c, pos]) => line(n, rows, c, pos));
   chart.setOption({
-    color: Object.values(colors),
-    tooltip: {
+    animationDuration: 500,
+    tooltip: Object.assign({}, TOOLTIP, {
       trigger: "axis",
       formatter(params) {
         const i = params[0].dataIndex;
-        const bits = ["<b>" + decades[i] + "</b>"];
-        for (const [label, rows] of [["All", series.all], ["Precise", series.precise], ["Coarse", series.coarse]]) {
+        const out = ["<b>" + decades[i] + "</b>"];
+        rowsFor.forEach(([n, rows]) => {
           const r = rows[i];
-          if (!r) continue;
-          bits.push(`${label}: ${pct(r.share)} (95% CI ${pct(r.ciLow)}–${pct(r.ciHigh)}, n=${fmt(r.n)})`);
-        }
-        return bits.join("<br>");
+          out.push(`${n}: <b>${pct(r.share)}</b> of ${fmt(r.n)} events (range ${pct(r.ciLow)}–${pct(r.ciHigh)})`);
+        });
+        return out.join("<br>");
       }
-    },
-    legend: { top: 0, data: ["All points", "Precise (battlefield / exact)", "Coarse (locality / country)"] },
-    grid: { top: 40, left: 50, right: 16, bottom: 36 },
-    xAxis: { type: "category", data: decades, axisLabel: { color: "#aab8cc" } },
+    }),
+    legend: mode === "split"
+      ? { top: 0, data: rowsFor.map((r) => r[0]), textStyle: axisText({ color: "#fff" }), itemWidth: 22, itemHeight: 5, icon: "roundRect" }
+      : { show: false },
+    grid: { top: mode === "split" ? 56 : 40, left: 8, right: 44, bottom: 20, containLabel: true },
+    xAxis: { type: "category", data: decades, boundaryGap: false, axisLine: { lineStyle: { color: GK.axis } }, axisTick: { show: false }, axisLabel: axisText({ margin: 14 }) },
     yAxis: {
-      type: "value", min: 0, max: 0.7,
-      axisLabel: { color: "#aab8cc", formatter: (v) => Math.round(100 * v) + "%" },
-      splitLine: { lineStyle: { color: "rgba(255,255,255,.06)" } }
+      type: "value", min: 0, max: 0.6, interval: 0.1,
+      axisLabel: axisText({ formatter: (v) => Math.round(100 * v) + "%" }),
+      splitLine: { lineStyle: { color: GK.grid } }
     },
-    series: seriesOpt
+    series: [...bands, ...lines]
   });
-  window.addEventListener("resize", () => chart.resize());
 }
 
-function forestChart(id, rows, { title, filterTerm } = {}) {
+/* ---------- Forest plot (odds ratios) ---------- */
+function forestChart(id, rows, { labelFn, xName, min = 0.05, max = 30, rowH = 40 } = {}) {
+  const el = $(id);
   const chart = echart(id);
   if (!chart) return;
   const data = rows.filter((r) => r.term !== "const" && r.or != null && r.ciLow != null && r.ciHigh != null);
-  data.sort((a, b) => a.or - b.or);
-  const labels = data.map((r) => {
-    const term = r.term.replace(/^type_/, "").replace(/^precision_c_/, "precision: ").replace(/^region_c_/, "region: ").replace(/^decade_c_/, "decade: ").replace(/^lc_/, "land cover: ").replace(/_z$/, " (per 1 SD)");
-    return (r.outcome && !r.outcome.startsWith("event") ? r.outcome.replace(" vs battle", "") + " · " : "") + term;
-  });
+  data.sort((a, b) => a.or - b.or);                       // largest effect at the top
+  const labels = data.map((r) => labelFn(r));
+  const clear = (r) => r.ciLow > 1 || r.ciHigh < 1;
+  const narrow = el.clientWidth < 520;
+  el.style.height = Math.max(260, data.length * rowH + 110) + "px";
+  chart.resize();
+  const clamp = (v) => Math.min(max, Math.max(min, v));
   chart.setOption({
-    tooltip: {
+    animationDuration: 400,
+    tooltip: Object.assign({}, TOOLTIP, {
       trigger: "item",
       formatter(p) {
         const r = data[p.dataIndex];
-        return `${labels[p.dataIndex]}<br>OR ${r.or.toFixed(2)} (95% CI ${r.ciLow.toFixed(2)}–${r.ciHigh.toFixed(2)})<br>p = ${r.p == null ? "—" : r.p.toExponential ? r.p.toExponential(2) : r.p}`;
+        if (!r) return "";
+        const verdict = !clear(r) ? "no clear difference" : (r.or > 1 ? "more likely" : "less likely");
+        return `<b>${labels[p.dataIndex]}</b><br>${verdict}<br>odds ratio ${r.or.toFixed(2)} (95% range ${r.ciLow.toFixed(2)}–${r.ciHigh.toFixed(2)})`;
       }
-    },
-    grid: { top: 16, left: 220, right: 40, bottom: 40 },
+    }),
+    grid: { top: 38, left: 8, right: narrow ? 18 : 36, bottom: 62, containLabel: true },
     xAxis: {
-      type: "log", name: "Odds ratio", nameLocation: "middle", nameGap: 28,
-      axisLabel: { color: "#aab8cc" },
-      splitLine: { lineStyle: { color: "rgba(255,255,255,.06)" } },
-      min: 0.05, max: 20
+      type: "log", min, max, name: xName, nameLocation: "middle", nameGap: 40,
+      nameTextStyle: { color: GK.soft, fontFamily: FONT, fontSize: GK.fs, fontWeight: 600 },
+      axisLine: { lineStyle: { color: GK.axis } },
+      axisLabel: axisText({ formatter: (v) => (v >= 1 ? v : v) + "×" , showMinLabel: false, showMaxLabel: false }),
+      splitLine: { lineStyle: { color: GK.grid } },
+      minorSplitLine: { show: false }
     },
-    yAxis: { type: "category", data: labels, axisLabel: { color: "#dbe4f3", width: 210, overflow: "truncate", fontSize: 11 } },
-    series: [{
-      type: "custom",
-      renderItem(params, api) {
-        const y = api.coord([1, api.value(0)])[1];
-        const orX = api.coord([api.value(1), api.value(0)])[0];
-        const loX = api.coord([api.value(2), api.value(0)])[0];
-        const hiX = api.coord([api.value(3), api.value(0)])[0];
-        const refX = api.coord([1, api.value(0)])[0];
-        return {
-          type: "group",
-          children: [
-            { type: "line", shape: { x1: refX, y1: params.coordSys.y, x2: refX, y2: params.coordSys.y + params.coordSys.height }, silent: true, style: { stroke: "rgba(255,255,255,.2)", lineDash: [4, 4] } },
-            { type: "line", shape: { x1: loX, y1: y, x2: hiX, y2: y }, style: { stroke: "#c9a227", lineWidth: 2 } },
-            { type: "circle", shape: { cx: orX, cy: y, r: 5 }, style: { fill: "#c9a227", stroke: "#0b1f3a", lineWidth: 1 } }
-          ]
-        };
+    yAxis: {
+      type: "category", data: labels, axisTick: { show: false }, axisLine: { show: false },
+      axisLabel: axisText({ color: "#fff", width: narrow ? 130 : 230, overflow: "break", interval: 0 })
+    },
+    series: [
+      {
+        type: "custom", z: 10, silent: false,
+        renderItem(params, api) {
+          const i = api.value(0);
+          const y = api.coord([1, i])[1];
+          const xOr = api.coord([clamp(api.value(1)), i])[0];
+          const xLo = api.coord([clamp(api.value(2)), i])[0];
+          const xHi = api.coord([clamp(api.value(3)), i])[0];
+          const sig = api.value(4) === 1;
+          const color = sig ? GK.gold : "#8fa4c4";
+          return { type: "group", children: [
+            { type: "line", shape: { x1: xLo, y1: y, x2: xHi, y2: y }, style: { stroke: color, lineWidth: 3 } },
+            { type: "circle", shape: { cx: xOr, cy: y, r: 7 }, style: { fill: sig ? color : GK.navy, stroke: color, lineWidth: 3 } }
+          ] };
+        },
+        encode: { x: [1, 2, 3], y: 0 },
+        data: data.map((r, i) => [i, r.or, r.ciLow, r.ciHigh, clear(r) ? 1 : 0])
       },
-      encode: { x: [1, 2, 3], y: 0 },
-      data: data.map((r, i) => [i, r.or, r.ciLow, r.ciHigh]),
-      z: 10
+      {
+        type: "scatter", data: [], silent: true,
+        markLine: {
+          silent: true, symbol: "none",
+          lineStyle: { color: "#fff", width: 2, type: "dashed" },
+          label: { show: true, formatter: "no effect", position: "end", color: "#fff", fontFamily: FONT, fontSize: GK.fs, fontWeight: 700, distance: 6 },
+          data: [{ xAxis: 1 }]
+        }
+      }
+    ]
+  });
+}
+
+/* ---------- Five-band bar chart for z-scores ---------- */
+function zBandsChart(id, values, names, { color = GK.gold } = {}) {
+  const chart = echart(id);
+  if (!chart || !values.length) return null;
+  const edges = [-Infinity, -2, -1, 1, 2, Infinity];
+  const counts = [0, 0, 0, 0, 0];
+  values.forEach((v) => { for (let i = 0; i < 5; i++) if (v >= edges[i] && v < edges[i + 1]) { counts[i]++; break; } });
+  const total = values.length;
+  const colors = [GK.blue, "#8fa4c4", color, "#8fa4c4", GK.blue];
+  chart.setOption({
+    animationDuration: 500,
+    tooltip: Object.assign({}, TOOLTIP, {
+      trigger: "axis", axisPointer: { type: "none" },
+      formatter: (p) => `<b>${names[p[0].dataIndex].replace(/\n/g, " ")}</b><br>${counts[p[0].dataIndex]} of ${total} events (${pct(counts[p[0].dataIndex] / total)})`
+    }),
+    grid: { top: 40, left: 8, right: 12, bottom: 20, containLabel: true },
+    xAxis: { type: "category", data: names, axisTick: { show: false }, axisLine: { lineStyle: { color: GK.axis } },
+             axisLabel: axisText({ interval: 0, margin: 12, lineHeight: GK.fs + 4 }) },
+    yAxis: { type: "value", axisLabel: { show: false }, axisLine: { show: false }, axisTick: { show: false }, splitLine: { show: false }, max: (v) => v.max * 1.12 },
+    series: [{
+      type: "bar", barMaxWidth: 72,
+      data: counts.map((c, i) => ({ value: c, itemStyle: { color: colors[i], borderRadius: [6, 6, 0, 0] } })),
+      label: { show: true, position: "top", color: "#fff", fontFamily: FONT, fontSize: GK.fs, fontWeight: 700, formatter: (p) => pct(p.value / total) }
     }]
   });
-  // Draw a single reference line via graphic instead of per-item
-  chart.setOption({
-    graphic: []
-  });
-  window.addEventListener("resize", () => chart.resize());
+  return { counts, total };
 }
 
-function histogramChart(id, values, { title, color = "#c9a227", bins = 17, xName } = {}) {
-  const chart = echart(id);
-  if (!chart || !values.length) return;
-  const min = Math.min(-3, ...values);
-  const max = Math.max(3, ...values);
-  const step = (max - min) / bins;
-  const counts = Array(bins).fill(0);
-  const labels = [];
-  for (let i = 0; i < bins; i++) {
-    const a = min + i * step;
-    labels.push((a + step / 2).toFixed(1));
-  }
-  values.forEach((v) => {
-    let i = Math.floor((v - min) / step);
-    if (i < 0) i = 0;
-    if (i >= bins) i = bins - 1;
-    counts[i]++;
-  });
-  chart.setOption({
-    tooltip: { trigger: "axis" },
-    grid: { top: 24, left: 44, right: 12, bottom: 40 },
-    xAxis: { type: "category", data: labels, name: xName || "z-score", nameGap: 24, nameLocation: "middle", axisLabel: { color: "#aab8cc" } },
-    yAxis: { type: "value", name: "Events", axisLabel: { color: "#aab8cc" }, splitLine: { lineStyle: { color: "rgba(255,255,255,.06)" } } },
-    series: [{ type: "bar", data: counts, itemStyle: { color, borderRadius: [3, 3, 0, 0] }, barMaxWidth: 28 }]
-  });
-  window.addEventListener("resize", () => chart.resize());
-}
-
-function losProfileChart(id, points, { title, targetLabel } = {}) {
+/* ---------- Elevation profile ---------- */
+function losProfileChart(id, points) {
   const chart = echart(id);
   if (!chart) return;
   chart.setOption({
-    tooltip: { trigger: "axis", valueFormatter: (v) => (v == null ? "—" : Number(v).toFixed(0) + " m") },
-    legend: { top: 0 },
-    grid: { top: 36, left: 52, right: 16, bottom: 40 },
-    xAxis: { type: "value", name: "Distance (m)", nameLocation: "middle", nameGap: 26, axisLabel: { color: "#aab8cc" }, splitLine: { lineStyle: { color: "rgba(255,255,255,.06)" } } },
-    yAxis: { type: "value", name: "Elevation (m)", axisLabel: { color: "#aab8cc" }, splitLine: { lineStyle: { color: "rgba(255,255,255,.06)" } } },
+    animationDuration: 500,
+    tooltip: Object.assign({}, TOOLTIP, { trigger: "axis", valueFormatter: (v) => (v == null ? "—" : Number(v).toFixed(0) + " m") }),
+    legend: { top: 0, textStyle: axisText({ color: "#fff" }), itemWidth: 24, itemHeight: 5, icon: "roundRect" },
+    grid: { top: 44, left: 8, right: 24, bottom: 52, containLabel: true },
+    xAxis: { type: "value", name: "Distance from the peak (m)", nameLocation: "middle", nameGap: 34,
+             nameTextStyle: { color: GK.soft, fontFamily: FONT, fontSize: GK.fs, fontWeight: 600 },
+             axisLine: { lineStyle: { color: GK.axis } }, axisLabel: axisText(), splitLine: { show: false } },
+    yAxis: { type: "value", scale: true,
+             axisLabel: axisText({ formatter: (v) => fmt(v) + " m" }), splitLine: { lineStyle: { color: GK.grid } } },
     series: [
-      { name: "Ground (GLO-30)", type: "line", showSymbol: false, data: points.map((p) => [p.dist_m, p.elev_m]), lineStyle: { color: "#c9a227", width: 2 }, areaStyle: { color: "rgba(201,162,39,.18)" } },
-      { name: "Straight-line LOS", type: "line", showSymbol: false, data: points.map((p) => [p.dist_m, p.los_m]), lineStyle: { color: "#4aa3e8", width: 2, type: "dashed" } }
+      { name: "Ground", type: "line", showSymbol: false, data: points.map((p) => [p.dist_m, p.elev_m]), lineStyle: { color: GK.gold, width: 3 }, itemStyle: { color: GK.gold }, areaStyle: { color: "rgba(201,162,39,.2)" } },
+      { name: "Straight line of sight", type: "line", showSymbol: false, data: points.map((p) => [p.dist_m, p.los_m]), lineStyle: { color: "#fff", width: 2.5, type: "dashed" }, itemStyle: { color: "#fff" } }
     ]
   });
-  window.addEventListener("resize", () => chart.resize());
 }
