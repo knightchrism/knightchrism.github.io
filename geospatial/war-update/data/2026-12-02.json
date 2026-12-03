@@ -1,0 +1,549 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-03T16:30:00-05:00",
+ "briefs": {
+  "ukraine": {
+   "headline": "Deadly daytime strikes on Kyiv and Kharkiv; ground lines largely static",
+   "text": [
+    "At least 25 people were killed across Ukraine, per BBC citing officials, including at least 10 in Kyiv, where a drone struck the National Opera and the German Embassy was damaged, and six at Kharkiv's main bus terminal. Zelensky called the Kyiv attacks \"deliberate, brazen and vile\" (Ukrainian claim). Russia's MoD claimed strikes on energy and logistics sites in Sumy and Odesa and a cargo ship, without mentioning Kyiv or Kharkiv (Russian claim). ISW reports 77 drones overnight and 35 jet-powered drones by day.",
+    "Ground: ISW observed no Russian advances in Sumy, Kharkiv, Kupyansk, Borova, Lyman or Dobropillya. Ukrainian forces recently cleared infiltrations in northern Kostyantynivka. The General Staff reported just three attacks in the Dobropillya direction, the lowest since at least Aug 1 (Ukrainian claim).",
+    "Ukrainian long-range strikes: monitoring channels reported a fire at the Tambov Gunpowder Plant (Kotovsk); Rostov's governor said two ships were damaged at Azov port. The General Staff claims two S-400 launchers were hit (location not given)."
+   ],
+   "sources": [
+    {
+     "name": "ISW, Dec 2 2026",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/cx7v2m90p87qo"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/drones-reportedly-target-gunpowder-plant-in-russias-tambov-oblast/"
+    }
+   ]
+  },
+  "middle_east": {
+   "headline": "Iran front quiet; Houthi–Saudi exchanges and Beirut unrest continue",
+   "text": [
+    "ISW-CTP reported \"nothing significant\" for US/partner military operations and the Iranian strike campaign on Dec 2. The US naval blockade is the main pressure on Iran; Iran's Foreign Ministry says it reserves the right to counter it (Iranian claim).",
+    "Saudi air defences intercepted Houthi missiles and drones on Dec 1–2, and Saudi aircraft reportedly struck Houthi launch platforms in Hudaydah and Hajjah. Beirut saw a second day of Hezbollah-supporter protests, smaller than Dec 1. Israeli and Lebanese military officials are to meet next week (Times of Israel)."
+   ],
+   "sources": [
+    {
+     "name": "ISW-CTP Iran Update, Dec 2 2026",
+     "url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/"
+    },
+    {
+     "name": "Times of Israel – talks next week",
+     "url": "https://www.timesofisrael.com/liveblog_entry/israeli-lebanese-military-officials-to-meet-next-week-amid-extended-lull-in-talks/"
+    }
+   ]
+  },
+  "europe": {
+   "headline": "NATO ministers: no consensus on shooting down missiles over Ukraine",
+   "text": [
+    "At NATO's foreign ministers' meeting in Brussels, Rutte said there is no consensus on Poland's proposal and called Russia's demands to redraw European security architecture unacceptable; Rubio warned the war risks spreading. Russia's Foreign Ministry rejected responsibility for strikes near embassies. Latvia and Romania also featured (headline-level only)."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian live blog, Dec 2",
+     "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+    },
+    {
+     "name": "Politico",
+     "url": "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/"
+    }
+   ]
+  }
+ },
+ "external_links": {
+  "ukraine": [
+   {
+    "name": "ISW control-of-terrain map, Dec 2 2026",
+    "url": "https://understandingwar.org/map/assessed-control-of-terrain-in-the-russo-ukrainian-war-december-2-2026-at-130-pm-et/"
+   },
+   {
+    "name": "DeepState map (external, not embedded)",
+    "url": "https://deepstatemap.live"
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-02-ukr-01",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.4469,
+   "lon": 30.5097,
+   "location_precision": "neighborhood",
+   "place": "Kyiv – historic centre near the National Opera",
+   "summary": "Daytime Russian Shahed-type drone strikes hit central Kyiv. A drone struck the National Opera building during a rehearsal, killing an orchestra member and damaging the facade; cars burned nearby. Zelensky said at least 8 people were killed in Kyiv; BBC reported at least 10 killed in the capital and 50 injured. Marker approximates the Opera.",
+   "claimed_by": [
+    "Ukrainian President Zelensky (claim)",
+    "Ukrainian officials (as reported by BBC)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "BBC News – German embassy in Kyiv damaged as 25 killed in Russian attacks",
+   "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+   "confidence": "high",
+   "terrain_note": "Dense historic core on the Dnipro's right bank. ISW reports ~35 jet-powered drones were used by day, mainly against Kyiv.",
+   "extra_sources": [
+    {
+     "name": "The Guardian live blog, Dec 2",
+     "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+    },
+    {
+     "name": "ISW Dec 2 assessment",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
+    }
+   ],
+   "elev_m": 139
+  },
+  {
+   "id": "2026-12-02-ukr-02",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.4461,
+   "lon": 30.511,
+   "location_precision": "neighborhood",
+   "place": "Kyiv – German Embassy",
+   "summary": "A Russian drone struck by the German Embassy entrance in central Kyiv; Germany said the facade was damaged and windows broken, all staff sheltering and unhurt. Zelensky confirmed damage; Russian Foreign Ministry says it does not target diplomatic missions and called on foreign governments to evacuate (Russian claim).",
+   "claimed_by": [
+    "German Foreign Minister Wadephul",
+    "Ukrainian President Zelensky (claim)",
+    "Russian MFA Zakharova (claim)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "BBC News – German embassy in Kyiv damaged",
+   "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "Interfax-Ukraine – debris damages German Embassy",
+     "url": "https://en.interfax.com.ua/news/general/1246259.html"
+    },
+    {
+     "name": "ISW Dec 2 assessment",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
+    }
+   ],
+   "elev_m": 171
+  },
+  {
+   "id": "2026-12-02-ukr-03",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.9923,
+   "lon": 36.231,
+   "location_precision": "city",
+   "place": "Kharkiv – main bus terminal",
+   "summary": "Officials reported six people killed and 34 injured in a Russian strike on Kharkiv's main bus terminal. Marker is the city centre, not the terminal (exact position not given in cited sources). The Guardian reports Zelensky called it \"Russian terror for the sake of terror\".",
+   "claimed_by": [
+    "Ukrainian officials (as reported by BBC)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "BBC News – German embassy in Kyiv damaged as 25 killed in Russian attacks",
+   "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+   "confidence": "high",
+   "terrain_note": "Kharkiv lies about 30 km from the Russian border across open plain; a large city within short drone and glide-bomb range.",
+   "extra_sources": [
+    {
+     "name": "The Guardian live blog, Dec 2",
+     "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
+    }
+   ],
+   "elev_m": 141
+  },
+  {
+   "id": "2026-12-02-ukr-04",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.8523,
+   "lon": 37.6058,
+   "location_precision": "city",
+   "place": "Sloviansk, Donetsk Oblast",
+   "summary": "BBC reports one person killed in a Russian strike in Sloviansk. ISW reports a Ukrainian battalion officer said Russian forces have increased glide-bomb and drone strikes on Sloviansk and Kramatorsk to compensate for stalled ground attacks; ISW assesses very limited Russian advances there over the last few months.",
+   "claimed_by": [
+    "Ukrainian officials (BBC)",
+    "Ukrainian battalion officer (ISW, claim)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "BBC News – German embassy in Kyiv damaged as 25 killed in Russian attacks",
+   "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+   "confidence": "medium",
+   "terrain_note": "Sloviansk and Kramatorsk form the northern anchor of the Fortress Belt; Russian main-effort objective #2 per ISW.",
+   "extra_sources": [
+    {
+     "name": "ISW Dec 2 assessment",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
+    }
+   ],
+   "elev_m": 70
+  },
+  {
+   "id": "2026-12-02-ukr-05",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8508,
+   "lon": 35.1183,
+   "location_precision": "region",
+   "place": "Zaporizhzhia Oblast (marker at regional capital)",
+   "summary": "BBC reports four deaths after Russian strikes on Ukraine's southern Zaporizhzhia region. Exact locations were not given; the marker is placed at Zaporizhzhia city.",
+   "claimed_by": [
+    "Ukrainian officials (as reported by BBC)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "BBC News – German embassy in Kyiv damaged as 25 killed in Russian attacks",
+   "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+   "confidence": "medium",
+   "elev_m": 72
+  },
+  {
+   "id": "2026-12-02-ukr-06",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 46.4843,
+   "lon": 30.7323,
+   "location_precision": "city",
+   "place": "Odesa and Odesa Oblast",
+   "summary": "BBC reports three casualties in Odesa region. Russia's Defence Ministry said it struck \"energy and logistics infrastructure facilities\" in Sumy and Odesa, and a dry-cargo ship in the Black Sea with \"dual-use cargo\", without mentioning Kyiv or Kharkiv (Russian MoD claim).",
+   "claimed_by": [
+    "Russian MoD (claim)",
+    "Ukrainian officials (as reported by BBC)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "BBC News – German embassy in Kyiv damaged as 25 killed in Russian attacks",
+   "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+   "confidence": "medium",
+   "terrain_note": "Odesa is Ukraine's main Black Sea port hub; ISW reports Russian drones for the region launch from Crimea (Hvardiiske, Cape Chauda airfields).",
+   "elev_m": 39
+  },
+  {
+   "id": "2026-12-02-ukr-07",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.5883,
+   "lon": 34.5514,
+   "location_precision": "region",
+   "place": "Poltava Oblast (marker at Poltava)",
+   "summary": "BBC reports one person killed in a Russian drone strike on a petrol station in the central Poltava region. Exact location not given; marker at Poltava city.",
+   "claimed_by": [
+    "Ukrainian officials (as reported by BBC)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "BBC News – German embassy in Kyiv damaged as 25 killed in Russian attacks",
+   "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+   "confidence": "medium",
+   "elev_m": 136
+  },
+  {
+   "id": "2026-12-02-ukr-08",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "naval",
+   "lat": 44.0,
+   "lon": 33.0,
+   "location_precision": "sea_area",
+   "place": "Black Sea (location not specified)",
+   "summary": "Russia's Defence Ministry claimed a strike on a dry-cargo ship in the Black Sea carrying \"dual-use cargo\". No ship name, position or independent confirmation was given in the cited report; marker is a placeholder at sea.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "BBC News – German embassy in Kyiv damaged as 25 killed in Russian attacks",
+   "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
+   "confidence": "low",
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-02-ukr-09",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 52.587,
+   "lon": 41.4994,
+   "location_precision": "city",
+   "place": "Kotovsk – Tambov Gunpowder Plant (Russia)",
+   "summary": "Monitoring channels reported Ukrainian drones targeted the Rostec-owned Tambov Gunpowder Plant in Kotovsk; geolocated footage cited by ISW shows a large fire at the plant (roughly 340 km from the front). Governor Pervyshov acknowledged a drone attack on the oblast and said 60 drones were shot down, but did not mention the plant. Damage not independently established.",
+   "claimed_by": [
+    "OSINT channels (Exilenova+, Crimean Wind)",
+    "Tambov Governor Pervyshov (claim)",
+    "ISW assessment"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "Kyiv Independent – Ukrainian drones reportedly target Tambov gunpowder plant, Port of Azov",
+   "source_url": "https://kyivindependent.com/drones-reportedly-target-gunpowder-plant-in-russias-tambov-oblast/",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "ISW Dec 2 assessment",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
+    }
+   ],
+   "elev_m": 129
+  },
+  {
+   "id": "2026-12-02-ukr-10",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "naval",
+   "lat": 47.0884,
+   "lon": 39.4241,
+   "location_precision": "city",
+   "place": "Port of Azov, Rostov Oblast (Russia)",
+   "summary": "Rostov Governor Yuri Slyusar said Ukrainian drones damaged two commercial vessels anchored in the port of Azov and that air defences destroyed 20 drones around Rostov-on-Don and six districts. Russian official statement; the Kyiv Independent could not independently verify.",
+   "claimed_by": [
+    "Rostov Governor Slyusar (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kyiv Independent – Ukrainian drones reportedly target Tambov gunpowder plant, Port of Azov",
+   "source_url": "https://kyivindependent.com/drones-reportedly-target-gunpowder-plant-in-russias-tambov-oblast/",
+   "confidence": "medium",
+   "terrain_note": "River-sea port on the Don delta near the Sea of Azov.",
+   "extra_sources": [
+    {
+     "name": "ISW Dec 2 assessment",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
+    }
+   ],
+   "elev_m": 42
+  },
+  {
+   "id": "2026-12-02-ukr-11",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.5349,
+   "lon": 37.6924,
+   "location_precision": "city",
+   "place": "Kostyantynivka, Donetsk Oblast",
+   "summary": "ISW assesses Ukrainian forces recently cleared some Russian infiltration missions in northern Kostyantynivka and hold positions in the northeast and northwest where Russia had infiltrated (geolocated footage Dec 1). A Kremlin-affiliated milblogger criticised Russian officials' false advance claims in the area (Russian claim as characterised by ISW).",
+   "claimed_by": [
+    "ISW assessment (geolocated footage)",
+    "Russian milbloggers (claims)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 2 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/",
+   "confidence": "high",
+   "terrain_note": "Southern anchor of the Fortress Belt on the Kazenyi Torets corridor; ISW notes Russian forces have not completed its seizure after over a year of fighting.",
+   "elev_m": 127
+  },
+  {
+   "id": "2026-12-02-ukr-12",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.4683,
+   "lon": 37.0903,
+   "location_precision": "city",
+   "place": "Dobropillya direction, Donetsk Oblast",
+   "summary": "Russian forces conducted limited offensive operations south of Dobropillya on Dec 1–2 but did not advance. The Ukrainian General Staff reported only three Russian attacks in the area, the lowest intensity since at least Aug 1 2026 (Ukrainian claim).",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)",
+    "ISW assessment"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 2 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/",
+   "confidence": "medium",
+   "terrain_note": "ISW lists cutting the T-0514 Dobropillya–Kramatorsk highway as an unrealised Russian objective, and the Dobropillya direction was where most Russian attacks were concentrated in November.",
+   "elev_m": 188
+  },
+  {
+   "id": "2026-12-02-ukr-13",
+   "date": "2026-12-02",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.66,
+   "lon": 36.26,
+   "location_precision": "city",
+   "place": "Hulyaipole direction, Zaporizhzhia Oblast",
+   "summary": "Ukraine's 7th Army Corps said Russian forces lost 90–100 personnel daily (2,030 total) in the Hulyaipole direction in November, and that Russia has concentrated about 70,000 troops there and tripled assault operations since October. ISW reports limited Russian attacks on Dec 2 with no advance, as Ukrainian forces counterattacked. Casualty and troop figures are Ukrainian claims.",
+   "claimed_by": [
+    "Ukrainian 7th Army Corps (claim)",
+    "ISW assessment"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 2 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/",
+   "confidence": "medium",
+   "elev_m": 112
+  },
+  {
+   "id": "2026-12-02-eur-01",
+   "date": "2026-12-02",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 50.8813,
+   "lon": 4.4258,
+   "location_precision": "exact",
+   "place": "Brussels – NATO foreign ministers",
+   "summary": "NATO foreign ministers met in Brussels. Secretary General Rutte said there is \"no consensus\" on Poland's proposal to shoot down Russian missiles over Ukraine and rejected Russian demands to change NATO posture as \"unacceptable\". US Secretary of State Rubio warned the war risks \"metastasising\". Poland asked allies to consider an amended proposal for NATO's military leadership (per Politico).",
+   "claimed_by": [
+    "NATO Secretary General Rutte",
+    "US Secretary of State Rubio"
+   ],
+   "claim_type": "media_report",
+   "source_name": "The Guardian live blog, Dec 2 2026",
+   "source_url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "Politico – Russia threatens Poland over proposal",
+     "url": "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/"
+    }
+   ],
+   "elev_m": 48
+  },
+  {
+   "id": "2026-12-02-eur-02",
+   "date": "2026-12-02",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 55.7457,
+   "lon": 37.5849,
+   "location_precision": "exact",
+   "place": "Moscow – Russian Foreign Ministry",
+   "summary": "Spokesperson Zakharova said Russian forces do not target \"purely civilian targets, including diplomatic missions\" and that Russia \"is not and cannot be held responsible\" for Ukrainian air-defence operations, and called on foreign governments, including the UK, to evacuate missions in Ukraine. ISW assesses this signals Moscow's indifference to strikes damaging diplomatic missions.",
+   "claimed_by": [
+    "Russian MFA spokesperson Zakharova (claim)",
+    "ISW assessment"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 2 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/",
+   "confidence": "high"
+  },
+  {
+   "id": "2026-12-02-eur-03",
+   "date": "2026-12-02",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 56.9494,
+   "lon": 24.1052,
+   "location_precision": "city",
+   "place": "Riga, Latvia",
+   "summary": "Per the Guardian live blog headline, Latvia will keep its border with Russia open while strengthening existing security measures. Details beyond the headline were not reviewed.",
+   "claimed_by": [
+    "Latvian government (as reported by The Guardian)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "The Guardian live blog, Dec 2 2026",
+   "source_url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+   "confidence": "low",
+   "elev_m": 9
+  },
+  {
+   "id": "2026-12-02-eur-04",
+   "date": "2026-12-02",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 44.4361,
+   "lon": 26.1027,
+   "location_precision": "city",
+   "place": "Bucharest, Romania",
+   "summary": "Per the Guardian live blog headline, Romania asked NATO for more counter-drone and intelligence assets to respond to airspace violations. Details beyond the headline were not reviewed.",
+   "claimed_by": [
+    "Romanian government (as reported by The Guardian)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "The Guardian live blog, Dec 2 2026",
+   "source_url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+   "confidence": "low",
+   "elev_m": 85
+  },
+  {
+   "id": "2026-12-02-mea-01",
+   "date": "2026-12-02",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "location_precision": "city",
+   "place": "Beirut, Lebanon",
+   "summary": "Pro-Hezbollah protests continued for a second day over the Lebanese cabinet's referral of the Dahr al-Baydar explosives case to the Judicial Council. ISW-CTP reports supporters lit fires around the PM's headquarters and injured two Lebanese Army soldiers with stones in Ouzai; turnout appeared smaller than Dec 1 (about 5,000 at one southern-suburb intersection) and Amal said it would not take part. Hezbollah threatened to treat hostile action against it as \"Israeli aggression\".",
+   "claimed_by": [
+    "ISW-CTP assessment",
+    "Hezbollah (statement, claim)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW-CTP Iran Update, Dec 2 2026",
+   "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
+   "confidence": "high",
+   "terrain_note": "Political rather than kinetic: Beirut's southern suburbs (Dahiyeh) and Ouzai lie on the coastal plain near the airport road.",
+   "elev_m": 44
+  },
+  {
+   "id": "2026-12-02-mea-02",
+   "date": "2026-12-02",
+   "theater": "middle_east",
+   "category": "air_defense",
+   "lat": 16.8892,
+   "lon": 42.5511,
+   "location_precision": "region",
+   "place": "Jazan Province, Saudi Arabia (marker at Jazan)",
+   "summary": "ISW reports Saudi air defences intercepted two Houthi ballistic missiles in Jazan Province, a cruise missile and drone in western Saudi Arabia, and drones over Riyadh and southern Saudi Arabia on Dec 1–2. The Houthis had not claimed the attacks at the time of ISW's writing.",
+   "claimed_by": [
+    "ISW-CTP assessment"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW-CTP Iran Update, Dec 2 2026",
+   "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
+   "confidence": "medium",
+   "terrain_note": "Jazan borders Yemen on the Red Sea coastal plain beneath the Asir escarpment, within short range of Houthi-held highlands.",
+   "elev_m": 6
+  },
+  {
+   "id": "2026-12-02-mea-03",
+   "date": "2026-12-02",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 14.7978,
+   "lon": 42.9545,
+   "location_precision": "region",
+   "place": "Hudaydah and Hajjah governorates, Yemen (marker at Hudaydah)",
+   "summary": "ISW reports Saudi aircraft struck Houthi ballistic-missile launch platforms in Hudaydah and Hajjah governorates on Dec 1–2 in response to the attacks on Saudi territory (Saudi action as characterised by ISW-CTP; not independently confirmed here).",
+   "claimed_by": [
+    "ISW-CTP assessment"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW-CTP Iran Update, Dec 2 2026",
+   "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
+   "confidence": "medium",
+   "terrain_note": "Hudaydah is Yemen's main Red Sea port city; the Tihama coastal plain rises quickly to the highlands where Hajjah sits.",
+   "elev_m": 11
+  },
+  {
+   "id": "2026-12-02-mea-04",
+   "date": "2026-12-02",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 26.5667,
+   "lon": 56.25,
+   "location_precision": "sea_area",
+   "place": "Strait of Hormuz / US naval blockade of Iran",
+   "summary": "Iran's Foreign Ministry said Iran reserves the right to counter the US naval blockade and warned Gulf states against helping enforce it (Iranian claim). ISW-CTP assesses the blockade is placing Iran in an increasingly untenable economic position, citing CENTCOM's claim that it has prevented over $33 billion in oil exports. ISW reported nothing significant for US/partner operations or the Iranian strike campaign on Dec 2.",
+   "claimed_by": [
+    "Iranian Foreign Ministry (claim)",
+    "CENTCOM (claim, via WSJ)",
+    "ISW-CTP assessment"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "ISW-CTP Iran Update, Dec 2 2026",
+   "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
+   "confidence": "medium",
+   "terrain_note": "Hormuz is the chokepoint between the Persian Gulf and the Gulf of Oman, roughly 40 km wide at its narrowest.",
+   "elev_m": 0
+  }
+ ]
+}

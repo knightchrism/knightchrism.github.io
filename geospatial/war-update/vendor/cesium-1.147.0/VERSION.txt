@@ -1,0 +1,4 @@
+CesiumJS 1.147.0 (Build/Cesium from npm cesium-1.147.0.tgz, sha1 819adce91de78110e30621d4d9c1d6b8f3d43007)
+License: Apache License 2.0 - see LICENSE.md; third-party notices in ThirdParty.json
+Source: https://registry.npmjs.org/cesium/-/cesium-1.147.0.tgz
+GeoKnight GIS local patches to Cesium.js (no other changes): (1) knockout's `(0,eval)("this")` replaced with `globalThis` so the page runs without 'unsafe-eval' in its CSP; (2) the bundled default Cesium ion access token string removed (ion is not used).
