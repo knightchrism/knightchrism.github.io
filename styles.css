@@ -963,3 +963,9 @@ html{font-size:16px}
 @media (prefers-reduced-motion:reduce){
   .fmap-lightbox:target{scroll-behavior:auto}
 }
+
+/* contact band: inline links readable on navy */
+.band.navy p a{color:var(--gold2)}.band.navy p a:hover{color:#fff}
+/* homepage proof section */
+.band>.wrap>.proof-note{margin:var(--s4,24px) 0 0;max-width:72ch}.proof-sub{margin:var(--s5,32px) 0 var(--s3,16px)}
+.proof-card p{margin:0}.proof-card h3{margin-bottom:.35em}
