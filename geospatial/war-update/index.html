@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.maps.eox.at https://tile.openstreetmap.org; connect-src 'self' data: blob: https://tiles.maps.eox.at https://tile.openstreetmap.org; font-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="theme-color" content="#0b1f3a">
+<title>Daily War Update – 3D globe | GeoKnight GIS (prototype)</title>
+<meta name="description" content="Prototype: a daily, source-linked 3D globe of current conflict events (Ukraine, Middle East, Europe/NATO) with claims clearly labeled. By GeoKnight GIS.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="vendor/cesium-1.147.0/Widgets/widgets.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app">
+  <header id="top">
+    <div class="brandrow">
+      <div class="brand"><span class="brand-mark" aria-hidden="true"></span><span class="brand-name">GeoKnight GIS</span><span class="proto">PROTOTYPE</span></div>
+      <h1>Daily War Update</h1>
+    </div>
+    <div class="controls">
+      <div class="theaters" role="group" aria-label="Jump to theater">
+        <button type="button" class="tbtn" data-theater="ukraine" aria-pressed="true">Ukraine</button>
+        <button type="button" class="tbtn" data-theater="middle_east" aria-pressed="false">Israel / Iran / Middle East</button>
+        <button type="button" class="tbtn" data-theater="europe" aria-pressed="false">Europe / NATO</button>
+      </div>
+      <div class="datebar" role="group" aria-label="Date">
+        <button type="button" id="prev" aria-label="Previous day">&#9664;</button>
+        <input id="slider" type="range" min="0" max="0" step="1" value="0" aria-label="Date slider">
+        <button type="button" id="next" aria-label="Next day">&#9654;</button>
+        <select id="dateSel" aria-label="Choose date"></select>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="mapwrap" aria-label="3D globe">
+      <div id="globe"></div>
+      <div id="filters" role="group" aria-label="Filter events by category"></div>
+      <div id="viewopts">
+        <label><input type="checkbox" id="terrainOn" checked> 3D terrain</label>
+        <label class="exag">Relief <input type="range" id="exag" min="1" max="8" step="0.5" value="3"> <output id="exagVal">3&times;</output></label>
+        <label><input type="checkbox" id="prevDays" checked> Show earlier days (faded)</label>
+      </div>
+      <a class="gk-home" href="https://geoknightgis.com/" title="Home" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h4.5v-5.5h4V20h4.5V10" fill="none" stroke="#c9a227" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></a>
+      <article id="card" hidden aria-live="polite"></article>
+      <div id="toast" hidden></div>
+    </section>
+
+    <aside id="panel" aria-label="Daily brief and events">
+      <div class="tabs" role="tablist">
+        <button role="tab" id="tab-brief" aria-selected="true" data-tab="brief">Brief</button>
+        <button role="tab" id="tab-events" aria-selected="false" data-tab="events">Events <span id="evCount" class="count"></span></button>
+        <button role="tab" id="tab-about" aria-selected="false" data-tab="about">About</button>
+      </div>
+      <div id="pane-brief" class="pane"></div>
+      <div id="pane-events" class="pane" hidden></div>
+      <div id="pane-about" class="pane" hidden></div>
+    </aside>
+  </main>
+</div>
+<script src="vendor/cesium-1.147.0/Cesium.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

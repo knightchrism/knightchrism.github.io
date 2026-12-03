@@ -1,0 +1,191 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T16:30:00-05:00",
+ "briefs": {
+  "ukraine": {
+   "headline": "Overnight: 88 drones, nine hurt in Kharkiv; ISW Dec 3 assessment not yet out",
+   "text": [
+    "Ukraine's Air Force reports 88 attack drones overnight with 76 shot down or suppressed by 08:00 (Ukrainian claim, preliminary). Nine people were injured in Kharkiv. ISW's Dec 3 assessment was not yet published when this day was compiled, so no new front-line assessment is included; see Dec 2 for the latest ISW ground picture."
+   ],
+   "sources": [
+    {
+     "name": "Interfax-Ukraine",
+     "url": "https://en.interfax.com.ua/news/general/1246403.html"
+    },
+    {
+     "name": "UNN",
+     "url": "https://unn.ua/en/news/overnight-russians-struck-kharkiv-injuring-9-people"
+    }
+   ]
+  },
+  "middle_east": {
+   "headline": "ISF says 500 troops to Gaza within 60 days; Beirut unrest continues",
+   "text": [
+    "The ISF commander announced a 500-troop deployment starting in Rafah within about 60 days. In Beirut a Lebanese soldier was killed during protests (AP), and Iranian mediation efforts were reported by Iran International and MTV (single-sourced, unconfirmed). No new reporting on the Iran-US front was found for Dec 3."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera",
+     "url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months"
+    },
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/hezbollah-lebanon-weapons-cabinet-protests-israel-4e38fdcc4ffd0d541d98ea4eeedc0d97"
+    }
+   ]
+  },
+  "europe": {
+   "headline": "Kremlin threatens \"symmetrical actions\" over Polish shoot-down idea",
+   "text": [
+    "Peskov said a NATO or Polish move to shoot down missiles over Ukraine would force Russia to take symmetrical actions (Russian claim). NATO has no consensus on the idea."
+   ],
+   "sources": [
+    {
+     "name": "POLITICO",
+     "url": "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/"
+    }
+   ]
+  }
+ },
+ "external_links": {
+  "ukraine": [
+   {
+    "name": "ISW control-of-terrain map, Dec 2 2026",
+    "url": "https://understandingwar.org/map/assessed-control-of-terrain-in-the-russo-ukrainian-war-december-2-2026-at-130-pm-et/"
+   },
+   {
+    "name": "DeepState map (external, not embedded)",
+    "url": "https://deepstatemap.live"
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-03-ukr-01",
+   "date": "2026-12-03",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 49.0,
+   "lon": 31.5,
+   "location_precision": "country",
+   "place": "Ukraine (nationwide)",
+   "summary": "The Ukrainian Air Force said Russia launched 88 attack drones overnight (36 jet-powered Shaheds plus Gerbera and Parodiya decoys) from Oryol, Millerovo, Bryansk and Primorsko-Akhtarsk and from Crimea (Chauda, Hvardiiske). As of 08:00, 76 were shot down or suppressed (29 jet-powered); strikes were recorded at 11 locations and debris fell at four. Several drones were still airborne. Ukrainian claim; preliminary.",
+   "claimed_by": [
+    "Ukrainian Air Force (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Interfax-Ukraine – Air defense downs or suppresses 76 of 88 Russian UAVs",
+   "source_url": "https://en.interfax.com.ua/news/general/1246403.html",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "RBC-Ukraine",
+     "url": "https://newsukraine.rbc.ua/news/russia-strikes-ukraine-with-88-drones-overnight-1796280565.html"
+    }
+   ],
+   "elev_m": 224
+  },
+  {
+   "id": "2026-12-03-ukr-02",
+   "date": "2026-12-03",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.9923,
+   "lon": 36.231,
+   "location_precision": "city",
+   "place": "Kharkiv – Industrialnyi and Osnovianskyi districts",
+   "summary": "Kharkiv Mayor Terekhov said a Russian jet-powered drone struck a road in the Industrialnyi District around 01:40, blowing out about 200 windows; nine people (eight women, one man) were injured in total, all in mild condition. Prosecutors say it was a Geran-5 that hit ~15 m from an apartment block, damaging a pharmacy, shops, a café and cars. On the evening of Dec 2 a drone also hit a private house in Osnovianskyi District. Marker is the city centre.",
+   "claimed_by": [
+    "Kharkiv Mayor Terekhov (claim)",
+    "Kharkiv Regional Prosecutor's Office"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "UNN – Overnight, Russians struck Kharkiv, injuring 9 people",
+   "source_url": "https://unn.ua/en/news/overnight-russians-struck-kharkiv-injuring-9-people",
+   "confidence": "high",
+   "terrain_note": "Kharkiv lies about 30 km from the Russian border across open plain.",
+   "extra_sources": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4191172-russian-nighttime-attack-injures-nine-in-kharkivs-industrial-district.html"
+    }
+   ],
+   "elev_m": 141
+  },
+  {
+   "id": "2026-12-03-eur-01",
+   "date": "2026-12-03",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 52.232,
+   "lon": 21.0067,
+   "location_precision": "city",
+   "place": "Warsaw / Moscow – NATO missile shoot-down proposal",
+   "summary": "Kremlin spokesman Peskov said Poland's proposal to shoot down drones and missiles over Ukraine bound for NATO territory would be \"a highly confrontational move\" that would force Russia to take \"symmetrical actions\" (Russian claim). Warsaw proposed the idea after three Russian Kh-101 missiles crashed in Poland; Rutte said Wednesday there is \"no consensus\" among the 32 allies. Marker at Warsaw.",
+   "claimed_by": [
+    "Kremlin spokesman Peskov (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "POLITICO – Russia threatens Poland over proposal to shoot down missiles over Ukraine",
+   "source_url": "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/",
+   "confidence": "medium",
+   "elev_m": 116
+  },
+  {
+   "id": "2026-12-03-mea-01",
+   "date": "2026-12-03",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 31.2969,
+   "lon": 34.2437,
+   "location_precision": "city",
+   "place": "Rafah, southern Gaza – ISF deployment",
+   "summary": "US Maj. Gen. Jasper Jeffers, commander of the UN-mandated International Stabilization Force (ISF), said about 500 ISF troops will deploy to Gaza within 60 days, building a base in Rafah. The force is to be mainly from Kosovo, Morocco, Albania, Egypt and Jordan, per Al Jazeera/AFP/AP. Israel authorised an \"initial pilot\" ISF deployment on Sunday. Netanyahu says no withdrawal until Hamas disarms; Hamas says it will not disarm until Israel leaves.",
+   "claimed_by": [
+    "US Maj. Gen. Jasper Jeffers (ISF commander)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al Jazeera – Five hundred international troops to deploy to Gaza within two months",
+   "source_url": "https://www.aljazeera.com/news/2026/12/3/five-hundred-international-troops-to-deploy-to-gaza-within-two-months",
+   "confidence": "high",
+   "terrain_note": "Rafah is Gaza's southernmost city on the Egyptian border, on the Mediterranean coastal plain.",
+   "extra_sources": [
+    {
+     "name": "AP – US general says 500 troops could deploy to Gaza within 60 days",
+     "url": "https://apnews.com/article/mideast-israel-iran-saudi-yemen-december-3-2026-be41149543a64bbe6f48dde616505b0d"
+    }
+   ],
+   "elev_m": 61
+  },
+  {
+   "id": "2026-12-03-mea-02",
+   "date": "2026-12-03",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 33.8892,
+   "lon": 35.5026,
+   "location_precision": "city",
+   "place": "Beirut – Hezbollah protests and Iranian delegation",
+   "summary": "AP reports a Lebanese soldier was killed after a car struck him during the Hezbollah supporters' protests over the weapons case referral. Iran International (citing Asharq News) and Lebanese outlet MTV report an Iranian delegation arrived in Beirut to mediate between Hezbollah and Speaker Nabih Berri; this is single-sourced to those outlets and not confirmed by Iran or Hezbollah in the cited reports.",
+   "claimed_by": [
+    "AP (soldier killed)",
+    "Iran International / MTV Lebanon (Iranian delegation, unconfirmed)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "AP – Soldier killed during Hezbollah supporters' protests as Lebanon Cabinet decides on weapons case",
+   "source_url": "https://apnews.com/article/hezbollah-lebanon-weapons-cabinet-protests-israel-4e38fdcc4ffd0d541d98ea4eeedc0d97",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Iran International",
+     "url": "https://www.iranintl.com/en/202612030382"
+    },
+    {
+     "name": "MTV Lebanon",
+     "url": "https://www.mtv.com.lb/en/news/1764658"
+    }
+   ],
+   "elev_m": 44
+  }
+ ]
+}

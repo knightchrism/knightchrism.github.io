@@ -1,0 +1,339 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-03T16:30:00-05:00",
+ "briefs": {
+  "ukraine": {
+   "headline": "Front: no operationally significant change; deep strikes and a bridge hit",
+   "text": [
+    "ISW assesses Russian forces failed to secure operationally significant objectives in November 2026, with Russian casualties at their highest monthly rate of the war (the Ukrainian General Staff claims 68,104 in November, a Ukrainian claim). Using ISW's new methodology, Russian forces seized or consolidated about 196.5 km² in November against about 214.2 km² cleared by Ukrainian forces.",
+    "On Dec 1 a Russian strike collapsed the road section of the Cherkasy bridge over the Dnipro. Ukraine's General Staff claims it struck Khotilovo Airfield (Tver) and the Morozov plant near St. Petersburg overnight. Russia launched 105 drones overnight and, by Ukrainian Air Force data, four Iskander missiles, 36 cruise missiles and 100+ drones in the morning.",
+    "Fighting continues in and around Kostyantynivka with intermixed positions; ISW did not assess an operational breakthrough anywhere."
+   ],
+   "sources": [
+    {
+     "name": "ISW, Dec 1 2026",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/"
+    }
+   ]
+  },
+  "middle_east": {
+   "headline": "Gaza strikes under the ceasefire; Baghdad talks; Hezbollah protests begin",
+   "text": [
+    "The IDF said it struck in Khan Younis after troops near the \"Yellow Line\" were fired on, and that a strike killed a Hamas aerial-force deputy chief (IDF claims).",
+    "In Iraq, PM al-Zaydi, KRG officials and US envoy Tom Barrack met in Baghdad; reports of a deal were later walked back.",
+    "In Lebanon, pro-Hezbollah protests began Dec 1 (about 5,000 at one Beirut southern-suburb intersection, per ISW-CTP)."
+   ],
+   "sources": [
+    {
+     "name": "Times of Israel liveblog Dec 1",
+     "url": "https://www.timesofisrael.com/liveblog-december-1-2026/"
+    },
+    {
+     "name": "ISW-CTP Iran Update Dec 2",
+     "url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/"
+    }
+   ]
+  },
+  "europe": {
+   "headline": "EU boards a shadow-fleet tanker; UK summons Russia's envoy",
+   "text": [
+    "EUNAVFOR ATALANTA boarded the sanctioned tanker Soufia 1 in the Arabian Sea and confirmed it was flagless. The UK summoned the Russian Chargé d'Affaires over damage to the British Ambassador's Residence in Kyiv. Belarus announced converting its Special Operations Forces to Airborne Assault Forces."
+   ],
+   "sources": [
+    {
+     "name": "EUNAVFOR",
+     "url": "https://eunavfor.eu/news/flag-verification-boarding-conducted-operation-atalanta-forces"
+    },
+    {
+     "name": "GOV.UK",
+     "url": "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires"
+    }
+   ]
+  }
+ },
+ "external_links": {
+  "ukraine": [
+   {
+    "name": "ISW control-of-terrain map, Dec 2 2026",
+    "url": "https://understandingwar.org/map/assessed-control-of-terrain-in-the-russo-ukrainian-war-december-2-2026-at-130-pm-et/"
+   },
+   {
+    "name": "DeepState map (external, not embedded)",
+    "url": "https://deepstatemap.live"
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-01-ukr-01",
+   "date": "2026-12-01",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.4444,
+   "lon": 32.0598,
+   "location_precision": "city",
+   "place": "Cherkasy (Dnipro River road bridge)",
+   "summary": "A Russian strike collapsed a section of the Cherkasy road bridge over the Dnipro; the adjacent railway section reportedly remained standing. Cherkasy authorities imposed temporary traffic restrictions on the H-16 highway. ISW cites a Russian-affiliated outlet (Baza) imagery and geolocated images showing a missile strike on the road section; a Kh-101 cruise missile was reportedly used.",
+   "claimed_by": [
+    "ISW assessment (geolocated imagery cited)",
+    "Cherkasy city authorities (traffic restrictions)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 1 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
+   "confidence": "high",
+   "terrain_note": "The Dnipro is wide and its crossings are few; a downed bridge on the H-16 Zolotonosha–Cherkasy–Smila–Uman highway lengthens supply routes between the east (left) bank and central Ukraine. ISW frames these strikes as an effort to cut Ukrainian ground lines of communication across the river.",
+   "elev_m": 105
+  },
+  {
+   "id": "2026-12-01-ukr-02",
+   "date": "2026-12-01",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.4571,
+   "lon": 30.5199,
+   "location_precision": "neighborhood",
+   "place": "Kyiv – British Ambassador's Residence (Old Kyiv)",
+   "summary": "The UK Foreign Office said the British Ambassador's Residence in Kyiv was damaged by drone fragments during Russian attacks on the city; staff were not harmed. The UK summoned the Russian Chargé d'Affaires. Marker placed at the British Embassy area, not the residence (address not published).",
+   "claimed_by": [
+    "UK FCDO"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "GOV.UK – Statement: FCDO summons Russian Chargé d'Affaires",
+   "source_url": "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
+   "confidence": "high",
+   "terrain_note": "Kyiv's historic core sits on the high right (west) bank of the Dnipro, with the Dnipro hills overlooking the river.",
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-01-ukr-03",
+   "date": "2026-12-01",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 57.658,
+   "lon": 34.0955,
+   "location_precision": "exact",
+   "place": "Khotilovo Airfield, Tver Oblast (Russia)",
+   "summary": "The Ukrainian General Staff said Ukrainian forces struck Khotilovo Airfield in Tver Oblast (roughly 589 km from the border) and destroyed a MiG-31 interceptor. Not independently confirmed in the ISW text; ISW relays the General Staff report.",
+   "claimed_by": [
+    "Ukrainian General Staff"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 1 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
+   "confidence": "medium",
+   "terrain_note": "Deep strike roughly 590 km inside Russia: ISW links such airfields and plants to Russia's long-range strike capability."
+  },
+  {
+   "id": "2026-12-01-ukr-04",
+   "date": "2026-12-01",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 59.9739,
+   "lon": 31.0404,
+   "location_precision": "town",
+   "place": "Morozov plant area, Leningrad Oblast (Russia)",
+   "summary": "The Ukrainian General Staff said it struck the Morozov Plant near St. Petersburg (roughly 865 km from the border). ISW describes the plant as part of Rostec producing explosives and solid-fuel charges for Iskander-M and Topol-M missiles, and notes it was previously struck on Nov 9. Marker is the Morozova settlement, an approximation of the plant's location.",
+   "claimed_by": [
+    "Ukrainian General Staff"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 1 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
+   "confidence": "medium",
+   "elev_m": 9
+  },
+  {
+   "id": "2026-12-01-ukr-05",
+   "date": "2026-12-01",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.0,
+   "lon": 31.5,
+   "location_precision": "country",
+   "place": "Ukraine (nationwide)",
+   "summary": "Russian forces launched 105 drones (86 jet-powered) overnight Nov 30–Dec 1, then four Iskander-M/S-400 missiles, 36 Kh-101/Iskander-K cruise missiles and over 100 drones on the morning of Dec 1, per Ukrainian Air Force data cited by ISW. Ukraine stopped publishing missiles-fired/intercepted figures on Aug 11, so interception totals are not available.",
+   "claimed_by": [
+    "Ukrainian Air Force"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 1 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
+   "confidence": "medium",
+   "elev_m": 224
+  },
+  {
+   "id": "2026-12-01-ukr-06",
+   "date": "2026-12-01",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.5349,
+   "lon": 37.6924,
+   "location_precision": "city",
+   "place": "Kostyantynivka, Donetsk Oblast",
+   "summary": "ISW assesses Ukrainian forces recently advanced or held positions in eastern Kostyantynivka while Russian forces ran an infiltration mission north of the town. Geolocated footage from Nov 30 shows Russian and Ukrainian positions intermixed in the town. Russian officials falsely claimed the seizure of the town in July 2026, per ISW.",
+   "claimed_by": [
+    "ISW assessment (geolocated footage)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 1 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
+   "confidence": "high",
+   "terrain_note": "Southern anchor of the Fortress Belt (Kostyantynivka–Druzhkivka–Kramatorsk–Sloviansk) on the Kazenyi Torets river corridor; ISW lists it as the objective of the Russian 8th Combined Arms Army.",
+   "elev_m": 127
+  },
+  {
+   "id": "2026-12-01-ukr-07",
+   "date": "2026-12-01",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 49.7133,
+   "lon": 37.6142,
+   "location_precision": "city",
+   "place": "Kupyansk, Kharkiv Oblast",
+   "summary": "ISW reports Russian infiltration missions within and southeast of Kupyansk. Ukrainian forces struck Russian positions on the western outskirts of Kupyansk and in northern Novoosynove, per geolocated footage published Nov 30–Dec 1.",
+   "claimed_by": [
+    "ISW assessment (geolocated footage)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 1 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
+   "confidence": "high",
+   "terrain_note": "Kupyansk is a rail junction on the Oskil River; ISW's Russian objective here is crossing the Oskil and pushing west.",
+   "elev_m": 73
+  },
+  {
+   "id": "2026-12-01-eur-01",
+   "date": "2026-12-01",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 53.9025,
+   "lon": 27.5618,
+   "location_precision": "city",
+   "place": "Minsk, Belarus",
+   "summary": "The Belarusian Ministry of Defence announced the Belarusian Special Operations Forces will be reorganized into Airborne Assault Forces, keeping the same structure and staffing. No reasons or tasking changes were given. ISW notes a Ukrainian outlet says this elevates airborne units into a separate branch.",
+   "claimed_by": [
+    "Belarusian MoD"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 2 2026 (Belarus section)",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/",
+   "confidence": "medium",
+   "elev_m": 200
+  },
+  {
+   "id": "2026-12-01-eur-02",
+   "date": "2026-12-01",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 51.5048,
+   "lon": -0.1263,
+   "location_precision": "city",
+   "place": "London (FCDO)",
+   "summary": "The UK Foreign Office summoned the Russian Chargé d'Affaires after Russian drone fragments damaged the British Ambassador's Residence in Kyiv, saying Russia \"cannot evade responsibility\". Russia's Foreign Ministry responded on Dec 2 that Russia is \"not and cannot be held responsible\" for the aftermath of Ukrainian air-defence operations (Russian claim, per ISW).",
+   "claimed_by": [
+    "UK FCDO",
+    "Russian MFA spokesperson Zakharova (claim, per ISW)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "GOV.UK – Statement: FCDO summons Russian Chargé d'Affaires",
+   "source_url": "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "ISW Dec 2 assessment (Zakharova response)",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
+    }
+   ],
+   "elev_m": 20
+  },
+  {
+   "id": "2026-12-01-eur-03",
+   "date": "2026-12-01",
+   "theater": "europe",
+   "category": "naval",
+   "lat": 15.0,
+   "lon": 62.0,
+   "location_precision": "sea_area",
+   "place": "Arabian Sea (position not disclosed)",
+   "summary": "EUNAVFOR ATALANTA conducted its first flag-verification boarding, of the sanctioned tanker Soufia 1, suspected of Russian shadow-fleet links, citing UNCLOS Art. 110. The master cooperated; no injuries or damage; ATALANTA confirmed the vessel is flagless. Marker is a placeholder in the Arabian Sea because EUNAVFOR did not publish coordinates.",
+   "claimed_by": [
+    "EUNAVFOR ATALANTA"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "EUNAVFOR – Flag verification boarding by Operation ATALANTA forces",
+   "source_url": "https://eunavfor.eu/news/flag-verification-boarding-conducted-operation-atalanta-forces",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "ISW Dec 2 assessment",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-01-mea-01",
+   "date": "2026-12-01",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 31.3462,
+   "lon": 34.3063,
+   "location_precision": "city",
+   "place": "Khan Younis, southern Gaza",
+   "summary": "The IDF said troops near the \"Yellow Line\" came under fire on Nov 30 (no injuries), called it a ceasefire violation, and said it carried out strikes \"to remove threats\" in the Khan Younis area. Separately the IDF said a strike killed Mohammed Suleiman Musa al-Satri, whom it identified as Hamas aerial force deputy chief. These are IDF statements; casualty and identity details are not independently verified here.",
+   "claimed_by": [
+    "IDF"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Times of Israel liveblog, Dec 1 2026",
+   "source_url": "https://www.timesofisrael.com/liveblog-december-1-2026/",
+   "confidence": "medium",
+   "terrain_note": "Khan Younis sits inland of the Mediterranean coast in southern Gaza near the IDF-held \"Yellow Line\" ceasefire boundary.",
+   "extra_sources": [
+    {
+     "name": "Times of Israel – IDF says troops came under fire",
+     "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-troops-came-under-fire-in-gaza-yesterday-violation-of-the-ceasefire/"
+    }
+   ],
+   "elev_m": 37
+  },
+  {
+   "id": "2026-12-01-mea-02",
+   "date": "2026-12-01",
+   "theater": "middle_east",
+   "category": "ground",
+   "lat": 33.1,
+   "lon": 35.42,
+   "location_precision": "region",
+   "place": "South Lebanon buffer zone (Kfir Brigade sector)",
+   "summary": "The IDF said troops of the Kfir Brigade in Israel's south Lebanon buffer zone found an eight-metre-deep shaft inside a home, with \"numerous weapons\". Exact village not named in the report; marker is placed in the border area. IDF claim.",
+   "claimed_by": [
+    "IDF"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Times of Israel liveblog, Dec 1 2026",
+   "source_url": "https://www.timesofisrael.com/liveblog-december-1-2026/",
+   "confidence": "medium",
+   "elev_m": 725
+  },
+  {
+   "id": "2026-12-01-mea-03",
+   "date": "2026-12-01",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 33.3062,
+   "lon": 44.3872,
+   "location_precision": "city",
+   "place": "Baghdad, Iraq",
+   "summary": "Iraqi PM Ali al-Zaydi, Shia Coordination Framework members, Kurdistan Regional Government officials and US Special Envoy Tom Barrack met at a National Dialogue Conference on border control and oil fields. Some officials first announced an agreement; others later said no deal had been reached, per ISW.",
+   "claimed_by": [
+    "ISW assessment"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW-CTP Iran Update, Dec 2 2026",
+   "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
+   "confidence": "medium",
+   "elev_m": 40
+  }
+ ]
+}
