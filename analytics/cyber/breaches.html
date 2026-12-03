@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#0b1f3a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Breach size · GeoKnight GIS</title>
+  <meta name="description" content="Heavy-tailed breach sizes, breach type over time and seasonality, from the public HHS breach portal.">
+  <link rel="stylesheet" href="css/dashboards.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="https://geoknightgis.com/"><span class="mark" aria-hidden="true">GK</span> GeoKnight <b>GIS</b></a>
+      <nav aria-label="Dashboards"></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p id="page-error" class="callout warn" hidden></p>
+    <section class="pagehead">
+      <p class="crumb"><a href="index.html">← All cyber dashboards</a></p>
+      <h1>How big are health data breaches?</h1>
+      <p class="lead">A statistical look at every breach of 500 or more people reported to HHS since 2009. Each chart leads with the finding, then shows how it was worked out.</p>
+    </section>
+    <div class="kpis"><div class="kpi" id="kpi-n"><b>—</b><span>Breaches reported to HHS, 500 or more people</span></div><div class="kpi" id="kpi-med"><b>—</b><span>Typical breach (median people affected)</span></div><div class="kpi" id="kpi-big"><b>—</b><span>Largest single breach reported</span></div></div>
+    <section class="card">
+      <h2 id="tail-headline">Most breaches are small, a few are enormous</h2>
+      <p class="sub" id="tail-sub">How many breaches are at least this big? Both axes are logarithmic, so each gridline is ten times the last.</p>
+      <div class="map-toolbar"><div class="seg" role="group" aria-label="Chart view"><button type="button" id="tail-all" aria-pressed="true">Whole range</button><button type="button" id="tail-tail" aria-pressed="false">Large breaches only</button></div></div>
+      <div class="chart-box tall" id="chart-tail" role="img" aria-label="tail chart"></div>
+      <p class="n-line" id="tail-n"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="tail-method"></div></details>
+    </section>
+    <section class="card">
+      <h2 id="types-headline">Hacking now drives almost every breach</h2>
+      <p class="sub" id="types-sub">Share of each year’s breaches by type. Shaded bands are the range we are 95% confident in.</p>
+      <div class="chart-box tall" id="chart-types" role="img" aria-label="types chart"></div>
+      <p class="n-line" id="types-n"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="types-method"></div></details>
+    </section>
+    <section class="card">
+      <h2 id="season-headline">No reliable seasonal pattern in breach reports</h2>
+      <p class="sub" id="season-sub">Breaches reported in each calendar month compared with the long-run trend. 1.0 means a typical month.</p>
+      <div class="chart-box " id="chart-season" role="img" aria-label="season chart"></div>
+      <p class="n-line" id="season-n"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="season-method"></div></details>
+    </section>
+
+    <details class="notes" id="data-notes"></details>
+  </main>
+  <footer class="foot" id="site-footer"></footer>
+  <script src="vendor/echarts.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/breaches.js"></script>
+</body>
+</html>
