@@ -8,7 +8,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <title>Weather anomalies · GeoKnight GIS</title>
+  <title>Weather · GeoKnight GIS</title>
   <link rel="stylesheet" href="vendor/maplibre-gl.css">
   <link rel="stylesheet" href="css/dashboards.css">
 </head>
@@ -20,36 +20,41 @@
       <nav aria-label="Dashboards"></nav>
     </div>
   </header>
-  <div class="banner"><div class="wrap">Example dashboards. Commercial-safe sources only. <span id="data-as-of"></span></div></div>
   <main id="main" class="wrap">
     <p id="page-error" class="callout warn" hidden></p>
     <section class="pagehead">
-      <p class="eyebrow">Weather · anomalies</p>
-      <h1>ERA5 against a 1991–2020 climatology</h1>
-      <p class="lead">For a documented random sample of day-precision events, the stored ERA5 event window is scored against the same calendar window in the 1991–2020 climatology at the 0.25° cell. Z-scores are not “unusual for the decade of the fight” — they are unusual relative to a modern baseline.</p>
+      <p class="crumb"><a href="index.html">← All military dashboards</a></p>
+      <h1>Weather on the day of battle</h1>
+      <p class="lead">We compared the temperature and rainfall during the fighting with normal conditions for that place and time of year. For most events they were close to normal.</p>
     </section>
+    <div class="kpis"><div class="kpi" id="kpi-n"><b>—</b><span>Events checked so far</span></div><div class="kpi" id="kpi-warm"><b>—</b><span>Warmer than normal</span></div><div class="kpi" id="kpi-unusual"><b>—</b><span>Unusually hot or cold</span></div></div>
     <div class="callout" id="sample-note"></div>
-    <div class="kpis">
-      <div class="kpi" id="kpi-n"><b>—</b><span>Events with a climatology</span><small></small></div>
-      <div class="kpi" id="kpi-temp"><b>—</b><span>Mean temperature z-score</span><small></small></div>
-      <div class="kpi" id="kpi-precip"><b>—</b><span>Mean precipitation z-score</span><small></small></div>
-      <div class="kpi" id="kpi-warm"><b>—</b><span>Warmer than climatology</span><small></small></div>
-    </div>
     <div class="grid2">
-      <div class="card">
-        <h2>Temperature z-score</h2>
-        <div class="chart-box" id="chart-ztemp"></div>
-      </div>
-      <div class="card">
-        <h2>Precipitation z-score</h2>
-        <div class="chart-box" id="chart-zprecip"></div>
-      </div>
+      <section class="card">
+        <h2 id="temp-headline">Most events were fought in near-normal temperatures</h2>
+        <p class="sub">How warm it was compared with normal for that place and season.</p>
+        <div class="chart-box short" id="chart-ztemp"></div>
+        <p class="n-line" id="temp-n"></p>
+        <details class="how"><summary>How this was done</summary><div class="body" id="temp-method"></div></details>
+      </section>
+      <section class="card">
+        <h2 id="precip-headline">Most events were fought in near-normal rainfall</h2>
+        <p class="sub">How wet it was compared with normal for that place and season.</p>
+        <div class="chart-box short" id="chart-zprecip"></div>
+        <p class="n-line" id="precip-n"></p>
+        <details class="how"><summary>How this was done</summary><div class="body" id="precip-method"></div></details>
+      </section>
     </div>
-    <div class="card">
-      <h2>Sample map</h2>
-      <div id="map" class="map" role="img" aria-label="Map of sampled events coloured by temperature z-score"></div>
-      <p class="method" id="wx-method"></p>
-    </div>
+    <section class="card">
+      <h2>The events checked are spread across the world</h2>
+      <p class="sub">Each dot is one event, colored by how its temperature compared with normal.</p>
+      <div id="map" class="map" role="img" aria-label="Map of sampled events colored by temperature compared with normal"></div>
+      <ul class="legend">
+        <li><i class="ramp" style="background:linear-gradient(90deg,#6ab0ee,#f2f6fc,#c9a227)"></i>Colder than normal → normal → warmer than normal</li>
+      </ul>
+      <p class="n-line" id="map-n"></p>
+    </section>
+    <details class="notes" id="data-notes"></details>
   </main>
   <footer class="foot" id="site-footer"></footer>
   <script src="vendor/maplibre-gl.js"></script>

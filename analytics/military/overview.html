@@ -20,45 +20,42 @@
       <nav aria-label="Dashboards"></nav>
     </div>
   </header>
-  <div class="banner"><div class="wrap">Example dashboards. Commercial-safe sources only. <span id="data-as-of"></span></div></div>
   <main id="main" class="wrap">
     <p id="page-error" class="callout warn" hidden></p>
     <section class="pagehead">
-      <p class="eyebrow">Overview · spatial structure</p>
-      <h1>Hot spots, density and UCDP corroboration</h1>
-      <p class="lead">Getis-Ord Gi* on a 250 km hex grid, with FDR-corrected significance, and a decade-animated kernel density surface of the 2,506 commercial-safe events. Below, a logistic model of what predicts a nearby UCDP GED match — the match flag only, never a death count.</p>
+      <p class="crumb"><a href="index.html">← All military dashboards</a></p>
+      <h1>Where fighting clusters</h1>
+      <p class="lead">The 2,506 events plotted on a world map. Colored areas have unusually many, or unusually few, events compared with their surroundings.</p>
     </section>
-    <div class="kpis">
-      <div class="kpi" id="kpi-events"><b>—</b><span>Events in the extract</span><small></small></div>
-      <div class="kpi" id="kpi-hot"><b>—</b><span>FDR-significant hot hexes</span><small>Gi* , α = 0.05</small></div>
-      <div class="kpi" id="kpi-cold"><b>—</b><span>FDR-significant cold hexes</span><small>Gi* , α = 0.05</small></div>
-      <div class="kpi" id="kpi-ucdp"><b>—</b><span>UCDP match rate, 1989+</span><small>checked events only</small></div>
-    </div>
-    <div class="card">
-      <h2>Map</h2>
+    <div class="kpis"><div class="kpi" id="kpi-events"><b>—</b><span>Events since 1960</span></div><div class="kpi" id="kpi-hot"><b>—</b><span>Areas with unusually many events</span></div><div class="kpi" id="kpi-ucdp"><b>—</b><span>Events that match a UCDP record (1989 onward)</span></div></div>
+    <section class="card">
+      <h2 id="map-headline">45 areas have unusually many events</h2>
+      <p class="sub" id="map-sub"></p>
       <div class="map-toolbar">
         <div class="seg" role="group" aria-label="Map layer">
-          <button type="button" id="layer-hotspots" aria-pressed="true">Gi* hot spots</button>
-          <button type="button" id="layer-kde">Density by decade</button>
-          <button type="button" id="layer-points">Event points</button>
+          <button type="button" id="layer-hotspots" aria-pressed="true">Hot spots</button>
+          <button type="button" id="layer-kde" aria-pressed="false">Over the decades</button>
+          <button type="button" id="layer-points" aria-pressed="false">Every event</button>
         </div>
         <div class="decade-play" id="kde-controls" hidden>
-          <button type="button" id="kde-play" class="seg" style="border-radius:999px;padding:0">Play</button>
-          <input type="range" id="kde-decade" min="1960" max="2020" step="10" value="2010">
-          <span id="kde-label">2010s</span>
+          <button type="button" id="kde-play" class="btn-pill">Play</button>
+          <input type="range" id="kde-decade" min="1960" max="2020" step="10" value="2010" aria-label="Decade">
+          <output id="kde-label" for="kde-decade">2010s</output>
         </div>
       </div>
-      <div id="map" class="map tall" role="img" aria-label="World map of hot spots and density"></div>
+      <div id="map" class="map" role="img" aria-label="World map of event hot spots"></div>
       <ul class="legend" id="map-legend"></ul>
-      <p class="method" id="map-method"></p>
-    </div>
-    <div class="card" style="margin-top:16px">
-      <h2>What predicts a UCDP GED nearby match?</h2>
-      <p class="lead" style="margin-bottom:8px">Logistic regression on events that the original matcher actually checked: start date on or after 1 January 1989, day or month precision. A match is at least one GED event within 25 km whose dates overlap the event window ± 3 days. Odds ratios are versus battle, battlefield precision, Western Asia, and the 1990s.</p>
-      <div class="chart-box forest" id="chart-ucdp"></div>
+      <p class="n-line" id="map-n"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="map-method"></div></details>
+    </section>
+    <section class="card">
+      <h2>Events located only to the country level are far less likely to match UCDP records</h2>
+      <p class="sub" id="ucdp-sub"></p>
+      <div class="chart-box" id="chart-ucdp"></div>
       <p class="n-line" id="ucdp-n"></p>
-      <p class="method" id="ucdp-method"></p>
-    </div>
+      <details class="how"><summary>How this was done</summary><div class="body" id="ucdp-method"></div></details>
+    </section>
+    <details class="notes" id="data-notes"></details>
   </main>
   <footer class="foot" id="site-footer"></footer>
   <script src="vendor/maplibre-gl.js"></script>
