@@ -29,6 +29,12 @@
     "Single Globe",
     "Advanced Globes"
   ];
+  var AGENTS = [
+    "Watch-and-alert agents",
+    "Data cleanup pipelines",
+    "Parcel or site reports",
+    "Ask-your-map assistants"
+  ];
   var select = document.getElementById("plan");
   var note = document.getElementById("plan-note");
   var requested = document.getElementById("requested-item");
@@ -86,6 +92,13 @@
     if (GLOBES[g].toLowerCase() === key) {
       choose("Custom maps & dashboards");
       show("Requested: " + GLOBES[g]);
+      return;
+    }
+  }
+  for (var a = 0; a < AGENTS.length; a++) {
+    if (AGENTS[a].toLowerCase() === key) {
+      choose("Data preparation & automation");
+      show("Requested: " + AGENTS[a]);
       return;
     }
   }
