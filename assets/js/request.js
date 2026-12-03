@@ -30,7 +30,7 @@
     "Advanced Globes"
   ];
   var AGENTS = [
-    "Watch-and-alert agents",
+    "Automated record alerts",
     "Data cleanup pipelines",
     "Parcel or site reports",
     "Ask-your-map assistants"
