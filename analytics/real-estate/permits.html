@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#0b1f3a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Where Florida is building · GeoKnight GIS</title>
+  <meta name="description" content="Change points, multifamily share trend, small multiples and a permits-versus-prices regression for Florida, from the Census Building Permits Survey.">
+  <link rel="stylesheet" href="css/dashboards.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="https://geoknightgis.com/"><span class="mark" aria-hidden="true">GK</span> GeoKnight <b>GIS</b></a>
+      <nav aria-label="Dashboards"></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p id="page-error" class="callout warn" hidden></p>
+    <section class="pagehead">
+      <p class="crumb"><a href="index.html">← All real estate dashboards</a></p>
+      <h1>Where Florida is building</h1>
+      <p class="lead">New homes authorized by building permits in every Florida county since 2000, grouped into the same metro areas as the price index. Charts lead with the finding.</p>
+    </section>
+    <div class="kpis"><div class="kpi" id="kpi-latest"><b>—</b><span>Homes permitted, latest year</span></div><div class="kpi" id="kpi-peak"><b>—</b><span>Peak year</span></div><div class="kpi" id="kpi-share"><b>—</b><span>Multifamily share, latest year</span></div></div>
+    <h2 class="findings-h">Key findings</h2>
+    <ul class="findings" id="findings"></ul>
+    <section class="card">
+      <h2 id="stack-headline">Single-family and multifamily permits since 2000</h2>
+      <p class="sub">Units permitted each year, stacked by building type, with a piecewise trend (white) and the multifamily share (rose). Shaded blocks are regimes found by change-point detection.</p>
+      <div class="chart-box tall" id="chart-stack" role="img" aria-label="Single-family and multifamily permits since 2000"></div>
+      <p class="n-line" id="stack-n"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="stack-method"></div></details>
+    </section>
+    <section class="card">
+      <h2>Small multiples: the 12 busiest metros</h2>
+      <p class="sub">Units permitted each year, single-family in gold and multifamily in blue. Ranked by total permits 2021 onward. Each panel has its own scale.</p>
+      <div class="multiples" id="multiples"></div>
+      <p class="n-line" id="mult-n"></p>
+    </section>
+    <section class="card">
+      <h2 id="sc-headline">More building, softer prices</h2>
+      <p class="sub">Average homes permitted per 1,000 residents a year (2021 onward) against each metro’s price change. The line is a least-squares fit with its 95% confidence band.</p>
+      <div class="map-toolbar"><div class="seg" role="group" aria-label="Chart view"><button type="button" id="sc-cool" aria-pressed="true">Cool-down since peak</button><button type="button" id="sc-gr" aria-pressed="false">Run-up, Q4 2019 to peak</button></div></div>
+      <div class="chart-box tall" id="chart-sc" role="img" aria-label="More building, softer prices"></div>
+      <p class="n-line" id="sc-n"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="sc-method"></div></details>
+    </section>
+    <section class="card">
+      <h2 id="rank-headline">Building per person: rank by year</h2>
+      <p class="sub">Each metro’s rank for homes permitted per 1,000 residents. 1 is the most building per person that year.</p>
+      <div class="chart-box heat" id="chart-rank" role="img" aria-label="Building per person: rank by year"></div>
+      <p class="n-line" id="rank-n"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="rank-method"></div></details>
+    </section>
+    <details class="notes" id="data-notes"></details>
+  </main>
+  <footer class="foot" id="site-footer"></footer>
+  <script src="vendor/echarts.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/permits.js"></script>
+</body>
+</html>
