@@ -36,6 +36,7 @@
   const toast = (m) => { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 7000); };
 
   const state = { dates: [], idx: 0, theater: 'ukraine', cats: new Set(Object.keys(CATS)), days: {}, selected: null, prevDays: true, tab: 'brief' };
+  let warLayers = null;
 
   // ---------- viewer ----------
   const viewer = new C.Viewer('globe', {
@@ -273,14 +274,17 @@
     $('pane-about').innerHTML = '<h2>About this prototype</h2>' +
       '<p>A daily, source-linked 3D globe of conflict events for Ukraine, the Middle East and Europe/NATO. Every marker links to the report it came from. Events are logged by hand from public reporting (ISW, GOV.UK, EUNAVFOR, Times of Israel, BBC, Guardian, AP, Reuters-linked outlets, Politico, Kyiv Independent, Interfax-Ukraine and others). No ACLED or other non-commercial datasets are used.</p>' +
       '<h3>Labels</h3><p class="kicker"><b style="color:#c9a227">CLAIM</b> statement by a party to the conflict, unverified &middot; <b>Independent assessment</b> analyst finding &middot; <b>Media report</b> &middot; <b>Official statement</b> from a non-belligerent body. Confidence (high / medium / low) reflects source quality and corroboration.</p>' +
+      '<h3>Boundaries and labels</h3><p class="kicker">Country borders and names come from <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> 1:10m (public domain), using the default <b>de facto</b> view &mdash; who NE codes as administering a place today, not a legal recognition map. Solid pale lines are ordinary international land boundaries. <b>Dashed gold lines</b> are boundaries NE classifies as disputed, breakaway, a line of control, or indefinite, plus outlines of Crimea, the Golan Heights, the West Bank and Gaza, Kosovo, Northern Cyprus, Abkhazia, South Ossetia and Transnistria. In that de facto view Crimea is drawn with Russia; we dash its outline and label it &ldquo;Crimea (disputed)&rdquo;. NE still ships 2014-era Donetsk/Luhansk breakaway polygons; those are <b>not drawn</b>, because they are not a current front line. Province lines appear as you zoom in (Ukraine, Russia&rsquo;s border oblasts, Israel/Palestine, Lebanon, Syria, Iran, Estonia, Lithuania). Labels are collision-aware and thin out at globe scale. See <code>layers/README.md</code>.</p>' +
+      '<h3>Major sites</h3><p class="kicker">Capitals and major cities are Natural Earth populated places. Nuclear plants, ports, chokepoints and named air bases are pinned from <b>Wikidata coordinates (CC0)</b>, each with a source link. Cape Chauda is the cape, not a sourced airfield point. No coordinates were invented.</p>' +
       '<h3>Limits</h3><p class="kicker">Not for operational use. Locations are geocoded to the named place; precision is shown on each card. Casualty figures are as reported and change. Terrain is a coarse (2&ndash;4&nbsp;km) elevation model with adjustable vertical exaggeration, for context only. There is no front-line layer in this prototype.</p>' +
-      '<h3>Data licences &amp; credits</h3><p class="kicker">Imagery: EOxCloudless (Sentinel-2, 2016) &ndash; CC BY 4.0, &copy; EOX IT Services GmbH, contains modified Copernicus Sentinel data 2016 &amp; 2017. Fallback: ' + OSM_CREDIT + '. Terrain: AWS Terrain Tiles. Globe engine: CesiumJS (Apache 2.0). Prototype by GeoKnight GIS.</p>';
+      '<h3>Data licences &amp; credits</h3><p class="kicker">Imagery: EOxCloudless (Sentinel-2, 2016) &ndash; CC BY 4.0, &copy; EOX IT Services GmbH, contains modified Copernicus Sentinel data 2016 &amp; 2017. Fallback: ' + OSM_CREDIT + '. Terrain: AWS Terrain Tiles. Boundaries and place names: Made with Natural Earth (public domain). Site coordinates: Wikidata (CC0). Globe engine: CesiumJS (Apache 2.0). Prototype by GeoKnight GIS.</p>';
   }
 
   // ---------- event card ----------
-  function closeCard() { $('card').hidden = true; state.selected = null; ring.show = false; refreshSelectedIcon(); document.querySelectorAll('.ev.sel').forEach((b) => b.classList.remove('sel')); }
+  function closeCard() { $('card').hidden = true; state.selected = null; ring.show = false; refreshSelectedIcon(); document.querySelectorAll('.ev.sel').forEach((b) => b.classList.remove('sel')); if (warLayers) warLayers.clearSite(); }
   function selectEvent(ev, fly) {
     if (!ev) return;
+    if (warLayers) warLayers.clearSite();
     state.selected = ev;
     if (ev.theater !== state.theater) { state.theater = ev.theater; document.querySelectorAll('.tbtn').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.theater === ev.theater))); }
     const ct = CLAIM[ev.claim_type] || CLAIM.media_report, cat = CATS[ev.category] || CATS.ground;
@@ -304,12 +308,29 @@
     refreshSelectedIcon(); renderPanel();
     if (fly) flyEvent(ev);
   }
+  function pickId(p) {
+    if (!C.defined(p)) return null;
+    if (p.id && p.id.properties && p.id.properties.ev) return { type: 'event', ev: p.id.properties.ev.getValue() };
+    const raw = (p.id && p.id._id) || p.id || (p.primitive && p.id);
+    const sid = warLayers && warLayers.pickSite(typeof raw === 'string' ? raw : (raw && raw.id));
+    // BillboardCollection pick: p.id may be the string we set, or the billboard
+    if (sid) return { type: 'site', site: sid };
+    if (typeof p.id === 'string' && warLayers) {
+      const s = warLayers.pickSite(p.id); if (s) return { type: 'site', site: s };
+    }
+    return null;
+  }
   const handler = new C.ScreenSpaceEventHandler(viewer.canvas);
   handler.setInputAction((click) => {
-    const p = scene.pick(click.position);
-    if (C.defined(p) && p.id && p.id.properties && p.id.properties.ev) selectEvent(p.id.properties.ev.getValue(), false);
+    const hit = pickId(scene.pick(click.position));
+    if (!hit) return;
+    if (hit.type === 'event') { if (warLayers) warLayers.clearSite(); selectEvent(hit.ev, false); }
+    else if (hit.type === 'site') { state.selected = null; ring.show = false; refreshSelectedIcon(); warLayers.openSite(hit.site); }
   }, C.ScreenSpaceEventType.LEFT_CLICK);
-  handler.setInputAction((m) => { const p = scene.pick(m.endPosition); viewer.canvas.style.cursor = (C.defined(p) && p.id && p.id.properties && p.id.properties.ev) ? 'pointer' : 'default'; }, C.ScreenSpaceEventType.MOUSE_MOVE);
+  handler.setInputAction((m) => {
+    const hit = pickId(scene.pick(m.endPosition));
+    viewer.canvas.style.cursor = hit ? 'pointer' : 'default';
+  }, C.ScreenSpaceEventType.MOUSE_MOVE);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeCard(); });
 
   // ---------- data ----------
@@ -328,8 +349,11 @@
     if (qt && THEATERS[qt]) { setTheater(qt, false); flyTheater(qt, true); }
     await initTerrain();
     rebuildMarkers();
+    if (window.WarLayers) {
+      warLayers = window.WarLayers.init(viewer, { toast: toast, onSiteOpen: function () { /* event card replaced */ } });
+    }
     window.__ready = true;
   }
-  window.__app = { viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents };
+  window.__app = { viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; } };
   load();
 })();
