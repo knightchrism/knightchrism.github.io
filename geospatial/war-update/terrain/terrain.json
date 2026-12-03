@@ -1,0 +1,32 @@
+{
+ "ukraine": {
+  "west": 20.0,
+  "south": 43.0,
+  "east": 42.5,
+  "north": 54.0,
+  "step": 0.02,
+  "width": 1126,
+  "height": 551,
+  "max_m": 5334.702169115294
+ },
+ "middle_east": {
+  "west": 32.0,
+  "south": 11.0,
+  "east": 58.5,
+  "north": 38.5,
+  "step": 0.03,
+  "width": 884,
+  "height": 918,
+  "max_m": 4915.4177239018045
+ },
+ "europe": {
+  "west": -11.0,
+  "south": 35.0,
+  "east": 32.0,
+  "north": 62.0,
+  "step": 0.04,
+  "width": 1076,
+  "height": 676,
+  "max_m": 3941.587825617919
+ }
+}

@@ -1,0 +1,335 @@
+/* GeoKnight GIS - Daily War Update (prototype). CesiumJS 1.147.0, no Cesium ion, no API keys. */
+(function () {
+  'use strict';
+  const C = Cesium;
+  C.Ion.defaultAccessToken = '';   // never use Cesium ion
+
+  const EOX_URL = 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg';
+  const EOX_CREDIT = '<a href="https://cloudless.eox.at" target="_blank" rel="noopener">Sentinel-2 cloudless 2016 (EOxCloudless)</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 &amp; 2017), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>';
+  const OSM_CREDIT = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors (ODbL)';
+  const TERRAIN_CREDIT = 'Terrain: AWS Terrain Tiles (Mapzen/Tilezen; SRTM, GMTED2010, ETOPO1 and others), resampled';
+
+  const CATS = {
+    ground:      { label: 'Ground fighting / front change', short: 'Ground', color: '#ff7a1a', shape: 'diamond' },
+    strike:      { label: 'Missile / drone strike',        short: 'Strike', color: '#e5383b', shape: 'circle' },
+    air_defense: { label: 'Air defense',                    short: 'Air defense', color: '#3fa7ff', shape: 'triangle' },
+    naval:       { label: 'Naval / maritime',               short: 'Naval', color: '#2ec4b6', shape: 'hex' },
+    diplomatic:  { label: 'Diplomatic / political',         short: 'Diplomatic', color: '#c9a227', shape: 'square' }
+  };
+  const THEATERS = {
+    ukraine:     { label: 'Ukraine', center: [34.5, 49.0], range: 1900000, pitch: -62, heading: 0 },
+    middle_east: { label: 'Israel / Iran / Middle East', center: [43.5, 25.0], range: 3300000, pitch: -72, heading: 0 },
+    europe:      { label: 'Europe / NATO', center: [19.0, 50.0], range: 2700000, pitch: -70, heading: 0 }
+  };
+  const CLAIM = {
+    belligerent_claim:       { cls: 'claim',  title: 'CLAIM', text: 'Statement by a party to the conflict. Not independently verified.' },
+    independent_assessment:  { cls: 'assess', title: 'Independent assessment', text: 'Analyst assessment based on cited open-source evidence.' },
+    media_report:            { cls: 'media',  title: 'Media report', text: 'Reported by news media, often citing officials named below.' },
+    official_statement:      { cls: 'official', title: 'Official statement', text: 'Statement from an official body that is not a belligerent.' }
+  };
+  const PREC = { exact: 'exact site', neighborhood: 'neighbourhood (approx.)', town: 'town (approx.)', city: 'city centre (approx.)', region: 'region (marker at regional capital)', country: 'country-wide (marker is a placeholder)', sea_area: 'sea area (marker is a placeholder)' };
+  const PREC_RADIUS = { exact: 800, neighborhood: 2500, town: 5000, city: 9000, region: 40000, country: 160000, sea_area: 90000 };
+
+  const $ = (id) => document.getElementById(id);
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const safeUrl = (u) => /^https?:\/\//i.test(u) ? u : '#';
+  const toast = (m) => { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 7000); };
+
+  const state = { dates: [], idx: 0, theater: 'ukraine', cats: new Set(Object.keys(CATS)), days: {}, selected: null, prevDays: true, tab: 'brief' };
+
+  // ---------- viewer ----------
+  const viewer = new C.Viewer('globe', {
+    baseLayer: false, baseLayerPicker: false, geocoder: false, homeButton: false, sceneModePicker: false,
+    navigationHelpButton: false, animation: false, timeline: false, fullscreenButton: false,
+    infoBox: false, selectionIndicator: false, terrainProvider: new C.EllipsoidTerrainProvider(),
+    requestRenderMode: false, skyAtmosphere: new C.SkyAtmosphere()
+  });
+  const scene = viewer.scene;
+  scene.globe.baseColor = C.Color.fromCssColorString('#0b1f3a');
+  scene.globe.enableLighting = true;
+  scene.globe.depthTestAgainstTerrain = false;
+  scene.verticalExaggeration = 3;
+  scene.screenSpaceCameraController.minimumZoomDistance = 1500;
+  scene.screenSpaceCameraController.maximumZoomDistance = 14000000;
+  viewer.clock.currentTime = C.JulianDate.fromIso8601('2026-12-03T10:30:00Z');   // fixed sun for relief shading
+  viewer.clock.shouldAnimate = false;
+  scene.light = new C.SunLight();
+  scene.fog.enabled = true;
+  viewer.canvas.setAttribute('aria-label', '3D globe of conflict events');
+
+  // ---------- basemap: EOX Sentinel-2 cloudless 2016, fallback OSM ----------
+  let baseLayer = null, usingOSM = false, eoxErrors = 0;
+  function setOSM(reason) {
+    if (usingOSM) return; usingOSM = true;
+    if (baseLayer) viewer.imageryLayers.remove(baseLayer, true);
+    baseLayer = viewer.imageryLayers.addImageryProvider(new C.UrlTemplateImageryProvider({
+      url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', maximumLevel: 18, credit: new C.Credit(OSM_CREDIT, true) }), 0);
+    toast('Satellite basemap unavailable (' + reason + '); using OpenStreetMap.');
+  }
+  function setEOX() {
+    const p = new C.UrlTemplateImageryProvider({ url: EOX_URL, maximumLevel: 13, tileWidth: 256, tileHeight: 256, credit: new C.Credit(EOX_CREDIT, true) });
+    p.errorEvent.addEventListener(() => { if (++eoxErrors > 12) setOSM('tile errors'); });
+    baseLayer = viewer.imageryLayers.addImageryProvider(p, 0);
+  }
+  (function preflight() {
+    const img = new Image(); let done = false;
+    const to = setTimeout(() => { if (!done) { done = true; setOSM('timeout'); } }, 9000);
+    img.onload = () => { if (!done) { done = true; clearTimeout(to); setEOX(); } };
+    img.onerror = () => { if (!done) { done = true; clearTimeout(to); setOSM('unreachable'); } };
+    img.crossOrigin = 'anonymous';
+    img.src = EOX_URL.replace('{z}', 3).replace('{y}', 2).replace('{x}', 4);
+  })();
+
+  // ---------- terrain: baked same-origin rasters (no CORS / key needed), via CustomHeightmapTerrainProvider ----------
+  const REG_ORDER = ['ukraine', 'middle_east', 'europe'];
+  const rasters = {};
+  async function loadRaster(name, m) {
+    const img = new Image(); img.src = 'terrain/' + name + '.png';
+    await img.decode();
+    const cv = document.createElement('canvas'); cv.width = img.width; cv.height = img.height;
+    const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(img, 0, 0);
+    const d = g.getImageData(0, 0, img.width, img.height).data;
+    const h = new Float32Array(img.width * img.height);
+    for (let i = 0, j = 0; i < h.length; i++, j += 4) h[i] = (d[j] * 256 + d[j + 1]) / 10;
+    rasters[name] = Object.assign({ h }, m);
+  }
+  function sample(lonD, latD) {
+    let out = 0, rem = 1;
+    for (const k of REG_ORDER) {
+      const r = rasters[k]; if (!r) continue;
+      const fade = 0.6;
+      const wx = Math.min(lonD - r.west, r.east - lonD) / fade, wy = Math.min(latD - r.south, r.north - latD) / fade;
+      const w = Math.max(0, Math.min(1, Math.min(wx, wy)));
+      if (w <= 0) continue;
+      const fx = (lonD - r.west) / r.step, fy = (r.north - latD) / r.step;
+      const x0 = Math.max(0, Math.min(r.width - 2, Math.floor(fx))), y0 = Math.max(0, Math.min(r.height - 2, Math.floor(fy)));
+      const tx = Math.min(1, fx - x0), ty = Math.min(1, fy - y0), W = r.width;
+      const a = r.h[y0 * W + x0], b = r.h[y0 * W + x0 + 1], c = r.h[(y0 + 1) * W + x0], d = r.h[(y0 + 1) * W + x0 + 1];
+      const hv = (a * (1 - tx) + b * tx) * (1 - ty) + (c * (1 - tx) + d * tx) * ty;
+      out += rem * w * hv; rem *= (1 - w);
+    }
+    return out;
+  }
+  let terrainProvider = null, terrainReady = false;
+  const tscheme = new C.GeographicTilingScheme();
+  const HM = 33;
+  function heightmap(x, y, level) {
+    const rect = tscheme.tileXYToRectangle(x, y, level);
+    const west = C.Math.toDegrees(rect.west), east = C.Math.toDegrees(rect.east), north = C.Math.toDegrees(rect.north), south = C.Math.toDegrees(rect.south);
+    const out = new Float32Array(HM * HM);
+    for (let r = 0; r < HM; r++) { const lat = north - (north - south) * r / (HM - 1);
+      for (let c = 0; c < HM; c++) out[r * HM + c] = sample(west + (east - west) * c / (HM - 1), lat); }
+    return out;
+  }
+  async function initTerrain() {
+    try {
+      const meta = await (await fetch('terrain/terrain.json')).json();
+      await Promise.all(Object.keys(meta).map((k) => loadRaster(k, meta[k])));
+      terrainProvider = new C.CustomHeightmapTerrainProvider({ width: HM, height: HM, tilingScheme: tscheme,
+        callback: (x, y, l) => Promise.resolve(heightmap(x, y, l)), credit: new C.Credit(TERRAIN_CREDIT, false) });
+      terrainReady = true;
+    } catch (e) { terrainReady = false; $('terrainOn').checked = false; $('terrainOn').disabled = true; toast('3D terrain unavailable: ' + e.message); }
+    applyTerrain();
+  }
+  function applyTerrain() {
+    const on = terrainReady && $('terrainOn').checked;
+    viewer.terrainProvider = on ? terrainProvider : new C.EllipsoidTerrainProvider();
+    const hr = on ? C.HeightReference.CLAMP_TO_GROUND : C.HeightReference.NONE;
+    markers.entities.values.forEach((e) => { e.billboard.heightReference = hr; });
+    scene.verticalExaggeration = on ? Number($('exag').value) : 1;
+  }
+  $('terrainOn').onchange = applyTerrain;
+  $('exag').oninput = () => { $('exagVal').textContent = $('exag').value + '\u00d7'; if ($('terrainOn').checked) scene.verticalExaggeration = Number($('exag').value); };
+
+  // ---------- markers ----------
+  const markers = new C.CustomDataSource('events'); viewer.dataSources.add(markers);
+  const ring = viewer.entities.add({ show: false, position: C.Cartesian3.fromDegrees(32, 48),
+    ellipse: { semiMajorAxis: 1000, semiMinorAxis: 1000, material: C.Color.fromCssColorString('#c9a227').withAlpha(0.14),
+      outline: true, outlineColor: C.Color.fromCssColorString('#c9a227'), outlineWidth: 2, height: 0 } });
+  const icons = {};
+  function icon(cat, faded, sel) {
+    const key = cat + (faded ? 'f' : '') + (sel ? 's' : '');
+    if (icons[key]) return icons[key];
+    const S = 44, m = S / 2, r = sel ? 15 : 12, cv = document.createElement('canvas'); cv.width = cv.height = S;
+    const g = cv.getContext('2d'); const d = CATS[cat]; g.globalAlpha = faded ? 0.5 : 1;
+    g.beginPath();
+    if (d.shape === 'circle') g.arc(m, m, r, 0, Math.PI * 2);
+    else if (d.shape === 'square') g.rect(m - r * .85, m - r * .85, r * 1.7, r * 1.7);
+    else if (d.shape === 'diamond') { g.moveTo(m, m - r * 1.15); g.lineTo(m + r * 1.15, m); g.lineTo(m, m + r * 1.15); g.lineTo(m - r * 1.15, m); g.closePath(); }
+    else if (d.shape === 'triangle') { g.moveTo(m, m - r * 1.1); g.lineTo(m + r * 1.1, m + r * .85); g.lineTo(m - r * 1.1, m + r * .85); g.closePath(); }
+    else if (d.shape === 'hex') { for (let i = 0; i < 6; i++) { const a = Math.PI / 3 * i; g.lineTo(m + r * 1.1 * Math.cos(a), m + r * 1.1 * Math.sin(a)); } g.closePath(); }
+    g.fillStyle = d.color; g.fill(); g.lineWidth = sel ? 4 : 2.5; g.strokeStyle = sel ? '#ffffff' : '#07152a'; g.stroke();
+    if (!sel) { g.lineWidth = 1.2; g.strokeStyle = 'rgba(255,255,255,.85)'; g.stroke(); }
+    return (icons[key] = cv.toDataURL());
+  }
+  function rebuildMarkers() {
+    markers.entities.removeAll();
+    const hr = terrainReady && $('terrainOn').checked ? C.HeightReference.CLAMP_TO_GROUND : C.HeightReference.NONE;
+    const cur = state.dates[state.idx];
+    for (const d of state.dates) {
+      if (d > cur || (d !== cur && !state.prevDays)) continue;
+      const day = state.days[d]; if (!day) continue;
+      for (const ev of day.events) {
+        if (!state.cats.has(ev.category)) continue;
+        const faded = d !== cur;
+        markers.entities.add({ id: ev.id, position: C.Cartesian3.fromDegrees(ev.lon, ev.lat),
+          billboard: { image: icon(ev.category, faded, false), width: 30, height: 30, heightReference: hr,
+            disableDepthTestDistance: Number.POSITIVE_INFINITY, verticalOrigin: C.VerticalOrigin.CENTER },
+          properties: { ev: ev } });
+      }
+    }
+    if (state.selected) refreshSelectedIcon();
+  }
+  function refreshSelectedIcon() {
+    markers.entities.values.forEach((e) => { const ev = e.properties.ev.getValue();
+      const faded = ev.date !== state.dates[state.idx];
+      e.billboard.image = icon(ev.category, faded && !(state.selected && state.selected.id === ev.id), state.selected && state.selected.id === ev.id);
+      e.billboard.width = e.billboard.height = (state.selected && state.selected.id === ev.id) ? 40 : 30; });
+  }
+  const allEvents = () => Object.values(state.days).flatMap((d) => d.events);
+
+  // ---------- camera ----------
+  function flyTheater(key, instant) {
+    const t = THEATERS[key];
+    const bs = new C.BoundingSphere(C.Cartesian3.fromDegrees(t.center[0], t.center[1], 0), 1);
+    const off = new C.HeadingPitchRange(C.Math.toRadians(t.heading), C.Math.toRadians(t.pitch), t.range);
+    if (instant) viewer.camera.lookAt(bs.center, off), viewer.camera.lookAtTransform(C.Matrix4.IDENTITY);
+    else viewer.camera.flyToBoundingSphere(bs, { offset: off, duration: 2.0 });
+  }
+  function flyEvent(ev) {
+    const big = ev.location_precision === 'country' || ev.location_precision === 'sea_area' || ev.location_precision === 'region';
+    const bs = new C.BoundingSphere(C.Cartesian3.fromDegrees(ev.lon, ev.lat, 0), 1);
+    viewer.camera.flyToBoundingSphere(bs, { offset: new C.HeadingPitchRange(0, C.Math.toRadians(-38), big ? 700000 : 70000), duration: 1.6 });
+  }
+
+  // ---------- UI: theaters, dates, filters ----------
+  document.querySelectorAll('.tbtn').forEach((b) => b.onclick = () => setTheater(b.dataset.theater, true));
+  function setTheater(k, fly) {
+    state.theater = k;
+    document.querySelectorAll('.tbtn').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.theater === k)));
+    renderPanel(); if (fly) flyTheater(k);
+  }
+  function buildFilters() {
+    const box = $('filters'); box.innerHTML = '';
+    Object.entries(CATS).forEach(([k, c]) => {
+      const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.setAttribute('aria-pressed', 'true'); b.dataset.cat = k;
+      b.innerHTML = '<i style="background:' + c.color + '"></i>' + esc(c.short);
+      b.title = c.label;
+      b.onclick = () => { if (state.cats.has(k)) state.cats.delete(k); else state.cats.add(k); b.setAttribute('aria-pressed', String(state.cats.has(k))); rebuildMarkers(); renderPanel(); if (state.selected && !state.cats.has(state.selected.category)) closeCard(); };
+      box.appendChild(b);
+    });
+  }
+  const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+  function setDate(i) {
+    state.idx = Math.max(0, Math.min(state.dates.length - 1, i));
+    $('slider').value = state.idx; $('dateSel').value = state.dates[state.idx];
+    $('prev').disabled = state.idx === 0; $('next').disabled = state.idx === state.dates.length - 1;
+    closeCard(); rebuildMarkers(); renderPanel();
+  }
+  $('slider').oninput = (e) => setDate(Number(e.target.value));
+  $('dateSel').onchange = (e) => setDate(state.dates.indexOf(e.target.value));
+  $('prev').onclick = () => setDate(state.idx - 1);
+  $('next').onclick = () => setDate(state.idx + 1);
+  $('prevDays').onchange = (e) => { state.prevDays = e.target.checked; rebuildMarkers(); renderPanel(); };
+  document.querySelectorAll('.tabs button').forEach((b) => b.onclick = () => setTab(b.dataset.tab));
+  function setTab(t) {
+    state.tab = t;
+    document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
+    ['brief', 'events', 'about'].forEach((k) => $('pane-' + k).hidden = k !== t);
+  }
+
+  // ---------- panel ----------
+  function srcLinks(arr) { return '<ul class="src-list">' + (arr || []).map((s) => '<li><a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + '</a></li>').join('') + '</ul>'; }
+  function renderPanel() {
+    const cur = state.dates[state.idx], day = state.days[cur]; if (!day) return;
+    const T = THEATERS[state.theater];
+    const br = day.briefs && day.briefs[state.theater];
+    let h = '<p class="kicker">' + esc(fmtDate(cur)) + ' &middot; ' + esc(T.label) + '</p>';
+    if (br) {
+      h += '<h2>' + esc(br.headline) + '</h2>' + br.text.map((p) => '<p>' + esc(p) + '</p>').join('');
+      h += '<h3>Brief sources</h3>' + srcLinks(br.sources);
+    } else h += '<div class="quiet">No brief recorded for this theater on this day.</div>';
+    const evs = day.events.filter((e) => e.theater === state.theater);
+    if (!evs.length) h += '<div class="quiet">No sourced events logged for this theater on this day. That means none were found in the sources checked &mdash; not that nothing happened.</div>';
+    if (state.theater === 'ukraine' && day.external_links && day.external_links.ukraine) {
+      h += '<h3>Front line (external)</h3><p class="kicker">This prototype does not draw a front line: the available daily front-line datasets are not openly licensed for commercial reuse. Open them at the source:</p>' + srcLinks(day.external_links.ukraine);
+    }
+    h += '<h3>How to read this</h3><p class="kicker">Each marker is one reported event with its own source link. <b style="color:#c9a227">CLAIM</b> = a statement by a party to the conflict (Ukraine, Russia, IDF, IRGC, Houthis, etc.), not independently verified. Markers with coarse locations are placeholders, shown with an uncertainty ring when selected.</p>';
+    $('pane-brief').innerHTML = h;
+    // events list
+    const cats = state.cats; let eh = '', n = 0;
+    const days = state.dates.filter((d) => d === cur || (state.prevDays && d < cur)).sort().reverse();
+    for (const d of days) {
+      const list = (state.days[d] ? state.days[d].events : []).filter((e) => e.theater === state.theater && cats.has(e.category)); if (!list.length) continue;
+      eh += '<div class="dayhead">' + esc(fmtDate(d)) + '</div>';
+      for (const e of list) { n++;
+        eh += '<button type="button" class="ev' + (state.selected && state.selected.id === e.id ? ' sel' : '') + '" data-id="' + esc(e.id) + '"><span class="dot" style="background:' + CATS[e.category].color + '"></span><span><b>' + esc(e.place) + '</b><small>' + esc(CATS[e.category].short) + (e.claim_type === 'belligerent_claim' ? ' &middot; <span class="claim-tag">CLAIM</span>' : '') + ' &middot; ' + esc(e.source_name.replace(/ – .*$/, '')) + '</small></span></button>'; }
+    }
+    $('pane-events').innerHTML = eh || '<div class="quiet">No events match the current filters.</div>';
+    $('evCount').textContent = n;
+    $('pane-events').querySelectorAll('.ev').forEach((b) => b.onclick = () => selectEvent(allEvents().find((x) => x.id === b.dataset.id), true));
+  }
+  function renderAbout() {
+    $('pane-about').innerHTML = '<h2>About this prototype</h2>' +
+      '<p>A daily, source-linked 3D globe of conflict events for Ukraine, the Middle East and Europe/NATO. Every marker links to the report it came from. Events are logged by hand from public reporting (ISW, GOV.UK, EUNAVFOR, Times of Israel, BBC, Guardian, AP, Reuters-linked outlets, Politico, Kyiv Independent, Interfax-Ukraine and others). No ACLED or other non-commercial datasets are used.</p>' +
+      '<h3>Labels</h3><p class="kicker"><b style="color:#c9a227">CLAIM</b> statement by a party to the conflict, unverified &middot; <b>Independent assessment</b> analyst finding &middot; <b>Media report</b> &middot; <b>Official statement</b> from a non-belligerent body. Confidence (high / medium / low) reflects source quality and corroboration.</p>' +
+      '<h3>Limits</h3><p class="kicker">Not for operational use. Locations are geocoded to the named place; precision is shown on each card. Casualty figures are as reported and change. Terrain is a coarse (2&ndash;4&nbsp;km) elevation model with adjustable vertical exaggeration, for context only. There is no front-line layer in this prototype.</p>' +
+      '<h3>Data licences &amp; credits</h3><p class="kicker">Imagery: EOxCloudless (Sentinel-2, 2016) &ndash; CC BY 4.0, &copy; EOX IT Services GmbH, contains modified Copernicus Sentinel data 2016 &amp; 2017. Fallback: ' + OSM_CREDIT + '. Terrain: AWS Terrain Tiles. Globe engine: CesiumJS (Apache 2.0). Prototype by GeoKnight GIS.</p>';
+  }
+
+  // ---------- event card ----------
+  function closeCard() { $('card').hidden = true; state.selected = null; ring.show = false; refreshSelectedIcon(); document.querySelectorAll('.ev.sel').forEach((b) => b.classList.remove('sel')); }
+  function selectEvent(ev, fly) {
+    if (!ev) return;
+    state.selected = ev;
+    if (ev.theater !== state.theater) { state.theater = ev.theater; document.querySelectorAll('.tbtn').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.theater === ev.theater))); }
+    const ct = CLAIM[ev.claim_type] || CLAIM.media_report, cat = CATS[ev.category] || CATS.ground;
+    const txtColor = '#0b1f3a';
+    let h = '<button class="x" aria-label="Close card" type="button">&times;</button><h2>' + esc(ev.place) + '</h2>' +
+      '<div class="meta"><span class="pill" style="background:' + cat.color + ';color:' + txtColor + '">' + esc(cat.label) + '</span><span>' + esc(fmtDate(ev.date)) + '</span><span>' + esc(THEATERS[ev.theater].label) + '</span></div>' +
+      '<p>' + esc(ev.summary) + '</p>' +
+      '<span class="badge ' + ct.cls + '"><b>' + esc(ct.title) + '</b> &mdash; ' + esc(ct.text) + '<br><b>Claimed / reported by:</b> ' + esc((ev.claimed_by || []).join('; ')) + '</span>' +
+      '<div class="meta"><span>Location: ' + esc(PREC[ev.location_precision] || ev.location_precision) + '</span><span>Confidence: <b>' + esc(ev.confidence) + '</b></span></div>';
+    if (ev.terrain_note || ev.elev_m != null) {
+      h += '<div class="terr"><b>Why this place matters / terrain</b>' + (ev.terrain_note ? esc(ev.terrain_note) : '') +
+        (ev.elev_m != null ? '<br><span class="kicker">Approx. ground elevation at marker: ' + esc(ev.elev_m) + ' m (coarse DEM).</span>' : '') + '</div>';
+    }
+    h += '<a class="srcbtn" href="' + esc(safeUrl(ev.source_url)) + '" target="_blank" rel="noopener noreferrer">Source: ' + esc(ev.source_name) + ' &#8599;</a>';
+    if (ev.extra_sources && ev.extra_sources.length) h += '<div class="kicker" style="margin-top:.4rem">Also: ' + ev.extra_sources.map((s) => '<a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + '</a>').join(' &middot; ') + '</div>';
+    h += '<div class="kicker" style="margin-top:.4rem">ID ' + esc(ev.id) + '</div>';
+    const card = $('card'); card.innerHTML = h; card.hidden = false; card.querySelector('.x').onclick = closeCard; card.scrollTop = 0;
+    const r = PREC_RADIUS[ev.location_precision] || 5000;
+    ring.position = C.Cartesian3.fromDegrees(ev.lon, ev.lat); ring.ellipse.semiMajorAxis = r; ring.ellipse.semiMinorAxis = r;
+    ring.show = ev.location_precision !== 'exact';
+    refreshSelectedIcon(); renderPanel();
+    if (fly) flyEvent(ev);
+  }
+  const handler = new C.ScreenSpaceEventHandler(viewer.canvas);
+  handler.setInputAction((click) => {
+    const p = scene.pick(click.position);
+    if (C.defined(p) && p.id && p.id.properties && p.id.properties.ev) selectEvent(p.id.properties.ev.getValue(), false);
+  }, C.ScreenSpaceEventType.LEFT_CLICK);
+  handler.setInputAction((m) => { const p = scene.pick(m.endPosition); viewer.canvas.style.cursor = (C.defined(p) && p.id && p.id.properties && p.id.properties.ev) ? 'pointer' : 'default'; }, C.ScreenSpaceEventType.MOUSE_MOVE);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeCard(); });
+
+  // ---------- data ----------
+  async function load() {
+    buildFilters(); renderAbout(); flyTheater('ukraine', true);
+    try {
+      const idx = await (await fetch('data/index.json', { cache: 'no-cache' })).json();
+      state.dates = idx.dates.slice().sort();
+      await Promise.all(state.dates.map(async (d) => { state.days[d] = await (await fetch('data/' + d + '.json', { cache: 'no-cache' })).json(); }));
+    } catch (e) { toast('Could not load data: ' + e.message); return; }
+    const sel = $('dateSel'); state.dates.forEach((d) => sel.add(new Option(fmtDate(d), d)));
+    $('slider').max = state.dates.length - 1;
+    const qd = new URLSearchParams(location.search).get('date');
+    setDate(qd && state.dates.includes(qd) ? state.dates.indexOf(qd) : state.dates.length - 1);
+    const qt = new URLSearchParams(location.search).get('theater');
+    if (qt && THEATERS[qt]) { setTheater(qt, false); flyTheater(qt, true); }
+    await initTerrain();
+    rebuildMarkers();
+    window.__ready = true;
+  }
+  window.__app = { viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents };
+  load();
+})();
