@@ -10,6 +10,7 @@
 - [Integrations](https://geoknightgis.com/solutions/integrations.html)
 - [Services](https://geoknightgis.com/services.html)
 - [Work samples](https://geoknightgis.com/work.html)
+- [Fantasy Maps](https://geoknightgis.com/fantasy-maps/): original invented worlds, custom fantasy, game-world, pictorial and atlas-style cartography
 - [About](https://geoknightgis.com/about.html)
 - [Contact](https://geoknightgis.com/contact.html): info@geoknightgis.com
 - [Partner with us](https://geoknightgis.com/partner.html): seeking partners in drone/UAV imagery, 3D and reality capture, digital twins, LiDAR, 3D visualization, field apps, IoT and AI imagery analysis
