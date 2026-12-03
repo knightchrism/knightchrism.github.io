@@ -167,7 +167,7 @@ function zBandsChart(id, values, names, { color = GK.gold } = {}) {
     animationDuration: 500,
     tooltip: Object.assign({}, TOOLTIP, {
       trigger: "axis", axisPointer: { type: "none" },
-      formatter: (p) => `<b>${names[p[0].dataIndex].replace("\n", " ")}</b><br>${counts[p[0].dataIndex]} of ${total} events (${pct(counts[p[0].dataIndex] / total)})`
+      formatter: (p) => `<b>${names[p[0].dataIndex].replace(/\n/g, " ")}</b><br>${counts[p[0].dataIndex]} of ${total} events (${pct(counts[p[0].dataIndex] / total)})`
     }),
     grid: { top: 40, left: 8, right: 12, bottom: 20, containLabel: true },
     xAxis: { type: "category", data: names, axisTick: { show: false }, axisLine: { lineStyle: { color: GK.axis } },
