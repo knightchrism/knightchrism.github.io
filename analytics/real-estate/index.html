@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#0b1f3a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Real estate analytics · GeoKnight GIS</title>
+  <meta name="description" content="Advanced statistical charts on Florida home prices, building permits and property values, built from public FHFA, Census and Florida DOR data.">
+  <link rel="stylesheet" href="css/dashboards.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="https://geoknightgis.com/"><span class="mark" aria-hidden="true">GK</span> GeoKnight <b>GIS</b></a>
+      <nav aria-label="Dashboards"></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p id="page-error" class="callout warn" hidden></p>
+    <section class="pagehead">
+      <p class="crumb"><a href="/solutions/data-analytics.html#real-estate">← Data Analytics</a></p>
+      <h1>Real estate analytics: Florida</h1>
+      <p class="lead">Three statistical showcases on public data: home prices, building and property values. Trend models, change points, distributions and regressions, with no maps.</p>
+    </section>
+    <div class="kpis"><div class="kpi" id="kpi-metros"><b>—</b><span>Florida metro areas compared</span></div><div class="kpi" id="kpi-counties"><b>—</b><span>Counties on the tax roll</span></div><div class="kpi" id="kpi-pages"><b>—</b><span>Dashboards</span></div></div>
+    <div class="cards"><a class="pick" href="prices.html"><h2>Home prices</h2><img src="thumbs/prices.webp" alt="" width="1200" height="675" loading="lazy"><p>Prices are up 310% since 2000 but now sit 3.6% below the 2012–2019 trend. 20 of 25 metros are off their post-2021 peak.</p><span class="go">Open dashboard →</span></a><a class="pick" href="permits.html"><h2>Where Florida is building</h2><img src="thumbs/permits.webp" alt="" width="1200" height="675" loading="lazy"><p>Metros that built the most per person cooled the most after their price peak (R² 0.37). Multifamily is 38% of new homes.</p><span class="go">Open dashboard →</span></a><a class="pick" href="tax-roll.html"><h2>Property values</h2><img src="thumbs/tax-roll.webp" alt="" width="1200" height="675" loading="lazy"><p>Real property is worth $5.12 trillion on the 2025 roll, but only 64% of it is taxable. The median county grew 9.0% a year since 2015.</p><span class="go">Open dashboard →</span></a></div>
+    <p class="n-line">Public sources only: the FHFA House Price Index, the U.S. Census Bureau Building Permits Survey and population estimates, and Florida Department of Revenue county totals. No owner names, parcels or addresses.</p>
+    <details class="notes" id="data-notes"></details>
+  </main>
+  <footer class="foot" id="site-footer"></footer>
+  <script src="js/common.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

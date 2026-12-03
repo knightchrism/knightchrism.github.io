@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#0b1f3a">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <title>Florida property values · GeoKnight GIS</title>
+  <meta name="description" content="County CAGR distributions, the just-to-taxable gap, bust recovery regression and a z-score heatmap from the Florida Department of Revenue tax roll.">
+  <link rel="stylesheet" href="css/dashboards.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="https://geoknightgis.com/"><span class="mark" aria-hidden="true">GK</span> GeoKnight <b>GIS</b></a>
+      <nav aria-label="Dashboards"></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p id="page-error" class="callout warn" hidden></p>
+    <section class="pagehead">
+      <p class="crumb"><a href="index.html">← All real estate dashboards</a></p>
+      <h1>Florida property values on the tax roll</h1>
+      <p class="lead">Real property just value (market value) and taxable value for all 67 counties, 2002 to the 2026 preliminary roll. County totals only.</p>
+    </section>
+    <div class="kpis"><div class="kpi" id="kpi-just"><b>—</b><span>Just value, 2025 roll</span></div><div class="kpi" id="kpi-tax"><b>—</b><span>Taxable value, 2025 roll</span></div><div class="kpi" id="kpi-ratio"><b>—</b><span>Share of value that is taxable</span></div></div>
+    <h2 class="findings-h">Key findings</h2>
+    <ul class="findings" id="findings"></ul>
+    <section class="card">
+      <h2 id="val-headline">Market value against taxable value</h2>
+      <p class="sub">Statewide real property just and taxable value in billions of dollars, with the taxable share and its LOESS trend. 2026 is preliminary.</p>
+      <div class="chart-box tall" id="chart-val" role="img" aria-label="Market value against taxable value"></div>
+      <p class="n-line" id="val-n"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="val-method"></div></details>
+    </section>
+    <section class="card">
+      <h2 id="box-headline">How fast counties grew</h2>
+      <p class="sub">Compound annual growth rate for each county. Boxes show the middle half, whiskers the usual range, and each dot is a county.</p>
+      <div class="chart-box " id="chart-box" role="img" aria-label="How fast counties grew"></div>
+      <p class="n-line" id="box-n"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="box-method"></div></details>
+    </section>
+    <section class="card">
+      <h2 id="bust-headline">Deeper busts took longer to recover</h2>
+      <p class="sub">Each dot is a county: its fall in just value after the 2000s peak against the years it took to get back to that peak. The line is a least-squares fit.</p>
+      <div class="chart-box " id="chart-bust" role="img" aria-label="Deeper busts took longer to recover"></div>
+      <p class="n-line" id="bust-n"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="bust-method"></div></details>
+    </section>
+    <section class="card">
+      <h2 id="heat-headline">Year-by-year growth, all 67 counties</h2>
+      <p class="sub">Annual change in just value. Colour is a z-score against all counties that year. Sorted by the 2026 preliminary change.</p>
+      <div class="chart-box xtall" id="chart-heat" role="img" aria-label="Year-by-year growth, all 67 counties"></div>
+      <p class="n-line" id="heat-n"></p>
+      <details class="how"><summary>How this was done</summary><div class="body" id="heat-method"></div></details>
+    </section>
+    <details class="notes" id="data-notes"></details>
+  </main>
+  <footer class="foot" id="site-footer"></footer>
+  <script src="vendor/echarts.min.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/taxroll.js"></script>
+</body>
+</html>
