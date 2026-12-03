@@ -44,7 +44,10 @@
         <label><input type="checkbox" id="terrainOn" checked> 3D terrain</label>
         <label class="exag">Relief <input type="range" id="exag" min="1" max="8" step="0.5" value="3"> <output id="exagVal">3&times;</output></label>
         <label><input type="checkbox" id="prevDays" checked> Show earlier days (faded)</label>
+        <label><input type="checkbox" id="boundariesOn" checked> Boundaries &amp; labels</label>
+        <label><input type="checkbox" id="sitesOn" checked> Major sites</label>
       </div>
+      <div id="legend">Solid line: international boundary &middot; Dashed gold: disputed / breakaway / indefinite (Natural Earth de facto &mdash; not a front line)</div>
       <a class="gk-home" href="https://geoknightgis.com/" title="Home" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h4.5v-5.5h4V20h4.5V10" fill="none" stroke="#c9a227" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></a>
       <article id="card" hidden aria-live="polite"></article>
       <div id="toast" hidden></div>
@@ -63,6 +66,7 @@
   </main>
 </div>
 <script src="vendor/cesium-1.147.0/Cesium.js"></script>
+<script src="js/layers.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
