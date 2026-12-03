@@ -35,6 +35,13 @@
     "Parcel or site reports",
     "Ask-your-map assistants"
   ];
+  var MAPS = [
+    "Custom fantasy map",
+    "Orvandel parchment map",
+    "Varnhollow RPG map",
+    "Vessarine isotype map",
+    "Thalvarin Isles atlas plate"
+  ];
   var select = document.getElementById("plan");
   var note = document.getElementById("plan-note");
   var requested = document.getElementById("requested-item");
@@ -99,6 +106,13 @@
     if (AGENTS[a].toLowerCase() === key) {
       choose("Data preparation & automation");
       show("Requested: " + AGENTS[a]);
+      return;
+    }
+  }
+  for (var m = 0; m < MAPS.length; m++) {
+    if (MAPS[m].toLowerCase() === key) {
+      choose("Custom maps & dashboards");
+      show("Requested: " + MAPS[m]);
       return;
     }
   }

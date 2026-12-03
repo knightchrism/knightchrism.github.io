@@ -880,3 +880,86 @@ html{font-size:16px}
 .analytics-show .mil-card .shot{border-bottom:0}
 .analytics-show .mil-card .shot:after{display:none}
 .analytics-show .mil-card:hover .shot img{transform:none}
+
+
+/* Fantasy Maps showcase and CSS-only lightbox */
+.fmap-frame{margin:1rem 0 .5rem}
+.fmap-shot{
+  display:block;
+  background:#0b1f3a;
+  border-radius:10px;
+  overflow:hidden;
+  border:1px solid var(--line);
+}
+.fmap-shot img{
+  display:block;
+  width:100%;
+  height:auto;
+  object-fit:contain;
+  background:#0b1f3a;
+}
+.fmap-caption{
+  margin:.85em 0 0;
+  color:var(--mu);
+  font-size:1rem;
+  line-height:1.5;
+  max-width:70ch;
+}
+.fmap-hint{margin:.7em 0 1.1em}
+.fmap-lightbox{display:none}
+.fmap-lightbox:target{
+  display:flex;
+  position:fixed;
+  inset:0;
+  z-index:200;
+  align-items:center;
+  justify-content:center;
+  padding:72px 16px 32px;
+  overflow:auto;
+  isolation:isolate;
+  overscroll-behavior:contain;
+  background:rgba(8,23,44,.97);
+}
+.fmap-lightbox-backdrop{
+  position:fixed;
+  inset:0;
+  background:rgba(8,23,44,.97);
+  z-index:-1;
+}
+.fmap-lightbox figure{margin:0;max-width:96vw;position:relative}
+.fmap-lightbox img{
+  display:block;
+  max-width:96vw;
+  max-height:85vh;
+  width:auto;
+  height:auto;
+  margin:0 auto;
+  box-shadow:0 8px 40px rgba(0,0,0,.45);
+  background:#0b1f3a;
+}
+.fmap-lightbox figcaption{
+  color:#dbe4f3;
+  font-size:.9rem;
+  line-height:1.5;
+  margin:.75rem auto 0;
+  max-width:70ch;
+}
+.fmap-close{
+  position:fixed;
+  top:16px;
+  right:16px;
+  z-index:201;
+  background:var(--gold);
+  color:var(--navy)!important;
+  font-family:var(--ui);
+  font-weight:700;
+  text-decoration:none;
+  padding:.55em 1em;
+  border-radius:999px;
+  border:2px solid var(--gold);
+}
+.fmap-close:hover{background:var(--gold2)}
+.fmap-close:focus-visible{outline:3px solid #fff;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){
+  .fmap-lightbox:target{scroll-behavior:auto}
+}
