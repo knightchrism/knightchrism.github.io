@@ -36,7 +36,7 @@
   const toast = (m) => { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 7000); };
 
   const state = { dates: [], idx: 0, theater: 'ukraine', cats: new Set(Object.keys(CATS)), days: {}, selected: null, prevDays: true, tab: 'brief' };
-  let warLayers = null;
+  let warLayers = null, warFront = null, warSat = null;
 
   // ---------- viewer ----------
   const viewer = new C.Viewer('globe', {
@@ -267,7 +267,7 @@
     const evs = day.events.filter((e) => e.theater === state.theater);
     if (!evs.length) h += '<div class="quiet">No sourced events logged for this theater on this day. That means none were found in the sources checked &mdash; not that nothing happened.</div>';
     if (state.theater === 'ukraine' && day.external_links && day.external_links.ukraine) {
-      h += '<h3>Front line (external)</h3><p class="kicker">This prototype does not draw a front line: the available daily front-line datasets are not openly licensed for commercial reuse. Open them at the source:</p>' + srcLinks(day.external_links.ukraine);
+      h += '<h3>Front line</h3><p class="kicker">GeoKnight&rsquo;s own sourced front line is a <b>pilot</b> for the Pokrovsk&ndash;Myrnohrad sector only (toggle &ldquo;Front line (GeoKnight, pilot)&rdquo;). Third-party daily front-line datasets are not openly licensed for commercial reuse, so for the rest of the front open them at the source:</p>' + srcLinks(day.external_links.ukraine);
     }
     h += '<h3>How to read this</h3><p class="kicker">Each marker is one reported event with its own source link. <b style="color:#c9a227">CLAIM</b> = a statement by a party to the conflict (Ukraine, Russia, IDF, IRGC, Houthis, etc.), not independently verified. Markers with coarse locations are placeholders, shown with an uncertainty ring when selected.</p>';
     $('pane-brief').innerHTML = h;
@@ -290,7 +290,9 @@
       '<h3>Labels</h3><p class="kicker"><b style="color:#c9a227">CLAIM</b> statement by a party to the conflict, unverified &middot; <b>Independent assessment</b> analyst finding &middot; <b>Media report</b> &middot; <b>Official statement</b> from a non-belligerent body. Confidence (high / medium / low) reflects source quality and corroboration.</p>' +
       '<h3>Boundaries and labels</h3><p class="kicker">Country borders and names come from <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> 1:10m (public domain), using the default <b>de facto</b> view &mdash; who NE codes as administering a place today, not a legal recognition map. Solid pale lines are ordinary international land boundaries. <b>Dashed gold lines</b> are boundaries NE classifies as disputed, breakaway, a line of control, or indefinite, plus outlines of Crimea, the Golan Heights, the West Bank and Gaza, Kosovo, Northern Cyprus, Abkhazia, South Ossetia and Transnistria. In that de facto view Crimea is drawn with Russia; we dash its outline and label it &ldquo;Crimea (disputed)&rdquo;. NE still ships 2014-era Donetsk/Luhansk breakaway polygons; those are <b>not drawn</b>, because they are not a current front line. Province lines appear as you zoom in (Ukraine, Russia&rsquo;s border oblasts, Israel/Palestine, Lebanon, Syria, Iran, Estonia, Lithuania). Labels are collision-aware and thin out at globe scale. See <code>layers/README.md</code>.</p>' +
       '<h3>Major sites</h3><p class="kicker">Capitals and major cities are Natural Earth populated places. Nuclear plants, ports, chokepoints and named air bases are pinned from <b>Wikidata coordinates (CC0)</b>, each with a source link. Cape Chauda is the cape, not a sourced airfield point. No coordinates were invented.</p>' +
-      '<h3>Limits</h3><p class="kicker">Not for operational use. Locations are geocoded to the named place; precision is shown on each card. Casualty figures are as reported and change. Terrain is a coarse (2&ndash;4&nbsp;km) elevation model with adjustable vertical exaggeration, for context only. There is no front-line layer in this tool.</p>' +
+      '<h3>Limits</h3><p class="kicker">Not for operational use. Locations are geocoded to the named place; precision is shown on each card. Casualty figures are as reported and change. Terrain is a coarse (2&ndash;4&nbsp;km) elevation model with adjustable vertical exaggeration, for context only. The front-line layer is a <b>pilot</b> for the Pokrovsk&ndash;Myrnohrad sector only.</p>' +
+      '<h3>Front line (GeoKnight, pilot)</h3><p class="kicker">GeoKnight GIS draws its own contact line from dated, sourced claims about individual settlements (settlement points from OpenStreetMap, ODbL). Each settlement and line segment carries an A&ndash;D confidence grade and its source links; infiltration never counts as control. No geometry from DeepState, ISW/CTP maps, Military Summary or ACLED is used. Method: <code>layers/frontline/METHODOLOGY.md</code>. &copy; GeoKnight GIS 2026.</p>' +
+      '<h3>Satellite evidence (pilot sector)</h3><p class="kicker">Under &ldquo;Satellite evidence&rdquo;: Sentinel-1 radar change (both polarisations, &ge;3&nbsp;dB local change), a Sentinel-2 before/after image with a swipe, a Sentinel-2 burn signal (dNBR) and NASA FIRMS fire hotspots from the last 7 days. An &ldquo;S&rdquo; on a settlement or segment means one of these lies within 1.5&nbsp;km. It is supporting context only, never proof of control: 10&ndash;20&nbsp;m pixels show no troops or vehicles, and rain, frost and farm work also change the signal. Contains modified Copernicus Sentinel data 2026. We acknowledge the use of data from NASA FIRMS, part of NASA ESDIS.</p>' +
       '<h3>Data licences &amp; credits</h3><p class="kicker">Imagery: EOxCloudless (Sentinel-2, 2016) &ndash; CC BY 4.0, &copy; EOX IT Services GmbH, contains modified Copernicus Sentinel data 2016 &amp; 2017. Fallback: ' + OSM_CREDIT + '. Terrain: AWS Terrain Tiles. Boundaries and place names: Made with Natural Earth (public domain). Site coordinates: Wikidata (CC0). Globe engine: CesiumJS (Apache 2.0). Prototype by GeoKnight GIS.</p>';
   }
 
@@ -324,6 +326,10 @@
   }
   function pickId(p) {
     if (!C.defined(p)) return null;
+    const fh = warFront && warFront.pick(p);
+    if (fh) return { type: 'front', hit: fh };
+    const sh = warSat && warSat.pick(p);
+    if (sh) return { type: 'sat', hit: sh };
     if (p.id && p.id.properties && p.id.properties.ev) return { type: 'event', ev: p.id.properties.ev.getValue() };
     const raw = (p.id && p.id._id) || p.id || (p.primitive && p.id);
     const sid = warLayers && warLayers.pickSite(typeof raw === 'string' ? raw : (raw && raw.id));
@@ -335,17 +341,55 @@
     return null;
   }
   const handler = new C.ScreenSpaceEventHandler(viewer.canvas);
-  handler.setInputAction((click) => {
-    const hit = pickId(scene.pick(click.position));
-    if (!hit) return;
+  // Click: drill-pick so a settlement dot or satellite polygon under an event marker stays reachable.
+  // Several distinct things under the cursor -> a small chooser.
+  function openHit(hit) {
+    hideChooser();
     if (hit.type === 'event') { if (warLayers) warLayers.clearSite(); selectEvent(hit.ev, false); }
+    else if (hit.type === 'front') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warFront.open(hit.hit); }
     else if (hit.type === 'site') { state.selected = null; ring.show = false; refreshSelectedIcon(); warLayers.openSite(hit.site); }
+    else if (hit.type === 'sat') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warSat.open(hit.hit); }
+  }
+  function hitKey(h) {
+    if (h.type === 'event') return 'ev:' + h.ev.id;
+    if (h.type === 'site') return 'site:' + h.site.id;
+    if (h.type === 'sat') return warSat.hitKey(h.hit);
+    return 'fr:' + (warFront ? warFront.hitKey(h.hit) : '');
+  }
+  function hitLabel(h) {
+    if (h.type === 'event') return 'Event: ' + h.ev.place;
+    if (h.type === 'site') return 'Site: ' + h.site.name;
+    if (h.type === 'sat') return warSat.hitLabel(h.hit);
+    return warFront ? warFront.hitLabel(h.hit) : 'Front line';
+  }
+  function hideChooser() { const m = $('pickMenu'); if (m) m.hidden = true; }
+  function showChooser(hits, pos) {
+    let m = $('pickMenu');
+    if (!m) { m = document.createElement('div'); m.id = 'pickMenu'; m.setAttribute('role', 'menu'); $('mapwrap').appendChild(m); }
+    m.innerHTML = '<div class="kicker">Several items here:</div>' + hits.map((h, i) => '<button type="button" role="menuitem" data-i="' + i + '">' + esc(hitLabel(h)) + '</button>').join('');
+    m.querySelectorAll('button').forEach((b) => { b.onclick = () => openHit(hits[+b.dataset.i]); });
+    const cw = viewer.canvas.clientWidth, ch = viewer.canvas.clientHeight;
+    m.style.left = Math.min(pos.x + 8, cw - 240) + 'px'; m.style.top = Math.min(pos.y + 8, ch - 40 - 34 * hits.length) + 'px';
+    m.hidden = false;
+  }
+  handler.setInputAction((click) => {
+    const picks = scene.drillPick(click.position, 10, 6, 6);
+    const all = [], seen = new Set();
+    picks.forEach((p) => { const h = pickId(p); if (!h) return; const k = hitKey(h); if (seen.has(k)) return; seen.add(k); all.push(h); });
+    const isBg = (h) => (h.type === 'front' && warFront && warFront.isBackground(h.hit)) || (h.type === 'sat' && warSat && warSat.isBackground(h.hit));
+    const isGray = (h) => h.type === 'front' && warFront && warFront.isBackground(h.hit);
+    // Points, segments, events and sites first; satellite polygons next; the gray zone only if nothing else is there.
+    let hits = all.filter((h) => !isBg(h));
+    if (!hits.length) hits = all.filter((h) => isBg(h) && !isGray(h));
+    if (!hits.length) hits = all.filter(isGray).slice(0, 1);
+    if (!hits.length) { hideChooser(); return; }
+    if (hits.length === 1) openHit(hits[0]); else showChooser(hits, click.position);
   }, C.ScreenSpaceEventType.LEFT_CLICK);
   handler.setInputAction((m) => {
     const hit = pickId(scene.pick(m.endPosition));
     viewer.canvas.style.cursor = hit ? 'pointer' : 'default';
   }, C.ScreenSpaceEventType.MOUSE_MOVE);
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeCard(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeCard(); hideChooser(); } });
 
   // ---------- data ----------
   async function load() {
@@ -366,8 +410,14 @@
     if (window.WarLayers) {
       warLayers = window.WarLayers.init(viewer, { toast: toast, onSiteOpen: function () { /* event card replaced */ } });
     }
+    if (window.WarFront) {
+      warFront = window.WarFront.init(viewer, { toast: toast });
+    }
+    if (window.WarSat) {
+      warSat = window.WarSat.init(viewer, { toast: toast });
+    }
     window.__ready = true;
   }
-  window.__app = { viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; } };
+  window.__app = { openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; } };
   load();
 })();

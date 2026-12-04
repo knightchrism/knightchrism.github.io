@@ -1,0 +1,181 @@
+{
+ "sector": "pokrovsk",
+ "run_utc": "2026-12-04T16:06:29+00:00",
+ "bbox": [
+  36.6761,
+  47.9747,
+  37.6239,
+  48.6053
+ ],
+ "grid": {
+  "crs": "EPSG:32637",
+  "res_m": 20,
+  "w": 3600,
+  "h": 3590
+ },
+ "attribution": [
+  "Contains modified Copernicus Sentinel data 2026",
+  "Sentinel-1 RTC: Microsoft Planetary Computer",
+  "Sentinel-2 L2A: Element84 Earth Search (AWS Open Data)",
+  "NASA FIRMS (VIIRS/MODIS active fire data)"
+ ],
+ "sentinel1": {
+  "track": {
+   "orbit_state": "ascending",
+   "relative_orbit": 43
+  },
+  "after": "2026-11-23",
+  "after_items": [
+   "S1C_IW_GRDH_1SDV_20261123T151959_20261123T152024_010466_014EAC_rtc",
+   "S1C_IW_GRDH_1SDV_20261123T151934_20261123T151959_010466_014EAC_rtc"
+  ],
+  "pairs": [
+   {
+    "period": "recent",
+    "before": "2026-11-17",
+    "before_items": [
+     "S1D_IW_GRDH_1SDV_20261117T152012_20261117T152037_005509_00A889_rtc",
+     "S1D_IW_GRDH_1SDV_20261117T151947_20261117T152012_005509_00A889_rtc"
+    ],
+    "clusters": 6,
+    "near_line": 1,
+    "regional_shift_vv_db": 0.68,
+    "vv_std_db": 0.64,
+    "local_vv_std_db": 0.59,
+    "frac_flagged_raw": 0.0002,
+    "frac_flagged": 0.0
+   },
+   {
+    "period": "month",
+    "before": "2026-10-30",
+    "before_items": [
+     "S1C_IW_GRDH_1SDV_20261030T151959_20261030T152024_010116_01430D_rtc",
+     "S1C_IW_GRDH_1SDV_20261030T151934_20261030T151959_010116_01430D_rtc"
+    ],
+    "clusters": 820,
+    "near_line": 26,
+    "regional_shift_vv_db": 2.46,
+    "vv_std_db": 1.73,
+    "local_vv_std_db": 1.4,
+    "frac_flagged_raw": 0.2411,
+    "frac_flagged": 0.004
+   }
+  ]
+ },
+ "sentinel2": {
+  "candidates": [
+   {
+    "date": "2026-12-01",
+    "clear_frac": 0.998,
+    "data_frac": 0.925
+   },
+   {
+    "date": "2026-10-27",
+    "clear_frac": 0.647,
+    "data_frac": 0.923
+   },
+   {
+    "date": "2026-10-26",
+    "clear_frac": 0.77,
+    "data_frac": 1.0
+   }
+  ],
+  "after": {
+   "date": "2026-12-01",
+   "items": [
+    "S2B_36UYU_20261201_0_L2A",
+    "S2B_37UCP_20261201_0_L2A",
+    "S2B_36UYV_20261201_0_L2A"
+   ],
+   "clear_frac": 0.998,
+   "snow_frac": 0.025
+  },
+  "after_image": {
+   "width": 1760,
+   "height": 1760,
+   "cached": true
+  },
+  "before": {
+   "date": "2026-10-26",
+   "items": [
+    "S2A_36UYU_20261026_0_L2A",
+    "S2A_37UCP_20261026_1_L2A",
+    "S2A_36UYV_20261026_1_L2A"
+   ],
+   "clear_frac": 0.77,
+   "snow_frac": 0.0
+  },
+  "before_image": {
+   "width": 1760,
+   "height": 1760,
+   "cached": true
+  },
+  "dnbr": {
+   "threshold": 0.27,
+   "regional_median": 0.1,
+   "method": "dNBR and local anomaly (minus 2 km mean) both >= threshold",
+   "clusters": 98,
+   "near_line": 11,
+   "frac_flagged": 0.0041
+  }
+ },
+ "firms": {
+  "status": [
+   {
+    "sensor": "VIIRS NOAA-20",
+    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-20-viirs-c2/csv/J1_VIIRS_C2_Russia_Asia_7d.csv",
+    "rows": 58607,
+    "in_aoi": 1
+   },
+   {
+    "sensor": "VIIRS NOAA-21",
+    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/noaa-21-viirs-c2/csv/J2_VIIRS_C2_Russia_Asia_7d.csv",
+    "rows": 55966,
+    "in_aoi": 0
+   },
+   {
+    "sensor": "VIIRS S-NPP",
+    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/suomi-npp-viirs-c2/csv/SUOMI_VIIRS_C2_Russia_Asia_7d.csv",
+    "rows": 0,
+    "in_aoi": 0
+   },
+   {
+    "sensor": "MODIS",
+    "url": "https://firms.modaps.eosdis.nasa.gov/data/active_fire/modis-c6.1/csv/MODIS_C6_1_Russia_Asia_7d.csv",
+    "rows": 6628,
+    "in_aoi": 0
+   }
+  ],
+  "hotspots": 1,
+  "note": "Public 7-day regional NRT CSVs (no MAP_KEY). 375 m (VIIRS) / 1 km (MODIS) pixels."
+ },
+ "annotated": {
+  "settlements_with_S": 15,
+  "segments_with_S": 10,
+  "line_file": "pokrovsk_2026-12-04.geojson"
+ },
+ "outputs": {
+  "firms.geojson": 544,
+  "meta.json": 4643,
+  "s1_change.geojson": 124190,
+  "s2_after.jpg": 563614,
+  "s2_before.jpg": 479342,
+  "s2_dnbr.geojson": 123196
+ },
+ "runtime_s": 19.2,
+ "log": [
+  "11:06:30 S1 track ('ascending', 43) after 2026-11-23 before 2026-11-17 baseline 2026-10-30",
+  "11:06:31 S1 after read",
+  "11:06:32 S1 recent 2026-11-17 read",
+  "11:06:36 S1 recent clusters 6 near 1 {'regional_shift_vv_db': 0.68, 'vv_std_db': 0.64, 'local_vv_std_db': 0.59, 'frac_flagged_raw': 0.0002, 'frac_flagged': 0.0}",
+  "11:06:36 S1 month 2026-10-30 read",
+  "11:06:40 S1 month clusters 820 near 26 {'regional_shift_vv_db': 2.46, 'vv_std_db': 1.73, 'local_vv_std_db': 1.4, 'frac_flagged_raw': 0.2411, 'frac_flagged': 0.004}",
+  "11:06:43 S2 candidate 2026-12-01 clear 0.998",
+  "11:06:44 S2 before candidate 2026-10-27 clear 0.647",
+  "11:06:45 S2 before candidate 2026-10-26 clear 0.77",
+  "11:06:45 S2 after image",
+  "11:06:45 S2 before image",
+  "11:06:47 S2 dNBR clusters 98 near 11",
+  "11:06:48 FIRMS hotspots 1"
+ ]
+}
