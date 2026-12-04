@@ -1,0 +1,10 @@
+/* GeoKnight GIS brief look for full-screen demo app chrome (war update).
+   Chrome only: header, tabs, buttons and panel headings. The map/globe and its Home button are unchanged. */
+@font-face{font-family:"Libre Baskerville";font-style:normal;font-weight:400 700;font-display:swap;src:url("/assets/fonts/libre-baskerville-latin.woff2") format("woff2")}
+#top{border-bottom:3px solid #c9a227}
+#top h1{font-family:"Libre Baskerville",Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:0;font-size:clamp(1.15rem,2.2vw,1.7rem)}
+.brand-name{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem}
+.tbtn{border-radius:4px;text-transform:uppercase;letter-spacing:.08em;font-size:.72rem}
+.tabs button{text-transform:uppercase;letter-spacing:.1em;font-size:.74rem}
+.dayhead{letter-spacing:.16em;color:#c9a227}
+#card h2,#card h3,.pane h2,.pane h3{font-family:"Libre Baskerville",Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:0}

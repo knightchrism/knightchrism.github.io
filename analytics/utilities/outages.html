@@ -13,57 +13,81 @@ description: "Frequency trends, heavy-tail size analysis and causes of U.S. powe
   <meta name="theme-color" content="#0b1f3a">
 {% include head-meta.html %}
   <link rel="stylesheet" href="css/dashboards.css">
+  <link rel="stylesheet" href="/assets/css/brief-analytics.css?v=20261204brief">
 </head>
-<body>
+<body class="brief" data-meta="data/meta.json" data-sources="oe417">
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap navin">
       <a class="brand" href="https://geoknightgis.com/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"> GeoKnight <b>GIS</b></a>
       <nav aria-label="Dashboards"></nav>
+      <a class="brief-btn" href="/request.html?plan=Utilities%20%26%20Infrastructure">Start a project</a>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <p id="page-error" class="callout warn" hidden></p>
-    <section class="pagehead">
+  <main id="main">
+    <section class="brief-hero" aria-labelledby="page-title"><div class="wrap">
       <p class="crumb"><a href="index.html">← All utilities dashboards</a></p>
-      <h1>Major power outages: how often, how big, why</h1>
+      <p class="brief-eyebrow">Utilities &amp; Infrastructure · Analysis</p>
+      <h1 id="page-title">Major power outages: how often, how big, why</h1>
+      <p class="brief-date" id="brief-date"></p>
+      <p class="brief-by">GeoKnight GIS · Geographer, U.S. Army Corps of Engineers (former)</p>
       <p class="lead">Every DOE emergency report of an outage hitting 50,000 or more customers, 2002 to 2025. Count models, tail fits and cause trends.</p>
-    </section>
+    </div></section>
+    <nav class="brief-jump" id="brief-jump" aria-label="Jump to section" hidden><div class="wrap"></div></nav>
+    <div class="brief-body"><div class="wrap brief-grid">
+      <div class="brief-main">
+    <p id="page-error" class="callout warn" hidden></p>
     <div class="kpis"><div class="kpi" id="kpi-events"><b>—</b><span>Major outage reports, 2002–2025</span></div><div class="kpi" id="kpi-rate"><b>—</b><span>Reports a year, 2021–2025</span></div><div class="kpi" id="kpi-weather"><b>—</b><span>Share caused by weather</span></div></div>
     <h2 class="findings-h">Key findings</h2>
     <ul class="findings" id="findings"></ul>
-    <section class="card">
-      <h2 id="freq-headline">Are major outages getting more common?</h2>
+    <section class="card fig" id="fig-freq" data-jump="Frequency">
+      <div class="fig-bar"><h2 id="freq-headline">Are major outages getting more common?</h2><span class="fig-tag">Figure 1</span></div>
+      <div class="fig-body">
       <p class="sub">Reports per year of outages affecting 50,000+ customers, with a negative binomial trend and its 95% confidence band.</p>
       <div class="chart-box tall" id="chart-freq" role="img" aria-label="Are major outages getting more common?"></div>
       <p class="n-line" id="freq-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="freq-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="freq-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
-    <section class="card">
-      <h2 id="tail-headline">A few giant outages, many medium ones</h2>
+    <section class="card fig" id="fig-tail" data-jump="Size">
+      <div class="fig-bar"><h2 id="tail-headline">A few giant outages, many medium ones</h2><span class="fig-tag">Figure 2</span></div>
+      <div class="fig-body">
       <p class="sub">Share of events at least as large as each size (log-log). Straight line = power law, curve = lognormal.</p>
       <div class="chart-box tall" id="chart-tail" role="img" aria-label="A few giant outages, many medium ones"></div>
       <p class="n-line" id="tail-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="tail-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="tail-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
-    <section class="card">
-      <h2 id="cause-headline">Weather drives almost all of it</h2>
+    <section class="card fig" id="fig-cause" data-jump="Causes">
+      <div class="fig-bar"><h2 id="cause-headline">Weather drives almost all of it</h2><span class="fig-tag">Figure 3</span></div>
+      <div class="fig-body">
       <p class="sub">Major outage reports per year by cause, grouped from the event type DOE records.</p>
       <div class="chart-box " id="chart-cause" role="img" aria-label="Weather drives almost all of it"></div>
       <p class="n-line" id="cause-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="cause-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="cause-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
-    <section class="card">
-      <h2 id="size-headline">Equipment failures are rarer but not smaller</h2>
+    <section class="card fig" id="fig-size" data-jump="Equipment">
+      <div class="fig-bar"><h2 id="size-headline">Equipment failures are rarer but not smaller</h2><span class="fig-tag">Figure 4</span></div>
+      <div class="fig-body">
       <p class="sub">Customers affected per event, weather against equipment and grid operations (log scale).</p>
       <div class="chart-box short" id="chart-size" role="img" aria-label="Equipment failures are rarer but not smaller"></div>
       <p class="n-line" id="size-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="size-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="size-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
     <details class="notes" id="data-notes"></details>
+      </div>
+      <aside class="brief-side" aria-label="Sources and related">
+          <div class="side-block" id="brief-sources" hidden><p class="side-h">Sources</p><div class="side-list"></div><p class="side-more"><a href="#data-notes">Data notes and terms</a></p></div>
+          <div class="side-block" id="brief-related" hidden><p class="side-h">Related</p><div class="side-list"></div></div>
+          <div class="side-block side-cta"><p class="side-h">Work with us</p><p>Custom analytics and maps built around your data.</p><a class="brief-btn" href="/request.html?plan=Utilities%20%26%20Infrastructure">Start a project</a></div>
+        </aside>
+    </div></div>
   </main>
   <footer class="foot" id="site-footer"></footer>
   <script src="vendor/echarts.min.js"></script>
+  <script src="/assets/js/brief.js?v=20261204brief"></script>
   <script src="js/common.js"></script>
   <script src="js/charts.js"></script>
   <script src="js/outages.js"></script>

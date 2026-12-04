@@ -13,65 +13,91 @@ description: "SAIDI trends, distributions, rankings and a Florida vs national co
   <meta name="theme-color" content="#0b1f3a">
 {% include head-meta.html %}
   <link rel="stylesheet" href="css/dashboards.css">
+  <link rel="stylesheet" href="/assets/css/brief-analytics.css?v=20261204brief">
 </head>
-<body>
+<body class="brief" data-meta="data/meta.json" data-sources="rel">
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap navin">
       <a class="brand" href="https://geoknightgis.com/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"> GeoKnight <b>GIS</b></a>
       <nav aria-label="Dashboards"></nav>
+      <a class="brief-btn" href="/request.html?plan=Utilities%20%26%20Infrastructure">Start a project</a>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <p id="page-error" class="callout warn" hidden></p>
-    <section class="pagehead">
+  <main id="main">
+    <section class="brief-hero" aria-labelledby="page-title"><div class="wrap">
       <p class="crumb"><a href="index.html">← All utilities dashboards</a></p>
-      <h1>Grid reliability: U.S. utilities and Florida</h1>
+      <p class="brief-eyebrow">Utilities &amp; Infrastructure · Analysis</p>
+      <h1 id="page-title">Grid reliability: U.S. utilities and Florida</h1>
+      <p class="brief-date" id="brief-date"></p>
+      <p class="brief-by">GeoKnight GIS · Geographer, U.S. Army Corps of Engineers (former)</p>
       <p class="lead">Average outage minutes per customer (SAIDI) for every utility reporting to EIA, 2013 to 2025, with and without major event days.</p>
-    </section>
+    </div></section>
+    <nav class="brief-jump" id="brief-jump" aria-label="Jump to section" hidden><div class="wrap"></div></nav>
+    <div class="brief-body"><div class="wrap brief-grid">
+      <div class="brief-main">
+    <p id="page-error" class="callout warn" hidden></p>
     <div class="kpis"><div class="kpi" id="kpi-us"><b>—</b><span>U.S. outage minutes per customer, 2025, without major events</span></div><div class="kpi" id="kpi-fl"><b>—</b><span>Florida, same measure</span></div><div class="kpi" id="kpi-utils"><b>—</b><span>Utilities compared in 2025</span></div></div>
     <h2 class="findings-h">Key findings</h2>
     <ul class="findings" id="findings"></ul>
-    <section class="card">
-      <h2 id="trend-headline">Everyday outages: U.S. up, Florida down</h2>
+    <section class="card fig" id="fig-trend" data-jump="Trend">
+      <div class="fig-bar"><h2 id="trend-headline">Everyday outages: U.S. up, Florida down</h2><span class="fig-tag">Figure 1</span></div>
+      <div class="fig-body">
       <p class="sub">Customer-weighted SAIDI without major event days, with least-squares trends and 95% confidence bands.</p>
       <div class="chart-box tall" id="chart-trend" role="img" aria-label="Everyday outages: U.S. up, Florida down"></div>
       <p class="n-line" id="trend-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="trend-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="trend-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
-    <section class="card">
-      <h2 id="med-headline">Hurricane years swamp everything else</h2>
+    <section class="card fig" id="fig-med" data-jump="Hurricane years">
+      <div class="fig-bar"><h2 id="med-headline">Hurricane years swamp everything else</h2><span class="fig-tag">Figure 2</span></div>
+      <div class="fig-body">
       <p class="sub">Customer-weighted SAIDI including major event days (log scale). Florida spikes in 2017, 2022 and 2024.</p>
       <div class="chart-box tall" id="chart-med" role="img" aria-label="Hurricane years swamp everything else"></div>
       <p class="n-line" id="med-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="med-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="med-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
-    <section class="card">
-      <h2 id="dist-headline">Florida utilities against the rest of the U.S.</h2>
+    <section class="card fig" id="fig-dist" data-jump="Florida vs U.S.">
+      <div class="fig-bar"><h2 id="dist-headline">Florida utilities against the rest of the U.S.</h2><span class="fig-tag">Figure 3</span></div>
+      <div class="fig-body">
       <p class="sub">2025 SAIDI per utility: box plots (top) and density curves (bottom), log scale.</p>
       <div class="map-toolbar"><div class="seg" role="group" aria-label="Measure"><button type="button" id="dist-x" aria-pressed="true">Without major events</button><button type="button" id="dist-w" aria-pressed="false">With major events</button></div></div>
       <div class="chart-box tall" id="chart-dist" role="img" aria-label="Florida utilities against the rest of the U.S."></div>
       <p class="n-line" id="dist-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="dist-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="dist-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
-    <section class="card">
-      <h2 id="z-headline">How each Florida utility scores</h2>
+    <section class="card fig" id="fig-z" data-jump="Utility scores">
+      <div class="fig-bar"><h2 id="z-headline">How each Florida utility scores</h2><span class="fig-tag">Figure 4</span></div>
+      <div class="fig-body">
       <p class="sub">2025 z-score of log SAIDI without major events against all U.S. utilities. Below zero is better than average.</p>
       <div class="chart-box xtall" id="chart-z" role="img" aria-label="How each Florida utility scores"></div>
       <p class="n-line" id="z-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="z-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="z-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
-    <section class="card">
-      <h2 id="heat-headline">Florida's largest utilities, year by year</h2>
+    <section class="card fig" id="fig-heat" data-jump="Heatmap">
+      <div class="fig-bar"><h2 id="heat-headline">Florida's largest utilities, year by year</h2><span class="fig-tag">Figure 5</span></div>
+      <div class="fig-body">
       <p class="sub">z-score of log SAIDI with major event days against all U.S. utilities that year. Gold is worse than average, blue better.</p>
       <div class="chart-box heat" id="chart-heat" role="img" aria-label="Florida's largest utilities, year by year"></div>
       <p class="n-line" id="heat-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="heat-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="heat-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
     <details class="notes" id="data-notes"></details>
+      </div>
+      <aside class="brief-side" aria-label="Sources and related">
+          <div class="side-block" id="brief-sources" hidden><p class="side-h">Sources</p><div class="side-list"></div><p class="side-more"><a href="#data-notes">Data notes and terms</a></p></div>
+          <div class="side-block" id="brief-related" hidden><p class="side-h">Related</p><div class="side-list"></div></div>
+          <div class="side-block side-cta"><p class="side-h">Work with us</p><p>Custom analytics and maps built around your data.</p><a class="brief-btn" href="/request.html?plan=Utilities%20%26%20Infrastructure">Start a project</a></div>
+        </aside>
+    </div></div>
   </main>
   <footer class="foot" id="site-footer"></footer>
   <script src="vendor/echarts.min.js"></script>
+  <script src="/assets/js/brief.js?v=20261204brief"></script>
   <script src="js/common.js"></script>
   <script src="js/charts.js"></script>
   <script src="js/reliability.js"></script>
