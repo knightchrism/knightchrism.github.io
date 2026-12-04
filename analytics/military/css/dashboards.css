@@ -176,3 +176,7 @@ td.num{text-align:right;font-variant-numeric:tabular-nums}
   .decade-play{min-width:0;width:100%}
 }
 @media (prefers-reduced-motion:reduce){.pick,details>summary::before{transition:none}.pick:hover{transform:none}}
+
+/* Site-wide development note */
+.devnote{background:#c9a227;color:#0b1f3a;text-align:center;font-size:.875rem;font-weight:600;line-height:1.4;padding:.4em .8em;letter-spacing:.01em}
+@media print{.devnote{display:none}}
