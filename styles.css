@@ -148,6 +148,8 @@ div.shot{cursor:default}
 .morehead{margin:2.2em 0 .8em;font-size:1.1rem;text-transform:uppercase;letter-spacing:.1em;color:var(--mu)}
 .more-row .mini h3{font-size:1rem}.more-row .mini .pad{padding:14px 16px}.more-row .mini p{margin:.3em 0}.more-row .mini .tags{margin:.5em 0}
 .more-row .mini .shot img{aspect-ratio:16/7}
+.more-row .mini.dash .shot img{aspect-ratio:16/9;object-fit:contain;background:#0b1f3a}
+.more-row .mini.dash:hover .shot img{transform:none}
 @media (max-width:900px){.featured{grid-template-columns:1fr}}
 /* ===== typography-sample: self-hosted fonts, one type scale, 8px spacing ===== */
 @font-face{font-family:"Inter";src:url(assets/fonts/inter-latin.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
