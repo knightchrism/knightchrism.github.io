@@ -1,0 +1,41 @@
+---
+layout: null
+permalink: /analytics/utilities/
+title: "Utilities & infrastructure analytics · GeoKnight GIS"
+description: "Advanced statistical charts on U.S. power outages, utility reliability and electricity prices, built from public DOE and EIA data."
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="theme-color" content="#0b1f3a">
+{% include head-meta.html %}
+  <link rel="stylesheet" href="css/dashboards.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="nav">
+    <div class="wrap navin">
+      <a class="brand" href="https://geoknightgis.com/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"> GeoKnight <b>GIS</b></a>
+      <nav aria-label="Dashboards"></nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    <p id="page-error" class="callout warn" hidden></p>
+    <section class="pagehead">
+      <p class="crumb"><a href="/solutions/data-analytics.html#utilities">← Data Analytics</a></p>
+      <h1>Utilities &amp; infrastructure analytics</h1>
+      <p class="lead">Three statistical showcases on public power-grid data: major outages, utility reliability and prices. Count models, tail fits, trend bands and regressions, with no maps.</p>
+    </section>
+    <div class="kpis"><div class="kpi" id="kpi-events"><b>—</b><span>Major outage reports analysed</span></div><div class="kpi" id="kpi-utils"><b>—</b><span>Utilities compared in 2025</span></div><div class="kpi" id="kpi-pages"><b>—</b><span>Dashboards</span></div></div>
+    <div class="cards"><a class="pick" href="outages.html"><h2>Major power outages</h2><img src="thumbs/outages.webp" alt="Bars of yearly U.S. outages affecting 50,000+ customers with a trend band, beside a log-log outage-size curve." width="1200" height="675" loading="lazy"><p id="pick-outages">&nbsp;</p><span class="go">Open dashboard →</span></a><a class="pick" href="reliability.html"><h2>Grid reliability by utility</h2><img src="thumbs/reliability.webp" alt="U.S. and Florida outage minutes per customer since 2013 with trend bands." width="1200" height="675" loading="lazy"><p id="pick-reliability">&nbsp;</p><span class="go">Open dashboard →</span></a><a class="pick" href="prices.html"><h2>Prices vs reliability</h2><img src="thumbs/prices.webp" alt="Scatter of state electricity prices against outage minutes with a flat regression line." width="1200" height="675" loading="lazy"><p id="pick-prices">&nbsp;</p><span class="go">Open dashboard →</span></a></div>
+    <p class="n-line">Public sources only: U.S. Department of Energy OE-417 emergency incident reports and the U.S. Energy Information Administration EIA-861 annual utility survey. Utility and state totals only, no customer data.</p>
+    <details class="notes" id="data-notes"></details>
+  </main>
+  <footer class="foot" id="site-footer"></footer>
+  <script src="js/common.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

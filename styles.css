@@ -10,7 +10,7 @@ code{font:.9em ui-monospace,SFMono-Regular,Menlo,monospace;background:#eef1f6;pa
 .nav{position:sticky;top:0;z-index:5;background:var(--navy);border-bottom:3px solid var(--gold)}
 .navin{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:64px;flex-wrap:wrap}
 .brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:700;font-size:1.1rem}.brand b{color:var(--gold2)}.brand:hover{color:#fff}
-.mark{display:inline-grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--gold);color:var(--navy);font-size:.8rem;font-weight:800}
+.brand-logo{display:block;flex:none;width:auto;height:40px}
 .nav nav{display:flex;align-items:center;gap:4px 18px;flex-wrap:wrap}.nav nav a{color:#dbe4f3;text-decoration:none;font-weight:500}
 .nav nav a[aria-current]{color:var(--gold2);text-decoration:underline;text-decoration-color:#c9a227;text-decoration-thickness:2px;text-underline-offset:.25em}.nav nav a:hover{color:#fff;text-decoration:none}
 .btn{display:inline-block;background:var(--gold);color:var(--navy)!important;font-weight:700;text-decoration:none;padding:.75em 1.3em;border-radius:999px;border:2px solid var(--gold);transition:background .15s}
@@ -645,7 +645,7 @@ html{font-size:16px}
     font-size:clamp(15px,calc(15px + (100vw - 1920px) * .00156),18px);
   }
   .brand{font-size:clamp(1.1rem,calc(1.1rem + (100vw - 1920px) * .0008),1.25rem)}
-  .mark{width:clamp(34px,calc(34px + (100vw - 1920px) * .0052),44px);height:clamp(34px,calc(34px + (100vw - 1920px) * .0052),44px);font-size:clamp(.8rem,.85rem,1rem)}
+  .brand-logo{height:clamp(40px,calc(40px + (100vw - 1920px) * .0063),52px)}
   .featbar{font-size:clamp(.95rem,calc(.95rem + (100vw - 1920px) * .0006),1.05rem)}
   .featbar-in{min-height:clamp(44px,calc(44px + (100vw - 1920px) * .0052),52px)}
   .btn,
