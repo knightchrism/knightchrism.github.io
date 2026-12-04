@@ -51,7 +51,8 @@
     "Varnhollow RPG map",
     "Vessarine isotype map",
     "Thalvarin Isles atlas plate",
-    "Beneath the First Coast block diagram"
+    "Beneath the First Coast block diagram",
+    "Beneath Sinkhole Alley block diagram"
   ];
   var ANALYTICS = [
     "Military Warfare History",
