@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://basemap.nationalmap.gov; connect-src 'self' https://basemap.nationalmap.gov; worker-src 'self' blob:; base-uri 'self'; form-action 'self'">
+<title>St. Johns River flood tracker: November 2026 record flooding | GeoKnight GIS</title>
+<meta name="description" content="Record November 2026 rain is still on the St. Johns River. A radar satellite shows about 46 km² of extra water from Lake Harney to Geneva on 29 November. Five gauges were in major flood on 4 December.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="St. Johns River flood tracker: November 2026 record flooding | GeoKnight GIS">
+<meta property="og:description" content="Record November 2026 rain is still on the St. Johns River. Radar on 29 November shows about 46 km² of extra water from Lake Harney to Geneva. Five gauges were in major flood on 4 December.">
+<meta property="og:url" content="https://geoknightgis.com/geospatial/st-johns-flood/">
+<meta property="og:image" content="https://geoknightgis.com/geospatial/st-johns-flood/img/card.webp">
+<meta property="og:image:type" content="image/webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:image:alt" content="Radar map of new floodwater on the St. Johns River, 29 November 2026. The largest area is between Lake Harney and Geneva.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="St. Johns River flood tracker: November 2026 record flooding | GeoKnight GIS">
+<meta name="twitter:description" content="Radar on 29 November shows about 46 km² of extra water from Lake Harney to Geneva. Five gauges were in major flood on 4 December.">
+<meta name="twitter:image" content="https://geoknightgis.com/geospatial/st-johns-flood/img/card.webp">
+<meta name="twitter:image:alt" content="Radar map of new floodwater on the St. Johns River, 29 November 2026. The largest area is between Lake Harney and Geneva.">
+<link rel="canonical" href="https://geoknightgis.com/geospatial/st-johns-flood/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261204note">
+<link rel="stylesheet" href="/assets/css/brief.css?v=20261204flood">
+<link rel="stylesheet" href="/assets/vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="flood.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/ai-agents.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1M9.5 12a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0z"/></svg><span class="navdd-txt"><b>AI Agents &amp; Automation</b><span>Custom agents that use your data, tools and maps.</span></span></a><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/integrations.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M10 7H7a4 4 0 1 0 0 8h3M14 7h3a4 4 0 1 1 0 8h-3M8 12h8"/></svg><span class="navdd-txt"><b>Integrations</b><span>Connect maps and data to the systems you already use.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/" aria-current="page"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="band pagehead">
+<div class="wrap">
+<p class="muted small"><a href="/solutions/geospatial.html">← Geospatial (GIS)</a></p>
+<p class="eyebrow gold">Geospatial (GIS) · Emergency Management &amp; Hazards</p>
+<h1>St. Johns River flood tracker: November 2026 record flooding</h1>
+<p class="lead">Record November rain is still sitting on the St. Johns River. A radar satellite that sees through clouds shows where the extra water was on 29 November, and the river gauges show it was still in major flood on 4 December.</p>
+<p class="flood-meta"><time datetime="2026-12-04">Data as of 4 December 2026</time> · Satellite scene <time datetime="2026-11-29T23:28:39Z">29 November 2026, 6:28 p.m. Eastern</time></p>
+<div class="flood-note">
+<p>This is a research preview, not an official flood map and not a warning. For forecasts, road closures and safety guidance, use the <a href="https://www.weather.gov/mlb/">National Weather Service in Melbourne</a> and your county emergency management office. River gauges: <a href="https://water.noaa.gov/">National Water Prediction Service</a>.</p>
+</div>
+</div>
+</section>
+
+<section class="band" id="overview">
+<div class="wrap">
+<div class="flood-prose">
+<h2>What happened</h2>
+<p>In November 2026, Florida’s east coast had two rounds of record rain. From 1 to 3 November, the National Weather Service office in Melbourne called the rain on the Treasure Coast and the Space Coast a 500- to 1,000-year rainfall. That is their way of saying the storm was extremely rare. A second round, from 17 to 20 November, dropped 24.26 inches near Cocoa Beach, according to National Weather Service reports.</p>
+<p>That water did not leave the St. Johns River quickly. On the morning of 4 December the river was in major flood at five gauges: Cocoa, Geneva, Sanford, DeLand and Astor. Major flood is the Weather Service’s highest flood category at these gauges.</p>
+<p>Sanford and DeLand were above the highest crests in the Weather Service list for those gauges. Sanford read 9.19 feet. Its listed crest is 8.96 feet, on 9 October 2022. DeLand read 6.5 feet. Its listed crest is 6.33 feet, on 11 October 2022.</p>
+<p>The other three gauges were also in major flood that morning. Cocoa was 17.68 feet. Geneva, at the gauge named St. Johns River above Lake Harney, was 12.57 feet. Astor was 4.26 feet. Astor’s listed crest is higher, 4.81 feet on 12 October 2024, so this is major flood there without a new record.</p>
+<p>Geneva is a special case. When the satellite passed on 29 November, that gauge read 13.01 feet, above its listed 2022 crest of 12.67 feet. By the morning of 4 December it had slipped to 12.57 feet, just under that crest, and it was still in major flood. Major flood at Geneva starts at 10 feet.</p>
+
+<h2>How we see it</h2>
+<p>Ordinary photo satellites could not see the ground. Clouds covered it. This page uses a free radar satellite, Sentinel-1. Radar can see the surface through clouds and at night.</p>
+<p>The satellite that covers this part of the river passes about every 12 days. The newest picture is from 29 November 2026, at about 6:28 p.m. Eastern. The next pass should be around 11 December, and this page will be updated after that picture is in.</p>
+<p>There was no pass between 17 November and 29 November. The second rise of the river, during and just after the 17–20 November rain, was never photographed.</p>
+
+<h2>What the map shows</h2>
+<p>The map compares 29 November with quieter days in August and September, when the river was lower. It counts water that is outside the usual river and lakes. The usual water is left out on purpose, so a lake that is always there is not called a flood.</p>
+<p>The biggest stretch of new floodwater is from Lake Harney to Geneva. On 29 November that stretch had 46.3 square kilometers of water beyond the normal river. That is about 18 square miles. Most of it, 41.6 square kilometers, is open water along the river. The gauge there read 13.01 feet, which is major flood.</p>
+<p>The other four stretches also had extra water, but less of it. At DeLand and at Astor the gauge was in major flood, yet the satellite mostly flagged wet plants, not a wide sheet of open water. The plant signal is less certain. The table under the pictures gives all five stretches.</p>
+</div>
+
+<figure class="flood-fig">
+<img src="img/latest-map.webp" width="2160" height="1530" alt="Five radar maps of the St. Johns River on 29 November 2026. Blue is the usual river and lakes. Cyan is new open floodwater. Orange is flooded plants. The largest cyan area runs from Lake Harney to Geneva. A small table lists the flooded area and gauge height for each stretch, and every gauge is in major flood.">
+<figcaption><strong>Where the extra water was on 29 November 2026.</strong> Blue is the usual river and lakes, and it is not counted as flooding. Cyan is new open water. Orange is a brighter radar return from plants, which can mean water standing under vegetation. The background is the radar picture itself. Contains modified Copernicus Sentinel data 2026.</figcaption>
+</figure>
+
+<figure class="flood-fig">
+<img src="img/recession-chart.webp" width="1430" height="1760" alt="Five charts, one for each river stretch, from mid-October to early December 2026. Bars show flooded area on each satellite pass, split into open water and flooded plants. A solid line is the river gauge. A dashed line is the National Weather Service forecast. Dotted lines mark action, minor, moderate and major flood heights. The tallest bar is Lake Harney to Geneva on 29 November.">
+<figcaption><strong>Flooded area and river height, mid-October through early December.</strong> Bars are the satellite passes. The solid line is the gauge. The dashed line is the National Weather Service forecast drawn for this chart on 4 December. Dotted lines are the action, minor, moderate and major flood heights. The gap in the bars from 17 to 29 November is a gap in the satellite passes, not a gap in the flood.</figcaption>
+</figure>
+
+<figure class="table-fig">
+<div class="table-scroll">
+<table class="flood-table fit">
+
+<thead>
+<tr>
+<th scope="col">River stretch</th>
+<th scope="col" class="num">Area</th>
+<th scope="col" class="num">Height</th>
+<th scope="col">Level</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">Upper basin, near Cocoa</th>
+<td class="num">13.6 km²</td>
+<td class="num">18.03 ft</td>
+<td class="cat">Major</td>
+</tr>
+<tr>
+<th scope="row">Lake Harney to Geneva</th>
+<td class="num">46.3 km²</td>
+<td class="num">13.01 ft</td>
+<td class="cat">Major</td>
+</tr>
+<tr>
+<th scope="row">Lake Jesup, near Sanford</th>
+<td class="num">7.8 km²</td>
+<td class="num">9.14 ft</td>
+<td class="cat">Major</td>
+</tr>
+<tr>
+<th scope="row">Lake Monroe, near DeLand</th>
+<td class="num">2.9 km²</td>
+<td class="num">6.42 ft</td>
+<td class="cat">Major</td>
+</tr>
+<tr>
+<th scope="row">Astor and Lake George</th>
+<td class="num">5.4 km²</td>
+<td class="num">4.32 ft</td>
+<td class="cat">Major</td>
+</tr>
+</tbody>
+</table>
+</div>
+<figcaption class="table-note">Five river stretches on 29 November 2026. Area is flooded land outside the usual river and lakes, in square kilometres. Height is the gauge, in feet. Level is the National Weather Service flood category. Areas are rounded to one decimal place, the same way the map rounds them. Exact values are in the technical section.</figcaption>
+</figure>
+
+<div class="flood-prose">
+<h2>Where the gauges are</h2>
+<p>The pins are the five river gauges used for this tracker. Select a pin for the 4 December reading and the 29 November flooded area. The five boxes used to measure each stretch are the panels in the satellite figure above. Their corner coordinates were not in the gauge files, so those boxes are not drawn on this live map.</p>
+</div>
+<div id="gauge-map" role="region" aria-label="Map of five St. Johns River gauges, from Cocoa to Astor"></div>
+<p class="map-legend"><span><i class="swatch" aria-hidden="true"></i> River gauge, in major flood on 4 December</span></p>
+<p class="small muted">Basemap: U.S. Geological Survey, The National Map. Gauge locations and 4 December readings: National Weather Service. If the map does not load, the list under it has the same five places.</p>
+<figure class="table-fig">
+<div class="table-scroll">
+<table class="flood-table fit">
+
+<thead>
+<tr>
+<th scope="col">Gauge</th>
+<th scope="col">County</th>
+<th scope="col" class="num">4 Dec height</th>
+<th scope="col">Flood level</th>
+<th scope="col" class="num">Forecast</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><a href="https://water.noaa.gov/gauges/cocf1">Near Cocoa</a></th>
+<td>Brevard</td>
+<td class="num">17.68 ft</td>
+<td>Major</td>
+<td class="num">17.7 ft</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://water.noaa.gov/gauges/genf1">Above Lake Harney (Geneva)</a></th>
+<td>Seminole</td>
+<td class="num">12.57 ft</td>
+<td>Major</td>
+<td class="num">12.6 ft</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://water.noaa.gov/gauges/snff1">Near Sanford</a></th>
+<td>Seminole</td>
+<td class="num">9.19 ft</td>
+<td>Major</td>
+<td class="num">9.2 ft</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://water.noaa.gov/gauges/dlaf1">Near DeLand</a></th>
+<td>Lake</td>
+<td class="num">6.5 ft</td>
+<td>Major</td>
+<td class="num">6.5 ft</td>
+</tr>
+<tr>
+<th scope="row"><a href="https://water.noaa.gov/gauges/astf1">At Astor</a></th>
+<td>Lake</td>
+<td class="num">4.26 ft</td>
+<td>Major</td>
+<td class="num">4.3 ft</td>
+</tr>
+</tbody>
+</table>
+</div>
+<figcaption class="table-note">The same five gauges, with the morning reading on 4 December 2026. Times are Eastern. Forecasts are the National Weather Service values for 1:00 p.m. Eastern that day, and every one was still major flood.</figcaption>
+</figure>
+
+<div class="flood-prose">
+<h2>What happens next</h2>
+<p>The river is expected to drop only slowly. On 4 December the Weather Service forecast for 1:00 p.m. Eastern was still major flood at all five gauges, and close to the morning readings: Cocoa 17.7 feet, Geneva 12.6, Sanford 9.2, DeLand 6.5 and Astor 4.3. Those forecasts are issued when the water is high. They are not a routine daily product. The dashed line on the chart is that forecast.</p>
+<p>The next radar pass is expected around 11 December 2026. This page will be updated when that picture has been processed. A pass after that would fall about 23 December.</p>
+
+<h2>Why it matters</h2>
+<p>A gauge says how high the river is at one point. The satellite says which stretches still have water on the land. Together they help counties, emergency managers and residents see where water is staying, including on days when clouds hide the ground from photo satellites.</p>
+<p>This is not a house-by-house flood map. It does not show water under a roof or under a dense tree canopy, and it does not replace a local evacuation order.</p>
+<p>The Weather Service keeps notes on what usually happens at these heights. At Cocoa, water enters low homes along the river in the Lake Poinsett area, in the Silver Pines subdivision in Rockledge, and in the Shakespeare Park area of Cocoa. Providence Road west of Cocoa can become impassable. At Geneva, State Road 46 can be covered near Jungle Road and Prevatt Road, and flooding reaches homes and marinas from above Lake Harney toward Lake Jesup. At Sanford, the waterfront and low areas in Seminole and Volusia counties are affected, including Sanford, Enterprise and Lake Monroe. At DeLand, the notes describe major flooding of structures and marinas along the river and around Hontoon Island. At Astor, water enters homes on canals and along the river, some roads become impassable, and the high water can last for weeks. Those notes describe the gauge height. They are not a count of buildings from the satellite.</p>
+<p>The five gauges sit in Brevard, Seminole and Lake counties. The Sanford and Astor notes also name places in Volusia County.</p>
+</div>
+
+<details class="tech" id="technical">
+<summary class="btn tech-toggle"><span class="when-closed">Read the in-depth technical analysis</span><span class="when-open">Hide the in-depth technical analysis</span></summary>
+<div class="tech-body flood-prose">
+<p class="tech-kicker">Methods and results</p>
+<h2>Scope and status</h2>
+<p>This is a preview-grade research product built on 4 December 2026. It is not an official inundation product, and it has no independent flood-extent validation for this event. Gauge stage is a point measurement. Mapped area is not a one-to-one function of stage.</p>
+<p>The processing code is not published with this page. What follows is the method, the scene inventory, and the per-reach results.</p>
+
+<h2>Study reaches and gauges</h2>
+<p>Five longitude–latitude boxes sit inside one Sentinel-1 relative-orbit 48 frame covering the St. Johns from Cocoa to Lake George. Each box is tied to one National Weather Service gauge. The boxes are not hydrologic basins, and the sum of the five flooded areas is not a whole-river total. Corner coordinates of the boxes were not in the gauge metadata used for this page, so the interactive map shows gauge locations only. The boxes are the five panels of the 29 November figure.</p>
+<figure class="table-fig">
+<div class="table-scroll">
+<table class="flood-table">
+
+<thead>
+<tr>
+<th scope="col">Reach</th>
+<th scope="col">Gauge</th>
+<th scope="col">USGS site</th>
+<th scope="col">County</th>
+<th scope="col" class="num">Box km²</th>
+<th scope="col" class="num">Floodplain km²</th>
+<th scope="col" class="num">Permanent water km²</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">R1 Upper basin / Cocoa</th>
+<td>COCF1, St. Johns River near Cocoa</td>
+<td>02232400</td>
+<td>Brevard</td>
+<td class="num">1271.2</td>
+<td class="num">904.9</td>
+<td class="num">134.2</td>
+</tr>
+<tr>
+<th scope="row">R2 Lake Harney / Geneva</th>
+<td>GENF1, St. Johns River above Lake Harney</td>
+<td>02234000</td>
+<td>Seminole</td>
+<td class="num">974.4</td>
+<td class="num">643.3</td>
+<td class="num">80.2</td>
+</tr>
+<tr>
+<th scope="row">R3 Lake Jesup / Sanford</th>
+<td>SNFF1, St. Johns River near Sanford</td>
+<td>02234500</td>
+<td>Seminole</td>
+<td class="num">525.5</td>
+<td class="num">219.4</td>
+<td class="num">101.4</td>
+</tr>
+<tr>
+<th scope="row">R4 Lake Monroe / DeLand</th>
+<td>DLAF1, St. Johns River near Deland</td>
+<td>02236000</td>
+<td>Lake</td>
+<td class="num">593.6</td>
+<td class="num">276.1</td>
+<td class="num">35.2</td>
+</tr>
+<tr>
+<th scope="row">R5 Astor / Lake George</th>
+<td>ASTF1, St. Johns River at Astor</td>
+<td>02236125</td>
+<td>Lake</td>
+<td class="num">969.0</td>
+<td class="num">350.1</td>
+<td class="num">236.9</td>
+</tr>
+</tbody>
+</table>
+</div>
+<figcaption class="table-note">Reach boxes and the gauges they use. Box area, analysed floodplain and permanent-water area are constant across the four processed dates. Valid fraction was 1.0 on every date.</figcaption>
+</figure>
+
+<h2>Satellite data</h2>
+<p>Scenes are Sentinel-1D Interferometric Wide Swath Ground Range Detected, high resolution (IW GRDH), dual polarisation VV and VH, relative orbit 48, ascending. Only Sentinel-1D has been acquiring this orbit over the area since late June 2026, so the revisit is about 12 days. Planetary Computer STAC collection <code>sentinel-1-grd</code> supplied the scenes. Collection <code>sentinel-1-rtc</code> did not exist for the 29 November 2026 scene, so every date, including the baseline, was processed with the same in-house calibration rather than mixing RTC and GRD.</p>
+<figure class="table-fig">
+<div class="table-scroll">
+<table class="flood-table">
+
+<thead>
+<tr>
+<th scope="col">Date</th>
+<th scope="col">Scene time (UTC)</th>
+<th scope="col">Scene identifier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row">24 October 2026</th>
+<td>23:28:40</td>
+<td><code>S1D_IW_GRDH_1SDV_20261024T232815_20261024T232840_005164_009CB7</code></td>
+</tr>
+<tr>
+<th scope="row">5 November 2026</th>
+<td>23:28:40</td>
+<td><code>S1D_IW_GRDH_1SDV_20261105T232815_20261105T232840_005339_00A2B4</code></td>
+</tr>
+<tr>
+<th scope="row">17 November 2026</th>
+<td>23:28:39</td>
+<td><code>S1D_IW_GRDH_1SDV_20261117T232814_20261117T232839_005514_00A8BD</code></td>
+</tr>
+<tr>
+<th scope="row">29 November 2026</th>
+<td>23:28:39</td>
+<td><code>S1D_IW_GRDH_1SDV_20261129T232814_20261129T232839_005689_00AED8</code></td>
+</tr>
+</tbody>
+</table>
+</div>
+<figcaption class="table-note">Orbit 48 scenes used for the time series. One scene covers all five reaches. Baseline scenes from 13 August, 25 August and 6 September 2026 were used only to build the reference image. Their scene identifiers are not in the results table.</figcaption>
+</figure>
+<p>There is no orbit-48 scene between 17 and 29 November. The second rainfall pulse and the rise that followed it (18–28 November) were not imaged. After 29 November the next expected acquisitions are 11 December and 23 December 2026. Planetary Computer ingest can lag the acquisition by a day or two.</p>
+
+<h2>Gauge stage, categories and forecasts</h2>
+<p>Stage is U.S. Geological Survey instantaneous gage height, parameter 00065, interpolated to the scene time at the reach gauge when a reading falls within two hours. National Weather Service flood categories and the stage forecast come from the National Water Prediction Service. On the dates checked, USGS and NWS stages agree. The forecast is the forecast available when the chart was drawn. It is not an archived forecast for the earlier dates, so the dashed line on the chart is a current forecast, not a hindcast.</p>
+<p>Category thresholds, in feet:</p>
+<figure class="table-fig">
+<div class="table-scroll">
+<table class="flood-table">
+
+<thead>
+<tr>
+<th scope="col">Gauge</th>
+<th scope="col" class="num">Action</th>
+<th scope="col" class="num">Minor</th>
+<th scope="col" class="num">Moderate</th>
+<th scope="col" class="num">Major</th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row">COCF1 Cocoa</th><td class="num">15.8</td><td class="num">16</td><td class="num">16.5</td><td class="num">17</td></tr>
+<tr><th scope="row">GENF1 Geneva</th><td class="num">6</td><td class="num">8</td><td class="num">9</td><td class="num">10</td></tr>
+<tr><th scope="row">SNFF1 Sanford</th><td class="num">4.2</td><td class="num">5.5</td><td class="num">7</td><td class="num">8</td></tr>
+<tr><th scope="row">DLAF1 DeLand</th><td class="num">3.5</td><td class="num">4</td><td class="num">4.8</td><td class="num">5.3</td></tr>
+<tr><th scope="row">ASTF1 Astor</th><td class="num">2</td><td class="num">2.3</td><td class="num">3</td><td class="num">4</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption class="table-note">National Weather Service flood categories for the five gauges, in feet.</figcaption>
+</figure>
+<p>Observed stage on 4 December 2026, all major, with the forecast valid at 18:00 UTC the same day: Cocoa 17.68 ft at 15:15 UTC, forecast 17.7 ft (secondary observation 10.3 thousand cubic feet per second); Geneva 12.57 ft at 14:30 UTC, forecast 12.6 ft; Sanford 9.19 ft at 14:30 UTC, forecast 9.2 ft; DeLand 6.5 ft at 15:30 UTC, forecast 6.5 ft; Astor 4.26 ft at 14:30 UTC, forecast 4.3 ft. The Weather Service notes that forecasts at these locations are issued as needed during high water and are not routinely available.</p>
+<h3>Records, stated only where the lists support them</h3>
+<p>Sanford’s highest listed crest is 8.96 ft on 9 October 2022. Both the 29 November scene stage (9.14 ft) and the 4 December observation (9.19 ft) are above it. DeLand’s highest listed crest is 6.33 ft on 11 October 2022. The scene stage (6.42 ft) and the 4 December observation (6.5 ft) are above it.</p>
+<p>Geneva’s highest listed crest is 12.67 ft on 3 October 2022. The 29 November scene stage, 13.01 ft, is above that crest. The 4 December observation, 12.57 ft, is just below it.</p>
+<p>Astor’s highest listed crest is 4.81 ft on 12 October 2024. The December reading, 4.26 ft, is major flood (major begins at 4 ft) and is not above that crest.</p>
+<p>Cocoa is not called a record here. The scene stage was 18.03 ft and the 4 December observation was 17.68 ft. The highest crest in the list is 17.55 ft on 11 October 1953, and that entry is flagged as an old datum. The highest crest not flagged as an old datum is 17.43 ft on 6 October 2017. Because of the datum flag, this page does not treat Cocoa as a broken record.</p>
+
+<h2>Ancillary data</h2>
+<p>Land cover is ESA WorldCover 2021, version 2.0.0. Elevation is the Copernicus DEM GLO-30. Both were read from Planetary Computer. The floodplain domain is an approximate height-above-nearest-drainage (HAND) mask of 4 metres or less. Approximate HAND is a 150 metre median of the DEM, minus the DEM at the nearest WorldCover water pixel, using Euclidean distance and a 3 kilometre context pad. It is not HAND from a flow-routed drainage network. In this very flat basin, 55 to 85 percent of each reach passes the 4 metre test, so the mask removes little terrain.</p>
+
+<h2>Preprocessing</h2>
+<p>Each GRD product was calibrated with its own XML gamma0 calibration lookup table, sampled bilinearly. That is a self-calibration of the GRD. It is not the Planetary Computer radiometric-terrain-corrected product, and it is not a single global threshold on raw digital numbers. Digital numbers were converted with that lookup table, geocoded to a 10 metre UTM zone 17N grid with a GDAL ground-control-point thin-plate spline, averaged with a 5 by 5 window in linear power, and written in decibels.</p>
+<p>Terrain flattening was not applied. The floodplain is flat, and flattening was left out on purpose. Thermal-noise removal was not applied. Precise-orbit and DEM-based geolocation were not applied.</p>
+<p>Where a Planetary Computer RTC scene existed, the in-house product was compared with it: 5 November 2026 for R1, R4 and R5, and 17 November 2026 for R3. R2 was not in that comparison. Mean VV and VH difference was 0.00 dB. The standard deviation was 1.6 to 1.9 dB. Correlation was 0.76 to 0.91, lower in R4, where speckle and terrain differences are larger. Ground-control-point geolocation sat about 4 pixels, 40 metres, east of the RTC product. A fixed pixel shift, <code>GEO_SHIFT_PX</code>, removes that offset. The fraction of pixels below −17 dB agreed within 0.1 to 0.2 percentage points.</p>
+
+<h2>Baseline, and why 24 October is not a dry scene</h2>
+<p>The reference image is the per-pixel median backscatter, in decibels, of the orbit-48 scenes on 13 August, 25 August and 6 September 2026. Those were the lowest-stage same-orbit dates found.</p>
+<p>24 October 2026 was not a dry reference. Geneva was at action stage (6.76 ft; action is 6 ft). DeLand was at action (3.54 ft; action is 3.5 ft). Astor was at moderate flood (3.3 ft; moderate begins at 3 ft) and had been above minor stage since about 6 October. Cocoa was just below action (15.45 ft; action is 15.8 ft), and Sanford was just below action (4.15 ft; action is 4.2 ft). The 24 October scene is kept as a control, not as the baseline. The baseline itself uses only three dates, all in the wet season, so vegetation and land-cover change after September is not modelled.</p>
+
+<h2>Classification</h2>
+<p>Rules are hand-set version 2, adapted from the Hurricane Ian detector and not tuned on St. Johns data.</p>
+<p>Permanent or low-stage water is removed before the area is counted. It is WorldCover water dilated by 3 pixels, or baseline VV below −18 dB and VH below −24 dB, excluding cropland and built-up. Built-up land is excluded from the flooded area. The permanent-water mask also hides a rise of the lake surface itself: shoreline expansion is counted only where it falls outside the dilated mask.</p>
+<p>Open water, after the event, requires VV below −17 dB, VH below −23 dB, and a drop of at least 3 dB in VV relative to the baseline. The smallest kept patch is 30 pixels.</p>
+<p>Flooded vegetation requires a WorldCover class of tree, shrub, herbaceous wetland or mangrove, a rise of at least 2.5 dB in VV, and a VV change at least 1 dB larger than the VH change. That is the double-bounce rule: water under vegetation can brighten the radar return. The smallest kept patch is 100 pixels.</p>
+<p>Area is the count of classed pixels times 100 square metres, and only pixels inside the reach box are counted.</p>
+
+<h2>Results</h2>
+<p>Open-water area is the more stable class. On 29 November, R2 had 41.576 km² of open water. That matches the visible inundation along the river between Lake Harney and Geneva, with the gauge at 13.01 ft, major flood. Flooded vegetation is the weak class and is discussed with the 24 October control below.</p>
+<figure class="table-fig">
+<div class="table-scroll">
+<table class="flood-table">
+
+<thead>
+<tr>
+<th scope="col">Date</th>
+<th scope="col">Reach</th>
+<th scope="col" class="num">Open water</th>
+<th scope="col" class="num">Flooded vegetation</th>
+<th scope="col" class="num">Total</th>
+<th scope="col" class="num">Stage</th>
+<th scope="col">Category</th>
+<th scope="col" class="num">24 h</th>
+<th scope="col" class="num">7 d</th>
+</tr>
+</thead>
+<tbody>
+<tr><th scope="row">24 Oct</th><td>R1 Cocoa</td><td class="num">0.03</td><td class="num">9.267</td><td class="num">9.296</td><td class="num">15.45</td><td>Below action</td><td class="num">−0.02</td><td class="num">0.05</td></tr>
+<tr><th scope="row">24 Oct</th><td>R2 Geneva</td><td class="num">1.306</td><td class="num">2.545</td><td class="num">3.852</td><td class="num">6.76</td><td>Action</td><td class="num">−0.02</td><td class="num">−0.07</td></tr>
+<tr><th scope="row">24 Oct</th><td>R3 Sanford</td><td class="num">0.107</td><td class="num">1.605</td><td class="num">1.712</td><td class="num">4.15</td><td>Below action</td><td class="num">0.0</td><td class="num">0.06</td></tr>
+<tr><th scope="row">24 Oct</th><td>R4 DeLand</td><td class="num">0.03</td><td class="num">4.241</td><td class="num">4.272</td><td class="num">3.54</td><td>Action</td><td class="num">0.05</td><td class="num">0.39</td></tr>
+<tr><th scope="row">24 Oct</th><td>R5 Astor</td><td class="num">0.043</td><td class="num">2.872</td><td class="num">2.915</td><td class="num">3.3</td><td>Moderate</td><td class="num">0.1</td><td class="num">0.74</td></tr>
+<tr><th scope="row">5 Nov</th><td>R1 Cocoa</td><td class="num">5.037</td><td class="num">5.696</td><td class="num">10.733</td><td class="num">16.9</td><td>Moderate</td><td class="num">0.12</td><td class="num">1.47</td></tr>
+<tr><th scope="row">5 Nov</th><td>R2 Geneva</td><td class="num">7.559</td><td class="num">6.466</td><td class="num">14.025</td><td class="num">8.9</td><td>Minor</td><td class="num">0.26</td><td class="num">2.15</td></tr>
+<tr><th scope="row">5 Nov</th><td>R3 Sanford</td><td class="num">1.953</td><td class="num">1.241</td><td class="num">3.194</td><td class="num">5.21</td><td>Action</td><td class="num">0.07</td><td class="num">0.75</td></tr>
+<tr><th scope="row">5 Nov</th><td>R4 DeLand</td><td class="num">0.068</td><td class="num">5.507</td><td class="num">5.574</td><td class="num">3.97</td><td>Action</td><td class="num">−0.02</td><td class="num">−0.01</td></tr>
+<tr><th scope="row">5 Nov</th><td>R5 Astor</td><td class="num">0.061</td><td class="num">5.65</td><td class="num">5.712</td><td class="num">3.2</td><td>Moderate</td><td class="num">−0.1</td><td class="num">−0.48</td></tr>
+<tr><th scope="row">17 Nov</th><td>R1 Cocoa</td><td class="num">2.051</td><td class="num">2.555</td><td class="num">4.606</td><td class="num">17.1</td><td>Major</td><td class="num">0.03</td><td class="num">0.07</td></tr>
+<tr><th scope="row">17 Nov</th><td>R2 Geneva</td><td class="num">4.203</td><td class="num">1.066</td><td class="num">5.269</td><td class="num">8.98</td><td>Minor</td><td class="num">0.02</td><td class="num">−0.14</td></tr>
+<tr><th scope="row">17 Nov</th><td>R3 Sanford</td><td class="num">0.475</td><td class="num">1.069</td><td class="num">1.544</td><td class="num">5.41</td><td>Action</td><td class="num">0.0</td><td class="num">−0.04</td></tr>
+<tr><th scope="row">17 Nov</th><td>R4 DeLand</td><td class="num">0.036</td><td class="num">0.66</td><td class="num">0.695</td><td class="num">3.78</td><td>Action</td><td class="num">0.01</td><td class="num">−0.09</td></tr>
+<tr><th scope="row">17 Nov</th><td>R5 Astor</td><td class="num">0.056</td><td class="num">0.754</td><td class="num">0.809</td><td class="num">2.69</td><td>Minor</td><td class="num">0.07</td><td class="num">−0.1</td></tr>
+<tr><th scope="row">29 Nov</th><td>R1 Cocoa</td><td class="num">8.064</td><td class="num">5.528</td><td class="num">13.591</td><td class="num">18.03</td><td>Major</td><td class="num">−0.09</td><td class="num">−0.63</td></tr>
+<tr><th scope="row">29 Nov</th><td>R2 Geneva</td><td class="num">41.576</td><td class="num">4.688</td><td class="num">46.264</td><td class="num">13.01</td><td>Major</td><td class="num">−0.07</td><td class="num">0.11</td></tr>
+<tr><th scope="row">29 Nov</th><td>R3 Sanford</td><td class="num">7.501</td><td class="num">0.315</td><td class="num">7.816</td><td class="num">9.14</td><td>Major</td><td class="num">0.08</td><td class="num">1.62</td></tr>
+<tr><th scope="row">29 Nov</th><td>R4 DeLand</td><td class="num">0.359</td><td class="num">2.538</td><td class="num">2.897</td><td class="num">6.42</td><td>Major</td><td class="num">0.06</td><td class="num">1.07</td></tr>
+<tr><th scope="row">29 Nov</th><td>R5 Astor</td><td class="num">0.25</td><td class="num">5.2</td><td class="num">5.45</td><td class="num">4.32</td><td>Major</td><td class="num">−0.03</td><td class="num">0.19</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption class="table-note">Flooded area and gauge stage at each satellite time. Area is square kilometres beyond permanent water. Stage is feet. The 24-hour and 7-day columns are the change in stage, in feet, at the scene time.</figcaption>
+</figure>
+
+<h2>Gauge stage and flooded area do not move together</h2>
+<p>At Cocoa, 5 November and 17 November had nearly the same stage and very different area. On 5 November the gauge was 16.9 ft, moderate flood, and the mapped total was 10.733 km² (5.037 open water, 5.696 vegetation). On 17 November the gauge was 17.1 ft, just into major flood, and the total was 4.606 km² (2.051 open water, 2.555 vegetation). The 5 November scene is two days after the 1–3 November rainfall. It picks up local ponding and wet fields, not only water that has arrived from upstream. By 17 November much of that local water was gone, even though the river gauge was as high or higher. That is hysteresis: the same stage does not mean the same map.</p>
+<p>Geneva shows the same split at a lower category. On 5 November the gauge was 8.90 ft, minor, and the total was 14.025 km². On 17 November it was 8.98 ft, still minor, and the total was 5.269 km². The large response came later. On 29 November the gauge was 13.01 ft, major, and open water alone was 41.576 km².</p>
+<p>Sanford’s open-water class does follow the late rise: 0.475 km² of open water at action stage on 17 November, then 7.501 km² at 9.14 ft, major, on 29 November. DeLand does not. On 29 November DeLand was 6.42 ft, major, but open water was only 0.359 km² and the total was 2.897 km², most of it the vegetation class. Astor on the same date was 4.32 ft, major, with 0.25 km² of open water and 5.2 km² of flooded vegetation. A high gauge at DeLand or Astor is not, in this product, a wide sheet of detected open water.</p>
+
+<h2>Uncertainty and limitations</h2>
+<div class="limit">
+<p>Treat about 2 to 5 km² per reach as a noise floor for the flooded-vegetation class. Do not read a vegetation area inside that range as newly flooded marsh.</p>
+</div>
+<p>The 24 October control, with stages mostly elevated but below the November peaks, already shows 1.605 to 9.267 km² of flooded vegetation per reach (R3 1.605, R2 2.545, R5 2.872, R4 4.241, R1 9.267). Part of that is probably real: Astor, DeLand and Geneva were already high. Part of it is vegetation or land-cover change between the August–September baseline and late October. Cocoa is the cleanest warning. It was below action stage, at 15.45 ft, and still showed 9.267 km² of flooded vegetation and only 0.030 km² of open water. On 29 November, DeLand’s vegetation area (2.538 km²) and Astor’s (5.2 km²) sit in or next to that noise range.</p>
+<ul>
+<li>No independent flood-extent check exists for this event. Sentinel-2 was clouded. No FEMA or NWS extent map was compared. The gauge is the only external check, and it is one point.</li>
+<li>Shallow flooding under dense canopy is missed. Urban and other built-up flooding is not detected, because built-up pixels are excluded.</li>
+<li>Wind roughening of open water, wet soil and the lack of thermal-noise removal can all move pixels across the thresholds.</li>
+<li>The thresholds were tuned on Hurricane Ian, on a different landscape. They were not tuned on this marsh.</li>
+<li>The HAND mask is a Euclidean approximation on a 30 metre surface model. It removes little ground here.</li>
+<li>Reach areas are counts inside longitude–latitude boxes. They are not basin totals, and they should not be added up and called the flooded area of the St. Johns.</li>
+<li>No orbit-48 scene exists from 18 to 28 November, so the second rise was never imaged. Only Sentinel-1D flies this orbit here.</li>
+<li>The permanent-water mask hides lake-level rise inside the dilated water class.</li>
+</ul>
+
+<h2>Prior test of the method: Hurricane Ian, 2022</h2>
+<p>The rules were previously exercised on Hurricane Ian, which made landfall at 3:05 p.m. Eastern on 28 September 2022. Ian is the better Sentinel-1 test of the two recent Florida hurricanes that were searched: a same-orbit pair exists, and the post-storm scene is 4.2 days after landfall, near the Peace and Myakka crests. The pair is orbit 48 ascending. The pre-storm scene is <code>S1A_IW_GRDH_1SDV_20220920T232845_20220920T232910_045095_056380</code> (20 September, 7:28 p.m. Eastern). The post-storm scene is <code>S1A_IW_GRDH_1SDV_20221002T232846_20221002T232911_045270_05695C</code> (2 October, 7:28 p.m. Eastern). Planetary Computer RTC has both. The comparison extent is the Peace River area used for that test.</p>
+<p>Against the USDA National Agricultural Statistics Service inundation raster for Ian, the reported scores are precision 0.65, recall 0.22 and intersection-over-union 0.20. A spatial hold-out scored precision 0.71 and recall 0.18. Those scores belong to a tuned low-contrast “shallow flooding” class, not to the strict rules used on the St. Johns. In the Ian area the strict open-water rule mapped 0.0 km² and the double-bounce vegetation rule mapped 0.19 km². The shallow class, smoothed change of −2.5 dB or more in VV and −1.5 dB or more in VH, flagged 8.2 km² and matched about 22 percent of the NASS-inundated area at a precision of about 0.65. Recall near 0.2 is the expected miss rate for shallow water under that test. The St. Johns tracker uses the strict open-water and double-bounce rules. It does not use the shallow-flooding class. The Ian test used a 6 metre HAND mask rather than the 4 metre mask used here.</p>
+
+<h2>Planned work</h2>
+<p>The next method changes, not yet applied to these numbers, are: true HAND from flow routing rather than Euclidean nearest water; baselines built from more dates; radar coherence as a second change signal; a pretrained flood model run on a GPU; and an agent layer, using NVIDIA GeoNeMo, to watch for new scenes and draft alerts.</p>
+<p>GeoNeMo does not itself detect floods in radar imagery. Its change-analysis skill is optical only and says not to use it for SAR change detection. Sentinel-1 support in that project covers product handling and vessel detection, not this classification. The radar step would remain separate code. GeoNeMo would supply the catalog, the agent connection and the alert workflow around it. The notes used here were taken from the public repository at commit <code>d7d7f93</code> (1 December 2026, Apache-2.0).</p>
+
+<h2>Sources</h2>
+<ul class="src-list">
+<li>National Weather Service, Melbourne, for the description of the 1–3 November rainfall as a 500- to 1,000-year event on the Treasure Coast and Space Coast, and for the 17–20 November total of 24.26 inches near Cocoa Beach, as recorded in the project notes. Office page: <a href="https://www.weather.gov/mlb/">weather.gov/mlb</a>.</li>
+<li>National Weather Service, National Water Prediction Service, for flood categories, impact statements, forecasts and historic crests. Gauges: <a href="https://water.noaa.gov/gauges/cocf1">Cocoa COCF1</a>, <a href="https://water.noaa.gov/gauges/genf1">Geneva GENF1</a>, <a href="https://water.noaa.gov/gauges/snff1">Sanford SNFF1</a>, <a href="https://water.noaa.gov/gauges/dlaf1">DeLand DLAF1</a>, <a href="https://water.noaa.gov/gauges/astf1">Astor ASTF1</a>.</li>
+<li>U.S. Geological Survey, National Water Information System, instantaneous gage height, parameter 00065. <a href="https://waterdata.usgs.gov/nwis">waterdata.usgs.gov/nwis</a>. Sites <a href="https://waterdata.usgs.gov/nwis/inventory/?site_no=02232400">02232400</a>, <a href="https://waterdata.usgs.gov/nwis/inventory/?site_no=02234000">02234000</a>, <a href="https://waterdata.usgs.gov/nwis/inventory/?site_no=02234500">02234500</a>, <a href="https://waterdata.usgs.gov/nwis/inventory/?site_no=02236000">02236000</a>, <a href="https://waterdata.usgs.gov/nwis/inventory/?site_no=02236125">02236125</a>.</li>
+<li>Contains modified Copernicus Sentinel data 2026. Sentinel-1 scenes via <a href="https://dataspace.copernicus.eu/">Copernicus Data Space</a> and the <a href="https://planetarycomputer.microsoft.com/dataset/sentinel-1-grd">Planetary Computer Sentinel-1 GRD collection</a>. The RTC comparison uses <a href="https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc">Sentinel-1 RTC</a>.</li>
+<li>Copernicus DEM GLO-30, via the <a href="https://planetarycomputer.microsoft.com/dataset/cop-dem-glo-30">Planetary Computer</a>. Copernicus contributing missions are described at the <a href="https://dataspace.copernicus.eu/explore-data/data-collections/copernicus-contributing-missions">Copernicus Data Space</a>.</li>
+<li>ESA WorldCover 2021 v2.0.0. <a href="https://esa-worldcover.org/en">esa-worldcover.org</a> and the <a href="https://planetarycomputer.microsoft.com/dataset/esa-worldcover">Planetary Computer WorldCover collection</a>.</li>
+<li>Hurricane Ian comparison: USDA National Agricultural Statistics Service, <a href="https://www.nass.usda.gov/research-and-science/disaster-analysis/2022">2022 disaster analysis</a>. National Hurricane Center landfall timing is the time recorded in the project notes.</li>
+<li>Planned agent layer: <a href="https://github.com/NVIDIA/GeoNeMo">NVIDIA GeoNeMo</a>, documentation at <a href="https://nvidia.github.io/GeoNeMo/">nvidia.github.io/GeoNeMo</a>.</li>
+<li>Basemap on this page: U.S. Geological Survey, The National Map.</li>
+</ul>
+<p>The project notes do not list news articles. Rainfall figures above are attributed to National Weather Service reports as those notes record them. No news-article numbers were added.</p>
+<p class="built">Contains modified Copernicus Sentinel data 2026. Stage observations courtesy of the U.S. Geological Survey. Flood categories, forecasts and impact statements courtesy of the National Weather Service. Land cover: ESA WorldCover. Elevation: Copernicus DEM.</p>
+</div>
+</details>
+</div>
+</section>
+
+<section class="band navy" id="contact">
+<div class="wrap contact">
+<div>
+<p class="eyebrow gold">Contact</p>
+<h2>Tell us about your data.</h2>
+<p>Send a short note about your area, your data and what you need. We reply by email, usually within one business day, or you can book a call directly.</p>
+</div>
+<div class="cta-stack">
+<a class="btn" href="https://cal.com/christopher-uzhh5z" rel="noopener noreferrer">Book a call</a>
+<a class="btn btn-ghost" href="mailto:info@geoknightgis.com">info@geoknightgis.com</a>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Jacksonville, FL · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/ai-agents.html">AI Agents</a>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/integrations.html">Integrations</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/resume.html">Resume</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261204note" defer></script>
+<script src="/assets/vendor/leaflet/leaflet.js" defer></script>
+<script src="map.js" defer></script>
+</body>
+</html>

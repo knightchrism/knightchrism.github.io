@@ -1,0 +1,72 @@
+/* St. Johns flood tracker. Sits on styles.css and brief.css. */
+.flood-note{margin:1.25rem 0 0;max-width:68ch;padding:12px 14px;border-left:4px solid var(--gold);background:rgba(255,255,255,.08);color:#e8eef8}
+.flood-note p{margin:0}
+.flood-note a{color:var(--gold2)}
+.pagehead .flood-meta{margin:.8rem 0 0;color:#cdd7e6}
+.pagehead .flood-meta time{font-weight:700;color:#fff}
+
+.flood-prose{max-width:72ch}
+.flood-prose h2{margin-top:1.5em;scroll-margin-top:88px}
+.flood-prose h2:first-child{margin-top:0}
+.tech-toggle,#gauge-map{scroll-margin-top:88px}
+.flood-prose p,.flood-prose li{font-size:1.05rem}
+.flood-prose ul{padding-left:1.2em}
+.flood-prose li{margin:.35em 0}
+
+figure.flood-fig{margin:1.25rem 0;background:#fff;border:1px solid var(--line);border-radius:6px;overflow:hidden}
+figure.flood-fig img{width:100%;height:auto;background:#f5f7fa}
+figure.flood-fig figcaption{margin:0;padding:12px 14px 14px;font-size:.92rem;line-height:1.45;color:var(--mu)}
+figure.flood-fig figcaption strong{color:var(--navy)}
+
+.table-scroll{margin:1rem 0 1.25rem;overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:6px;background:#fff}
+.flood-table{width:100%;border-collapse:collapse;font-size:.92rem;line-height:1.4}
+.table-fig{margin:1rem 0 1.25rem}
+.table-fig .table-scroll{margin:0}
+.table-note{margin:.55rem 0 0;color:var(--mu);font-size:.85rem;line-height:1.45}
+.flood-table.fit{table-layout:fixed;width:100%}
+.flood-table.fit th:first-child{width:36%}
+.flood-table.fit thead th{white-space:normal;line-height:1.25;vertical-align:bottom}
+.flood-table th,.flood-table td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.flood-table thead th{background:var(--navy);color:#fff;font-size:.78rem;letter-spacing:.04em;text-transform:uppercase}
+.flood-table tbody th{font-weight:650;color:var(--navy)}
+.flood-table td.num,.flood-table th.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.flood-table tbody tr:last-child th,.flood-table tbody tr:last-child td{border-bottom:0}
+.flood-table tbody tr:nth-child(even){background:var(--alt)}
+.flood-table .cat{font-weight:700}
+.flood-table code{white-space:normal}
+
+#gauge-map{height:min(70vh,520px);min-height:300px;border:1px solid var(--line);border-radius:6px;background:#e7edf4}
+.gauge-pin{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#0b1f3a;color:#fff;border:2px solid #c9a227;font:700 13px/1 system-ui,sans-serif;box-shadow:0 1px 4px rgba(0,0,0,.45)}
+.leaflet-marker-icon.gauge-pin{margin:0}
+.gauge-pop{font-size:.92rem;line-height:1.4;min-width:14rem;max-width:18rem}
+.gauge-pop strong{display:block;color:#0b1f3a;font-size:1rem}
+.gauge-pop .where{color:#5b6678;margin:0 0 .4em}
+.gauge-pop p{margin:.35em 0}
+.gauge-pop a{font-weight:650}
+.map-legend{display:flex;flex-wrap:wrap;gap:10px 16px;margin:.6rem 0 0;font-size:.85rem;color:var(--mu)}
+.map-legend span{display:inline-flex;align-items:center;gap:6px}
+.swatch{width:12px;height:12px;border-radius:50%;background:#0b1f3a;border:2px solid #c9a227;box-sizing:border-box}
+
+.tech{margin:2rem 0 0;border-top:3px solid var(--gold);padding-top:1.25rem}
+.tech-toggle{cursor:pointer;list-style:none}
+.tech-toggle::-webkit-details-marker{display:none}
+.tech-toggle .when-open{display:none}
+.tech[open] .tech-toggle .when-closed{display:none}
+.tech[open] .tech-toggle .when-open{display:inline}
+.tech-body{margin-top:1.5rem}
+.tech-body h2{margin-top:1.6em}
+.tech-body h3{margin:1.2em 0 .4em}
+.tech-kicker{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 .4em}
+.tech-body .src-list{padding-left:1.2em}
+.tech-body .src-list li{margin:.45em 0}
+.limit{background:#fff7e0;border-left:4px solid var(--gold);padding:12px 14px;border-radius:6px}
+
+.leaflet-container a{color:#0b1f3a}
+@media (max-width:640px){
+  .flood-prose p,.flood-prose li{font-size:1rem}
+  .tech-toggle{white-space:normal}
+  #gauge-map{min-height:260px;height:68vh}
+}
+@media (prefers-reduced-motion:reduce){
+  .tech-toggle::after{transition:none}
+}
