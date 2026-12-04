@@ -33,8 +33,18 @@
     "Automated record alerts",
     "Data cleanup pipelines",
     "Parcel or site reports",
-    "Ask-your-map assistants"
+    "Ask-your-map assistants",
+    "Sample alert",
+    "Sample brief",
+    "Scoping call"
   ];
+  var AGENT_ALIASES = {
+    "request a sample alert": "Sample alert",
+    "request a sample brief": "Sample brief",
+    "book a scoping call": "Scoping call",
+    "book a 20-minute scoping call": "Scoping call",
+    "book a 20 minute scoping call": "Scoping call"
+  };
   var MAPS = [
     "Custom fantasy map",
     "Orvandel parchment map",
@@ -113,6 +123,9 @@
       show("Requested: " + GLOBES[g]);
       return;
     }
+  }
+  if (AGENT_ALIASES[key]) {
+    key = AGENT_ALIASES[key].toLowerCase();
   }
   for (var a = 0; a < AGENTS.length; a++) {
     if (AGENTS[a].toLowerCase() === key) {
