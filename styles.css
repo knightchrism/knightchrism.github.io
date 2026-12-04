@@ -1114,3 +1114,7 @@ a.btn-call:hover {
 .pagehead-split{display:flex;align-items:center;justify-content:space-between;gap:40px}
 .pagehead-logo{display:block;flex:none;width:260px;height:auto}
 @media (max-width:760px){.pagehead-logo{display:none}}
+
+/* Site-wide development note */
+.devnote{background:#c9a227;color:#0b1f3a;text-align:center;font-size:.875rem;font-weight:600;line-height:1.4;padding:.4em .8em;letter-spacing:.01em}
+@media print{.devnote{display:none}}
