@@ -277,6 +277,27 @@
       let once = false;
       return function () { if (!once && state.ready) { once = true; layoutLabels(); } };
     })());
+    // Per-frame horizon cull for site billboards and any label still marked shown
+    // after a camera move (layout is debounced). Cheap: 20 sites + shown labels.
+    const horizonOccluder = new C.EllipsoidalOccluder(C.Ellipsoid.WGS84, C.Cartesian3.ZERO);
+    function hideOccluded() {
+      if (!state.ready) return;
+      horizonOccluder.cameraPosition = viewer.camera.positionWC;
+      const onS = state.sites;
+      const h = heightM(viewer);
+      for (let i = 0, n = siteRecs.length; i < n; i++) {
+        const r = siteRecs[i];
+        const pos = r.bill.position;
+        r.bill.show = onS && h < 6500000 && !!pos && horizonOccluder.isPointVisible(pos);
+      }
+      for (let i = 0, n = records.length; i < n; i++) {
+        const rec = records[i];
+        if (!rec.label.show) continue;
+        const pos = rec.label.position;
+        if (!pos || !horizonOccluder.isPointVisible(pos)) rec.label.show = false;
+      }
+    }
+    scene.preRender.addEventListener(hideOccluded);
 
     function setBoundaries(on) { state.boundaries = on; applyVisibility(); layoutLabels(); }
     function setSites(on) { state.sites = on; applyVisibility(); layoutLabels(); if (!on) clearSite(); }
