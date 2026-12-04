@@ -26,7 +26,7 @@ a{color:var(--ac)}a:focus-visible{outline:2px solid var(--ac2);outline-offset:2p
 main{max-width:980px;margin:0 auto;padding:32px 20px}
 header{background:linear-gradient(135deg,#0f1b33,#0b2a33);border:1px solid var(--line);border-radius:16px;padding:32px;position:relative;overflow:hidden}
 header:after{content:"";position:absolute;right:-60px;top:-60px;width:260px;height:260px;border-radius:50%;border:1px dashed #2dd4bf55;box-shadow:0 0 0 30px #2dd4bf0d,0 0 0 60px #2dd4bf08}
-.brand{font:500 12px "JetBrains Mono",monospace;letter-spacing:.2em;color:var(--ac2);text-transform:uppercase}
+.brand{font:500 12px "JetBrains Mono",monospace;letter-spacing:.2em;color:var(--ac2);text-transform:uppercase;display:flex;align-items:center;gap:10px}.brand-logo{height:28px;width:auto}@media print{.brand-logo{display:none}}
 h1{font-size:clamp(28px,5vw,44px);margin:6px 0 4px;font-weight:800}.role{color:var(--ac);font-weight:600;margin:0}
 .coords{font:500 12px "JetBrains Mono",monospace;color:var(--mu)}
 .contact{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:16px 0 0}.contact a{text-decoration:none}
@@ -47,12 +47,12 @@ header:after,.skip,.noprint{display:none}main{padding:0;max-width:none}a{color:#
 @media print{@page{size:Letter;margin:.35in}body{font-size:8.3pt;line-height:1.3}.stats{display:none}header{padding:8px 12px;border-radius:0}h1{font-size:18pt;margin:2px 0}.contact{margin-top:4px}
 section{margin-top:7px}h2{font-size:8pt;margin:0 0 4px;padding-bottom:2px}h3{font-size:9pt}.grid{grid-template-columns:1fr 1fr;gap:6px}.card,.sk,.job{padding:5px 8px;border-radius:4px}.job{margin-bottom:5px}ul{margin:2px 0 0;padding-left:14px}li{margin:0}.tech{margin:1px 0;font-size:7.5pt}footer{display:none}p{margin:3px 0}.card h3 a{color:#000}}
 </style>
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-192.png" type="image/png" sizes="192x192">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=2" sizes="any">
+<link rel="icon" href="/favicon-192.png?v=2" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 </head><body><a class="skip" href="#main">Skip to content</a><main id="main">
-<header><div class="brand">GeoKnight GIS · Founder</div><h1>Christopher M. Knight</h1>
+<header><div class="brand"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="22" height="28"> GeoKnight GIS · Founder</div><h1>Christopher M. Knight</h1>
 <p class="role">Geospatial Data Engineer · GIS Analyst · Data QA/QC</p><div class="coords">30.33° N, 81.66° W · Jacksonville, FL · U.S. Army Veteran</div><p class="disclaimer" style="margin:2px 0 0;font-size:.85em;opacity:.85">Former federal employee; not affiliated with or endorsed by the U.S. Army or DoD.</p>
 <ul class="contact"><li><a href="mailto:info@geoknightgis.com">info@geoknightgis.com</a></li><li><a href="https://geoknightgis.com/">geoknightgis.com</a></li><li><a href="https://x.com/GeoKnightGIS">X @GeoKnightGIS</a></li></ul></header>
 <div class="stats" role="list"><div class="stat" role="listitem"><b>23+ yrs</b><span>geospatial data experience</span></div><div class="stat" role="listitem"><b>1,500+</b><span>ArcGIS Enterprise users supported</span></div><div class="stat" role="listitem"><b>90+</b><span>airborne LiDAR / remote-sensing missions</span></div></div>
