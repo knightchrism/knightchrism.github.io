@@ -8,6 +8,7 @@
 - [Geospatial (GIS)](https://geoknightgis.com/solutions/geospatial.html)
 - [Unique Maps](https://geoknightgis.com/solutions/unique-maps.html)
 - [Integrations](https://geoknightgis.com/solutions/integrations.html)
+- [Photogrammetry](https://geoknightgis.com/solutions/photogrammetry.html)
 - [Services](https://geoknightgis.com/services.html)
 - [Work samples](https://geoknightgis.com/work.html)
 - [Fantasy Maps](https://geoknightgis.com/fantasy-maps/): original invented worlds, custom fantasy, game-world, pictorial and atlas-style cartography
