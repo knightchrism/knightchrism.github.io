@@ -9,6 +9,7 @@
 - [Unique Maps](https://geoknightgis.com/solutions/unique-maps.html)
 - [Full-Stack Integration](https://geoknightgis.com/solutions/integrations.html)
 - [Photogrammetry](https://geoknightgis.com/solutions/photogrammetry.html)
+- [Digital Twins](https://geoknightgis.com/solutions/digital-twins.html)
 - [Services](https://geoknightgis.com/services.html)
 - [Work samples](https://geoknightgis.com/work.html)
 - [Fantasy Maps](https://geoknightgis.com/fantasy-maps/): original invented worlds, custom fantasy, game-world, pictorial and atlas-style cartography
