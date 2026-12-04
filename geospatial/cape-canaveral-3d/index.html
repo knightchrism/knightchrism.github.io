@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cape Canaveral in 3D · The Launch Coast · GeoKnight GIS</title>
+<meta name="description" content="A live, interactive 3D model of Cape Canaveral and Merritt Island built from USGS 3DEP terrain, NOAA bathymetry and NOAA sea-level-rise layers. Built by GeoKnight GIS with Grok Bot.">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://geoknightgis.com/geospatial/cape-canaveral-3d/">
+<link rel="icon" href="../../favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="../../favicon.ico?v=3" sizes="any">
+<link rel="preload" href="fonts/space-grotesk-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/cormorant-garamond-latin-500-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="data/scene.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="stage" aria-label="3D map of Cape Canaveral"></div>
+<div id="labels"></div>
+
+<header class="brand">
+  <div class="titles">
+    <div class="kicker">Cape Canaveral series · Live 3D</div>
+    <h1>The Launch Coast</h1>
+    <p class="serif">Terrain, seafloor, launch corridors and rising seas, live in your browser</p>
+  </div>
+  <a class="logo" href="https://geoknightgis.com" target="_blank" rel="noopener" title="GeoKnight GIS · geoknightgis.com"><img src="img/logo-mark.svg" alt="GeoKnight GIS"></a>
+</header>
+
+<aside id="panel" class="panel">
+  <button id="tourBtn" class="tour"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg><span>Start cinematic tour</span></button>
+  <section>
+    <h2>Basemap</h2>
+    <div class="seg" id="basemap"><button data-v="imagery" class="on">Imagery</button><button data-v="relief">Relief</button></div>
+  </section>
+  <section>
+    <h2>Layers</h2>
+    <label class="tg"><input type="checkbox" id="lyrPads" checked><span class="sw"></span>Launch sites &amp; landmarks</label>
+    <label class="tg"><input type="checkbox" id="lyrNames" checked><span class="sw"></span>Place names</label>
+    <label class="tg"><input type="checkbox" id="lyrCorr"><span class="sw"></span>Launch corridors <em class="s">schematic</em></label>
+    <label class="tg"><input type="checkbox" id="lyrHaz"><span class="sw"></span>Launch hazard areas <em>USCG</em></label>
+    <label class="tg"><input type="checkbox" id="lyrSlr"><span class="sw"></span>Sea-level rise <em>NOAA method</em></label>
+    <label class="tg"><input type="checkbox" id="lyrRoads"><span class="sw"></span>Roads</label>
+    <label class="tg"><input type="checkbox" id="lyrBathy" checked><span class="sw"></span>See-through water</label>
+  </section>
+  <section id="slrBox" class="slr off">
+    <h2>First floods at high tide <b id="slrVal">+2 ft</b></h2>
+    <input type="range" id="slrRange" min="0" max="5" step="1" value="2" aria-label="Sea-level rise above today's high tide">
+    <div class="legend" id="slrLegend"></div>
+    <p class="note" id="slrNote"></p>
+  </section>
+  <section>
+    <h2>Vertical exaggeration <b id="exVal">8×</b></h2>
+    <input type="range" id="exRange" min="1" max="30" step="1" value="8" aria-label="Vertical exaggeration">
+    <p class="note">Default 8×. Natural ground here is mostly under 12 m, so true scale (1×) looks like a sheet.</p>
+  </section>
+  <div class="row">
+    <button id="resetBtn" class="ghost">Reset view</button>
+    <button id="srcBtn" class="ghost">Sources &amp; methods</button>
+  </div>
+</aside>
+<button id="panelToggle" class="panel-toggle" aria-label="Show controls">Layers</button>
+
+<div id="hud">
+  <div id="locator" class="card-s" title="Locator"></div>
+  <div class="hud-col">
+    <button id="compass" class="compass" title="Click to face north"><svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="30" class="ring"/><g id="needle"><path d="M32 7 L39 32 L32 28 L25 32Z" class="n"/><path d="M32 57 L39 32 L32 36 L25 32Z" class="s"/><text x="32" y="22" text-anchor="middle">N</text></g></svg></button>
+    <div id="scale" class="scale"><div class="bar"><i></i></div><span>—</span></div>
+  </div>
+  <div id="readout" class="readout"></div>
+</div>
+
+<div id="caption" class="caption"><div class="cap-k" id="capK"></div><div class="cap-t" id="capT"></div><div class="cap-b" id="capB"></div><div class="cap-p"><i id="capP"></i></div></div>
+
+<div id="info" class="info" hidden></div>
+
+<footer class="credit">Built by <a href="https://geoknightgis.com" target="_blank" rel="noopener">GeoKnight GIS</a> with Grok Bot · <button id="srcLink" class="linkbtn">Sources &amp; methods</button> · Vertical exaggeration <span id="exFoot">8×</span></footer>
+
+<div id="sources" class="modal" hidden>
+  <div class="modal-in" role="dialog" aria-modal="true" aria-labelledby="srcTitle">
+    <button class="x" id="srcClose" aria-label="Close">×</button>
+    <h2 id="srcTitle">Sources &amp; Methods</h2>
+    <div id="srcBody"></div>
+  </div>
+</div>
+
+<div id="loader" class="loader">
+  <div class="ld-in">
+    <div class="ld-logo"><img src="img/logo-mark.svg" alt=""></div>
+    <div class="ld-k">Cape Canaveral series · Live 3D</div><div class="ld-t">The Launch Coast</div>
+    <div class="ld-bar"><i id="ldBar"></i></div>
+    <div class="ld-s" id="ldS">Loading terrain…</div>
+  </div>
+</div>
+<noscript><div class="fallback"><img src="../../assets/img/unique-maps/cape-canaveral-3d-default.png" width="1600" height="900" alt="Live 3D map preview of Cape Canaveral and Merritt Island, looking southeast over the Indian River and Banana River toward the Atlantic, with launch-complex markers."><p>This 3D map needs JavaScript and WebGL.</p></div></noscript>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
