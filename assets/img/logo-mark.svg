@@ -1,10 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="222 40 582 735" role="img" aria-label="GeoKnight GIS compass mark"><clipPath id="mh"><path d="M0 0H1024V1024H0Z M408 503 a104 104 0 1 0 208 0 a104 104 0 1 0 -208 0Z" clip-rule="evenodd"/></clipPath>
-<g clip-path="url(#mh)"><polygon fill="#b07d36" points="232,494 440,430 440,558"/><polygon fill="#02234f" points="795,494 584,430 584,558"/><polygon fill="#b07d36" points="512,765 452,590 572,590"/></g>
-<polygon fill="#02234f" points="402,566 441,598 336,676"/>
-<polygon fill="#02234f" points="622,566 583,598 688,676"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="222 40 582 735" role="img" aria-label="GeoKnight GIS compass mark"><clipPath id="mh"><path d="M0 0H1024V1024H0Z M400 505 a112 112 0 1 0 224 0 a112 112 0 1 0 -224 0Z" clip-rule="evenodd"/></clipPath>
+<g clip-path="url(#mh)"><polygon fill="#b07d36" points="230,496 446,426 446,566"/><polygon fill="#02234f" points="797,496 578,426 578,566"/><polygon fill="#b07d36" points="512,767 450,592 574,592"/></g>
+<polygon fill="#02234f" points="402,568 443,602 336,678"/>
+<polygon fill="#02234f" points="622,568 581,602 688,678"/>
 <polygon fill="#02234f" points="510,108 496,152 483,350 510,350"/><polygon fill="#02234f" points="514,108 528,152 541,350 514,350"/>
 <circle cx="512" cy="70" r="17" fill="#b07d36"/><rect x="498" y="82" width="28" height="8" rx="2" fill="#b07d36"/><polygon fill="#b07d36" points="491,92 533,92 527,128 497,128"/>
 <path fill="#b07d36" d="M410 366 Q416 354 432 359 L488 366 L536 366 L592 359 Q608 354 614 366 L608 382 Q598 373 588 377 L536 386 L536 394 L488 394 L488 386 L436 377 Q426 373 416 382 Z"/>
-<polygon fill="#02234f" points="486,400 538,400 548,430 476,430"/>
-<path fill="#02234f" fill-rule="evenodd" d="M420 503 a92 92 0 1 0 184 0 a92 92 0 1 0 -184 0Z M450 503 a62 62 0 1 0 124 0 a62 62 0 1 0 -124 0Z"/>
-<g fill="none" stroke="#02234f" stroke-width="4.5" stroke-linecap="round"><circle cx="512" cy="503" r="52"/><ellipse cx="512" cy="503" rx="23" ry="52"/><line x1="512" y1="451" x2="512" y2="555"/><line x1="460" y1="503" x2="564" y2="503"/><path d="M467 477 Q512 485 557 477"/><path d="M467 529 Q512 537 557 529"/></g></svg>
+<polygon fill="#02234f" points="488,398 536,398 546,424 478,424"/>
+<path d="M570.99 448.04 A82.0 82.0 0 1 0 594.00 505.00" fill="none" stroke="#02234f" stroke-width="36" stroke-linecap="butt"/><rect x="526" y="491" width="86" height="31" fill="#02234f"/>
+<clipPath id="mc"><path d="M0 0H1024V1024H0Z M520 484 H632 V529 H520Z" clip-rule="evenodd"/></clipPath>
+<g clip-path="url(#mc)" fill="none" stroke="#02234f" stroke-width="4.2" stroke-linecap="round"><circle cx="512" cy="505" r="49"/><ellipse cx="512" cy="505" rx="22" ry="49"/><line x1="512" y1="456" x2="512" y2="554"/><line x1="463" y1="505" x2="561" y2="505"/><path d="M469 480 Q512 488 555 480"/><path d="M469 530 Q512 538 555 530"/></g></svg>

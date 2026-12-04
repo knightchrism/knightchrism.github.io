@@ -1103,3 +1103,14 @@ a.btn-call:hover {
   color: #fff;
   text-decoration: none;
 }
+
+/* Homepage: larger brand in the header and a mark above the hero eyebrow */
+.nav-home .navin{min-height:84px}
+.nav-home .brand{font-size:1.6rem;gap:14px}
+.nav-home .brand-logo{height:64px}
+.hero-logo{display:block;width:auto;height:120px;margin:0 0 20px}
+@media (max-width:640px){.nav-home .navin{min-height:72px}.nav-home .brand{font-size:1.3rem;gap:10px}.nav-home .brand-logo{height:52px}.hero-logo{height:84px;margin-bottom:14px}}
+/* About: stacked lockup in the navy page head */
+.pagehead-split{display:flex;align-items:center;justify-content:space-between;gap:40px}
+.pagehead-logo{display:block;flex:none;width:260px;height:auto}
+@media (max-width:760px){.pagehead-logo{display:none}}
