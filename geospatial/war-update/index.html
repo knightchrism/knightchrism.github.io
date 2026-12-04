@@ -49,6 +49,30 @@ description: "A daily, source-linked 3D globe of current conflict events (Ukrain
         <label><input type="checkbox" id="prevDays" checked> Show earlier days (faded)</label>
         <label><input type="checkbox" id="boundariesOn" checked> Boundaries &amp; labels</label>
         <label><input type="checkbox" id="sitesOn" checked> Major sites</label>
+        <span class="flrow"><label><input type="checkbox" id="frontOn" checked> Front line (GeoKnight, pilot)</label><button type="button" id="frontInfo" class="flinfo" aria-label="How the front line is made" aria-expanded="false" aria-controls="frontPop">i</button></span>
+        <details class="satgrp"><summary>Satellite evidence</summary>
+          <label><input type="checkbox" id="s1On"> Satellite change (Sentinel-1)</label>
+          <label><input type="checkbox" id="dnbrOn"> Burn signal (Sentinel-2 dNBR)</label>
+          <label><input type="checkbox" id="firmsOn"> Fire hotspots (NASA FIRMS, 7 d)</label>
+          <label>Sentinel-2 image <select id="s2Mode" aria-label="Sentinel-2 image"><option value="off">off</option><option value="after">latest</option><option value="before">earlier</option><option value="swipe">before / after swipe</option></select></label>
+          <div id="satInfo" class="kicker"></div>
+        </details>
+      </div>
+      <div id="satSwipe" class="satswipe" hidden aria-label="Drag to compare Sentinel-2 before and after" role="slider" aria-valuemin="0" aria-valuemax="100"><div id="satSwipeLab" class="satswipelab"></div></div>
+      <div id="flLegend" class="fllegend" aria-label="Front line legend">
+        <span><i class="sw solid"></i>Line: A/B evidence</span><span><i class="sw dash"></i>Line: C/D evidence</span><span><i class="sw gray"></i>Gray zone</span>
+        <span><i class="dot" style="background:#3f8cff"></i>UA-held</span><span><i class="dot" style="background:#e5383b"></i>RU-held</span><span><i class="dot" style="background:#ff9f1c"></i>Contested</span><span><i class="dot" style="background:#b07cff"></i>Infiltrated</span><span><i class="dot small"></i>Not researched / inferred</span>
+        <span class="satleg"><i class="dot" style="background:#22d3ee"></i>Radar up (S1)</span><span class="satleg"><i class="dot" style="background:#f472b6"></i>Radar down (S1)</span><span class="satleg"><i class="dot" style="background:#ff5a1f"></i>Burn signal (S2)</span><span class="satleg"><i class="dot" style="background:#ffe14d"></i>FIRMS fire</span><span class="satleg"><b>&middot;&nbsp;S</b>&nbsp;= satellite note</span>
+      </div>
+      <div id="frontPop" class="flpop" role="dialog" aria-label="Front line methodology" hidden>
+        <button type="button" class="x" aria-label="Close">&times;</button>
+        <h3>Front line &mdash; GeoKnight GIS pilot</h3>
+        <p><b>Our own line, not a copy.</b> We log dated, sourced claims of who controls each settlement in a 35&nbsp;km circle around Pokrovsk&ndash;Myrnohrad, then compute the line from those points. No geometry is taken from DeepState, ISW/CTP maps, Military Summary or ACLED; their <i>text</i> reports may be cited as sources.</p>
+        <p><b>Evidence ladder.</b> A: geolocated footage verified by a named geolocator. B: both sides agree, an independent outlet confirms, or the opposing side concedes. C: a single official claim. D: a single unverified report. Infiltration never counts as control. A lone capture claim makes a place contested, not captured.</p>
+        <p><b>Line.</b> An inverse-distance score (UA +1, RU &minus;1, contested 0) is smoothed and contoured at zero, only where both sides have sourced points within 8&nbsp;km. Solid where the driving evidence is A/B, dashed for C/D. Click any dot or segment for its sources.</p>
+        <p><b>Satellite evidence.</b> Sentinel-1 radar change (both polarisations, &ge;3&nbsp;dB local change), a Sentinel-2 burn signal (dNBR) and NASA FIRMS fires. An &ldquo;S&rdquo; means one lies within 1.5&nbsp;km. Context only: 10&ndash;20&nbsp;m pixels show no troops, and weather and farm work also change the signal. Contains modified Copernicus Sentinel data 2026; NASA FIRMS.</p>
+        <p class="kicker">Pilot, as of 4 Dec 2026. Not for operational use. &copy; GeoKnight GIS 2026. Settlement points &copy; OpenStreetMap contributors (ODbL).</p>
+        <button type="button" class="srcbtn flfly">Fly to the sector</button>
       </div>
       <div id="legend">Solid line: international boundary &middot; Dashed gold: disputed / breakaway / indefinite (Natural Earth de facto &mdash; not a front line)</div>
       <a class="gk-home" href="https://geoknightgis.com/" title="Home" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h4.5v-5.5h4V20h4.5V10" fill="none" stroke="#c9a227" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></a>
@@ -70,6 +94,8 @@ description: "A daily, source-linked 3D globe of current conflict events (Ukrain
 </div>
 <script src="vendor/cesium-1.147.0/Cesium.js"></script>
 <script src="js/layers.js"></script>
+<script src="js/frontline.js"></script>
+<script src="js/satellite.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
