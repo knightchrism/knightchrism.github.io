@@ -619,8 +619,16 @@ async function boot() {
 }
 // URL options go through the same setters: ?layers=corr,haz,slr,roads,-names  ?slr=6  ?basemap=relief  ?exag=10
 function applyUrlLayers() {
-  const map = { pads: setPads, names: setNames, corr: setCorr, haz: setHaz, slr: setSlr, roads: setRoads, bathy: setBathy };
-  if (Q.has('layers')) for (const t of Q.get('layers').split(',').map(s => s.trim()).filter(Boolean)) { const off = t[0] === '-'; const k = off ? t.slice(1) : t; if (map[k]) map[k](!off); }
+  const setLayer = (name, on) => {
+    if (name === 'pads') setPads(on);
+    else if (name === 'names') setNames(on);
+    else if (name === 'corr') setCorr(on);
+    else if (name === 'haz') setHaz(on);
+    else if (name === 'slr') setSlr(on);
+    else if (name === 'roads') setRoads(on);
+    else if (name === 'bathy') setBathy(on);
+  };
+  if (Q.has('layers')) for (const t of Q.get('layers').split(',').map(s => s.trim()).filter(Boolean)) { const off = t[0] === '-'; setLayer(off ? t.slice(1) : t, !off); }
   if (Q.has('slr')) { const ft = parseFloat(Q.get('slr')); if (isFinite(ft)) { setSlrLevelFt(ft); setSlr(true); } }
   if (Q.get('basemap') === 'relief') setBasemap('relief');
   if (Q.has('exag')) { const v = parseFloat(Q.get('exag')); if (isFinite(v)) setExag(Math.min(Math.max(v, 1), 20)); }
