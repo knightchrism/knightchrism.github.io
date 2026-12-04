@@ -1,1 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="12" fill="#0b1220"/><rect x="3" y="3" width="58" height="58" rx="10" fill="none" stroke="#e8b65a" stroke-width="2"/><text x="32" y="43" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="30" font-weight="700" fill="#e8b65a">GK</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64"><rect width="64" height="64" rx="12" fill="#0b1f3a"/><g transform="translate(-3.736 3.614) scale(0.06966)"><clipPath id="fh"><path d="M0 0H1024V1024H0Z M404 503 a108 108 0 1 0 216 0 a108 108 0 1 0 -216 0Z" clip-rule="evenodd"/></clipPath>
+<g clip-path="url(#fh)"><polygon fill="#e2b04a" points="226,496 450,420 450,570"/>
+<polygon fill="#f2f6fc" points="800,496 574,420 574,570"/><polygon fill="#e2b04a" points="512,775 430,582 594,582"/></g>
+<polygon fill="#f2f6fc" points="392,556 450,604 322,694"/><polygon fill="#f2f6fc" points="632,556 574,604 702,694"/>
+<polygon fill="#f2f6fc" points="512,60 548,150 560,352 464,352 476,150"/>
+<path fill="#e2b04a" d="M392 358 H632 V398 H392Z"/>
+<polygon fill="#f2f6fc" points="480,398 544,398 560,436 464,436"/>
+<path fill="#f2f6fc" fill-rule="evenodd" d="M416 503 a96 96 0 1 0 192 0 a96 96 0 1 0 -192 0Z M460 503 a52 52 0 1 0 104 0 a52 52 0 1 0 -104 0Z"/>
+<circle cx="512" cy="503" r="28" fill="#e2b04a"/></g></svg>

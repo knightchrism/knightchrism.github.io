@@ -1,4 +1,4 @@
-<p align="center"><a href="https://geoknightgis.com"><img src="favicon.svg" width="72" alt="GeoKnight GIS logo"></a></p>
+<p align="center"><a href="https://geoknightgis.com"><img src="assets/img/logo-512.png" width="96" alt="GeoKnight GIS logo"></a></p>
 
 <h1 align="center">GeoKnight GIS</h1>
 <p align="center"><b>Checked, documented geospatial data at small-business rates.</b><br>
