@@ -530,6 +530,7 @@ button.btn:focus-visible,
 .sol-band{padding-top:56px}
 .sol-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;margin-top:1.5rem}
 .sol-grid-4{grid-template-columns:repeat(4,1fr)}
+.sol-grid-6{grid-template-columns:repeat(3,1fr)}
 a.sol-card{color:inherit;text-decoration:none;display:flex;flex-direction:column;border-top:4px solid #c9a227;transition:transform .15s ease}
 a.sol-card:hover{color:inherit;transform:translateY(-2px)}
 a.sol-card .text-link{margin-top:auto;padding-top:12px}
