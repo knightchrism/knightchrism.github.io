@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="222 40 582 735"><clipPath id="gh"><path d="M0 0H1024V1024H0Z M404 503 a108 108 0 1 0 216 0 a108 108 0 1 0 -216 0Z" clip-rule="evenodd"/></clipPath>
+<g clip-path="url(#gh)"><polygon fill="#e2b04a" points="226,496 450,420 450,570"/>
+<polygon fill="#e2b04a" points="800,496 574,420 574,570"/><polygon fill="#e2b04a" points="512,775 430,582 594,582"/></g>
+<polygon fill="#e2b04a" points="392,556 450,604 322,694"/><polygon fill="#e2b04a" points="632,556 574,604 702,694"/>
+<polygon fill="#e2b04a" points="512,60 548,150 560,352 464,352 476,150"/>
+<path fill="#e2b04a" d="M392 358 H632 V398 H392Z"/>
+<polygon fill="#e2b04a" points="480,398 544,398 560,436 464,436"/>
+<path fill="#e2b04a" fill-rule="evenodd" d="M416 503 a96 96 0 1 0 192 0 a96 96 0 1 0 -192 0Z M460 503 a52 52 0 1 0 104 0 a52 52 0 1 0 -104 0Z"/>
+<circle cx="512" cy="503" r="28" fill="#e2b04a"/></svg>
