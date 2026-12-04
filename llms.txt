@@ -7,7 +7,7 @@
 - [Data Analytics](https://geoknightgis.com/solutions/data-analytics.html)
 - [Geospatial (GIS)](https://geoknightgis.com/solutions/geospatial.html)
 - [Unique Maps](https://geoknightgis.com/solutions/unique-maps.html)
-- [Integrations](https://geoknightgis.com/solutions/integrations.html)
+- [Full-Stack Integration](https://geoknightgis.com/solutions/integrations.html)
 - [Photogrammetry](https://geoknightgis.com/solutions/photogrammetry.html)
 - [Services](https://geoknightgis.com/services.html)
 - [Work samples](https://geoknightgis.com/work.html)
