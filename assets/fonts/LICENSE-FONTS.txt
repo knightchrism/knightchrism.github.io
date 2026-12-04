@@ -1,1 +1,3 @@
 Inter and Space Grotesk, SIL Open Font License 1.1 (https://openfontlicense.org). Latin subsets from Google Fonts, self-hosted.
+
+Libre Baskerville, SIL Open Font License 1.1 (see LICENSE-LibreBaskerville-OFL.txt). Latin subset from Google Fonts, self-hosted.

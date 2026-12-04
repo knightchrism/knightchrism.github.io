@@ -13,63 +13,124 @@ description: "Trend regression, change points and drawdowns for Florida home pri
   <meta name="theme-color" content="#0b1f3a">
 {% include head-meta.html %}
   <link rel="stylesheet" href="css/dashboards.css">
+  <link rel="stylesheet" href="css/isw-sample.css">
 </head>
-<body>
+<body class="isw-sample">
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap navin">
       <a class="brand" href="https://geoknightgis.com/"><span class="mark" aria-hidden="true">GK</span> GeoKnight <b>GIS</b></a>
       <nav aria-label="Dashboards"></nav>
+      <a class="isw-btn" href="/request.html?plan=Real%20Estate%20%26%20Property">Start a project</a>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <p id="page-error" class="callout warn" hidden></p>
-    <section class="pagehead">
+  <section class="isw-hero" aria-labelledby="page-title">
+    <div class="wrap">
       <p class="crumb"><a href="index.html">← All real estate dashboards</a></p>
-      <h1>Florida home prices: boom, bust and cool-down</h1>
+      <p class="isw-eyebrow"><span>Real estate · Florida</span></p>
+      <h1 id="page-title">Florida home prices: boom, bust and cool-down</h1>
+      <p class="isw-date"><time datetime="2026-12-03">Data as of 3 December 2026</time></p>
+      <p class="isw-by">GeoKnight GIS · Geographer, U.S. Army Corps of Engineers (former)</p>
       <p class="lead">Quarterly FHFA price index for Florida and 25 metro areas since 2000. Each chart leads with the finding, then shows how it was worked out.</p>
-    </section>
-    <div class="kpis"><div class="kpi" id="kpi-growth"><b>—</b><span>Price growth since Q1 2000, statewide</span></div><div class="kpi" id="kpi-gap"><b>—</b><span>Gap to the 2012–2019 trend</span></div><div class="kpi" id="kpi-down"><b>—</b><span>Metro areas below their post-2021 peak</span></div></div>
-    <h2 class="findings-h">Key findings</h2>
-    <ul class="findings" id="findings"></ul>
-    <section class="card">
-      <h2 id="trend-headline">Where prices are against the long-run trend</h2>
-      <p class="sub">Florida price index (Q1 2000 = 100), a LOESS smooth, and the 2012–2019 log-linear trend projected forward with its 95% prediction band.</p>
-      <div class="chart-box tall" id="chart-trend" role="img" aria-label="Where prices are against the long-run trend"></div>
-      <p class="n-line" id="trend-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="trend-method"></div></details>
-    </section>
-    <section class="card">
-      <h2 id="cp-headline">Price regimes since 2000</h2>
-      <p class="sub">Year-over-year price growth. Shaded blocks are regimes found by change-point detection, labelled with their average growth.</p>
-      <div class="chart-box " id="chart-cp" role="img" aria-label="Price regimes since 2000"></div>
-      <p class="n-line" id="cp-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="cp-method"></div></details>
-    </section>
-    <section class="card">
-      <h2 id="dd-headline">Bust depth and today’s cool-down by metro</h2>
-      <p class="sub">Peak-to-trough fall in the housing bust, beside the drop from each metro’s post-2021 peak to the latest quarter.</p>
-      <div class="chart-box xtall" id="chart-dd" role="img" aria-label="Bust depth and today’s cool-down by metro"></div>
-      <p class="n-line" id="dd-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="dd-method"></div></details>
-    </section>
-    <section class="card">
-      <h2 id="heat-headline">Growth heatmap: which metros led each year</h2>
-      <p class="sub">Annual price change (Q3 to Q3). Colour is a z-score against all metros that year, so gold means well above the Florida pack and blue well below.</p>
-      <div class="chart-box heat" id="chart-heat" role="img" aria-label="Growth heatmap: which metros led each year"></div>
-      <p class="n-line" id="heat-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="heat-method"></div></details>
-    </section>
-    <section class="card">
-      <h2 id="rr-headline">Does volatility pay?</h2>
-      <p class="sub">Each dot is a metro: long-run growth rate against the volatility of its quarterly price changes, with a least-squares line.</p>
-      <div class="chart-box " id="chart-rr" role="img" aria-label="Does volatility pay?"></div>
-      <p class="n-line" id="rr-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="rr-method"></div></details>
-    </section>
-    <details class="notes" id="data-notes"></details>
-  </main>
-  <footer class="foot" id="site-footer"></footer>
+    </div>
+  </section>
+  <nav class="isw-jump" aria-label="Jump to">
+    <div class="wrap"><span class="isw-jump-l">Jump to</span>
+      <a href="#findings-h">Key findings</a><a href="#trend">Trend</a><a href="#regimes">Regimes</a><a href="#metros">Metros</a><a href="#heatmap">Heatmap</a><a href="#volatility">Volatility</a><a href="#data-notes">Sources</a>
+    </div>
+  </nav>
+  <div class="isw-body">
+    <div class="wrap isw-grid">
+      <main id="main" class="isw-main">
+        <p id="page-error" class="callout warn" hidden></p>
+        <div class="kpis"><div class="kpi" id="kpi-growth"><b>—</b><span>Price growth since Q1 2000, statewide</span></div><div class="kpi" id="kpi-gap"><b>—</b><span>Gap to the 2012–2019 trend</span></div><div class="kpi" id="kpi-down"><b>—</b><span>Metro areas below their post-2021 peak</span></div></div>
+        <h2 class="findings-h" id="findings-h">Key findings</h2>
+        <ul class="findings" id="findings"></ul>
+      <section class="fig" id="trend" aria-labelledby="trend-headline">
+        <div class="fig-bar"><h2 id="trend-headline">Where prices are against the long-run trend</h2><span class="fig-tag">Figure 1</span></div>
+        <div class="fig-body">
+          <p class="sub">Florida price index (Q1 2000 = 100), a LOESS smooth, and the 2012–2019 log-linear trend projected forward with its 95% prediction band.</p>
+          <div class="chart-box tall" id="chart-trend" role="img" aria-label="Where prices are against the long-run trend"></div>
+          <p class="n-line" id="trend-n"></p>
+          <details class="how"><summary>How this was done</summary><div class="body" id="trend-method"></div></details>
+        </div>
+        <p class="fig-src"><b>Source</b> FHFA House Price Index, all-transactions, quarterly. Analysis by GeoKnight GIS. Data as of 3 December 2026; latest quarter Q3 2026.</p>
+      </section>
+      <section class="fig" id="regimes" aria-labelledby="cp-headline">
+        <div class="fig-bar"><h2 id="cp-headline">Price regimes since 2000</h2><span class="fig-tag">Figure 2</span></div>
+        <div class="fig-body">
+          <p class="sub">Year-over-year price growth. Shaded blocks are regimes found by change-point detection, labelled with their average growth.</p>
+          <div class="chart-box " id="chart-cp" role="img" aria-label="Price regimes since 2000"></div>
+          <p class="n-line" id="cp-n"></p>
+          <details class="how"><summary>How this was done</summary><div class="body" id="cp-method"></div></details>
+        </div>
+        <p class="fig-src"><b>Source</b> FHFA House Price Index, all-transactions, quarterly. Analysis by GeoKnight GIS. Data as of 3 December 2026; latest quarter Q3 2026.</p>
+      </section>
+      <section class="fig" id="metros" aria-labelledby="dd-headline">
+        <div class="fig-bar"><h2 id="dd-headline">Bust depth and today’s cool-down by metro</h2><span class="fig-tag">Figure 3</span></div>
+        <div class="fig-body">
+          <p class="sub">Peak-to-trough fall in the housing bust, beside the drop from each metro’s post-2021 peak to the latest quarter.</p>
+          <div class="chart-box xtall" id="chart-dd" role="img" aria-label="Bust depth and today’s cool-down by metro"></div>
+          <p class="n-line" id="dd-n"></p>
+          <details class="how"><summary>How this was done</summary><div class="body" id="dd-method"></div></details>
+        </div>
+        <p class="fig-src"><b>Source</b> FHFA House Price Index, all-transactions, quarterly. Analysis by GeoKnight GIS. Data as of 3 December 2026; latest quarter Q3 2026.</p>
+      </section>
+      <section class="fig" id="heatmap" aria-labelledby="heat-headline">
+        <div class="fig-bar"><h2 id="heat-headline">Growth heatmap: which metros led each year</h2><span class="fig-tag">Figure 4</span></div>
+        <div class="fig-body">
+          <p class="sub">Annual price change (Q3 to Q3). Colour is a z-score against all metros that year, so gold means well above the Florida pack and blue well below.</p>
+          <div class="chart-box heat" id="chart-heat" role="img" aria-label="Growth heatmap: which metros led each year"></div>
+          <p class="n-line" id="heat-n"></p>
+          <details class="how"><summary>How this was done</summary><div class="body" id="heat-method"></div></details>
+        </div>
+        <p class="fig-src"><b>Source</b> FHFA House Price Index, all-transactions, quarterly. Analysis by GeoKnight GIS. Data as of 3 December 2026; latest quarter Q3 2026.</p>
+      </section>
+      <section class="fig" id="volatility" aria-labelledby="rr-headline">
+        <div class="fig-bar"><h2 id="rr-headline">Does volatility pay?</h2><span class="fig-tag">Figure 5</span></div>
+        <div class="fig-body">
+          <p class="sub">Each dot is a metro: long-run growth rate against the volatility of its quarterly price changes, with a least-squares line.</p>
+          <div class="chart-box " id="chart-rr" role="img" aria-label="Does volatility pay?"></div>
+          <p class="n-line" id="rr-n"></p>
+          <details class="how"><summary>How this was done</summary><div class="body" id="rr-method"></div></details>
+        </div>
+        <p class="fig-src"><b>Source</b> FHFA House Price Index, all-transactions, quarterly. Analysis by GeoKnight GIS. Data as of 3 December 2026; latest quarter Q3 2026.</p>
+      </section>
+        <details class="notes" id="data-notes"></details>
+      </main>
+      <aside class="isw-side" aria-label="Sources and related">
+        <section class="side-block">
+          <h2 class="side-h">Sources</h2>
+          <p class="side-src"><a href="https://www.fhfa.gov/data/hpi/datasets" rel="noopener">FHFA House Price Index, all-transactions, quarterly</a><span>U.S. government data. Not endorsed by FHFA. Figures here are our own analysis. Retrieved 3 December 2026.</span></p>
+          <p class="side-more"><a href="#data-notes">Data notes &amp; caveats →</a></p>
+        </section>
+        <section class="side-block">
+          <h2 class="side-h">Related dashboards</h2>
+          <a class="rel" href="permits.html"><span class="rel-bar"><b>Dashboard</b><i>Data as of 3 Dec 2026</i></span><span class="rel-t">Where Florida is building</span><span class="rel-go">Read more →</span></a>
+          <a class="rel" href="tax-roll.html"><span class="rel-bar"><b>Dashboard</b><i>Data as of 3 Dec 2026</i></span><span class="rel-t">Florida property values</span><span class="rel-go">Read more →</span></a>
+          <a class="rel" href="index.html"><span class="rel-bar"><b>Overview</b><i>Data as of 3 Dec 2026</i></span><span class="rel-t">Real estate analytics</span><span class="rel-go">Read more →</span></a>
+        </section>
+        <section class="side-block side-cta">
+          <h2 class="side-h">Need this for your data?</h2>
+          <p>Custom analytics and maps built around your data.</p>
+          <a class="isw-btn" href="/request.html?plan=Real%20Estate%20%26%20Property">Start a project</a>
+        </section>
+      </aside>
+    </div>
+  </div>
+  <footer class="foot isw-foot">
+    <div class="wrap">
+      <div class="isw-foot-grid">
+        <div class="foot-brand"><a class="brand" href="https://geoknightgis.com/"><span class="mark" aria-hidden="true">GK</span> GeoKnight <b>GIS</b></a>
+          <p>Custom analytics, visualization and maps · Jacksonville, FL · Serving clients anywhere</p></div>
+        <div class="foot-col"><h2>Solutions</h2><a href="/solutions/ai-agents.html">AI Agents</a><a href="/solutions/data-analytics.html">Data Analytics</a><a href="/solutions/geospatial.html">Geospatial</a><a href="/solutions/unique-maps.html">Unique Maps</a><a href="/solutions/integrations.html">Integrations</a></div>
+        <div class="foot-col"><h2>Company</h2><a href="/work.html">Work</a><a href="/about.html">About</a><a href="/partner.html">Partner with us</a><a href="/services.html">Services</a><a href="/contact.html">Contact</a></div>
+        <div class="foot-col"><h2>Legal</h2><a href="/privacy.html">Privacy</a><a href="/security.html">Data security</a><a href="/terms.html">Terms</a></div>
+      </div>
+      <p class="foot-note">Sources: FHFA House Price Index, U.S. Census Bureau Building Permits Survey and population estimates, Florida Department of Revenue Data Book.</p>
+      <p class="foot-note">Example analytics by GeoKnight GIS · data as of 3 December 2026. Not an official FHFA, Census Bureau or Florida Department of Revenue product. Questions: <a href="mailto:info@geoknightgis.com">info@geoknightgis.com</a></p>
+    </div>
+  </footer>
   <script src="vendor/echarts.min.js"></script>
   <script src="js/common.js"></script>
   <script src="js/charts.js"></script>
