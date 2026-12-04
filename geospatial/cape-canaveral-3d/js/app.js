@@ -49,10 +49,30 @@ const tl = new THREE.TextureLoader();
 const maxAniso = renderer.capabilities.getMaxAnisotropy();
 function loadTex(url) { return new Promise((res, rej) => tl.load(url, t => { t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = maxAniso; t.generateMipmaps = true; t.minFilter = THREE.LinearMipmapLinearFilter; res(t); }, undefined, rej)); }
 async function loadBin(url, onp) {
-  const r = await fetch(url); const len = +r.headers.get('content-length') || 0;
-  if (!r.body || !len) return new Int16Array(await r.arrayBuffer());
-  const rd = r.body.getReader(); const buf = new Uint8Array(len); let o = 0;
-  for (;;) { const { done, value } = await rd.read(); if (done) break; buf.set(value, o); o += value.length; onp && onp(o / len); }
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(r.status + ' ' + url);
+  // Content-Length is the compressed size when the browser decodes gzip.
+  const hinted = +r.headers.get('content-length') || 0;
+  const chunks = [];
+  let received = 0;
+  if (r.body) {
+    const rd = r.body.getReader();
+    for (;;) {
+      const { done, value } = await rd.read();
+      if (done) break;
+      chunks.push(value);
+      received += value.length;
+      if (onp && hinted) onp(Math.min(received / hinted, 0.99));
+    }
+  } else {
+    const raw = new Uint8Array(await r.arrayBuffer());
+    chunks.push(raw);
+    received = raw.length;
+  }
+  const buf = new Uint8Array(received);
+  let off = 0;
+  for (const c of chunks) { buf.set(c, off); off += c.length; }
+  if (onp) onp(1);
   return new Int16Array(buf.buffer);
 }
 
