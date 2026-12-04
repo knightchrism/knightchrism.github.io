@@ -50,7 +50,8 @@
     "Orvandel parchment map",
     "Varnhollow RPG map",
     "Vessarine isotype map",
-    "Thalvarin Isles atlas plate"
+    "Thalvarin Isles atlas plate",
+    "Beneath the First Coast block diagram"
   ];
   var ANALYTICS = [
     "Military Warfare History",
