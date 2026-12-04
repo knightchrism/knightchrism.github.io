@@ -187,6 +187,20 @@
       e.billboard.image = icon(ev.category, faded && !(state.selected && state.selected.id === ev.id), state.selected && state.selected.id === ev.id);
       e.billboard.width = e.billboard.height = (state.selected && state.selected.id === ev.id) ? 40 : 30; });
   }
+  // Horizon cull. Billboards use disableDepthTestDistance Infinity so nearby
+  // terrain does not clip them; without a cull they also draw through the globe.
+  const eventOccluder = new C.EllipsoidalOccluder(C.Ellipsoid.WGS84, C.Cartesian3.ZERO);
+  function updateEventHorizon() {
+    eventOccluder.cameraPosition = viewer.camera.positionWC;
+    const time = viewer.clock.currentTime;
+    const ents = markers.entities.values;
+    for (let i = 0, n = ents.length; i < n; i++) {
+      const e = ents[i];
+      const pos = e.position && e.position.getValue(time);
+      e.show = !!(pos && eventOccluder.isPointVisible(pos));
+    }
+  }
+  scene.preRender.addEventListener(updateEventHorizon);
   const allEvents = () => Object.values(state.days).flatMap((d) => d.events);
 
   // ---------- camera ----------
