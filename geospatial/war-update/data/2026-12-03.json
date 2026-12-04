@@ -1,11 +1,13 @@
 {
  "date": "2026-12-03",
- "generated_at": "2026-12-03T16:30:00-05:00",
+ "generated_at": "2026-12-03T18:30:00-05:00",
  "briefs": {
   "ukraine": {
-   "headline": "Overnight: 88 drones, nine hurt in Kharkiv; ISW Dec 3 assessment not yet out",
+   "headline": "Third day of daytime strikes on Kyiv: mall hit in Obolon; Ukraine claims Tatarstan refinery strike",
    "text": [
-    "Ukraine's Air Force reports 88 attack drones overnight with 76 shot down or suppressed by 08:00 (Ukrainian claim, preliminary). Nine people were injured in Kharkiv. ISW's Dec 3 assessment was not yet published when this day was compiled, so no new front-line assessment is included; see Dec 2 for the latest ISW ground picture."
+    "Overnight, Ukraine's Air Force reported 88 attack drones with 76 shot down or suppressed by 08:00 (Ukrainian claim, preliminary); nine people were injured in Kharkiv.",
+    "In the daytime, a Russian drone hit a shopping centre in Kyiv's Obolonskyi District. Ukrainian officials reported at least six killed and 53 injured across Kyiv and Kyiv Oblast. Zelensky asked allies for more air defense, especially Patriot interceptors. Ukraine's General Staff said its forces struck the Taneco refinery in Nizhnekamsk, Tatarstan (claim).",
+    "On the ground, the General Staff's 22:00 update listed 110 engagements, most in the Kostiantynivka (13) and Pokrovsk (10) directions (Ukrainian claim). ISW's Dec 3 assessment was not yet published at this update, so no independent front-line change is recorded today; see Dec 2 for ISW's latest ground picture."
    ],
    "sources": [
     {
@@ -15,13 +17,26 @@
     {
      "name": "UNN",
      "url": "https://unn.ua/en/news/overnight-russians-struck-kharkiv-injuring-9-people"
+    },
+    {
+     "name": "BBC",
+     "url": "https://www.bbc.com/news/articles/ck879rx3ywxxo"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/"
+    },
+    {
+     "name": "UNN (General Staff 22:00 update)",
+     "url": "https://unn.ua/en/news/110-combat-engagements-in-24-hours-where-the-russians-are-attacking-ukrainian-armed-forces-positions-most-actively"
     }
    ]
   },
   "middle_east": {
-   "headline": "ISF says 500 troops to Gaza within 60 days; Beirut unrest continues",
+   "headline": "ISF says 500 troops to Gaza within 60 days; Beirut unrest continues; IRGC claims tanker hit mine in Hormuz",
    "text": [
-    "The ISF commander announced a 500-troop deployment starting in Rafah within about 60 days. In Beirut a Lebanese soldier was killed during protests (AP), and Iranian mediation efforts were reported by Iran International and MTV (single-sourced, unconfirmed). No new reporting on the Iran-US front was found for Dec 3."
+    "The ISF commander announced a 500-troop deployment starting in Rafah within about 60 days. In Beirut a Lebanese soldier was killed during protests (AP), and Iranian mediation efforts were reported by Iran International and MTV (single-sourced, unconfirmed). No new reporting on the Iran-US front was found for Dec 3.",
+    "Evening update: the IRGC Navy claimed a tanker hit a sea mine and caught fire leaving Hormuz by the 'unauthorised' southern route, and Iranian state media claimed a US reconnaissance drone was downed (both unconfirmed). Iran's armed forces chief threatened regional energy infrastructure if Iran's is attacked; Trump said the US could end the war quickly. In Lebanon, the standoff between the government and Hezbollah over the explosives-smuggling case continued, with Beirut braced for more protests."
    ],
    "sources": [
     {
@@ -31,18 +46,39 @@
     {
      "name": "AP",
      "url": "https://apnews.com/article/hezbollah-lebanon-weapons-cabinet-protests-israel-4e38fdcc4ffd0d541d98ea4eeedc0d97"
+    },
+    {
+     "name": "Reuters",
+     "url": "https://www.reuters.com/5f374b32b07b/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/"
+    },
+    {
+     "name": "Iran International live blog",
+     "url": "https://www.iranintl.com/en/liveblog/202612032147"
+    },
+    {
+     "name": "The Guardian",
+     "url": "https://www.theguardian.com/world/2026/dec/03/lebanon-government-hezbollah-clashes-arms-shipment-israel"
     }
    ]
   },
   "europe": {
-   "headline": "Kremlin threatens \"symmetrical actions\" over Polish shoot-down idea",
+   "headline": "Kremlin threatens \"symmetrical actions\" over Polish shoot-down idea; Germany to rush IRIS-T missiles to Ukraine",
    "text": [
-    "Peskov said a NATO or Polish move to shoot down missiles over Ukraine would force Russia to take symmetrical actions (Russian claim). NATO has no consensus on the idea."
+    "Peskov said a NATO or Polish move to shoot down missiles over Ukraine would force Russia to take symmetrical actions (Russian claim). NATO has no consensus on the idea.",
+    "Evening update: Germany's Defence Minister Pistorius said Berlin will quickly supply more IRIS-T SLM missiles to Ukraine from its stocks through the winter. Russia summoned Albania's and Libya's ambassadors, claiming Ukrainian naval drones were launched from Albania in the Nov 22 attack off Benghazi; Albania denied it."
    ],
    "sources": [
     {
      "name": "POLITICO",
      "url": "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/"
+    },
+    {
+     "name": "Kyiv Independent (IRIS-T)",
+     "url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/"
+    },
+    {
+     "name": "Kyiv Independent (Albania)",
+     "url": "https://kyivindependent.com/russia-claims-ukraine-attacked-ships-from-albanian-ports-summons-ambassadors/"
     }
    ]
   }
@@ -186,6 +222,158 @@
     }
    ],
    "elev_m": 44
+  },
+  {
+   "id": "2026-12-03-ukr-03",
+   "date": "2026-12-03",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.5,
+   "lon": 30.5,
+   "location_precision": "neighborhood",
+   "place": "Kyiv – Obolonskyi District, Oasis shopping centre",
+   "summary": "A Russian drone hit the roof of a shopping centre in Kyiv's north-western Obolonskyi District on the morning of Dec 3, starting a fire, on the third straight day of daytime attacks on the capital. Mayor Klitschko said at least five were killed (BBC); Kyiv Independent, citing Klitschko and Governor Tkachenko, reported at least six killed and 53 injured across Kyiv and Kyiv Oblast by evening. Ukrainian officials' figures.",
+   "claimed_by": [
+    "Kyiv Mayor Vitali Klitschko (as reported by BBC)",
+    "Kyiv Oblast Governor Tymur Tkachenko (as reported by Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "BBC – Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+   "source_url": "https://www.bbc.com/news/articles/ck879rx3ywxxo",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "Kyiv Independent – Ukraine war latest, Dec 3",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/"
+    },
+    {
+     "name": "Interfax-Ukraine – injured in Obolonskyi mall strike rises to 26",
+     "url": "https://en.interfax.com.ua/news/general/1246554.html"
+    }
+   ],
+   "elev_m": 102
+  },
+  {
+   "id": "2026-12-03-ukr-04",
+   "date": "2026-12-03",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 55.64,
+   "lon": 51.82,
+   "location_precision": "city",
+   "place": "Nizhnekamsk, Tatarstan, Russia – Taneco refinery (marker at city)",
+   "summary": "Ukraine's General Staff said Ukrainian forces struck the Taneco oil refinery in Nizhnekamsk, Republic of Tatarstan, overnight into Dec 3, about 1,000 km from the front; it described the plant as one of Russia's largest, with capacity above 16 million tonnes a year. Damage not independently confirmed. Ukrainian claim.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim, as reported by Kyiv Independent)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kyiv Independent – Ukraine war latest, Dec 3",
+   "source_url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/",
+   "confidence": "medium"
+  },
+  {
+   "id": "2026-12-03-ukr-05",
+   "date": "2026-12-03",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.28,
+   "lon": 37.18,
+   "location_precision": "region",
+   "place": "Pokrovsk and Kostiantynivka directions (marker at Pokrovsk)",
+   "summary": "Ukraine's General Staff (22:00 Kyiv time update) reported 110 combat engagements on Dec 3, with Russian forces using 5,088 attack drones and dropping 170 guided bombs. It listed 13 engagements in the Kostiantynivka direction (incl. near Kostiantynivka and Dolha Balka), 10 attacks repelled in the Pokrovsk direction, 5 near Lyman, 3 near Sloviansk, 2 in the Huliaipole direction and none in the Orikhiv direction. Ukrainian claim; no territorial change assessed here.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim, as reported by UNN)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "UNN – 110 combat engagements in 24 hours",
+   "source_url": "https://unn.ua/en/news/110-combat-engagements-in-24-hours-where-the-russians-are-attacking-ukrainian-armed-forces-positions-most-actively",
+   "confidence": "medium",
+   "elev_m": 196
+  },
+  {
+   "id": "2026-12-03-mea-03",
+   "date": "2026-12-03",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.5,
+   "lon": 56.4,
+   "location_precision": "sea_area",
+   "place": "Strait of Hormuz (placeholder; vessel and position not given)",
+   "summary": "The IRGC Navy said an unnamed oil tanker exploded and caught fire after hitting a sea mine while trying to leave the Strait of Hormuz by what Iran calls an unauthorised southern route under US air cover; Iranian state media also said the army downed a US reconnaissance drone west of the strait. Neither claim was independently confirmed in the report. Iranian claims.",
+   "claimed_by": [
+    "IRGC Navy (claim, via Fars, as reported by Reuters)",
+    "Iranian state media (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Reuters – Iran's Revolutionary Guards say tanker hit sea mine in Strait of Hormuz",
+   "source_url": "https://www.reuters.com/5f374b32b07b/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/",
+   "confidence": "medium",
+   "terrain_note": "The Strait of Hormuz is the narrow chokepoint between the Persian Gulf and the Gulf of Oman.",
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-03-mea-04",
+   "date": "2026-12-03",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 35.69,
+   "lon": 51.39,
+   "location_precision": "city",
+   "place": "Tehran / Washington – escalation rhetoric (marker at Tehran)",
+   "summary": "Iran's armed forces chief threatened to destroy energy infrastructure across the region if Iranian energy facilities were attacked. US President Trump said the US was 'kicking the hell out of Iran' and could end the war quickly. Iran's UN ambassador told a Security Council debate that Gulf maritime security 'cannot be selective'. Statements as reported by Iran International.",
+   "claimed_by": [
+    "Iranian armed forces chief (claim)",
+    "US President Donald Trump (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Iran International – live blog, Dec 3",
+   "source_url": "https://www.iranintl.com/en/liveblog/202612032147",
+   "confidence": "medium",
+   "elev_m": 1141
+  },
+  {
+   "id": "2026-12-03-eur-02",
+   "date": "2026-12-03",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 52.52,
+   "lon": 13.4,
+   "location_precision": "city",
+   "place": "Berlin – IRIS-T missiles for Ukraine",
+   "summary": "German Defence Minister Boris Pistorius said Germany will quickly supply additional IRIS-T SLM guided missiles to Ukraine from its own stocks over the coming winter, with the first tranche being prepared, a day after a Russian drone damaged the German embassy in Kyiv.",
+   "claimed_by": [
+    "German Defence Ministry"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Kyiv Independent – Germany to expedite missile deliveries to Ukraine",
+   "source_url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
+   "confidence": "high",
+   "elev_m": 41
+  },
+  {
+   "id": "2026-12-03-eur-03",
+   "date": "2026-12-03",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 55.75,
+   "lon": 37.62,
+   "location_precision": "city",
+   "place": "Moscow – Albanian and Libyan envoys summoned (marker at Moscow)",
+   "summary": "Russia's Foreign Ministry summoned Albania's and Libya's ambassadors (reported Dec 2–3), claiming Ukraine launched naval drones from Albania's coast in the Nov 22 attack on the corvette Merkury and the MV Angara near Benghazi. Albania denied its territory was used and said no evidence was presented. Russian claim.",
+   "claimed_by": [
+    "Russian Foreign Ministry (claim)",
+    "Albanian government (denial)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kyiv Independent – Russia claims Ukraine attacked ships from Albanian ports",
+   "source_url": "https://kyivindependent.com/russia-claims-ukraine-attacked-ships-from-albanian-ports-summons-ambassadors/",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Euronews Albania – Albania denies role",
+     "url": "https://euronews.al/en/albania-denies-role-in-naval-drone-attack-after-russia-summons-its-ambassador/"
+    }
+   ]
   }
  ]
 }
