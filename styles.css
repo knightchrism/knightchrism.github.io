@@ -969,3 +969,7 @@ html{font-size:16px}
 /* homepage proof section */
 .band>.wrap>.proof-note{margin:var(--s4,24px) 0 0;max-width:72ch}.proof-sub{margin:var(--s5,32px) 0 var(--s3,16px)}
 .proof-card p{margin:0}.proof-card h3{margin-bottom:.35em}
+
+/* Site-wide development note */
+.devnote{background:#c9a227;color:#0b1f3a;text-align:center;font-size:.875rem;font-weight:600;line-height:1.4;padding:.4em .8em;letter-spacing:.01em}
+@media print{.devnote{display:none}}
