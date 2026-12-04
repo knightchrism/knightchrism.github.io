@@ -36,7 +36,7 @@ function renderFooter(meta) {
         <a href="https://geoknightgis.com/">Home</a>
         <a href="/solutions/data-analytics.html#real-estate">Data Analytics</a>
         <a href="index.html">All real estate dashboards</a>
-        <a href="/contact.html">Request this</a>
+        <a href="/request.html?plan=Real%20Estate%20%26%20Property">Start a project</a>
       </nav>
       <p>Sources: ${escapeHtml(meta.sourcesShort)}.</p>
       <p>Example analytics by GeoKnight GIS · data as of ${escapeHtml(meta.asOfLabel)}. Not an official FHFA, Census Bureau or Florida Department of Revenue product. Questions: <a href="mailto:info@geoknightgis.com">info@geoknightgis.com</a></p>

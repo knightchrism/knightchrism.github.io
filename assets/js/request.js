@@ -42,6 +42,18 @@
     "Vessarine isotype map",
     "Thalvarin Isles atlas plate"
   ];
+  var ANALYTICS = [
+    "Military Warfare History",
+    "Cyber Security",
+    "Real Estate & Property",
+    "Utilities & Infrastructure",
+    "Environment & Water",
+    "Emergency Management & Resilience",
+    "Transportation & Logistics",
+    "Public Health",
+    "Energy & Solar",
+    "Agriculture & Land"
+  ];
   var select = document.getElementById("plan");
   var note = document.getElementById("plan-note");
   var requested = document.getElementById("requested-item");
@@ -113,6 +125,13 @@
     if (MAPS[m].toLowerCase() === key) {
       choose("Custom maps & dashboards");
       show("Requested: " + MAPS[m]);
+      return;
+    }
+  }
+  for (var n = 0; n < ANALYTICS.length; n++) {
+    if (ANALYTICS[n].toLowerCase() === key) {
+      choose("Data preparation & automation");
+      show("Requested: " + ANALYTICS[n]);
       return;
     }
   }

@@ -46,7 +46,7 @@ function renderFooter(meta) {
         <a href="https://geoknightgis.com/">Home</a>
         <a href="/solutions/data-analytics.html#cyber">Data Analytics</a>
         <a href="index.html">All cyber dashboards</a>
-        <a href="/contact.html">Request this</a>
+        <a href="/request.html?plan=Cyber%20Security">Start a project</a>
       </nav>
       <p>Sources: ${escapeHtml(meta.sourcesShort)}.</p>
       <p>Example analytics by GeoKnight GIS · data as of ${escapeHtml(meta.asOfLabel)}. This product uses the NVD API but is not endorsed or certified by the NVD. Not an official CISA, NIST or HHS product.</p>
