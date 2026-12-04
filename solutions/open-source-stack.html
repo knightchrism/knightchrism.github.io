@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'self'">
 <title>Open-source GIS stack and cost comparison with enterprise GIS | GeoKnight GIS</title>
-<meta name="description" content="The open-source GIS stack we run, layer by layer, next to its Esri equivalent, with a cost comparison built from published prices.">
+<meta name="description" content="The GIS stack we run, open source apart from our own desktop tool, layer by layer next to its Esri equivalent, with a cost comparison built from published prices.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="GeoKnight GIS">
 <meta property="og:title" content="Open-source GIS stack and cost comparison with enterprise GIS | GeoKnight GIS">
-<meta property="og:description" content="The open-source GIS stack we run, layer by layer, next to its Esri equivalent, with a cost comparison built from published prices.">
+<meta property="og:description" content="The GIS stack we run, open source apart from our own desktop tool, layer by layer next to its Esri equivalent, with a cost comparison built from published prices.">
 <meta property="og:url" content="https://geoknightgis.com/solutions/open-source-stack.html">
 <meta property="og:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
 <meta property="og:image:type" content="image/png">
@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@GeoKnightGIS">
 <meta name="twitter:title" content="Open-source GIS stack and cost comparison with enterprise GIS | GeoKnight GIS">
-<meta name="twitter:description" content="The open-source GIS stack we run, layer by layer, next to its Esri equivalent, with a cost comparison built from published prices.">
+<meta name="twitter:description" content="The GIS stack we run, open source apart from our own desktop tool, layer by layer next to its Esri equivalent, with a cost comparison built from published prices.">
 <meta name="twitter:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
 <link rel="canonical" href="https://geoknightgis.com/solutions/open-source-stack.html">
 <meta name="theme-color" content="#0b1f3a">
@@ -56,15 +56,15 @@
 <div class="wrap">
 <p class="eyebrow">The stack</p>
 <h2>Layer by layer, next to its Esri equivalent</h2>
-<p class="lead2">Every open-source layer below has no license fee. The last column says where we use it today, so you can tell what we run from what is simply the standard tool for that layer. The Esri column names the product that does a similar job. It shows roles, not feature-for-feature equivalence.</p>
+<p class="lead2">Every layer below is open source with no license fee, except desktop GIS, where we use Rust GIS, our own proprietary tool. The last column says where we use it today, so you can tell what we run from what is simply the standard tool for that layer. The Esri column names the product that does a similar job. It shows roles, not feature-for-feature equivalence.</p>
 <div class="tbl-wrap" role="region" aria-label="Open-source layers compared with Esri products" tabindex="0">
 <table class="cmp">
-<caption>Open-source layers and the Esri products that play a similar role</caption>
-<thead><tr><th scope="col">Layer</th><th scope="col">Open-source tool</th><th scope="col">Esri equivalent</th><th scope="col">How we use it today</th></tr></thead>
+<caption>Our stack and the Esri products that play a similar role</caption>
+<thead><tr><th scope="col">Layer</th><th scope="col">Tool</th><th scope="col">Esri equivalent</th><th scope="col">How we use it today</th></tr></thead>
 <tbody>
 <tr><th scope="row">Database</th><td>PostgreSQL 18 with <a href="https://postgis.net/" rel="noopener noreferrer">PostGIS</a> 3.6</td><td>Enterprise geodatabase (ArcGIS Enterprise)</td><td>One master spatial database for our projects, with a schema per project. It is not exposed to the internet.</td></tr>
 <tr><th scope="row">Map services</th><td><a href="https://geoserver.org/" rel="noopener noreferrer">GeoServer</a> for WMS and WFS, plus a vector-tile service and a feature API</td><td>ArcGIS Server and ArcGIS Enterprise map and feature services</td><td>GeoServer serves map images and features from the master database to our globes and demos. Our <a href="/work.html">work samples</a> list vector tiles and OGC API Features.</td></tr>
-<tr><th scope="row">Desktop GIS</th><td><a href="https://qgis.org/" rel="noopener noreferrer">QGIS</a></td><td>ArcGIS Pro</td><td>QGIS is on the founder&rsquo;s skills list on the <a href="/resume.html">resume</a>. Your team can open our PostGIS and GeoServer layers in it.</td></tr>
+<tr><th scope="row">Desktop GIS</th><td>Rust GIS, GeoKnight&rsquo;s own desktop GIS built in Rust (proprietary, not open source)</td><td>ArcGIS Pro</td><td>Our desktop mapping tool. It includes TLM 50, which produces our 1:50,000 <a href="/map-sheets/">map sheets</a>. It is our own tool; the rest of the stack is open source.</td></tr>
 <tr><th scope="row">Catalog and sign-in</th><td>Globe Catalog, our own application built on open-source parts</td><td>Portal for ArcGIS, ArcGIS Hub</td><td>A signed-in catalog of globes and tools, with uploads. It is smaller in scope than Portal.</td></tr>
 <tr><th scope="row">Web maps</th><td><a href="https://maplibre.org/" rel="noopener noreferrer">MapLibre GL JS</a> and <a href="https://leafletjs.com/" rel="noopener noreferrer">Leaflet</a> (<a href="https://openlayers.org/" rel="noopener noreferrer">OpenLayers</a> is another standard choice)</td><td>ArcGIS Maps SDK for JavaScript, Experience Builder, Instant Apps</td><td>MapLibre and Leaflet draw the maps in our demos and <a href="/pipelines.html">pipeline outputs</a>.</td></tr>
 <tr><th scope="row">3D globes</th><td><a href="https://cesium.com/platform/cesiumjs/" rel="noopener noreferrer">CesiumJS</a></td><td>Scene Viewer, ArcGIS Maps SDK for JavaScript (3D)</td><td>CesiumJS draws our <a href="/geospatial/war-update/">War Update 3D Globe</a>.</td></tr>
@@ -127,7 +127,7 @@
 <tr><th scope="row">Google Maps Platform, Dynamic Maps</th><td>First 10,000 loads per month free, then $7.00 per 1,000 loads up to 100,000 per month. Lower rates apply above that.</td><td>Usage-based pay-as-you-go list price. Subscriptions and volume discounts are also offered.</td><td><a href="https://developers.google.com/maps/billing-and-pricing/pricing" rel="noopener noreferrer">Google Maps Platform pricing list</a></td></tr>
 <tr><th scope="row">CARTO</th><td><span class="badge-q">quote only</span></td><td>CARTO&rsquo;s page names Pay As You Go and committed Enterprise, Strategic and Custom tiers but shows no prices.</td><td><a href="https://carto.com/pricing" rel="noopener noreferrer">CARTO pricing</a></td></tr>
 <tr><th scope="row">Hexagon (now Octave) GeoMedia</th><td><span class="badge-q">quote only</span> today. The last published figure we found: GeoMedia Professional NL, $10,123.71 per license including the first year of maintenance, then $2,687.76 per year for maintenance.</td><td>That figure is from a federal price list effective November 29, 2023, so it is older than the rest of this table.</td><td><a href="https://public.destinyhosted.com/casagdocs/2024/CCREG/20240205_2348/6756_GSA-Leica_Federal_Contract.PDF" rel="noopener noreferrer">Hexagon US Federal GSA price list</a></td></tr>
-<tr><th scope="row">Open-source stack (this page)</th><td>$0 license</td><td>PostgreSQL, PostGIS, GeoServer, QGIS, MapLibre, Leaflet, CesiumJS, GDAL, PDAL and Python carry no license fee. Running them still costs money, as shown next.</td><td>Project sites linked above</td></tr>
+<tr><th scope="row">Open-source stack (this page)</th><td>$0 license</td><td>PostgreSQL, PostGIS, GeoServer, MapLibre, Leaflet, CesiumJS, GDAL, PDAL and Python carry no license fee. Rust GIS, our own desktop tool, is proprietary and not part of this line. Running them still costs money, as shown next.</td><td>Project sites linked above</td></tr>
 </tbody>
 </table>
 </div>
