@@ -13,41 +13,61 @@ description: "How many days pass between a CVE being published and CISA listing 
   <meta name="theme-color" content="#0b1f3a">
 {% include head-meta.html %}
   <link rel="stylesheet" href="css/dashboards.css">
+  <link rel="stylesheet" href="/assets/css/brief-analytics.css?v=20261204brief">
 </head>
-<body>
+<body class="brief" data-meta="data/meta.json" data-sources="kev,nvd">
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap navin">
       <a class="brand" href="https://geoknightgis.com/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"> GeoKnight <b>GIS</b></a>
       <nav aria-label="Dashboards"></nav>
+      <a class="brief-btn" href="/request.html?plan=Cyber%20Security">Start a project</a>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <p id="page-error" class="callout warn" hidden></p>
-    <section class="pagehead">
+  <main id="main">
+    <section class="brief-hero" aria-labelledby="page-title"><div class="wrap">
       <p class="crumb"><a href="index.html">← All cyber dashboards</a></p>
-      <h1>How fast do flaws become known exploits?</h1>
+      <p class="brief-eyebrow">Cyber Security · Analysis</p>
+      <h1 id="page-title">How fast do flaws become known exploits?</h1>
+      <p class="brief-date" id="brief-date"></p>
+      <p class="brief-by">GeoKnight GIS · Geographer, U.S. Army Corps of Engineers (former)</p>
       <p class="lead">This is time to known exploitation, not time to patch. It uses the dates a CVE was published and when CISA listed it as exploited in the wild.</p>
-    </section>
+    </div></section>
+    <nav class="brief-jump" id="brief-jump" aria-label="Jump to section" hidden><div class="wrap"></div></nav>
+    <div class="brief-body"><div class="wrap brief-grid">
+      <div class="brief-main">
+    <p id="page-error" class="callout warn" hidden></p>
     <div class="kpis"><div class="kpi" id="kpi-n"><b>—</b><span>Exploited CVEs in the study</span></div><div class="kpi" id="kpi-med"><b>—</b><span>Typical days from publication to listing</span></div><div class="kpi" id="kpi-w30"><b>—</b><span>Listed within 30 days of publication</span></div></div>
-    <section class="card">
-      <h2 id="vend-headline">How fast does each vendor’s flaws show up as exploited?</h2>
+    <section class="card fig" id="fig-vend" data-jump="By vendor">
+      <div class="fig-bar"><h2 id="vend-headline">How fast does each vendor’s flaws show up as exploited?</h2><span class="fig-tag">Figure 1</span></div>
+      <div class="fig-body">
       <p class="sub" id="vend-sub">Days between a CVE being published and CISA listing it as exploited, for the vendors with the most listings. Wider shapes mean more CVEs at that speed.</p>
       <div class="chart-box tall" id="chart-vend" role="img" aria-label="How fast does each vendor’s flaws show up as exploited?"></div>
       <p class="n-line" id="vend-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="vend-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="vend-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
-    <section class="card">
-      <h2 id="trend-headline">Is it getting faster?</h2>
+    <section class="card fig" id="fig-trend" data-jump="Trend">
+      <div class="fig-bar"><h2 id="trend-headline">Is it getting faster?</h2><span class="fig-tag">Figure 2</span></div>
+      <div class="fig-body">
       <p class="sub" id="trend-sub">Median days from publication to listing, by the month the CVE was published. Dots are months; the line is the trend.</p>
       <div class="chart-box " id="chart-trend" role="img" aria-label="Is it getting faster?"></div>
       <p class="n-line" id="trend-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="trend-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="trend-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
     <details class="notes" id="data-notes"></details>
+      </div>
+      <aside class="brief-side" aria-label="Sources and related">
+          <div class="side-block" id="brief-sources" hidden><p class="side-h">Sources</p><div class="side-list"></div><p class="side-more"><a href="#data-notes">Data notes and terms</a></p></div>
+          <div class="side-block" id="brief-related" hidden><p class="side-h">Related</p><div class="side-list"></div></div>
+          <div class="side-block side-cta"><p class="side-h">Work with us</p><p>Custom analytics and maps built around your data.</p><a class="brief-btn" href="/request.html?plan=Cyber%20Security">Start a project</a></div>
+        </aside>
+    </div></div>
   </main>
   <footer class="foot" id="site-footer"></footer>
   <script src="/assets/vendor/echarts.min.js" defer></script>
+  <script defer src="/assets/js/brief.js?v=20261204brief"></script>
   <script defer src="js/common.js"></script>
   <script defer src="js/charts.js"></script>
   <script defer src="js/vendors.js"></script>

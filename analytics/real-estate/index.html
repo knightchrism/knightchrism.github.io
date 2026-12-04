@@ -13,28 +13,44 @@ description: "Advanced statistical charts on Florida home prices, building permi
   <meta name="theme-color" content="#0b1f3a">
 {% include head-meta.html %}
   <link rel="stylesheet" href="css/dashboards.css">
+  <link rel="stylesheet" href="/assets/css/brief-analytics.css?v=20261204brief">
 </head>
-<body>
+<body class="brief" data-meta="data/meta.json" data-index>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap navin">
       <a class="brand" href="https://geoknightgis.com/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"> GeoKnight <b>GIS</b></a>
       <nav aria-label="Dashboards"></nav>
+      <a class="brief-btn" href="/request.html?plan=Real%20Estate%20%26%20Property">Start a project</a>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <p id="page-error" class="callout warn" hidden></p>
-    <section class="pagehead">
+  <main id="main">
+    <section class="brief-hero" aria-labelledby="page-title"><div class="wrap">
       <p class="crumb"><a href="/solutions/data-analytics.html#real-estate">← Data Analytics</a></p>
-      <h1>Real estate analytics: Florida</h1>
+      <p class="brief-eyebrow">Real Estate &amp; Property · Dashboards</p>
+      <h1 id="page-title">Real estate analytics: Florida</h1>
+      <p class="brief-date" id="brief-date"></p>
+      <p class="brief-by">GeoKnight GIS · Geographer, U.S. Army Corps of Engineers (former)</p>
       <p class="lead">Three statistical showcases on public data: home prices, building and property values. Trend models, change points, distributions and regressions, with no maps.</p>
-    </section>
+    </div></section>
+    <nav class="brief-jump" id="brief-jump" aria-label="Jump to section" hidden><div class="wrap"></div></nav>
+    <div class="brief-body"><div class="wrap brief-grid">
+      <div class="brief-main">
+    <p id="page-error" class="callout warn" hidden></p>
     <div class="kpis"><div class="kpi" id="kpi-metros"><b>—</b><span>Florida metro areas compared</span></div><div class="kpi" id="kpi-counties"><b>—</b><span>Counties on the tax roll</span></div><div class="kpi" id="kpi-pages"><b>—</b><span>Dashboards</span></div></div>
     <div class="cards"><a class="pick" href="prices.html"><h2>Home prices</h2><img src="thumbs/prices.webp" alt="Florida home-price index since 2000 with a trend band, beside metro bust and cool-down bars." width="1200" height="675" loading="lazy"><p>Prices are up 310% since 2000 but now sit 3.6% below the 2012–2019 trend. 20 of 25 metros are off their post-2021 peak.</p><span class="go">Open dashboard →</span></a><a class="pick" href="permits.html"><h2>Where Florida is building</h2><img src="thumbs/permits.webp" alt="Stacked bars of Florida single-family and multifamily permits, beside building versus price change." width="1200" height="675" loading="lazy"><p>Metros that built the most per person cooled the most after their price peak (R² 0.37). Multifamily is 38% of new homes.</p><span class="go">Open dashboard →</span></a><a class="pick" href="tax-roll.html"><h2>Property values</h2><img src="thumbs/tax-roll.webp" alt="Florida just value and taxable value since 2002, beside county growth-rate charts." width="1200" height="675" loading="lazy"><p>Real property is worth $5.12 trillion on the 2025 roll, but only 64% of it is taxable. The median county grew 9.0% a year since 2015.</p><span class="go">Open dashboard →</span></a></div>
     <p class="n-line">Public sources only: the FHFA House Price Index, the U.S. Census Bureau Building Permits Survey and population estimates, and Florida Department of Revenue county totals. No owner names, parcels or addresses.</p>
     <details class="notes" id="data-notes"></details>
+      </div>
+      <aside class="brief-side" aria-label="Sources and related">
+          <div class="side-block" id="brief-sources" hidden><p class="side-h">Sources</p><div class="side-list"></div><p class="side-more"><a href="#data-notes">Data notes and terms</a></p></div>
+          <div class="side-block" id="brief-related" hidden><p class="side-h">Related</p><div class="side-list"></div></div>
+          <div class="side-block side-cta"><p class="side-h">Work with us</p><p>Custom analytics and maps built around your data.</p><a class="brief-btn" href="/request.html?plan=Real%20Estate%20%26%20Property">Start a project</a></div>
+        </aside>
+    </div></div>
   </main>
   <footer class="foot" id="site-footer"></footer>
+  <script src="/assets/js/brief.js?v=20261204brief"></script>
   <script src="js/common.js"></script>
   <script src="js/index.js"></script>
 </body>

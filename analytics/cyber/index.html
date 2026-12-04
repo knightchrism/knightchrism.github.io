@@ -13,28 +13,44 @@ description: "Advanced statistical charts on exploited vulnerabilities and healt
   <meta name="theme-color" content="#0b1f3a">
 {% include head-meta.html %}
   <link rel="stylesheet" href="css/dashboards.css">
+  <link rel="stylesheet" href="/assets/css/brief-analytics.css?v=20261204brief">
 </head>
-<body>
+<body class="brief" data-meta="data/meta.json" data-index>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap navin">
       <a class="brand" href="https://geoknightgis.com/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"> GeoKnight <b>GIS</b></a>
       <nav aria-label="Dashboards"></nav>
+      <a class="brief-btn" href="/request.html?plan=Cyber%20Security">Start a project</a>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <p id="page-error" class="callout warn" hidden></p>
-    <section class="pagehead">
+  <main id="main">
+    <section class="brief-hero" aria-labelledby="page-title"><div class="wrap">
       <p class="crumb"><a href="/solutions/data-analytics.html#cyber">← Data Analytics</a></p>
-      <h1>Cyber security analytics</h1>
+      <p class="brief-eyebrow">Cyber Security · Dashboards</p>
+      <h1 id="page-title">Cyber security analytics</h1>
+      <p class="brief-date" id="brief-date"></p>
+      <p class="brief-by">GeoKnight GIS · Geographer, U.S. Army Corps of Engineers (former)</p>
       <p class="lead">Three statistical showcases built on public data: which flaws get exploited, how fast, and how big health data breaches get. Each page leads with the finding, then shows how it was worked out.</p>
-    </section>
+    </div></section>
+    <nav class="brief-jump" id="brief-jump" aria-label="Jump to section" hidden><div class="wrap"></div></nav>
+    <div class="brief-body"><div class="wrap brief-grid">
+      <div class="brief-main">
+    <p id="page-error" class="callout warn" hidden></p>
     <div class="kpis"><div class="kpi" id="kpi-cves"><b>—</b><span>CVE records reviewed</span></div><div class="kpi" id="kpi-breaches"><b>—</b><span>Health data breaches analysed</span></div><div class="kpi" id="kpi-pages"><b>—</b><span>Dashboards</span></div></div>
     <div class="cards"><a class="pick" href="exploitation.html"><h2>Exploitation model</h2><img src="thumbs/exploitation.webp" alt="Curves of how quickly flaws are listed as exploited, by severity, beside vendor odds." width="1200" height="675" loading="lazy"><p>Critical flaws are about 11× as likely as Medium ones to be listed as exploited, and the vendor matters as much as severity.</p><span class="go">Open dashboard →</span></a><a class="pick" href="vendors.html"><h2>Time to exploitation</h2><img src="thumbs/vendors.webp" alt="Violin plots of days from publication to known exploitation, by vendor, and a monthly trend." width="1200" height="675" loading="lazy"><p>Over half of flaws listed within a year are listed within a week of publication. The typical wait runs from 0 days (Microsoft) to 121 (Apache).</p><span class="go">Open dashboard →</span></a><a class="pick" href="breaches.html"><h2>Breach size</h2><img src="thumbs/breaches.webp" alt="Log chart of health-data breach sizes since 2009, beside breach types over time." width="1200" height="675" loading="lazy"><p>Health data breaches are mostly small with a few enormous ones, and hacking now drives 86% of them.</p><span class="go">Open dashboard →</span></a></div>
     <p class="n-line">Public sources only: CISA Known Exploited Vulnerabilities, the NIST National Vulnerability Database and the HHS breach portal. No scanning or probing of any system. Built from the published data, not from any client’s systems.</p>
+      </div>
+      <aside class="brief-side" aria-label="Sources and related">
+          <div class="side-block" id="brief-sources" hidden><p class="side-h">Sources</p><div class="side-list"></div><p class="side-more"><a href="#data-notes">Data notes and terms</a></p></div>
+          <div class="side-block" id="brief-related" hidden><p class="side-h">Related</p><div class="side-list"></div></div>
+          <div class="side-block side-cta"><p class="side-h">Work with us</p><p>Custom analytics and maps built around your data.</p><a class="brief-btn" href="/request.html?plan=Cyber%20Security">Start a project</a></div>
+        </aside>
+    </div></div>
   </main>
   <footer class="foot" id="site-footer"></footer>
-    <script src="js/common.js"></script>
+    <script src="/assets/js/brief.js?v=20261204brief"></script>
+  <script src="js/common.js"></script>
     <script src="js/index.js"></script>
 </body>
 </html>

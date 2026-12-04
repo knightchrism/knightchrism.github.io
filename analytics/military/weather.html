@@ -14,54 +14,76 @@ description: "We compared the temperature and rainfall during the fighting with 
 {% include head-meta.html %}
   <link rel="stylesheet" href="vendor/maplibre-gl.css">
   <link rel="stylesheet" href="css/dashboards.css">
+  <link rel="stylesheet" href="/assets/css/brief-analytics.css?v=20261204brief">
 </head>
-<body>
+<body class="brief" data-meta="data/metadata.json" data-footer-sources>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap navin">
       <a class="brand" href="https://geoknightgis.com/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"> GeoKnight <b>GIS</b></a>
       <nav aria-label="Dashboards"></nav>
+      <a class="brief-btn" href="/request.html">Start a project</a>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <p id="page-error" class="callout warn" hidden></p>
-    <section class="pagehead">
+  <main id="main">
+    <section class="brief-hero" aria-labelledby="page-title"><div class="wrap">
       <p class="crumb"><a href="index.html">← All military dashboards</a></p>
-      <h1>Weather on the day of battle</h1>
+      <p class="brief-eyebrow">Military Warfare History · Analysis</p>
+      <h1 id="page-title">Weather on the day of battle</h1>
+      <p class="brief-date" id="brief-date"></p>
+      <p class="brief-by">GeoKnight GIS · Geographer, U.S. Army Corps of Engineers (former)</p>
       <p class="lead">We compared the temperature and rainfall during the fighting with normal conditions for that place and time of year. For most events they were close to normal.</p>
-    </section>
+    </div></section>
+    <nav class="brief-jump" id="brief-jump" aria-label="Jump to section" hidden><div class="wrap"></div></nav>
+    <div class="brief-body"><div class="wrap brief-grid">
+      <div class="brief-main">
+    <p id="page-error" class="callout warn" hidden></p>
     <div class="kpis"><div class="kpi" id="kpi-n"><b>—</b><span>Events checked so far</span></div><div class="kpi" id="kpi-warm"><b>—</b><span>Warmer than normal</span></div><div class="kpi" id="kpi-unusual"><b>—</b><span>Unusually hot or cold</span></div></div>
     <div class="callout" id="sample-note"></div>
     <div class="grid2">
-      <section class="card">
-        <h2 id="temp-headline">Most events were fought in near-normal temperatures</h2>
+      <section class="card fig" id="fig-temp" data-jump="Temperature">
+        <div class="fig-bar"><h2 id="temp-headline">Most events were fought in near-normal temperatures</h2><span class="fig-tag">Figure 1</span></div>
+        <div class="fig-body">
         <p class="sub">How warm it was compared with normal for that place and season.</p>
         <div class="chart-box short" id="chart-ztemp"></div>
         <p class="n-line" id="temp-n"></p>
-        <details class="how"><summary>How this was done</summary><div class="body" id="temp-method"></div></details>
-      </section>
-      <section class="card">
-        <h2 id="precip-headline">Most events were fought in near-normal rainfall</h2>
+        <details class="how"><summary>How this was done</summary><div class="body" id="temp-method"></div></details></div>
+        <p class="fig-src" data-fig-src></p>
+    </section>
+      <section class="card fig" id="fig-precip" data-jump="Precipitation">
+        <div class="fig-bar"><h2 id="precip-headline">Most events were fought in near-normal rainfall</h2><span class="fig-tag">Figure 2</span></div>
+        <div class="fig-body">
         <p class="sub">How wet it was compared with normal for that place and season.</p>
         <div class="chart-box short" id="chart-zprecip"></div>
         <p class="n-line" id="precip-n"></p>
-        <details class="how"><summary>How this was done</summary><div class="body" id="precip-method"></div></details>
-      </section>
+        <details class="how"><summary>How this was done</summary><div class="body" id="precip-method"></div></details></div>
+        <p class="fig-src" data-fig-src></p>
+    </section>
     </div>
-    <section class="card">
-      <h2>The events checked are spread across the world</h2>
+    <section class="card fig" id="fig-part-3" data-jump="Map">
+      <div class="fig-bar"><h2>The events checked are spread across the world</h2><span class="fig-tag">Figure 3</span></div>
+      <div class="fig-body">
       <p class="sub">Each dot is one event, colored by how its temperature compared with normal.</p>
       <div id="map" class="map" role="img" aria-label="Map of sampled events colored by temperature compared with normal"></div>
       <ul class="legend">
         <li><i class="ramp" style="background:linear-gradient(90deg,#6ab0ee,#f2f6fc,#c9a227)"></i>Colder than normal → normal → warmer than normal</li>
       </ul>
-      <p class="n-line" id="map-n"></p>
+      <p class="n-line" id="map-n"></p></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
     <details class="notes" id="data-notes"></details>
+      </div>
+      <aside class="brief-side" aria-label="Sources and related">
+          <div class="side-block" id="brief-sources" hidden><p class="side-h">Sources</p><div class="side-list"></div><p class="side-more"><a href="#data-notes">Data notes and terms</a></p></div>
+          <div class="side-block" id="brief-related" hidden><p class="side-h">Related</p><div class="side-list"></div></div>
+          <div class="side-block side-cta"><p class="side-h">Work with us</p><p>Custom analytics and maps built around your data.</p><a class="brief-btn" href="/request.html">Start a project</a></div>
+        </aside>
+    </div></div>
   </main>
   <footer class="foot" id="site-footer"></footer>
   <script defer src="vendor/maplibre-gl.js"></script>
   <script src="/assets/vendor/echarts.min.js" defer></script>
+  <script defer src="/assets/js/brief.js?v=20261204brief"></script>
   <script defer src="js/common.js"></script>
   <script defer src="js/analytics.js"></script>
   <script defer src="js/weather.js"></script>

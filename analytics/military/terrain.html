@@ -13,25 +13,34 @@ description: "A growing share of events took place in built-up areas, while slop
   <meta name="theme-color" content="#0b1f3a">
 {% include head-meta.html %}
   <link rel="stylesheet" href="css/dashboards.css">
+  <link rel="stylesheet" href="/assets/css/brief-analytics.css?v=20261204brief">
 </head>
-<body>
+<body class="brief" data-meta="data/metadata.json" data-footer-sources>
   <a class="skip" href="#main">Skip to content</a>
   <header class="nav">
     <div class="wrap navin">
       <a class="brand" href="https://geoknightgis.com/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"> GeoKnight <b>GIS</b></a>
       <nav aria-label="Dashboards"></nav>
+      <a class="brief-btn" href="/request.html">Start a project</a>
     </div>
   </header>
-  <main id="main" class="wrap">
-    <p id="page-error" class="callout warn" hidden></p>
-    <section class="pagehead">
+  <main id="main">
+    <section class="brief-hero" aria-labelledby="page-title"><div class="wrap">
       <p class="crumb"><a href="index.html">← All military dashboards</a></p>
-      <h1>Fighting and the ground</h1>
+      <p class="brief-eyebrow">Military Warfare History · Analysis</p>
+      <h1 id="page-title">Fighting and the ground</h1>
+      <p class="brief-date" id="brief-date"></p>
+      <p class="brief-by">GeoKnight GIS · Geographer, U.S. Army Corps of Engineers (former)</p>
       <p class="lead">A growing share of events took place in built-up areas, while slope, elevation and land cover say little about what type of fighting it was.</p>
-    </section>
+    </div></section>
+    <nav class="brief-jump" id="brief-jump" aria-label="Jump to section" hidden><div class="wrap"></div></nav>
+    <div class="brief-body"><div class="wrap brief-grid">
+      <div class="brief-main">
+    <p id="page-error" class="callout warn" hidden></p>
     <div class="kpis"><div class="kpi" id="kpi-all"><b>—</b><span>Events in urban areas, 1960s → 2010s</span></div><div class="kpi" id="kpi-precise"><b>—</b><span>Precisely located events in urban areas, 1960s → 2010s</span></div><div class="kpi" id="kpi-n"><b>—</b><span>Events analysed</span></div></div>
-    <section class="card">
-      <h2 id="urban-headline">A growing share of events are in urban areas</h2>
+    <section class="card fig" id="fig-urban" data-jump="Urban share">
+      <div class="fig-bar"><h2 id="urban-headline">A growing share of events are in urban areas</h2><span class="fig-tag">Figure 1</span></div>
+      <div class="fig-body">
       <p class="sub">Share of events located in urban areas, by decade. Urban means built-up land as of 2021. The shaded band is the range we are 95% confident in.</p>
       <div class="map-toolbar">
         <div class="seg" role="group" aria-label="Chart view">
@@ -41,22 +50,33 @@ description: "A growing share of events took place in built-up areas, while slop
       </div>
       <div class="chart-box tall" id="chart-urban"></div>
       <p class="n-line" id="urban-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="urban-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="urban-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
-    <section class="card">
-      <h2 id="type-headline">Operations are fought on steeper ground than battles</h2>
+    <section class="card fig" id="fig-type" data-jump="Terrain by type">
+      <div class="fig-bar"><h2 id="type-headline">Operations are fought on steeper ground than battles</h2><span class="fig-tag">Figure 2</span></div>
+      <div class="fig-body">
       <p class="sub" id="type-sub"></p>
       <label class="select">Compare battles with
         <select id="type-contrast"></select>
       </label>
       <div class="chart-box" id="chart-type-model"></div>
       <p class="n-line" id="type-n"></p>
-      <details class="how"><summary>How this was done</summary><div class="body" id="type-method"></div></details>
+      <details class="how"><summary>How this was done</summary><div class="body" id="type-method"></div></details></div>
+      <p class="fig-src" data-fig-src></p>
     </section>
     <details class="notes" id="data-notes"></details>
+      </div>
+      <aside class="brief-side" aria-label="Sources and related">
+          <div class="side-block" id="brief-sources" hidden><p class="side-h">Sources</p><div class="side-list"></div><p class="side-more"><a href="#data-notes">Data notes and terms</a></p></div>
+          <div class="side-block" id="brief-related" hidden><p class="side-h">Related</p><div class="side-list"></div></div>
+          <div class="side-block side-cta"><p class="side-h">Work with us</p><p>Custom analytics and maps built around your data.</p><a class="brief-btn" href="/request.html">Start a project</a></div>
+        </aside>
+    </div></div>
   </main>
   <footer class="foot" id="site-footer"></footer>
   <script src="/assets/vendor/echarts.min.js" defer></script>
+  <script defer src="/assets/js/brief.js?v=20261204brief"></script>
   <script defer src="js/common.js"></script>
   <script defer src="js/analytics.js"></script>
   <script defer src="js/terrain.js"></script>

@@ -29,6 +29,7 @@
 <link rel="icon" href="/favicon-192.png?v=3" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="styles.css?v=20261204g">
+<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["ProfessionalService", "Organization"], "name": "GeoKnight GIS", "url": "https://geoknightgis.com/", "logo": "https://geoknightgis.com/assets/img/logo-512.png", "email": "mailto:info@geoknightgis.com", "description": "Custom analytics, visualization and maps, powered by agentic AI and checked by a human. Based in Jacksonville, Florida, serving clients anywhere.", "slogan": "Turn your data into decisions you can trust.", "address": {"@type": "PostalAddress", "addressLocality": "Jacksonville", "addressRegion": "FL", "addressCountry": "US"}, "areaServed": "Worldwide", "founder": {"@type": "Person", "name": "Christopher Knight", "jobTitle": "GIS & Data Engineer", "sameAs": ["https://www.linkedin.com/in/christopher-knight-3225a2232/", "https://x.com/GeoKnightGIS"]}, "sameAs": ["https://www.linkedin.com/in/christopher-knight-3225a2232/", "https://x.com/GeoKnightGIS"], "knowsAbout": ["Custom maps", "Web maps", "Dashboards", "3D GIS", "Data pipelines", "GIS web applications"], "makesOffer": [{"@type": "Offer", "name": "Custom maps & dashboards", "url": "https://geoknightgis.com/request.html?plan=Custom%20maps%20%26%20dashboards"}, {"@type": "Offer", "name": "Data preparation & automation", "url": "https://geoknightgis.com/request.html?plan=Data%20preparation%20%26%20automation"}, {"@type": "Offer", "name": "Managed hosting & maintenance", "url": "https://geoknightgis.com/request.html?plan=Managed%20hosting%20%26%20maintenance"}]}</script>
 </head>
 <body>
@@ -75,6 +76,17 @@
 </div>
 </div>
 </section>
+<section class="band la-band" id="latest" aria-labelledby="la-h"><div class="wrap">
+<p class="la-eyebrow"><span>Latest analysis</span></p>
+<h2 id="la-h">Recent work, with the data and method shown</h2>
+<div class="la-grid">
+<a class="la-card" href="/analytics/utilities/outages.html"><span class="la-bar"><b>Dashboard</b><i><time datetime="2026-12-04" data-asof="/analytics/utilities/data/meta.json">Data as of 4 Dec 2026</time></i></span><img src="/analytics/utilities/thumbs/outages.webp" alt="Bars of yearly U.S. outages affecting 50,000+ customers with a trend band." width="1200" height="675" loading="lazy"><span class="la-body"><span class="la-pill">Utilities &amp; Infrastructure</span><span class="la-t">U.S. major power outages</span><span class="la-d">Frequency trends, heavy-tail size analysis and causes of U.S. power outages affecting 50,000+ customers, from DOE OE-417 reports 2002–2025.</span><span class="la-go">Read more</span></span></a>
+<a class="la-card" href="/analytics/real-estate/prices.html"><span class="la-bar"><b>Dashboard</b><i><time datetime="2026-12-03" data-asof="/analytics/real-estate/data/meta.json">Data as of 3 Dec 2026</time></i></span><img src="/analytics/real-estate/thumbs/prices.webp" alt="Florida home-price index since 2000 with a trend band, beside metro bust and cool-down bars." width="1200" height="675" loading="lazy"><span class="la-body"><span class="la-pill">Real Estate &amp; Property</span><span class="la-t">Florida home prices: boom, bust and cool-down</span><span class="la-d">Trend regression, change points and drawdowns for Florida home prices, built from the FHFA House Price Index.</span><span class="la-go">Read more</span></span></a>
+<a class="la-card" href="/analytics/cyber/breaches.html"><span class="la-bar"><b>Dashboard</b><i><time datetime="2026-12-03" data-asof="/analytics/cyber/data/meta.json">Data as of 3 Dec 2026</time></i></span><img src="/analytics/cyber/thumbs/breaches.webp" alt="Log chart of health-data breach sizes since 2009, beside breach types over time." width="1200" height="675" loading="lazy"><span class="la-body"><span class="la-pill">Cyber Security</span><span class="la-t">Breach size</span><span class="la-d">Heavy-tailed breach sizes, breach type over time and seasonality, from the public HHS breach portal.</span><span class="la-go">Read more</span></span></a>
+<a class="la-card" href="/analytics/military/overview.html"><span class="la-bar"><b>Dashboard</b><i><time datetime="2026-12-02" data-asof="/analytics/military/data/metadata.json">Data as of 2 Dec 2026</time></i></span><img src="/analytics/military/thumbs/overview.webp" alt="World map of event clusters, marked with 45 hot spots and 32 cold spots." width="1200" height="675" loading="lazy"><span class="la-body"><span class="la-pill">Military Warfare History</span><span class="la-t">Overview: 2,506 events on a world map</span><span class="la-d">The 2,506 events plotted on a world map. Colored areas have unusually many, or unusually few, events compared with their surroundings.</span><span class="la-go">Read more</span></span></a>
+</div>
+<p class="la-all"><a class="btn btn-ghost" href="/solutions/data-analytics.html">All analytics</a><a class="btn" href="/request.html">Start a project</a></p>
+</div></section>
 <section class="spot" id="featured" aria-labelledby="spot-h"><div class="wrap spotin">
 <div class="spot-media"><div class="spot-pan"><img src="map-sheets/img/jacksonville-detail.webp" alt="GeoKnight GIS topographic map of Jacksonville showing the St. Johns and Trout rivers, highways, and street grid." width="700" height="460" loading="eager"></div>
 <div class="vslot vslot-spot" data-video="spotlight" data-spot data-poster="map-sheets/img/jacksonville-detail.webp" data-label="Map sheet service preview" hidden></div></div>
@@ -107,14 +119,14 @@
 <footer class="foot"><div class="wrap footin">
 <div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
 <p class="muted">Custom analytics, visualization and maps · Jacksonville, FL · Serving clients anywhere</p></div>
-<nav aria-label="Solutions">
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
 <a href="/solutions/ai-agents.html">AI Agents</a>
 <a href="/solutions/data-analytics.html">Data Analytics</a>
 <a href="/solutions/geospatial.html">Geospatial</a>
 <a href="/solutions/unique-maps.html">Unique Maps</a>
 <a href="/solutions/integrations.html">Integrations</a>
 </nav>
-<nav aria-label="Footer">
+<nav aria-label="Footer"><p class="foot-h">Company</p>
 <a href="/work.html">Work</a>
 <a href="/about.html">About</a>
 <a href="/resume.html">Resume</a>
@@ -122,7 +134,7 @@
 <a href="/contact.html">Contact</a>
 <a href="/services.html">Services</a>
 </nav>
-<nav aria-label="Legal">
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
 <a href="/privacy.html">Privacy</a>
 <a href="/security.html">Data security</a>
 <a href="/terms/">Terms</a>
@@ -131,6 +143,7 @@
 <p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
 </div></footer>
 <script src="assets/js/year.js" defer></script>
+<script src="/assets/js/card-dates.js" defer></script>
 <script src="assets/js/nav.js" defer></script>
 <script src="assets/js/banner.js" defer></script>
 <script src="map-sheets/videos.js?v=1" defer></script>
