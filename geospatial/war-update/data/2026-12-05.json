@@ -1,0 +1,297 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T06:20:00-05:00",
+ "briefs": {
+  "ukraine": {
+   "headline": "Overnight missile-and-drone barrage: 4 killed in Kyiv and Kaniv, Kaniv dam closed; ISW details Ukraine's 'Operation Whale' gains",
+   "text": [
+    "Russia attacked overnight into Dec 5 with Iskander-M/S-400/Zircon ballistic missiles, 25 Kh-101 cruise missiles and 123 drones, the Ukrainian Air Force said; it claimed all 25 cruise missiles and 92 drones were downed, with hits at 36 locations. Zelensky said four people were killed in Kyiv and Kaniv and that ballistic missiles remain the gap, renewing calls for Patriot interceptors. Kyiv police reported 2 killed and 17 injured across four districts (continuing the Dec 4 evening strike). In Kaniv, missiles damaged infrastructure and traffic over the Kaniv HPP dam was suspended. Russia's MoD claimed a 'massive strike' on military-industrial and transport targets in Kyiv and Cherkasy regions and energy targets in four other regions, and claimed 92 Ukrainian drones downed over Russia (claims, via Al Jazeera/Reuters).",
+    "Front line: Ukraine's General Staff counted 192 combat engagements on Dec 4, most on the Kostiantynivka axis (19), then Pokrovsk (11) and Huliaipole (10). ISW's Dec 4 assessment says Russian forces recently advanced northwest of Sumy City and Ukrainian forces advanced southeast of Kramatorsk, with no confirmed Russian advances in the Kostiantynivka, Dobropillia, Huliaipole or Kherson directions. Ukrainian officials announced results of 'Operation Whale' in the Oleksandrivka direction: 37 settlements and 800+ km² retaken over 10 months (Ukrainian claim; ISW finds it disrupted Russian advances there).",
+    "Statements: ISW reports a Dec 3 accidental powder-charge explosion at Russia's nuclear weapons centre in Sarov (five killed per Russian emergencies ministry), assessed as unrelated to Ukrainian strikes. Zelensky said on Dec 4 that new long-range strike operations were approved. ISW's Dec 5 assessment was not yet out at writing."
+   ],
+   "sources": [
+    {
+     "name": "Interfax-Ukraine – Air Force overnight report, Dec 5",
+     "url": "https://en.interfax.com.ua/news/general/1247594.html"
+    },
+    {
+     "name": "Al Jazeera/Reuters – At least four killed, Dec 5",
+     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+    },
+    {
+     "name": "Ukrinform – Kyiv: two killed, 17 injured",
+     "url": "https://www.ukrinform.net/rubric-ato/4191932-russian-attacks-on-kyiv-kill-two-injure-17-across-four-districts.html"
+    },
+    {
+     "name": "Ukrainian General Staff – 08:00 Dec 5 update",
+     "url": "https://www.zsu.gov.ua/en/news/situation-update-as-of-8-am-december-5-2026"
+    },
+    {
+     "name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/"
+    }
+   ]
+  },
+  "middle_east": {
+   "headline": "US F-16 goes down near Hormuz, pilot rescued; Iran claims friendly fire; ISW-CTP tracks surge in attacks on the southern shipping route",
+   "text": [
+    "CENTCOM said it rescued a US Air Force F-16 pilot on Dec 4 after an emergency ejection near the coast of Oman; the cause is under investigation. CNN cited sources saying initial indications were a shoot-down. Iran's Khatam al-Anbiya HQ claimed the jet was hit by a missile from another US F-16, after Mehr had earlier claimed Iranian air defences downed it (claims, unverified).",
+    "ISW-CTP's Dec 4 Iran Update, citing maritime security sources via Reuters, says Iran conducted 21 attacks on vessels off the Musandam Peninsula (the US-protected southern route) between Oct 11 and Dec 4, versus 16 from February to Oct 10, and has also targeted tugboats supporting escorts. Times of Israel reports Hezbollah supporters again clashed with Lebanese security forces. No major new Israel–Iran exchange was found in the last 12 hours; the Dec 5 Times of Israel live blog could not be loaded for this run."
+   ],
+   "sources": [
+    {
+     "name": "CNN – Pilot rescued after F-16 went down near Hormuz",
+     "url": "https://edition.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued"
+    },
+    {
+     "name": "ISW-CTP – Iran Update, Dec 4 2026",
+     "url": "https://understandingwar.org/research/middle-east/iran-update-december-4-2026/"
+    },
+    {
+     "name": "Times of Israel – Hezbollah backers again clash with security forces",
+     "url": "https://www.timesofisrael.com/hezbollah-vows-to-keep-up-pressure-on-lebanon-as-its-backers-again-clash-with-security-forces"
+    }
+   ]
+  },
+  "europe": {
+   "headline": "Quiet overnight; Moscow summons UK and French ambassadors over disputed 'Macron–Burnham' transcript",
+   "text": [
+    "Little new in the last 12 hours. ISW reports Russia's MFA summoned the British and French ambassadors on Dec 4 over a transcript of an alleged Macron–Burnham conversation that ISW assesses is fabricated, with Lavrov and Peskov questioning negotiating with European states (Russian statements). ISW also notes Lithuania abruptly cancelled its Kaliningrad border deployment on Dec 3. No new NATO airspace incidents were confirmed for the period."
+   ],
+   "sources": [
+    {
+     "name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/"
+    }
+   ]
+  }
+ },
+ "external_links": {
+  "ukraine": [
+   {
+    "name": "ISW control-of-terrain map, Dec 4 2026",
+    "url": "https://understandingwar.org/map/assessed-control-of-terrain-in-the-russo-ukrainian-war-december-4-2026-at-130-pm-et/"
+   },
+   {
+    "name": "DeepState map (external, not embedded)",
+    "url": "https://deepstatemap.live"
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-05-ukr-01",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 49,
+   "lon": 31.5,
+   "location_precision": "country",
+   "place": "Ukraine (nationwide)",
+   "summary": "The Ukrainian Air Force said that from 18:30 Kyiv time on Dec 4 Russia launched Iskander-M/S-400/Zircon ballistic missiles from Bryansk and Kursk regions (number not given), 25 Kh-101 cruise missiles from over Vologda region and 123 drones (105 jet-powered). As of 10:00 on Dec 5 it said all 25 cruise missiles and 92 drones were shot down or suppressed; hits were recorded at 36 locations and debris fell at eight. Ukrainian claim; preliminary.",
+   "claimed_by": [
+    "Ukrainian Air Force (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Interfax-Ukraine – Air defense downs all 25 cruise missiles",
+   "source_url": "https://en.interfax.com.ua/news/general/1247594.html",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "Ukrinform",
+     "url": "https://www.ukrinform.net/rubric-ato/4191944-ukraine-downs-25-russian-cruise-missiles-and-92-drones-in-overnight-barrage.html"
+    }
+   ],
+   "elev_m": 224
+  },
+  {
+   "id": "2026-12-05-ukr-02",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "location_precision": "city",
+   "place": "Kyiv – Holosiivskyi, Darnytskyi, Dniprovskyi and Shevchenkivskyi districts (marker at city centre)",
+   "summary": "Kyiv police said Russian attacks from the evening of Dec 4 into Dec 5 caused damage in four districts; two men (55 and 62) were killed when private houses were destroyed in Dniprovskyi district, and 17 people aged 15 to 83 were injured. This updates the Dec 4 evening ballistic strike entry. Russia's MoD claimed it struck military-industrial and transport infrastructure in Kyiv (claim).",
+   "claimed_by": [
+    "Kyiv police (as reported by Ukrinform)",
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Ukrinform – Russian attacks on Kyiv kill two, injure 17",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4191932-russian-attacks-on-kyiv-kill-two-injure-17-across-four-districts.html",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "AP",
+     "url": "https://apnews.com/article/russia-ukraine-war-kyiv-aerial-bombardment-21e5dbd1accf1235548f3487fea4590b"
+    },
+    {
+     "name": "Kyiv Independent",
+     "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
+    }
+   ],
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-05-ukr-03",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.7551,
+   "lon": 31.4611,
+   "location_precision": "town",
+   "place": "Kaniv, Cherkasy Oblast (marker at town; Kaniv HPP dam nearby)",
+   "summary": "Cherkasy Oblast head Ihor Taburets said Kaniv came under a massive Russian attack with various missile types on the morning of Dec 5, damaging infrastructure; traffic across the dam near the town was suspended. Zelensky said ballistic missiles hit Kyiv and Kaniv and that four people were killed overall in the attack (figure not broken down by city).",
+   "claimed_by": [
+    "Cherkasy Oblast administration (as reported by Ukrinform)",
+    "Zelensky (as reported by Al Jazeera/Reuters)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Ukrinform – Missile attack on Kaniv, traffic across dam halted",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4191935-russian-missile-attack-on-kaniv-damages-infrastructure-traffic-across-dam-halted.html",
+   "confidence": "high",
+   "terrain_note": "The Kaniv HPP dam is the town's only road crossing over the Dnipro reservoir; Dnipro crossings are key to supplying eastern Ukraine.",
+   "extra_sources": [
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/92135"
+    },
+    {
+     "name": "Al Jazeera/Reuters",
+     "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
+    }
+   ],
+   "elev_m": 88
+  },
+  {
+   "id": "2026-12-05-ukr-04",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.9805,
+   "lon": 36.7496,
+   "location_precision": "region",
+   "place": "Oleksandrivka direction – Donetsk/Dnipropetrovsk/Zaporizhzhia border area (marker at Komar)",
+   "summary": "Ukrainian Airborne Assault Forces commander Maj. Gen. Oleh Apostol announced on Dec 4 the results of 'Operation Whale': 37 settlements (17 in Donetsk, 14 in Dnipropetrovsk, 6 in Zaporizhzhia Oblast, including Komar, Vilne Pole and Novomykolaivka) and about 875 km² liberated over 10 months of 2026 (Ukrainian claim). ISW assessed the operation disrupted Russian advances toward Ukrainian supply lines and may threaten the rear of Russian forces in the Huliaipole direction.",
+   "claimed_by": [
+    "Ukrainian Airborne Assault Forces (claim)",
+    "ISW (assessment)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/",
+   "confidence": "medium",
+   "elev_m": 99
+  },
+  {
+   "id": "2026-12-05-ukr-05",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 50.9077,
+   "lon": 34.7981,
+   "location_precision": "region",
+   "place": "Northwest of Sumy City, Sumy Oblast (marker at Sumy)",
+   "summary": "ISW assessed in its Dec 4 report that Russian forces recently advanced northwest of Sumy City; exact positions are not given here.",
+   "claimed_by": [
+    "ISW (assessment)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/",
+   "confidence": "medium",
+   "elev_m": 129
+  },
+  {
+   "id": "2026-12-05-ukr-06",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.723,
+   "lon": 37.5563,
+   "location_precision": "region",
+   "place": "Southeast of Kramatorsk, Donetsk Oblast (marker at Kramatorsk)",
+   "summary": "ISW assessed in its Dec 4 report that Ukrainian forces recently advanced southeast of Kramatorsk; exact positions are not given here.",
+   "claimed_by": [
+    "ISW (assessment)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/",
+   "confidence": "medium",
+   "elev_m": 91
+  },
+  {
+   "id": "2026-12-05-mea-01",
+   "date": "2026-12-05",
+   "theater": "middle_east",
+   "category": "air_defense",
+   "lat": 26.3,
+   "lon": 56.5,
+   "location_precision": "sea_area",
+   "place": "Strait of Hormuz near the Oman coast (placeholder; exact position not given)",
+   "summary": "US Central Command said it rescued a US Air Force F-16 pilot on Dec 4 after an emergency ejection near the coast of Oman; the pilot is in good condition and the cause is under investigation. CNN cited two sources saying initial indications were that the jet was shot down. Iran's Khatam al-Anbiya Central HQ claimed it was hit by a missile from another US F-16; Iran's Mehr agency had earlier claimed Iranian air defences downed it. All causes unverified.",
+   "claimed_by": [
+    "CENTCOM (claim)",
+    "Khatam al-Anbiya Central HQ, Iran (claim)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "CNN – F-16 went down near Strait of Hormuz, pilot rescued",
+   "source_url": "https://edition.cnn.com/2026/12/04/politics/us-fighter-down-strait-of-hormuz-pilot-rescued",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "CBS News",
+     "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+    },
+    {
+     "name": "CNBC",
+     "url": "https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html"
+    }
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-05-mea-02",
+   "date": "2026-12-05",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.2,
+   "lon": 56.6,
+   "location_precision": "sea_area",
+   "place": "Southern Hormuz route off the Musandam Peninsula, Oman (placeholder)",
+   "summary": "ISW-CTP's Dec 4 Iran Update, citing maritime security sources reported by Reuters, said Iran carried out 21 attacks on vessels off the Musandam Peninsula between Oct 11 and Dec 4 (including eight in six days in late November), compared with 16 from the start of the war in February to Oct 10, and has also targeted tugboats supporting US escort operations.",
+   "claimed_by": [
+    "ISW-CTP (assessment)",
+    "Maritime security sources (as reported by Reuters)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW-CTP – Iran Update, Dec 4 2026",
+   "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-4-2026/",
+   "confidence": "medium",
+   "terrain_note": "The Musandam Peninsula forms the southern shore of the Strait of Hormuz's narrowest stretch, where the inbound and outbound shipping lanes run.",
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-05-eur-01",
+   "date": "2026-12-05",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 55.7558,
+   "lon": 37.6173,
+   "location_precision": "city",
+   "place": "Moscow – Russian Foreign Ministry (marker at city)",
+   "summary": "ISW reported that Russia's Foreign Ministry summoned the British and French ambassadors on Dec 4 over an alleged leaked Macron–Burnham transcript that ISW assesses is fabricated, and said Russia reserves the right to retaliate; Lavrov and Peskov questioned whether Russia should negotiate with European states at all (Russian statements).",
+   "claimed_by": [
+    "Russian MFA (claim)",
+    "ISW (assessment)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/",
+   "confidence": "medium"
+  }
+ ]
+}
