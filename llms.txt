@@ -15,7 +15,7 @@
 - [Fantasy Maps](https://geoknightgis.com/fantasy-maps/): original invented worlds, custom fantasy, game-world, pictorial and atlas-style cartography
 - [About](https://geoknightgis.com/about.html)
 - [Contact](https://geoknightgis.com/contact.html): info@geoknightgis.com
-- [Partner with us](https://geoknightgis.com/partner.html): seeking partners in drone/UAV imagery, 3D and reality capture, digital twins, LiDAR, 3D visualization, field apps, IoT and AI imagery analysis
+- [Partner with us](https://geoknightgis.com/partner.html): seeking U.S.-based partners only in drone/UAV imagery, 3D and reality capture, digital twins, LiDAR, 3D visualization, field apps, IoT and AI imagery analysis. We do not partner with companies or individuals outside the United States
 - [Resume](https://geoknightgis.com/resume.html)
 
 ## Notes
