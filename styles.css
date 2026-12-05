@@ -198,6 +198,11 @@ h1,.hero h1,.gl h1{font-size:2.25rem}h2{font-size:1.75rem}.card,.build .bx,.work
 .pagehead .cta{margin-top:var(--s3)}
 @media (max-width:640px){.partner-list{grid-template-columns:1fr}}
 
+/* U.S.-only partnership requirement — visible in the pagehead and above the CTA */
+.partner-us{max-width:70ch;margin:var(--s3) 0 0;padding:var(--s2) var(--s3);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;background:#fff7e0;color:var(--navy);font-family:var(--display);font-weight:700;font-size:1.05rem;line-height:1.45}
+.pagehead .partner-us{margin-top:var(--s3);background:rgba(201,162,39,.14);border-color:rgba(201,162,39,.4);border-left-color:var(--gold);color:#fff}
+.partner-us+.cta{margin-top:var(--s3)}
+
 /* More work row: four cards on desktop */
 @media (min-width:901px){.grid3.more-row{grid-template-columns:repeat(4,1fr)}}
 .hosting{margin-top:var(--s6)}.hosting h3{margin:0 0 var(--s1)}
