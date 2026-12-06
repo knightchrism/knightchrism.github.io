@@ -1127,6 +1127,15 @@ a.btn-call:hover {
 .pagehead-logo{display:block;flex:none;width:260px;height:auto}
 @media (max-width:760px){.pagehead-logo{display:none}}
 
+/* About: credentials / experience badges */
+.cred-badges{display:flex;flex-wrap:wrap;gap:10px;margin:1.15rem 0 .7rem;padding:0;list-style:none}
+.cred-badges li{font-family:var(--ui);font-size:.78rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--navy);background:#fff;border:1px solid var(--gold);border-radius:999px;padding:.5em .95em;line-height:1.25;max-width:100%;box-sizing:border-box;text-align:center}
+.cred-line{margin:0 0 1.15rem;max-width:70ch;color:var(--navy);font-size:1.05rem;line-height:1.5}
+@media (max-width:640px){
+  .cred-badges{gap:8px}
+  .cred-badges li{font-size:.7rem;letter-spacing:.02em;padding:.45em .7em}
+}
+
 /* Site-wide development note */
 .devnote{background:#c9a227;color:#0b1f3a;text-align:center;font-size:.875rem;font-weight:600;line-height:1.4;padding:.4em .8em;letter-spacing:.01em}
 @media print{.devnote{display:none}}
