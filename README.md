@@ -2,12 +2,12 @@
 
 <h1 align="center">GeoKnight GIS</h1>
 <p align="center"><b>Checked, documented geospatial data at small-business rates.</b><br>
-<a href="https://geoknightgis.com">geoknightgis.com</a> · Jacksonville, Florida</p>
+<a href="https://geoknightgis.com">geoknightgis.com</a> · Veteran-owned · Serving clients anywhere</p>
 
 
-GeoKnight GIS builds custom GIS web applications: interactive web maps, dashboards and map-based tools for businesses and government, anywhere. Services are quoted before work begins. Founded by Christopher Knight, GIS & Data Engineer. Based in Jacksonville, FL, serving clients anywhere.
+GeoKnight GIS builds custom GIS web applications: interactive web maps, dashboards and map-based tools for businesses, anywhere. Services are quoted before work begins. Veteran-owned. Serving clients anywhere.
 
-Website: https://knightchrism.github.io · [Book a call](https://cal.com/christopher-uzhh5z) · info@geoknightgis.com · [LinkedIn](https://www.linkedin.com/in/christopher-knight-3225a2232/) · [X @GeoKnightGIS](https://x.com/GeoKnightGIS)
+Website: https://knightchrism.github.io · info@geoknightgis.com · [X @GeoKnightGIS](https://x.com/GeoKnightGIS)
 
 ## Services
 Quoted before work begins. GeoKnight GIS keeps its code; the client receives the finished deliverable and a license to use it.
