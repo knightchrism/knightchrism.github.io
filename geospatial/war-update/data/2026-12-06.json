@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T06:30:00-05:00",
+  "briefs": {
+    "ukraine": {
+      "headline": "Russia launches 127 drones overnight; 24 injured in Zaporizhzhia; Redkino chemical plant reportedly hit; ISW notes Ukrainian gains near Kharkiv and in Kostiantynivka",
+      "text": [
+        "Update for Dec 5 evening to Dec 6 morning (New York time). The Ukrainian Air Force said Russia launched 127 drones from 18:00 Kyiv time on Dec 5, 54 of them jet-powered Shaheds, and that 117 were downed or suppressed, with hits at six locations. Ukraine's emergency service said strikes on Zaporizhzhia injured 24 people, including four children; commercial premises burned in central Kropyvnytskyi, and fires were reported in Pryluky and Chernihiv district. Ukrainian monitoring channels reported a missile and drone attack on the sanctioned Redkino chemical plant in Russia's Tver Oblast (unconfirmed).",
+        "Front: ISW's Dec 5 assessment found Ukrainian advances north of Kharkiv City (Kozacha Lopan) and in northeastern Kostiantynivka, plus geolocated footage of a Russian mechanized column hit southwest of Hulyaipole. It also reported, citing analyst Rob Lee, that a Russian Central Grouping regiment commander was fired for AI-altered footage of fake advances; ISW could not verify this. Ukraine's General Staff counted 117 clashes in the 24 hours to 08:00 on Dec 6, heaviest on the Kostiantynivka axis.",
+        "ISW's Dec 6 assessment was not out yet at the time of this update."
+      ],
+      "sources": [
+        {
+          "name": "Ukrinform – Air Force, Dec 6 2026",
+          "url": "https://www.ukrinform.net/rubric-ato/4192153-air-defense-intercepts-117-of-127-drones-launched-by-russia-against-ukraine.html"
+        },
+        {
+          "name": "UNITED24 Media, Dec 6 2026",
+          "url": "https://united24media.com/war-in-ukraine/on-st-nicholas-day-russian-attacks-across-ukraine-leave-at-least-24-injured-including-four-children-24986"
+        },
+        {
+          "name": "ISW, Dec 5 2026",
+          "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-5-2026/"
+        },
+        {
+          "name": "Ukrinform – General Staff, Dec 6 2026",
+          "url": "https://www.ukrinform.net/rubric-ato/4192156-war-update-117-clashes-over-past-day-heaviest-fighting-on-kostiantynivka-axis.html"
+        },
+        {
+          "name": "Kyiv Independent, Dec 6 2026",
+          "url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/"
+        }
+      ]
+    },
+    "middle_east": {
+      "headline": "Coalition downs Houthi drones aimed at Riyadh after Sanaa strikes; IRGC says five tankers burned in Hormuz; Beirut protests prompt Aoun appeal",
+      "text": [
+        "The Saudi-led coalition said it destroyed three Houthi drones aimed at Riyadh and one aimed at the Southern Region on Dec 6, after it struck targets in Sanaa on the evening of Dec 5 (reported by local media at the Al-Sabaha fuel station and Mount Nuqum) and the Houthis threatened Riyadh landmarks. The IRGC Navy said five tankers it accused of violations caught fire after explosions in the eastern Strait of Hormuz; UKMTO separately reported attacks on tankers off Fujairah.",
+        "In Lebanon, President Aoun called for calm after a fifth day of pro-Hezbollah protests and clashes with the army in Beirut. At the Doha Forum, Iranian Foreign Minister Abbas Araghchi said diplomacy was the only solution but warned that tensions could escalate. No major new Israel–Iran strikes were reported in this window. The ISW-CTP Iran Update is not published on weekends."
+      ],
+      "sources": [
+        {
+          "name": "Arab News, Dec 6 2026",
+          "url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-3015404"
+        },
+        {
+          "name": "Anadolu Agency, Dec 5 2026",
+          "url": "https://aa.com.tr/en/middle-east/houthis-report-airstrikes-on-oil-facility-in-yemen-s-capital-sanaa/4149071"
+        },
+        {
+          "name": "Al Jazeera – Hormuz tankers, Dec 5 2026",
+          "url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says"
+        },
+        {
+          "name": "Al Jazeera – Lebanon, Dec 6 2026",
+          "url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests"
+        },
+        {
+          "name": "Gulf Times – Doha Forum",
+          "url": "https://www.gulf-times.com/article/739598/qatar/doha-forum-2026-iranian-foreign-minister-says-diplomacy-only-solution-to-current-crises"
+        }
+      ]
+    },
+    "europe": {
+      "headline": "Quiet: nothing significant new reported overnight",
+      "text": [
+        "No significant new NATO or European military incidents were reported between the Dec 5 evening update and the morning of Dec 6. The Dec 5 items (Polish fighter scrambles during the Russian barrage, and the joint Ukraine–EU–NATO–E5 statement) are on the Dec 5 page."
+      ],
+      "sources": [
+        {
+          "name": "Ukrinform – overnight air situation, Dec 6 2026",
+          "url": "https://www.ukrinform.net/rubric-ato/4192153-air-defense-intercepts-117-of-127-drones-launched-by-russia-against-ukraine.html"
+        }
+      ]
+    }
+  },
+  "external_links": {
+    "ukraine": [
+      {
+        "name": "ISW control-of-terrain map, Dec 4 2026",
+        "url": "https://understandingwar.org/map/assessed-control-of-terrain-in-the-russo-ukrainian-war-december-4-2026-at-130-pm-et/"
+      },
+      {
+        "name": "DeepState map (external, not embedded)",
+        "url": "https://deepstatemap.live"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "2026-12-06-ukr-01",
+      "date": "2026-12-06",
+      "theater": "ukraine",
+      "category": "air_defense",
+      "lat": 49,
+      "lon": 31.5,
+      "location_precision": "country",
+      "place": "Ukraine (nationwide; placeholder marker)",
+      "summary": "The Ukrainian Air Force said that from 18:00 Kyiv time on Dec 5 Russia launched 127 Shahed-type, Gerbera and Parodiya decoy drones (54 of them jet-powered Shaheds) from Oryol, Millerovo, Primorsko-Akhtarsk and Hvardiiske (occupied Crimea), and that 117 were shot down or suppressed as of 07:30 on Dec 6. It reported drone hits at six locations and debris at five.",
+      "claimed_by": [
+        "Ukrainian Air Force (claim)"
+      ],
+      "claim_type": "belligerent_claim",
+      "source_name": "Ukrinform, Dec 6 2026",
+      "source_url": "https://www.ukrinform.net/rubric-ato/4192153-air-defense-intercepts-117-of-127-drones-launched-by-russia-against-ukraine.html",
+      "confidence": "medium",
+      "extra_sources": [
+        {
+          "name": "Ukrainska Pravda, Dec 6 2026",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066266/"
+        }
+      ],
+      "elev_m": 224
+    },
+    {
+      "id": "2026-12-06-ukr-02",
+      "date": "2026-12-06",
+      "theater": "ukraine",
+      "category": "strike",
+      "lat": 47.8388,
+      "lon": 35.1396,
+      "location_precision": "city",
+      "place": "Zaporizhzhia (marker at city centre)",
+      "summary": "Ukraine's State Emergency Service said Russian strikes on Zaporizhzhia on Dec 6 injured 24 people, including four children (preliminary figures), partially destroying fifth- and sixth-floor apartments in a residential building, destroying a private house and damaging other homes and an apartment block.",
+      "claimed_by": [
+        "State Emergency Service of Ukraine (claim, as reported by UNITED24 Media)"
+      ],
+      "claim_type": "belligerent_claim",
+      "source_name": "UNITED24 Media, Dec 6 2026",
+      "source_url": "https://united24media.com/war-in-ukraine/on-st-nicholas-day-russian-attacks-across-ukraine-leave-at-least-24-injured-including-four-children-24986",
+      "confidence": "medium",
+      "extra_sources": [
+        {
+          "name": "PRM.ua, Dec 6 2026",
+          "url": "https://prm.ua/en/russia-attacked-ukraine-with-127-drones-20-people-injured-in-zaporizhzhia/"
+        }
+      ],
+      "elev_m": 62
+    },
+    {
+      "id": "2026-12-06-ukr-03",
+      "date": "2026-12-06",
+      "theater": "ukraine",
+      "category": "strike",
+      "lat": 48.5079,
+      "lon": 32.2623,
+      "location_precision": "city",
+      "place": "Kropyvnytskyi – city centre",
+      "summary": "Ukraine's State Emergency Service said Russian strikes on central Kropyvnytskyi on Dec 6 damaged commercial premises and caused a fire, which was extinguished; no deaths or injuries were reported.",
+      "claimed_by": [
+        "State Emergency Service of Ukraine (claim, as reported by UNITED24 Media)"
+      ],
+      "claim_type": "belligerent_claim",
+      "source_name": "UNITED24 Media, Dec 6 2026",
+      "source_url": "https://united24media.com/war-in-ukraine/on-st-nicholas-day-russian-attacks-across-ukraine-leave-at-least-24-injured-including-four-children-24986",
+      "confidence": "medium",
+      "elev_m": 118
+    },
+    {
+      "id": "2026-12-06-ukr-04",
+      "date": "2026-12-06",
+      "theater": "ukraine",
+      "category": "strike",
+      "lat": 50.5936,
+      "lon": 32.3876,
+      "location_precision": "region",
+      "place": "Chernihiv Oblast – Pryluky and Chernihiv district (marker at Pryluky)",
+      "summary": "Ukrainian emergency services reported fires after Russian drone strikes in Pryluky and Chernihiv district overnight into Dec 6; no casualties were reported there.",
+      "claimed_by": [
+        "State Emergency Service of Ukraine (claim, as reported by UNITED24 Media and hromadske)"
+      ],
+      "claim_type": "belligerent_claim",
+      "source_name": "UNITED24 Media, Dec 6 2026",
+      "source_url": "https://united24media.com/war-in-ukraine/on-st-nicholas-day-russian-attacks-across-ukraine-leave-at-least-24-injured-including-four-children-24986",
+      "confidence": "medium",
+      "extra_sources": [
+        {
+          "name": "hromadske, Dec 6 2026 (Ukrainian)",
+          "url": "https://hromadske.ua/viyna/275594-rosiia-vdaryla-po-kilkokh-rehionakh-ukrayiny-ye-poraneni-zruynovani-oseli-ta-poshkodzeni-pidpryyemstva"
+        }
+      ],
+      "elev_m": 123
+    },
+    {
+      "id": "2026-12-06-ukr-05",
+      "date": "2026-12-06",
+      "theater": "ukraine",
+      "category": "strike",
+      "lat": 56.6464,
+      "lon": 36.2946,
+      "location_precision": "town",
+      "place": "Redkino, Tver Oblast, Russia (marker at town; Redkino Experimental Plant)",
+      "summary": "Ukrainian monitoring channels reported that Ukrainian missiles and drones attacked the sanctioned Redkino Experimental Plant overnight on Dec 6, with at least 10 explosions in the area (claim by the Exilenova Plus channel, as reported by the Kyiv Independent). Ukraine's Armed Forces previously said the plant produces cruise-missile fuel and fuel additives. No official confirmation of damage at time of writing.",
+      "claimed_by": [
+        "Ukrainian monitoring channels (claim, as reported by Kyiv Independent)"
+      ],
+      "claim_type": "media_report",
+      "source_name": "Kyiv Independent, Dec 6 2026",
+      "source_url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/",
+      "confidence": "low",
+      "terrain_note": "About 130 km north of Moscow and roughly 500 km from Ukraine, on the Moscow–Tver corridor."
+    },
+    {
+      "id": "2026-12-06-ukr-06",
+      "date": "2026-12-06",
+      "theater": "ukraine",
+      "category": "ground",
+      "lat": 50.355,
+      "lon": 36.21,
+      "location_precision": "town",
+      "place": "Kozacha Lopan, north of Kharkiv City",
+      "summary": "ISW assessed in its Dec 5 report that Ukrainian forces recently advanced north of Kharkiv City, citing geolocated footage published on Dec 5 of a Russian strike on a Ukrainian position in northern Kozacha Lopan.",
+      "claimed_by": [
+        "ISW"
+      ],
+      "claim_type": "independent_assessment",
+      "source_name": "ISW, Dec 5 2026",
+      "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-5-2026/",
+      "confidence": "high",
+      "terrain_note": "Border settlement on the Kharkiv–Belgorod rail line, a few kilometres from the Russian border.",
+      "elev_m": 136
+    },
+    {
+      "id": "2026-12-06-ukr-07",
+      "date": "2026-12-06",
+      "theater": "ukraine",
+      "category": "ground",
+      "lat": 48.545,
+      "lon": 37.725,
+      "location_precision": "neighborhood",
+      "place": "Northeastern Kostiantynivka, Donetsk Oblast",
+      "summary": "ISW assessed in its Dec 5 report that Ukrainian forces recently advanced in northeastern Kostiantynivka, citing geolocated footage published Dec 4–5 of Russian strikes on Ukrainian positions there.",
+      "claimed_by": [
+        "ISW"
+      ],
+      "claim_type": "independent_assessment",
+      "source_name": "ISW, Dec 5 2026",
+      "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-5-2026/",
+      "confidence": "high",
+      "terrain_note": "Kostiantynivka is the southern anchor of Ukraine's Donetsk 'Fortress Belt' (Kostiantynivka–Druzhkivka–Kramatorsk–Sloviansk).",
+      "elev_m": 157
+    },
+    {
+      "id": "2026-12-06-ukr-08",
+      "date": "2026-12-06",
+      "theater": "ukraine",
+      "category": "ground",
+      "lat": 47.66,
+      "lon": 36.26,
+      "location_precision": "region",
+      "place": "Southwest of Hulyaipole, Zaporizhzhia Oblast (marker at Hulyaipole)",
+      "summary": "ISW reported that Ukraine's 7th Army Corps published geolocated footage on Dec 5 showing Ukrainian forces interdicting a Russian mechanized column southwest of Hulyaipole, roughly 25 km from the front line.",
+      "claimed_by": [
+        "Ukrainian 7th Army Corps (footage)",
+        "ISW (geolocation)"
+      ],
+      "claim_type": "independent_assessment",
+      "source_name": "ISW, Dec 5 2026",
+      "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-5-2026/",
+      "confidence": "medium",
+      "elev_m": 112
+    },
+    {
+      "id": "2026-12-06-ukr-09",
+      "date": "2026-12-06",
+      "theater": "ukraine",
+      "category": "ground",
+      "lat": 48.527,
+      "lon": 37.706,
+      "location_precision": "region",
+      "place": "Kostiantynivka axis, Donetsk Oblast (marker at Kostiantynivka)",
+      "summary": "Ukraine's General Staff said 117 combat engagements took place over the past day as of 08:00 Kyiv time on Dec 6, with the heaviest fighting on the Kostiantynivka axis (15 Russian attacks), followed by Pokrovsk (6) and Lyman (5); it reported no Russian offensive actions on the Kupiansk, Kramatorsk, Oleksandrivka and Dnipro directions.",
+      "claimed_by": [
+        "General Staff of the Armed Forces of Ukraine (claim)"
+      ],
+      "claim_type": "belligerent_claim",
+      "source_name": "Ukrinform, Dec 6 2026",
+      "source_url": "https://www.ukrinform.net/rubric-ato/4192156-war-update-117-clashes-over-past-day-heaviest-fighting-on-kostiantynivka-axis.html",
+      "confidence": "medium",
+      "elev_m": 94
+    },
+    {
+      "id": "2026-12-06-mea-01",
+      "date": "2026-12-06",
+      "theater": "middle_east",
+      "category": "air_defense",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "location_precision": "city",
+      "place": "Riyadh, Saudi Arabia (marker at city)",
+      "summary": "Saudi-led coalition spokesman Maj. Gen. Turki Al-Maliki said on Dec 6 that air defenses intercepted and destroyed three Houthi drones launched toward the Riyadh area and one toward Saudi Arabia's Southern Region. Earlier, Houthi military spokesman Yahya Saree threatened to strike Al Faisaliah Tower and Aramco's Riyadh office if the coalition struck Sanaa.",
+      "claimed_by": [
+        "Saudi-led coalition (claim)",
+        "Houthi military spokesman Yahya Saree (threat)"
+      ],
+      "claim_type": "belligerent_claim",
+      "source_name": "Arab News, Dec 6 2026",
+      "source_url": "https://www.arabnews.com/saudi-arabia/coalition-air-defenses-destroy-houthi-drones-targeting-riyadh-3015404",
+      "confidence": "medium",
+      "extra_sources": [
+        {
+          "name": "Anadolu Agency, Dec 5 2026",
+          "url": "https://aa.com.tr/en/middle-east/houthis-report-airstrikes-on-oil-facility-in-yemen-s-capital-sanaa/4149071"
+        }
+      ],
+      "elev_m": 616
+    },
+    {
+      "id": "2026-12-06-mea-02",
+      "date": "2026-12-06",
+      "theater": "middle_east",
+      "category": "naval",
+      "lat": 26.35,
+      "lon": 56.75,
+      "location_precision": "sea_area",
+      "place": "Eastern Strait of Hormuz (placeholder; positions not given)",
+      "summary": "The IRGC Navy said on Dec 5, in a statement carried by IRNA, that five oil tankers it accused of illicit crude transport, using unauthorised routes and switching off tracking were struck by explosions and fires in the eastern Strait of Hormuz during ship-to-ship transfers; the vessels, cause and casualties were not identified. Separately, UKMTO reported four incidents on Dec 4–5 involving tankers anchored off the UAE, including a tanker set on fire by an unknown projectile 18 nm east of Fujairah; UKMTO did not confirm the IRGC's five-ship claim.",
+      "claimed_by": [
+        "IRGC Navy (claim, via IRNA)",
+        "UKMTO (separate reports)"
+      ],
+      "claim_type": "belligerent_claim",
+      "source_name": "Al Jazeera, Dec 5 2026",
+      "source_url": "https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says",
+      "confidence": "low",
+      "extra_sources": [
+        {
+          "name": "Arab News, Dec 5 2026",
+          "url": "https://www.arabnews.com/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3015317"
+        }
+      ],
+      "terrain_note": "The strait's shipping lanes pass between Iran's coast and Oman's Musandam Peninsula; Fujairah, on the UAE's Gulf of Oman coast, is a major tanker anchorage and bunkering hub.",
+      "elev_m": 0
+    },
+    {
+      "id": "2026-12-06-mea-03",
+      "date": "2026-12-06",
+      "theater": "middle_east",
+      "category": "diplomatic",
+      "lat": 33.8938,
+      "lon": 35.5018,
+      "location_precision": "city",
+      "place": "Beirut, Lebanon (marker at city; protests along the old airport road)",
+      "summary": "Lebanese President Joseph Aoun on Dec 6 urged Hezbollah supporters to halt actions that could escalate tensions after days of road-blocking protests in Beirut against a cabinet decision to refer an explosives-smuggling case involving the group to the judiciary. PM Nawaf Salam said more than 80 soldiers and security personnel had been injured; Hezbollah leader Naim Qassem called for open-ended protests. Lebanon's NNA reported clashes with the army on the old airport road on the night of Dec 5.",
+      "claimed_by": [
+        "Lebanese Presidency (as reported by Al Jazeera)",
+        "PM Nawaf Salam (as reported by Al Jazeera)",
+        "Hezbollah leader Naim Qassem (as reported by Al Jazeera)"
+      ],
+      "claim_type": "media_report",
+      "source_name": "Al Jazeera, Dec 6 2026",
+      "source_url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
+      "confidence": "high",
+      "elev_m": 44
+    }
+  ]
+}
