@@ -192,16 +192,22 @@ h1,.hero h1,.gl h1{font-size:2.25rem}h2{font-size:1.75rem}.card,.build .bx,.work
 .careers .apply{border-top:4px solid var(--navy)}.careers .apply .btn{margin:var(--s1) 0}
 .careers .note{background:#fff7e0;border-left:4px solid var(--gold);padding:var(--s1) var(--s2);border-radius:6px;color:var(--ink)}
 @media (max-width:640px){.careers .apply .btn{display:block;text-align:center}}
-.partner-list{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s2) var(--s3)}
+.partner-list{list-style:none;padding:0;margin:0 0 var(--s3);display:grid;grid-template-columns:repeat(2,1fr);gap:var(--s2) var(--s3)}
+.partner-list.partner-list-3{grid-template-columns:repeat(3,1fr)}
 .partner-list li{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:var(--s2) var(--s3)}
 .partner-list b{display:block;color:var(--navy);font-family:var(--display)}.partner-list span{color:var(--mu);font-size:.9375rem}
 .pagehead .cta{margin-top:var(--s3)}
-@media (max-width:640px){.partner-list{grid-template-columns:1fr}}
+@media (max-width:640px){.partner-list,.partner-list.partner-list-3{grid-template-columns:1fr}}
 
-/* U.S.-only partnership requirement — visible in the pagehead and above the CTA */
+/* U.S.-only partnership requirement — visible once, in the pagehead */
 .partner-us{max-width:70ch;margin:var(--s3) 0 0;padding:var(--s2) var(--s3);border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:8px;background:#fff7e0;color:var(--navy);font-family:var(--display);font-weight:700;font-size:1.05rem;line-height:1.45}
 .pagehead .partner-us{margin-top:var(--s3);background:rgba(201,162,39,.14);border-color:rgba(201,162,39,.4);border-left-color:var(--gold);color:#fff}
 .partner-us+.cta{margin-top:var(--s3)}
+.partner-need{margin:0 0 1.1rem;padding:0;list-style:none}
+.partner-need li{position:relative;padding:.35em 0 .35em 1.35em;border-bottom:1px solid var(--line)}
+.partner-need li:last-child{border-bottom:0}
+.partner-need li:before{content:"";position:absolute;left:0;top:.85em;width:8px;height:8px;border-radius:2px;background:var(--gold)}
+
 
 /* More work row: four cards on desktop */
 @media (min-width:901px){.grid3.more-row{grid-template-columns:repeat(4,1fr)}}
