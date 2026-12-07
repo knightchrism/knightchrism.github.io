@@ -1,13 +1,14 @@
 {
  "date": "2026-12-05",
- "generated_at": "2026-12-05T06:20:00-05:00",
+ "generated_at": "2026-12-05T18:20:00-05:00",
  "briefs": {
   "ukraine": {
-   "headline": "Overnight missile-and-drone barrage: 4 killed in Kyiv and Kaniv, Kaniv dam closed; ISW details Ukraine's 'Operation Whale' gains",
+   "headline": "Death toll rises to at least 12: Zaporizhzhia strikes, Christmas-tree drone attack; Kaniv dam closed; 109 clashes on Dec 5",
    "text": [
     "Russia attacked overnight into Dec 5 with Iskander-M/S-400/Zircon ballistic missiles, 25 Kh-101 cruise missiles and 123 drones, the Ukrainian Air Force said; it claimed all 25 cruise missiles and 92 drones were downed, with hits at 36 locations. Zelensky said four people were killed in Kyiv and Kaniv and that ballistic missiles remain the gap, renewing calls for Patriot interceptors. Kyiv police reported 2 killed and 17 injured across four districts (continuing the Dec 4 evening strike). In Kaniv, missiles damaged infrastructure and traffic over the Kaniv HPP dam was suspended. Russia's MoD claimed a 'massive strike' on military-industrial and transport targets in Kyiv and Cherkasy regions and energy targets in four other regions, and claimed 92 Ukrainian drones downed over Russia (claims, via Al Jazeera/Reuters).",
     "Front line: Ukraine's General Staff counted 192 combat engagements on Dec 4, most on the Kostiantynivka axis (19), then Pokrovsk (11) and Huliaipole (10). ISW's Dec 4 assessment says Russian forces recently advanced northwest of Sumy City and Ukrainian forces advanced southeast of Kramatorsk, with no confirmed Russian advances in the Kostiantynivka, Dobropillia, Huliaipole or Kherson directions. Ukrainian officials announced results of 'Operation Whale' in the Oleksandrivka direction: 37 settlements and 800+ km² retaken over 10 months (Ukrainian claim; ISW finds it disrupted Russian advances there).",
-    "Statements: ISW reports a Dec 3 accidental powder-charge explosion at Russia's nuclear weapons centre in Sarov (five killed per Russian emergencies ministry), assessed as unrelated to Ukrainian strikes. Zelensky said on Dec 4 that new long-range strike operations were approved. ISW's Dec 5 assessment was not yet out at writing."
+    "Statements: ISW reports a Dec 3 accidental powder-charge explosion at Russia's nuclear weapons centre in Sarov (five killed per Russian emergencies ministry), assessed as unrelated to Ukrainian strikes. Zelensky said on Dec 4 that new long-range strike operations were approved. ISW's Dec 5 assessment was not yet out at writing.",
+    "Evening update (Dec 5): Reuters, citing Ukrainian officials, put the day's toll from Russian attacks at at least 12 killed, including four in an afternoon strike on Zaporizhzhia, two by a glide bomb on Balabyne, one in Rivne and one in Izium. A drone struck people at Zaporizhzhia's Christmas tree, injuring five including two small children (Zelensky, police). PM Koretskyi said the Kaniv hydro plant was a primary target. The General Staff reported 109 engagements by 22:00, most on the Kostiantynivka (12), Pokrovsk (6) and Huliaipole (6) axes (Ukrainian claims). ISW's Dec 5 assessment was not yet available at this run."
    ],
    "sources": [
     {
@@ -29,14 +30,27 @@
     {
      "name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/"
+    },
+    {
+     "name": "Reuters, Dec 5 2026",
+     "url": "https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/"
+    },
+    {
+     "name": "The Guardian, Dec 5 2026",
+     "url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia"
+    },
+    {
+     "name": "Ukrinform (General Staff, 22:00), Dec 5 2026",
+     "url": "https://www.ukrinform.ua/rubric-ato/4192125-na-fronti-109-zitknen-zsu-zneskodili-ponad-60-okupantiv-na-pokrovskomu-napramku.html"
     }
    ]
   },
   "middle_east": {
-   "headline": "US F-16 goes down near Hormuz, pilot rescued; Iran claims friendly fire; ISW-CTP tracks surge in attacks on the southern shipping route",
+   "headline": "Houthis hit Saudi Farasan port, coalition vows response and strikes Sanaa; Israeli strikes in south Lebanon; report says IDF chief backs joint Iran strike",
    "text": [
     "CENTCOM said it rescued a US Air Force F-16 pilot on Dec 4 after an emergency ejection near the coast of Oman; the cause is under investigation. CNN cited sources saying initial indications were a shoot-down. Iran's Khatam al-Anbiya HQ claimed the jet was hit by a missile from another US F-16, after Mehr had earlier claimed Iranian air defences downed it (claims, unverified).",
-    "ISW-CTP's Dec 4 Iran Update, citing maritime security sources via Reuters, says Iran conducted 21 attacks on vessels off the Musandam Peninsula (the US-protected southern route) between Oct 11 and Dec 4, versus 16 from February to Oct 10, and has also targeted tugboats supporting escorts. Times of Israel reports Hezbollah supporters again clashed with Lebanese security forces. No major new Israel–Iran exchange was found in the last 12 hours; the Dec 5 Times of Israel live blog could not be loaded for this run."
+    "ISW-CTP's Dec 4 Iran Update, citing maritime security sources via Reuters, says Iran conducted 21 attacks on vessels off the Musandam Peninsula (the US-protected southern route) between Oct 11 and Dec 4, versus 16 from February to Oct 10, and has also targeted tugboats supporting escorts. Times of Israel reports Hezbollah supporters again clashed with Lebanese security forces. No major new Israel–Iran exchange was found in the last 12 hours; the Dec 5 Times of Israel live blog could not be loaded for this run.",
+    "Evening update (Dec 5): Houthi-Saudi fighting escalated. The coalition said a Houthi missile hit a Farasan Islands pier (limited damage) and announced a \"decisive military response\", ordering evacuation of a Sanaa fuel depot; Houthi media reported 12 injured in raids on Sanaa, and the Houthis threatened Riyadh targets (all party claims). Lebanon's NNA reported Israeli strikes and demolitions in the Bint Jbeil and Nabatieh districts. Israel's Channel 12 reported IDF chief Eyal Zamir now favours a joint US-Israeli strike on Iran (unconfirmed). Iran's military repeated its claim that the US F-16 lost near Hormuz was downed by another US jet; Al Jazeera's live blog also carried an IRGC report of tankers on fire in Hormuz, with no details available here."
    ],
    "sources": [
     {
@@ -50,18 +64,43 @@
     {
      "name": "Times of Israel – Hezbollah backers again clash with security forces",
      "url": "https://www.timesofisrael.com/hezbollah-vows-to-keep-up-pressure-on-lebanon-as-its-backers-again-clash-with-security-forces"
+    },
+    {
+     "name": "Al Jazeera, Dec 5 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
+    },
+    {
+     "name": "Al Jazeera Arabic, Dec 5 2026",
+     "url": "https://www.aljazeera.net/news/2026/12/5/%d8%aa%d8%b2%d8%a7%d9%85%d9%86%d8%a7-%d9%85%d8%b9-%d8%b2%d9%8a%d8%a7%d8%b1%d8%a9-%d9%85%d9%84%d9%83-%d8%a8%d9%84%d8%ac%d9%8a%d9%83%d8%a7-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4"
+    },
+    {
+     "name": "Iran International, Dec 5 2026",
+     "url": "https://www.iranintl.com/en/202612053478"
+    },
+    {
+     "name": "Al Jazeera live blog, Dec 5 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night"
     }
    ]
   },
   "europe": {
-   "headline": "Quiet overnight; Moscow summons UK and French ambassadors over disputed 'Macron–Burnham' transcript",
+   "headline": "Poland scrambles jets, Lublin and Rzeszów airports pause during Russian barrage; Ukraine, EU, NATO and E5 urge Russia to set talks date",
    "text": [
-    "Little new in the last 12 hours. ISW reports Russia's MFA summoned the British and French ambassadors on Dec 4 over a transcript of an alleged Macron–Burnham conversation that ISW assesses is fabricated, with Lavrov and Peskov questioning negotiating with European states (Russian statements). ISW also notes Lithuania abruptly cancelled its Kaliningrad border deployment on Dec 3. No new NATO airspace incidents were confirmed for the period."
+    "Little new in the last 12 hours. ISW reports Russia's MFA summoned the British and French ambassadors on Dec 4 over a transcript of an alleged Macron–Burnham conversation that ISW assesses is fabricated, with Lavrov and Peskov questioning negotiating with European states (Russian statements). ISW also notes Lithuania abruptly cancelled its Kaliningrad border deployment on Dec 3. No new NATO airspace incidents were confirmed for the period.",
+    "Evening update (Dec 5): Poland's Air Force scrambled jets twice during the overnight Russian missile attack on Ukraine and Lublin and Rzeszów airports briefly suspended flights. Ukraine, the EU, NATO and the E5 issued a joint statement urging Russia to agree a date for peace talks; The Insider reported the US was dropped from the author list in a later version. No new strikes on NATO territory were reported."
    ],
    "sources": [
     {
      "name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/"
+    },
+    {
+     "name": "Kyiv Independent, Dec 5 2026",
+     "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
+    },
+    {
+     "name": "Hromadske, Dec 5 2026",
+     "url": "https://hromadske.ua/en/war/275553-ukraine-and-european-allies-urge-russia-to-enter-peace-talks-us-omitted-from-joint-statement"
     }
    ]
   }
@@ -292,6 +331,252 @@
    "source_name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/",
    "confidence": "medium"
+  },
+  {
+   "id": "2026-12-05-ukr-07",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8508,
+   "lon": 35.1183,
+   "location_precision": "city",
+   "place": "Zaporizhzhia (marker at city centre)",
+   "summary": "Zaporizhzhia Oblast governor Mykhailo Semikin said four people were killed by a Russian strike on the city of Zaporizhzhia on the afternoon of Dec 5 (as reported by Reuters).",
+   "claimed_by": [
+    "Zaporizhzhia Oblast administration (as reported by Reuters)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Reuters, Dec 5 2026",
+   "source_url": "https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
+   "confidence": "medium",
+   "elev_m": 72
+  },
+  {
+   "id": "2026-12-05-ukr-08",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8545,
+   "lon": 35.124,
+   "location_precision": "city",
+   "place": "Zaporizhzhia – Artists' Square (marker near city centre; exact point not geocoded)",
+   "summary": "A Russian drone struck people photographing the city Christmas tree in Artists' Square on Dec 5, injuring five including two young children, according to President Zelensky and police (as reported by the Guardian). Police said it was a Molniya drone.",
+   "claimed_by": [
+    "Volodymyr Zelensky (claim)",
+    "Ukrainian police (as reported by the Guardian)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "The Guardian, Dec 5 2026",
+   "source_url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
+   "confidence": "high",
+   "elev_m": 72
+  },
+  {
+   "id": "2026-12-05-ukr-09",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.7693,
+   "lon": 35.2615,
+   "location_precision": "town",
+   "place": "Balabyne, Zaporizhzhia Oblast",
+   "summary": "Governor Mykhailo Semikin said two people were killed when Russian forces dropped a 3-tonne glide bomb on the front-line village of Balabyne on Dec 5 (as reported by Reuters).",
+   "claimed_by": [
+    "Zaporizhzhia Oblast administration (as reported by Reuters)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Reuters, Dec 5 2026",
+   "source_url": "https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
+   "confidence": "medium",
+   "elev_m": 76
+  },
+  {
+   "id": "2026-12-05-ukr-10",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.6199,
+   "lon": 26.2516,
+   "location_precision": "city",
+   "place": "Rivne (marker at city centre)",
+   "summary": "Local officials said one person was killed by a Russian strike on Rivne on Dec 5 (as reported by Reuters).",
+   "claimed_by": [
+    "Rivne local officials (as reported by Reuters)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Reuters, Dec 5 2026",
+   "source_url": "https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
+   "confidence": "medium",
+   "elev_m": 212
+  },
+  {
+   "id": "2026-12-05-ukr-11",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.1913,
+   "lon": 37.2784,
+   "location_precision": "town",
+   "place": "Izium, Kharkiv Oblast",
+   "summary": "Local officials said one person was killed by a Russian drone strike on Izium on Dec 5 (as reported by Reuters).",
+   "claimed_by": [
+    "Kharkiv Oblast local officials (as reported by Reuters)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Reuters, Dec 5 2026",
+   "source_url": "https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
+   "confidence": "medium",
+   "elev_m": 67
+  },
+  {
+   "id": "2026-12-05-ukr-12",
+   "date": "2026-12-05",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.5349,
+   "lon": 37.6924,
+   "location_precision": "region",
+   "place": "Kostiantynivka axis, Donetsk Oblast (marker at Kostiantynivka)",
+   "summary": "Ukraine's General Staff said 109 combat engagements took place on Dec 5 as of 22:00 Kyiv time, with 12 Russian assaults on the Kostiantynivka axis (near Kostiantynivka, Dovha Balka, Vilne, toward Mykolaipillia), 6 on Pokrovsk (near Molodetske, Novomykolaivka, toward Serhiivka, Biliakivka) and 6 on Huliaipole. It also counted 123 guided bombs and 6,059 kamikaze drones used.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform (General Staff report), Dec 5 2026",
+   "source_url": "https://www.ukrinform.ua/rubric-ato/4192125-na-fronti-109-zitknen-zsu-zneskodili-ponad-60-okupantiv-na-pokrovskomu-napramku.html",
+   "confidence": "medium",
+   "elev_m": 127
+  },
+  {
+   "id": "2026-12-05-eur-02",
+   "date": "2026-12-05",
+   "theater": "europe",
+   "category": "air_defense",
+   "lat": 50.0375,
+   "lon": 22.0047,
+   "location_precision": "city",
+   "place": "Rzeszów, Poland (marker at city; Lublin airport also affected)",
+   "summary": "Poland's Air Force scrambled fighter jets twice overnight into Dec 5 during the Russian missile attack on Ukraine, and Lublin and Rzeszów airports temporarily suspended flights on the morning of Dec 5, per the Polish Air Navigation Services Agency (as reported by Kyiv Independent).",
+   "claimed_by": [
+    "Polish Air Navigation Services Agency (as reported by Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent, Dec 5 2026",
+   "source_url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
+   "confidence": "medium",
+   "elev_m": 203
+  },
+  {
+   "id": "2026-12-05-eur-03",
+   "date": "2026-12-05",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "location_precision": "city",
+   "place": "Brussels (marker at city; virtual meeting)",
+   "summary": "Ukraine, the EU, NATO and the E5 (France, Germany, Italy, Poland, UK) issued a joint statement after Dec 4 consultations with US envoys calling on Russia to agree a date for substantive peace talks. The Insider reported the US was initially listed as a co-author and later removed; the reason is unclear (as reported by Hromadske).",
+   "claimed_by": [
+    "EU Council joint statement",
+    "The Insider (as reported by Hromadske)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Hromadske, Dec 5 2026",
+   "source_url": "https://hromadske.ua/en/war/275553-ukraine-and-european-allies-urge-russia-to-enter-peace-talks-us-omitted-from-joint-statement",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Kyiv Post",
+     "url": "https://www.kyivpost.com/post/92134"
+    }
+   ],
+   "elev_m": 73
+  },
+  {
+   "id": "2026-12-05-mea-03",
+   "date": "2026-12-05",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 16.7379,
+   "lon": 41.908,
+   "location_precision": "region",
+   "place": "Farasan Islands, Jazan, Saudi Arabia (marker at Farasan governorate)",
+   "summary": "The Saudi-led coalition said a Houthi ballistic missile hit a floating pier at a Farasan Islands port on Dec 5 causing limited damage and no casualties, that it thwarted an attack on a Farasan power station, and that it intercepted drones toward Riyadh and southern Saudi Arabia. The Houthis claimed extensive damage and an attack on Riyadh's financial district (unverified).",
+   "claimed_by": [
+    "Saudi-led coalition spokesman Turki al-Maliki (claim)",
+    "Houthis (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Al Jazeera, Dec 5 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Anadolu",
+     "url": "https://www.aa.com.tr/en/world/saudi-led-coalition-says-it-thwarted-houthi-attack-on-farasan-power-station-after-strike-on-port-pier/4148723"
+    }
+   ],
+   "elev_m": 15
+  },
+  {
+   "id": "2026-12-05-mea-04",
+   "date": "2026-12-05",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 15.35,
+   "lon": 44.2,
+   "location_precision": "city",
+   "place": "Sanaa, Yemen (marker at city)",
+   "summary": "The Saudi-led coalition announced a 'decisive military response' to Houthi attacks and told civilians to evacuate the al-Sabaha fuel depot in Sanaa; Houthi-affiliated media reported 12 injured in coalition air raids on Sanaa's al-Buhouth neighbourhood. Houthi spokesman Yahya Saree threatened Riyadh targets including Aramco headquarters and warned airlines off Saudi airspace.",
+   "claimed_by": [
+    "Saudi-led coalition (claim)",
+    "Houthi-affiliated media (claim)",
+    "Yahya Saree, Houthis (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Al Jazeera, Dec 5 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
+   "confidence": "medium",
+   "elev_m": 2262
+  },
+  {
+   "id": "2026-12-05-mea-05",
+   "date": "2026-12-05",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 33.1197,
+   "lon": 35.4331,
+   "location_precision": "region",
+   "place": "Bint Jbeil and Nabatieh districts, south Lebanon (marker at Bint Jbeil)",
+   "summary": "Lebanon's National News Agency reported Israeli air strikes on Baraashit (Bint Jbeil district), large demolitions near Kfar Tibnit and Zawtar al-Sharqiya, and intermittent artillery fire on Dec 5; no casualty figures were given (as reported by Al Jazeera). Sky News Arabia reported the IDF said it struck Hezbollah members it accused of violating the ceasefire.",
+   "claimed_by": [
+    "Lebanese National News Agency (as reported by Al Jazeera)",
+    "IDF (claim)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al Jazeera Arabic, Dec 5 2026",
+   "source_url": "https://www.aljazeera.net/news/2026/12/5/%d8%aa%d8%b2%d8%a7%d9%85%d9%86%d8%a7-%d9%85%d8%b9-%d8%b2%d9%8a%d8%a7%d8%b1%d8%a9-%d9%85%d9%84%d9%83-%d8%a8%d9%84%d8%ac%d9%8a%d9%83%d8%a7-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4",
+   "confidence": "medium",
+   "elev_m": 790
+  },
+  {
+   "id": "2026-12-05-mea-06",
+   "date": "2026-12-05",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 32.0853,
+   "lon": 34.7818,
+   "location_precision": "city",
+   "place": "Tel Aviv – IDF General Staff (marker at city)",
+   "summary": "Israel's Channel 12 reported on Dec 5 that IDF Chief of Staff Eyal Zamir now supports a joint US-Israeli attack on Iran if operational conditions allow, conditional on US participation (as reported by Iran International). Not confirmed by the IDF.",
+   "claimed_by": [
+    "Israel Channel 12 (as reported by Iran International)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Iran International, Dec 5 2026",
+   "source_url": "https://www.iranintl.com/en/202612053478",
+   "confidence": "low",
+   "elev_m": 22
   }
  ]
 }
