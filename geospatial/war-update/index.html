@@ -9,13 +9,14 @@ description: "A daily, source-linked 3D globe of current conflict events (Ukrain
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.maps.eox.at https://tile.openstreetmap.org; connect-src 'self' data: blob: https://tiles.maps.eox.at https://tile.openstreetmap.org; font-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob: https://stats.geoknightgis.com; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://tiles.maps.eox.at https://tile.openstreetmap.org; connect-src 'self' data: blob: https://tiles.maps.eox.at https://tile.openstreetmap.org https://stats.geoknightgis.com; font-src 'self'; object-src 'none'; frame-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="theme-color" content="#0b1f3a">
 {% include head-meta.html %}
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="vendor/cesium-1.147.0/Widgets/widgets.css">
 <link rel="stylesheet" href="css/style.css">
 <link rel="stylesheet" href="/assets/css/brief-app.css?v=20261204brief">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 </head>
 <body>
 <div id="app">
