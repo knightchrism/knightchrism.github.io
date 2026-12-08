@@ -48,6 +48,7 @@ Rules:
 2. A 250 m grid is scored by inverse-distance weighting (power 2) of the 5 nearest researched points, then Gaussian-smoothed (σ ≈ 0.75 km).
 3. The grid is drawn **only where both a Ukrainian-held and a Russian-held sourced point lie within 8 km**, so the line never extrapolates into areas with one-sided or no evidence.
 4. The **contact line** is the zero contour, clipped to the AOI and split into ~2 km segments. Each segment lists the nearest Ukrainian-held, Russian-held and contested settlements within 9 km that drive it, and their sources. Segment confidence = the **weakest** grade among its closest driver on each side. Solid = A/B, dashed = C/D.
+   On the globe the line is drawn with Chaikin corner-cutting (2 passes, segment ends fixed). On the 2026-12-04 line this moves it by at most ~14 m, well under the 300 m limit we set. Sector labels name each run of segments after the settlements that drive it most often. A small gold triangle marks settlements whose status changed in the last 7 days.
 5. The **gray zone** is the band where |score| < 0.25 (inside the two-sided mask), plus 1.2 km around contested and 0.8 km around infiltrated settlements.
 
 Pilot output: 33 segments (~65 km): 7 B (solid), 19 C and 7 D (dashed); gray zone ≈ 180 km².

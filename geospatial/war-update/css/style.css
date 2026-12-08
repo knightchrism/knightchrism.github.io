@@ -208,3 +208,6 @@ img.evi{width:18px;height:18px;flex:none;vertical-align:middle}
 .playbtn[aria-pressed=true] .pl{display:none}
 .playbtn[aria-pressed=true] .pa{display:inline}
 .playbtn[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
+/* polish: front line */
+.fllegend .tri{display:inline-block;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:9px solid #ffd23f}
+.flchg{color:#ffd23f;font-weight:700}

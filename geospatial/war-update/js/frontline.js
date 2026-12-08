@@ -19,6 +19,7 @@
     D: 'D - a single unverified report'
   };
   const LINE_COLOR = '#ffd23f';
+  const CHG_ICON = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 30 30"><path d="M15 3l12.5 22h-25z" fill="#ffd23f" stroke="#07152a" stroke-width="2.5" stroke-linejoin="round"/><path d="M15 10.5l5.2 9.5H9.8z" fill="#07152a"/></svg>');
   const $ = (id) => document.getElementById(id);
   const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const safeUrl = (u) => /^https?:\/\//i.test(u) ? u : '#';
@@ -27,15 +28,27 @@
     const scene = viewer.scene;
     const ds = new C.CustomDataSource('frontline');
     viewer.dataSources.add(ds);
-    const st = { on: true, ready: false, sources: {}, segs: {}, pts: {}, selected: null, meta: null };
+    const st = { lineParts: [], on: true, ready: false, sources: {}, segs: {}, pts: {}, selected: null, meta: null };
     const dots = [];   // entities with a point, culled per frame
     const occ = new C.EllipsoidalOccluder(C.Ellipsoid.WGS84, C.Cartesian3.ZERO);
 
     function dashMat(color) { return new C.PolylineDashMaterialProperty({ color: color, gapColor: C.Color.TRANSPARENT, dashLength: 16 }); }
 
+    // Chaikin corner-cutting (2 passes, endpoints fixed). On the 2026-12-04 line it moves vertices at most ~14 m (checked offline; limit 300 m).
+    function chaikin(c, n) {
+      for (let k = 0; k < (n || 2); k++) {
+        if (c.length < 3) return c;
+        const o = [c[0]];
+        for (let i = 0; i < c.length - 1; i++) { const a = c[i], b = c[i + 1];
+          o.push([0.75 * a[0] + 0.25 * b[0], 0.75 * a[1] + 0.25 * b[1]], [0.25 * a[0] + 0.75 * b[0], 0.25 * a[1] + 0.75 * b[1]]); }
+        o.push(c[c.length - 1]); c = o;
+      }
+      return c;
+    }
     function addLine(f) {
       const p = f.properties, g = f.geometry;
-      const parts = g.type === 'LineString' ? [g.coordinates] : g.coordinates;
+      const parts = (g.type === 'LineString' ? [g.coordinates] : g.coordinates).map((c) => chaikin(c, 2));
+      st.lineParts.push({ id: p.id, coords: parts[0], names: p.driving_names || [] });
       st.segs[p.id] = p;
       parts.forEach((coords, j) => {
         const pos = C.Cartesian3.fromDegreesArray([].concat(...coords.map((c) => [c[0], c[1]])));
@@ -79,6 +92,30 @@
       });
       e._flSourced = sourced;
       dots.push(e);
+      if (sourced && p.last_change && Date.parse(p.last_change + 'T00:00:00Z') >= Date.now() - 7 * 864e5) {
+        p._recent = true;
+        dots.push(ds.entities.add({ id: 'fl:chg:' + p.id, position: C.Cartesian3.fromDegrees(c[0], c[1]),
+          billboard: { image: CHG_ICON, width: 15, height: 15, pixelOffset: new C.Cartesian2(-10, -10), heightReference: C.HeightReference.CLAMP_TO_GROUND,
+            disableDepthTestDistance: Number.POSITIVE_INFINITY, distanceDisplayCondition: new C.DistanceDisplayCondition(0, 400000) } }));
+      }
+    }
+
+    // Sector labels: the line is split into ~4 runs of segments, each named after the settlements that drive it most often.
+    function addSectorLabels() {
+      const parts = st.lineParts; if (parts.length < 4) return;
+      const groups = 4, per = Math.ceil(parts.length / groups);
+      for (let gI = 0; gI < groups; gI++) {
+        const run = parts.slice(gI * per, (gI + 1) * per); if (!run.length) continue;
+        const cnt = {}; run.forEach((r) => r.names.slice(0, 2).forEach((n, i) => { cnt[n] = (cnt[n] || 0) + (2 - i); }));
+        const top = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]).slice(0, 2);
+        const mid = run[Math.floor(run.length / 2)].coords, c = mid[Math.floor(mid.length / 2)];
+        const e = ds.entities.add({ id: 'fl:lab:' + gI, position: C.Cartesian3.fromDegrees(c[0], c[1]),
+          label: { text: top.join('\u2013') + ' sector', font: 'italic 700 12px Inter, sans-serif', fillColor: C.Color.fromCssColorString('#ffd23f'),
+            outlineColor: C.Color.fromCssColorString('#07152a'), outlineWidth: 4, style: C.LabelStyle.FILL_AND_OUTLINE, pixelOffset: new C.Cartesian2(0, 22),
+            heightReference: C.HeightReference.CLAMP_TO_GROUND, disableDepthTestDistance: Number.POSITIVE_INFINITY,
+            distanceDisplayCondition: new C.DistanceDisplayCondition(25000, 260000) } });
+        dots.push(e);
+      }
     }
 
     // per-frame horizon cull, like the event and site layers
@@ -125,7 +162,7 @@
         '<div class="meta"><span class="pill" style="background:' + s.color + '">' + esc(s.label) + '</span>';
       if (p.status === 'infiltrated' && p.holder) h += '<span>Held by ' + (p.holder === 'UA' ? 'Ukraine' : 'Russia') + '</span>';
       if (p.confidence) h += '<span>Confidence <b>' + esc(p.confidence) + '</b></span>';
-      if (p.last_change) h += '<span>Last change ' + esc(p.last_change) + '</span>';
+      if (p.last_change) h += '<span>Last change ' + esc(p.last_change) + (p._recent ? ' <b class="flchg">&#9650; last 7 days</b>' : '') + '</span>';
       h += '</div>';
       if (p.confidence) h += '<p class="kicker">' + esc(CONF[p.confidence]) + '</p>';
       h += '<p>' + esc(p.note) + '</p>';
@@ -157,7 +194,7 @@
       const id = p.id && (p.id.id || p.id);
       if (typeof id !== 'string' || id.indexOf('fl:') !== 0) return null;
       const parts = id.split(':');
-      if (parts[1] === 'pt') return { kind: 'pt', data: st.pts[parts.slice(2).join(':')] };
+      if (parts[1] === 'pt' || parts[1] === 'chg') return { kind: 'pt', data: st.pts[parts.slice(2).join(':')] };
       if (parts[1] === 'seg' || parts[1] === 'segc') return { kind: 'seg', data: st.segs[parts[2]] };
       if (parts[1] === 'gray') return { kind: 'gray' };
       return null;
@@ -188,6 +225,7 @@
         else if (k === 'contact_line') addLine(f);
       });
       P.features.forEach(addPoint);
+      addSectorLabels();
       st.ready = true;
       setOn(tog ? tog.checked : true);
     }
