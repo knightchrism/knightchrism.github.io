@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Florida Coast Green Space Change, 2017–2026: Jacksonville to Ponce Inlet | GeoKnight GIS</title>
+<meta name="description" content="About 15,200 acres of green space became built or bare ground across 19 cities from Jacksonville to Ponce Inlet, 2017-2026. A Sentinel-2 satellite comparison by GeoKnight GIS.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Florida Coast Green Space Change, 2017–2026 | GeoKnight GIS">
+<meta property="og:description" content="About 15,200 acres of green space became built or bare ground across 19 cities from Jacksonville to Ponce Inlet, 2017-2026. A Sentinel-2 satellite comparison by GeoKnight GIS.">
+<meta property="og:url" content="https://geoknightgis.com/geospatial/florida-change/">
+<meta property="og:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="Florida Coast Green Space Change, 2017–2026 | GeoKnight GIS">
+<meta name="twitter:description" content="About 15,200 acres of green space became built or bare ground across 19 cities from Jacksonville to Ponce Inlet, 2017-2026. A Sentinel-2 satellite comparison by GeoKnight GIS.">
+<meta name="twitter:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<link rel="canonical" href="https://geoknightgis.com/geospatial/florida-change/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/assets/css/brief.css">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<script src="vendor/maplibre-gl.js"></script>
+<script src="data/data.js"></script>
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+<style>
+@font-face{font-family:"Inter";src:url(/assets/fonts/inter-latin.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url(/assets/fonts/space-grotesk-latin.woff2) format("woff2");font-weight:400 700;font-style:normal;font-display:swap}
+:root{--navy:#0b1f3a;--gold:#c9a227;--ink:#1b2433;--muted:#5b6678;--line:#d9dee6;--paper:#fff;--alt:#f4f4f2;--red:#c8102e;--blue:#1e5aa8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font:400 17px/1.7 Inter,Arial,sans-serif;color:var(--ink);background:var(--paper)}
+a{color:var(--navy)}
+.bar{background:var(--navy);border-bottom:3px solid var(--gold);height:64px;display:flex;align-items:center;padding:0 24px;gap:18px}
+.bar img{height:30px}
+.bar .sp{flex:1}
+.bar nav a{color:#e6ebf2;text-decoration:none;font:600 13px "Space Grotesk";letter-spacing:1.4px;text-transform:uppercase;margin-left:22px}
+.bar nav a:hover{color:var(--gold)}
+.wrap{max-width:860px;margin:0 auto;padding:0 24px}
+.wide{max-width:1180px;margin:0 auto;padding:0 24px}
+.kicker{font:600 13px "Space Grotesk";letter-spacing:2.2px;text-transform:uppercase;color:var(--navy);margin:46px 0 0}
+.kicker span{color:var(--muted)}
+h1{font:700 44px/1.2 "Libre Baskerville",Georgia,serif;color:var(--navy);margin:14px 0 12px;max-width:900px}
+.dateline{font:600 15px "Space Grotesk";color:var(--navy);letter-spacing:.4px}
+.byline{font:500 14px Inter;color:var(--muted);margin-top:4px}
+.rule{height:0;border:0;border-top:2px solid var(--gold);margin:22px 0 30px}
+h2{font:700 26px/1.3 "Space Grotesk";color:var(--navy);margin:48px 0 14px;letter-spacing:.2px}
+h3{font:700 21px/1.35 "Libre Baskerville",Georgia,serif;color:var(--navy);margin:0 0 4px}
+.h3date{font:600 13px "Space Grotesk";letter-spacing:1.6px;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
+p{margin:0 0 16px}
+ol.kt{padding-left:26px;margin:0}
+ol.kt li{margin:0 0 12px;padding-left:6px}
+ol.kt li::marker{font:700 17px "Space Grotesk";color:var(--navy)}
+.mapbox{position:relative;height:640px;border:1.5px solid var(--navy);margin:8px 0 6px;background:#e9eaeb}
+#map{position:absolute;inset:0}
+.mtitle{position:absolute;top:12px;left:12px;z-index:3;background:#fff;border:1.5px solid var(--navy);padding:10px 14px;max-width:420px}
+.mtitle b{display:block;font:700 17px/1.3 "Libre Baskerville",serif;color:var(--navy)}
+.mtitle span{font:600 12px "Space Grotesk";letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
+.legend{position:absolute;right:12px;bottom:34px;z-index:3;background:#fff;border:1.5px solid var(--navy);padding:10px 12px;font:500 12.5px/1.4 Inter;width:250px}
+.legend h4{margin:0 0 7px;padding-bottom:6px;border-bottom:1px solid var(--line);font:700 12px "Space Grotesk";letter-spacing:1.8px;text-transform:uppercase;color:var(--navy)}
+.legend .r{display:flex;align-items:center;gap:8px;margin:5px 0}
+.sw{width:26px;height:14px;flex:none;border:1px solid rgba(0,0,0,.3)}
+.src{position:absolute;left:0;right:0;bottom:0;z-index:2;background:rgba(255,255,255,.92);font:400 11.5px Inter;color:#3d4757;padding:5px 12px 5px 110px;border-top:1px solid var(--line)}
+.home{position:absolute;left:10px;bottom:30px;z-index:4;background:var(--navy);color:#fff;border:2px solid var(--gold);text-decoration:none;font:600 13px "Space Grotesk";letter-spacing:1px;padding:7px 14px;text-transform:uppercase}
+.home:hover{background:#132d52}
+.cap{font:500 14px Inter;color:var(--muted);margin:6px 0 0}
+table{width:100%;border-collapse:collapse;font:400 14.5px/1.4 Inter;margin:8px 0}
+th{font:700 12px "Space Grotesk";letter-spacing:1.2px;text-transform:uppercase;color:#fff;background:var(--navy);text-align:left;padding:10px 8px;vertical-align:bottom}
+td{padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr:nth-child(even) td{background:var(--alt)}
+td a{font-weight:600;text-decoration:none}
+.tscroll{overflow-x:auto;border:1.5px solid var(--navy)}
+.tscroll table{margin:0;min-width:760px}
+.city{border-top:1px solid var(--line);padding:34px 0 10px}
+.city img{display:block;border:1px solid var(--line);margin:4px 0 14px;width:min(1120px,calc(100vw - 48px));position:relative;left:50%;transform:translateX(-50%)}
+.facts{font:500 14px/1.6 Inter;color:var(--muted);border-left:3px solid var(--gold);padding-left:12px;margin:0 0 14px}
+.note{background:var(--alt);border-left:3px solid var(--navy);padding:14px 16px;font-size:15.5px}
+footer{margin-top:64px;background:var(--navy);color:#d5dbe5;border-top:3px solid var(--gold);padding:28px 0;font:400 13.5px/1.6 Inter}
+footer img{height:28px;display:block;margin-bottom:10px}
+footer .si{color:var(--gold);font:600 12px "Space Grotesk";letter-spacing:1.4px;text-transform:uppercase}
+.maplibregl-ctrl-attrib{font-size:10px}
+@media (max-width:700px){
+ body{font-size:16px}
+ .bar{padding:0 14px}.bar img{height:24px}.bar nav a{margin-left:12px;font-size:11px;letter-spacing:.8px}
+ .bar nav a.x{display:none}
+ h1{font-size:30px}
+ h2{font-size:22px}
+ .mapbox{height:auto}
+ #map{position:relative;height:440px}
+ .legend{position:static;width:auto;border:0;border-top:1.5px solid var(--navy);display:grid;grid-template-columns:1fr 1fr;column-gap:10px;font-size:11.5px;padding:8px 10px}
+ .legend h4{grid-column:1/-1}
+ .mtitle{max-width:calc(100% - 60px);padding:8px 10px}.mtitle b{font-size:14px}
+ .home{bottom:auto;top:392px}
+ .src{position:static;font-size:10px;padding:5px 10px}
+}
+
+body{font-size:17px;line-height:1.7}
+h1{font:700 44px/1.2 "Libre Baskerville",Georgia,serif;color:var(--navy);margin:14px 0 12px;max-width:900px}
+h2{font:700 26px/1.3 "Space Grotesk";color:var(--navy);margin:48px 0 14px;letter-spacing:.2px}
+h3{font:700 21px/1.35 "Libre Baskerville",Georgia,serif;color:var(--navy);margin:0 0 4px}
+@media (max-width:700px){body{font-size:16px}h1{font-size:30px}h2{font-size:22px}}
+</style>
+</head>
+<body>
+<div class="bar"><a href="https://geoknightgis.com"><img src="/assets/img/logo-horizontal-light.png" alt="GeoKnight GIS"></a><span class="sp"></span>
+<nav><a href="#overview">Map</a><a href="#table">Rankings</a><a class="x" href="#cities">Cities</a><a href="#methods">Methods</a></nav></div>
+
+<div class="wrap">
+<div class="kicker">Special Report <span>&middot; Florida Cities Change Tracker</span></div>
+<h1>Green-Space Change Assessment: Jacksonville&ndash;Daytona Beach Corridor, 2017&ndash;2026</h1>
+<div class="dateline">December 8, 2026</div>
+<div class="byline">GeoKnight GIS &middot; Powered by SI, expert-reviewed</div>
+<hr class="rule">
+
+<h2>Toplines</h2>
+<p>Approximately 15,200 acres of green space became built or bare ground across the 19 incorporated places of the Jacksonville&ndash;Daytona Beach corridor between the 2017&ndash;18 and 2025&ndash;26 dry seasons, according to GeoKnight GIS analysis of Sentinel-2 satellite imagery. That is about 2.1% of the land analysed. Jacksonville accounts for about 11,700 acres, or roughly three-quarters of the corridor total, because of its size.</p>
+<p>Daytona Beach and Palm Coast show the fastest change relative to their size after Jacksonville. They lost approximately 2.5% and 1.9% of analysed land to built or bare ground, about 1,000 to 1,200 acres apiece. The older beach towns from Atlantic Beach to Ponce Inlet show little change.</p>
+<p>These are screening estimates. The method cannot separate a new subdivision from a timber clear-cut, and the results move when different years are compared. GeoKnight GIS quotes approximate figures only.</p>
+
+<h2>Key Takeaways</h2>
+<ol class="kt"><li>Approximately 15,200 acres of green space became built or bare ground across the corridor between 2017&ndash;18 and 2025&ndash;26, about 2.1% of analysed land.</li><li>Jacksonville recorded the largest loss by area, about 11,700 acres or approximately 2.6% of its analysed land. Much of the flagged area lies in the rural west and north, where timber harvest and new subdivisions look alike from orbit.</li><li>Daytona Beach (approximately 2.5%) and Palm Coast (approximately 1.9%) recorded the highest shares after Jacksonville. Each lost roughly 1,000 to 1,200 acres.</li><li>Flagler Beach, Holly Hill, Port Orange, St. Augustine and Ormond Beach each lost approximately 1 to 1.5% of analysed land.</li><li>Built-out beach towns changed least. Atlantic Beach, Jacksonville Beach, Neptune Beach, St. Augustine Beach, Daytona Beach Shores, South Daytona and Ponce Inlet each show under 1%, and Marineland shows none.</li><li>Bunnell shows more land turning green than turning bare, which points to timber harvest and regrowth cycles rather than development alone.</li><li>ESA WorldCover classed most flagged pixels as vegetated in 2020, which supports the green-at-start reading. In most cities it labels few of them built-up by 2021, so most of the change likely came after 2021 or is still cleared ground.</li><li>Jacksonville's figure is the least stable. Using 2024&ndash;25 instead of 2025&ndash;26 as the end period cuts it roughly in half, in part because its clearest 2026 scene is from February 26, before full green-up.</li></ol>
+</div>
+
+<div class="wide" id="overview">
+<h2 class="wrap" style="padding:0;max-width:none">Assessed Green-Space Change, Jacksonville&ndash;Daytona Beach Corridor</h2>
+<div class="mapbox"><div id="map"></div>
+ <div class="mtitle"><b>Share of land flagged green &rarr; built/bare, 2017&ndash;18 to 2025&ndash;26</b><span>Published December 8, 2026</span></div>
+ <div class="legend"><h4>Legend</h4>
+  <div class="r"><span class="sw" style="background:#7a0a1d"></span>3% or more of land</div>
+  <div class="r"><span class="sw" style="background:#c8102e"></span>1.5 to 3%</div>
+  <div class="r"><span class="sw" style="background:#e8838f"></span>0.5 to 1.5%</div>
+  <div class="r"><span class="sw" style="background:#f6d3d7"></span>Under 0.5%</div>
+  <div class="r"><span class="sw" style="background:repeating-linear-gradient(45deg,#6b7280 0 2px,#e5e7eb 2px 6px)"></span>Not assessed (inland Volusia)</div>
+  <div class="r"><span class="sw" style="background:#1e5aa8"></span>Change pixels (selected city)</div></div>
+ <a class="home" href="https://geoknightgis.com">Home</a>
+ <div class="src">Sources: Copernicus Sentinel-2 (ESA), U.S. Census TIGER/Line 2024, ESA WorldCover. Basemap &copy; OpenFreeMap, &copy; OpenStreetMap contributors.</div>
+</div>
+<p class="cap">Click a city to see its change pixels: red is green space to built or bare ground, teal-blue is built or bare ground to green.</p>
+</div>
+
+<div class="wrap" id="table">
+<h2>Ranked Results</h2>
+<p>Cities are ranked by the share of analysed land that changed from green space to built or bare ground. Figures are approximate.</p>
+<div class="tscroll"><table><thead><tr><th>#</th><th>City</th><th>County</th><th class="n">Green &rarr; built/bare</th><th class="n">Acres</th><th class="n">All vegetation loss</th><th class="n">Median NDBI change</th><th class="n">Flagged pixels WorldCover calls built (2021)</th></tr></thead><tbody id="tb"></tbody></table></div>
+<p class="cap">Shares are of land clear in both periods. NDBI is a built-up index; a rise means brighter, harder surfaces.</p>
+</div>
+
+<div class="wrap" id="cities">
+<h2>City Assessments</h2>
+<div id="cw"></div>
+</div>
+
+<div class="wrap" id="methods">
+<h2>Methods and Caveats</h2>
+<h3 style="margin-top:8px">Method</h3>
+<p><b>Places.</b> All incorporated places in Duval, St. Johns and Flagler counties, plus incorporated places in Volusia County from Ormond Beach south to Ponce Inlet that lie east of I-95 or on the coast (U.S. Census TIGER/Line 2024, CLASSFP C1, active). Nineteen places qualified. Inland and southern Volusia places were not assessed: DeBary, DeLand, Deltona, Edgewater, Lake Helen, New Smyrna Beach, Oak Hill, Orange City and Pierson.</p>
+<p><b>Imagery.</b> Copernicus Sentinel-2 Level-2A surface reflectance from the Element84 Earth Search catalogue, January to April scenes only. Cloud cover is measured inside each city with the Scene Classification (SCL) band. Every scene within 5 points of the clearest qualifies, and the one closest to March 26 is used, so each year is seen at a similar stage of spring green-up.</p>
+<p><b>Change.</b> NDVI (vegetation) and NDBI (built-up) are averaged per pixel for 2017&ndash;18 and for 2025&ndash;26. A pixel counts as green to built or bare when NDVI falls by more than 0.20, NDBI rises by more than 0.10 and the end NDVI is below 0.30. Cloud, shadow, water and no-data pixels are masked, and patches under 0.1 hectare are dropped. Shares are given as a percentage of land that was clear in both periods. Pixels are 10 m, or 20 m for Jacksonville.</p>
+<p><b>Cross-check.</b> ESA WorldCover 2020 and 2021 land-cover maps are compared with the flagged pixels as a rough check. ESA changed its algorithm between those two maps, so they are not used to measure change.</p>
+<h3 style="margin-top:26px">Caveats</h3>
+<ul>
+<li>The method cannot tell cleared timber from construction. Both read as lost vegetation and brighter ground.</li>
+<li>Results depend on the years chosen. Drought, a late spring or one early scene can move a city's figure.</li>
+<li>Each year uses a single date. There are no field checks or formal accuracy assessment.</li>
+<li>TIGER city limits for coastal towns extend over the ocean. Water is masked, so those towns are analysed on their land area only.</li>
+<li>All figures are approximate screening indicators that point to places worth a closer look. They are not official land-use statistics.</li>
+</ul>
+</div>
+
+<footer><div class="wrap"><img src="/assets/img/logo-horizontal-light.png" alt="GeoKnight GIS">
+Published by GeoKnight GIS, December 8, 2026. Custom mapping and spatial analysis. <a style="color:#fff" href="https://geoknightgis.com/contact.html">Contact</a> &middot; info@geoknightgis.com<br>
+<span class="si">Powered by SI, expert-reviewed</span><br>
+Contains modified Copernicus Sentinel data 2017&ndash;2026. ESA WorldCover 2020 and 2021 &copy; ESA, CC BY 4.0. Boundaries: U.S. Census Bureau TIGER/Line 2024.</div></footer>
+
+<script>
+const D=window.FCT, C=D.cities;
+const fmt=(x,d=1)=>Number(x).toLocaleString('en-US',{minimumFractionDigits:d,maximumFractionDigits:d});
+const ap=x=>x<0.05?'&lt;0.1':x<10?fmt(x,1):fmt(x,0);
+const acr=x=>x>=1000?Math.round(x/100)*100:x>=100?Math.round(x/10)*10:Math.round(x);
+const fd=d=>new Date(d+'T12:00:00').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+document.getElementById('tb').innerHTML=C.map((c,i)=>`<tr><td>${i+1}</td><td><a href="#c-${c.slug}">${c.city}</a></td><td>${c.county}</td>
+<td class="n">~${ap(c.g2b_pct)}%</td><td class="n">~${acr(c.g2b_ac).toLocaleString()}</td><td class="n">~${ap(c.vl_pct)}%</td>
+<td class="n">${c.dndbi>=0?'+':''}${fmt(c.dndbi,3)}</td><td class="n">${isNaN(c.wc_in_built)?'n/a':'~'+fmt(c.wc_in_built,0)+'%'}</td></tr>`).join('');
+function writeup(c,i){
+ const mix=Object.entries(c.wc_mix).sort((a,b)=>b[1]-a[1]).slice(0,2).map(([k,v])=>`${k} (${fmt(v,0)}%)`).join(' and ');
+ const s=[];
+ s.push(`GeoKnight GIS assesses that approximately ${ap(c.g2b_pct)}% of ${c.city}'s analysed land changed from green space to built or bare ground between the 2017&ndash;18 and 2025&ndash;26 dry seasons, about ${acr(c.g2b_ac).toLocaleString()} acres. ${c.city} ranks ${i+1} of ${C.length} corridor cities on this measure.`);
+ s.push(`Total vegetation loss, which also counts clearing without a built-up signal, reached approximately ${ap(c.vl_pct)}% of analysed land. About ${acr(c.b2g_ac).toLocaleString()} acres moved the other way, from built or bare ground to green.`);
+ s.push(`The city's median NDBI ${c.dndbi>0.005?'rose':c.dndbi<-0.005?'fell':'was nearly unchanged'} (${fmt(c.ndbi0,3)} to ${fmt(c.ndbi1,3)}).`);
+ const top=Object.entries(c.wc_mix).sort((a,b)=>b[1]-a[1]);
+ if(top.length){const veg=['tree','shrub','grass','crop'].reduce((a,k)=>a+(c.wc_mix[k]||0),0), wet=(c.wc_mix.water||0)+(c.wc_mix.wetland||0)+(c.wc_mix.mangrove||0);
+  let t=`ESA WorldCover classed ${fmt(c.wc_veg20,0)}% of the flagged pixels as vegetated in 2020. In 2021 it labels most of them ${mix}.`;
+  if(wet>=50) t+=` Most flagged pixels sit on water or wetland edges, which points to tides, water levels or marsh change rather than development.`;
+  else if((c.wc_mix.built||0)>=40) t+=` WorldCover already calls many of them built-up by 2021, which supports a development signal.`;
+  else if(veg>=60) t+=` Most were still vegetated in 2021, so much of the change likely happened after 2021 or reflects clearing that WorldCover does not label as built.`;
+  s.push(t);}
+ else s.push(`No pixels met the green to built or bare rule, so there is nothing for ESA WorldCover to cross-check.`);
+ if(c.b2g_ac>0.5*c.g2b_ac&&c.g2b_ac>50) s.push(`Large areas changed in both directions, which points to timber harvest and regrowth rather than development alone.`);
+ let q='';
+ if(c.min_usable[0]<90) q=`<p class="note">Scene quality: the ${fd(c.min_usable[1])} scene was only ${fmt(c.min_usable[0],0)}% clear of cloud and shadow over the city. Treat this city's figures with extra caution.</p>`;
+ return `<div class="city" id="c-${c.slug}"><h3>${c.city}, ${c.county} County</h3>
+ <div class="h3date">Assessed December 8, 2026</div>
+ <a href="img/${c.slug}_map.webp" target="_blank" rel="noopener"><img loading="lazy" src="img/${c.slug}_map.webp" alt="Change map of ${c.city}"></a>
+ <p class="facts">Baseline scenes: ${c.base_dates.split(' ').map(fd).join('; ')}. End scenes: ${c.end_dates.split(' ').map(fd).join('; ')}. Analysed: ${fmt(c.analysed_pct,0)}% of city area at ${c.res} m.</p>
+ ${s.map(x=>`<p>${x}</p>`).join('')}${q}</div>`;}
+document.getElementById('cw').innerHTML=C.map(writeup).join('');
+const map=new maplibregl.Map({container:'map',style:'https://tiles.openfreemap.org/styles/positron',bounds:[[-82.05,29.02],[-80.85,30.62]],fitBoundsOptions:{padding:20},attributionControl:{compact:true}});
+map.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
+map.on('load',()=>{
+ // mute the basemap further, ISW style
+ for(const l of map.getStyle().layers){ if(l.type==='symbol'&&/poi|housenum/.test(l.id)) map.setLayoutProperty(l.id,'visibility','none'); }
+ const cv=document.createElement('canvas');cv.width=cv.height=8;const x=cv.getContext('2d');x.fillStyle='#e5e7eb';x.fillRect(0,0,8,8);x.strokeStyle='#6b7280';x.lineWidth=1.6;x.beginPath();x.moveTo(0,8);x.lineTo(8,0);x.moveTo(-2,2);x.lineTo(2,-2);x.moveTo(6,10);x.lineTo(10,6);x.stroke();
+ map.addImage('hatch',x.getImageData(0,0,8,8));
+ map.addSource('exc',{type:'geojson',data:D.exc});
+ map.addLayer({id:'exc',type:'fill',source:'exc',paint:{'fill-pattern':'hatch','fill-opacity':.7}});
+ map.addLayer({id:'exc-l',type:'line',source:'exc',paint:{'line-color':'#6b7280','line-width':1}});
+ map.addSource('inc',{type:'geojson',data:D.inc});
+ map.addLayer({id:'inc',type:'fill',source:'inc',paint:{'fill-color':['step',['get','pct'],'#f6d3d7',0.5,'#e8838f',1.5,'#c8102e',3,'#7a0a1d'],'fill-opacity':.78}});
+ map.addLayer({id:'inc-l',type:'line',source:'inc',paint:{'line-color':'#0b1f3a','line-width':1.4}});
+ map.addLayer({id:'lab',type:'symbol',source:'inc',layout:{'text-field':['get','NAME'],'text-font':['Noto Sans Bold'],'text-size':12,'text-allow-overlap':false},paint:{'text-color':'#0b1f3a','text-halo-color':'#fff','text-halo-width':1.6}});
+ map.on('click','inc',e=>{const s=e.features[0].properties.slug;const c=C.find(k=>k.slug===s);if(!c)return;show(c);
+  new maplibregl.Popup().setLngLat(e.lngLat).setHTML(`<b style="font-family:'Libre Baskerville',serif">${c.city}</b><br>~${ap(c.g2b_pct)}% green &rarr; built/bare<br><a href="#c-${c.slug}">Read assessment</a>`).addTo(map);});
+ map.on('mouseenter','inc',()=>map.getCanvas().style.cursor='pointer');map.on('mouseleave','inc',()=>map.getCanvas().style.cursor='');
+});
+function show(c){if(map.getLayer('ov')){map.removeLayer('ov');map.removeSource('ov');}
+ map.addSource('ov',{type:'image',url:`img/${c.slug}_overlay.png`,coordinates:c.corners});
+ map.addLayer({id:'ov',type:'raster',source:'ov',paint:{'raster-opacity':.95,'raster-resampling':'nearest'}},'inc-l');
+ map.setPaintProperty('inc','fill-opacity',['case',['==',['get','slug'],c.slug],0.05,0.78]);}
+</script>
+</body>
+</html>
