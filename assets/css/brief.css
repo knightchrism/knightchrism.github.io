@@ -107,3 +107,8 @@ figure figcaption{font-size:.8rem;color:#5b6678;line-height:1.45}
 .ms-lock{grid-template-columns:minmax(0,1fr)}
 .ms-lockstate{overflow-wrap:anywhere}
 .ms-row .btn{flex:none}
+
+/* Daily War Update project card: gold "Daily · Live" label in the globe's tracked-uppercase style (this card only) */
+.lib-topic.wu-label{display:inline-block;background:#0b1f3a;color:#c9a227;border:1px solid #c9a227;letter-spacing:.16em;font-size:.7rem;font-weight:700;text-transform:uppercase;border-radius:3px;padding:.2em .6em;margin:0 0 .55em}
+/* Daily War Update card: the thumbnail carries its own title and dark gradient, so switch off the site's generic bottom fade on this card only */
+.shot.wu-shot:after{display:none}
