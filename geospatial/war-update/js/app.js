@@ -35,7 +35,7 @@
   const safeUrl = (u) => /^https?:\/\//i.test(u) ? u : '#';
   const toast = (m) => { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 7000); };
 
-  const state = { dates: [], idx: 0, theater: 'ukraine', cats: new Set(Object.keys(CATS)), days: {}, selected: null, prevDays: true, tab: 'brief' };
+  const state = { dates: [], idx: 0, theater: 'ukraine', cats: new Set(Object.keys(CATS)), days: {}, selected: null, prevDays: true, tab: 'brief', briefOpen: false, onlyMedia: false };
   let warLayers = null, warFront = null, warSat = null;
 
   // ---------- viewer ----------
@@ -205,7 +205,7 @@
       if (d > cur || (d !== cur && !state.prevDays)) continue;
       const day = state.days[d]; if (!day) continue;
       for (const ev of day.events) {
-        if (!state.cats.has(ev.category)) continue;
+        if (!state.cats.has(ev.category) || (state.onlyMedia && !hasMedia(ev))) continue;
         markers.entities.add({ id: ev.id, position: C.Cartesian3.fromDegrees(ev.lon, ev.lat),
           billboard: { image: icon(ev, false), width: 30, height: 30, heightReference: hr, color: C.Color.WHITE.withAlpha(ageAlpha(ev)),
             disableDepthTestDistance: Number.POSITIVE_INFINITY, verticalOrigin: C.VerticalOrigin.CENTER },
@@ -267,13 +267,17 @@
       b.onclick = () => { if (state.cats.has(k)) state.cats.delete(k); else state.cats.add(k); b.setAttribute('aria-pressed', String(state.cats.has(k))); rebuildMarkers(); renderPanel(); if (state.selected && !state.cats.has(state.selected.category)) closeCard(); };
       box.appendChild(b);
     });
+    const mc = document.createElement('button'); mc.type = 'button'; mc.className = 'chip mediachip'; mc.setAttribute('aria-pressed', 'false'); mc.title = 'Only events with linked source photos or videos';
+    mc.innerHTML = '<span aria-hidden="true">\ud83d\udcf7</span>Has media';
+    mc.onclick = () => { state.onlyMedia = !state.onlyMedia; mc.setAttribute('aria-pressed', String(state.onlyMedia)); rebuildMarkers(); renderPanel(); if (state.briefOpen && !isMobile()) renderBriefModal(); if (state.selected && state.onlyMedia && !hasMedia(state.selected)) closeCard(); };
+    box.appendChild(mc);
   }
   const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
   function setDate(i) {
     state.idx = Math.max(0, Math.min(state.dates.length - 1, i));
     $('slider').value = state.idx; $('dateSel').value = state.dates[state.idx];
     $('prev').disabled = state.idx === 0; $('next').disabled = state.idx === state.dates.length - 1;
-    closeCard(); rebuildMarkers(); renderPanel(); renderChanges(); writeHashSoon();
+    closeCard(); rebuildMarkers(); renderPanel(); renderChanges(); if (state.briefOpen && !isMobile()) renderBriefModal(); writeHashSoon();
   }
   // ---------- "What changed since yesterday" strip (client-side from the daily files) ----------
   const RANK_CONF = { high: 3, medium: 2, low: 1 };
@@ -324,6 +328,135 @@
     ['brief', 'events', 'about'].forEach((k) => $('pane-' + k).hidden = k !== t);
   }
 
+  // ---------- source media: links out to the ORIGINAL posts (never rehosted; no embed scripts, CSP unchanged) ----------
+  const MEDIA_URL = { x: /^https:\/\/(?:www\.|mobile\.)?(?:x|twitter)\.com\/[A-Za-z0-9_]{1,15}\/status\/\d+/i, telegram: /^https:\/\/t\.me\/(?:s\/)?[A-Za-z][A-Za-z0-9_]{3,31}\/\d+/i, web: /^https:\/\/[^\s]+$/i };
+  const MEDIA_PF = { x: 'X', telegram: 'Telegram', web: 'the web' };
+  const IMG_LOCAL = /^media\/[A-Za-z0-9][A-Za-z0-9._-]{0,100}\.(?:jpe?g|png|webp|gif)$/i, IMG_COMMONS = /^https:\/\/upload\.wikimedia\.org\/[^\s]+\.(?:jpe?g|png|webp|gif)$/i;
+  function mediaItems(ev) {
+    return (Array.isArray(ev && ev.media) ? ev.media : []).filter((m) => {
+      if (!m) return false;
+      if (m.platform === 'image') return typeof m.src === 'string' && (IMG_LOCAL.test(m.src) || IMG_COMMONS.test(m.src)) && m.license && m.credit && /^https:\/\//.test(m.source_url || '');
+      return MEDIA_URL[m.platform] && typeof m.url === 'string' && MEDIA_URL[m.platform].test(m.url) && (m.kind === 'photo' || m.kind === 'video');
+    }).slice(0, 4);
+  }
+  const hasMedia = (ev) => mediaItems(ev).length > 0;
+  // Free-licence images: shown inline with credit + licence. Local files are same-origin; Commons uploads load only when the card/brief is opened.
+  const TAKEDOWN_MAIL = 'info@geoknightgis.com';
+  function takedownLink(ev, m, i) {
+    const what = m.platform === 'image' ? m.src : m.url;
+    const subj = 'Takedown request: ' + ev.id, body = 'Event: ' + ev.id + ' (' + (ev.date || '') + ')\nItem: ' + what + '\nRights holder name:\nDescription of the work:\nYour contact info:\n';
+    return '<a class="takedown" href="mailto:' + TAKEDOWN_MAIL + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body) + '" title="Email a takedown or report request about this item">Report / takedown</a>';
+  }
+  function imageHtml(m, ev) {
+    return '<figure class="mediaimg"><img src="' + esc(m.src) + '" alt="' + esc(m.label || m.credit) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer">' +
+      '<figcaption>' + (m.label ? esc(m.label) + '. ' : '') + 'Credit: ' + esc(m.credit) + '. License: ' + esc(m.license) + '. <a href="' + esc(m.source_url) + '" target="_blank" rel="noopener noreferrer nofollow">Source &#8599;</a> &middot; ' + takedownLink(ev, m) + '</figcaption></figure>';
+  }
+  function mediaHtml(ev) {
+    const items = mediaItems(ev); if (!items.length) return '';
+    const imgs = items.filter((m) => m.platform === 'image'), posts = items.filter((m) => m.platform !== 'image');
+    let h = '<div class="mediabox">' + imgs.map((m) => imageHtml(m, ev)).join('');
+    h += posts.map((m) => {
+      const i = items.indexOf(m), kindTxt = m.kind === 'video' ? 'video' : 'photo', icon = m.kind === 'video' ? '\ud83c\udfa5' : '\ud83d\udcf7', pf = MEDIA_PF[m.platform];
+      const link = '<a class="mediabtn" href="' + esc(m.url) + '" target="_blank" rel="noopener noreferrer nofollow">' + icon + ' View ' + kindTxt + ' on ' + esc(pf) + ' &#8599;</a>';
+      const embed = (m.platform === 'x' || m.platform === 'telegram')
+        ? '<button type="button" class="embedbtn" data-act="embed" data-ev="' + esc(ev.id) + '" data-i="' + i + '" title="Loads the official ' + esc(pf) + ' widget from ' + (m.platform === 'x' ? 'platform.twitter.com' : 'telegram.org') + ' only after you click">Show ' + kindTxt + ' from ' + esc(pf) + '</button>' : '';
+      return '<div class="mediaitem">' + embed + link + (m.label ? '<span class="medialabel">' + esc(m.label) + '</span>' : '') + takedownLink(ev, m) + '<div class="embedslot" hidden></div></div>';
+    }).join('');
+    if (posts.length) h += '<p class="kicker medianote">Media hosted by the original poster; not verified by GeoKnight GIS unless noted. &ldquo;Show&rdquo; loads the official X or Telegram widget (their servers see your visit); nothing from them loads until you click. <a href="methodology.html#takedown">Copyright &amp; takedown</a></p>';
+    else h += '<p class="kicker medianote">Free-to-use image shown with its credit and licence; not verified by GeoKnight GIS unless noted. <a href="methodology.html#takedown">Copyright &amp; takedown</a></p>';
+    return h + '</div>';
+  }
+  // Click-to-load official embeds. Nothing third-party is requested before the click. The link button stays as the fallback.
+  const embedScripts = {};
+  function loadScript(src) {
+    if (embedScripts[src]) return embedScripts[src];
+    return (embedScripts[src] = new Promise((res, rej) => { const el = document.createElement('script'); el.src = src; el.async = true; el.onload = res; el.onerror = () => { delete embedScripts[src]; rej(new Error('blocked or offline')); }; document.head.appendChild(el); }));
+  }
+  function embedFail(slot, btn, why) { slot.innerHTML = '<p class="kicker">The embed did not load (' + esc(why) + '). Use the link button to open the original post.</p>'; slot.hidden = false; if (btn) { btn.disabled = false; btn.textContent = 'Try again'; } }
+  async function openEmbed(btn) {
+    const ev = allEvents().find((x) => x.id === btn.dataset.ev); if (!ev) return;
+    const m = mediaItems(ev)[Number(btn.dataset.i)]; if (!m) return;
+    const slot = btn.parentElement.querySelector('.embedslot'); if (!slot) return;
+    btn.disabled = true; btn.textContent = 'Loading\u2026'; slot.hidden = false; slot.innerHTML = '';
+    let settled = false; const check = () => slot.querySelector('iframe');
+    const done = () => { settled = true; btn.hidden = true; };
+    try {
+      if (m.platform === 'x') {
+        const bq = document.createElement('blockquote'); bq.className = 'twitter-tweet'; bq.setAttribute('data-dnt', 'true'); bq.setAttribute('data-theme', 'dark'); bq.setAttribute('data-conversation', 'none');
+        const a = document.createElement('a'); a.href = m.url.replace(/^https:\/\/(www\.|mobile\.)?x\.com\//i, 'https://twitter.com/'); a.textContent = m.label || 'Post on X'; bq.appendChild(a); slot.appendChild(bq);
+        await loadScript('https://platform.twitter.com/widgets.js');
+        if (window.twttr && window.twttr.widgets) await window.twttr.widgets.load(slot); else throw new Error('widget unavailable');
+      } else {
+        const mm = m.url.match(/^https:\/\/t\.me\/(?:s\/)?([A-Za-z][A-Za-z0-9_]{3,31})\/(\d+)/i); if (!mm) throw new Error('bad link');
+        const sc = document.createElement('script'); sc.async = true; sc.src = 'https://telegram.org/js/telegram-widget.js?22';
+        sc.setAttribute('data-telegram-post', mm[1] + '/' + mm[2]); sc.setAttribute('data-width', '100%'); sc.setAttribute('data-dark', '1');
+        const failed = new Promise((_, rej) => { sc.onerror = () => rej(new Error('blocked or offline')); });
+        slot.appendChild(sc); await Promise.race([failed, new Promise((r) => setTimeout(r, 400))]);
+      }
+      // wait up to 9 s for the widget iframe; otherwise fall back to the link
+      for (let t = 0; t < 30 && !check(); t++) await new Promise((r) => setTimeout(r, 300));
+      if (check()) done(); else embedFail(slot, btn, 'timed out');
+    } catch (err) { if (!settled) embedFail(slot, btn, err.message || 'error'); }
+  }
+  // Brief: short summary by default, "Read full brief" expands (desktop: wide overlay; mobile: bottom sheet at full height).
+  function shortText(br) {
+    const t = (br.text && br.text[0]) || ''; if (t.length <= 300) return t;
+    const cut = t.slice(0, 300), i = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('; '));
+    return (i > 120 ? cut.slice(0, i + 1) : cut.replace(/\s+\S*$/, '') + '\u2026');
+  }
+  function fullBriefHtml(day, cur) {
+    let h = '<p class="kicker">' + esc(fmtDate(cur)) + ' &middot; all theaters</p>';
+    Object.keys(THEATERS).forEach((k) => {
+      const br = day.briefs && day.briefs[k], evs = day.events.filter((e) => e.theater === k);
+      h += '<section class="bsec" id="bsec-' + k + '"><h3 class="bth">' + esc(THEATERS[k].label) + '</h3>';
+      if (br) h += '<h4>' + esc(br.headline) + '</h4>' + br.text.map((p) => '<p>' + esc(p) + '</p>').join('') + '<div class="kicker">Brief sources</div>' + srcLinks(br.sources);
+      else h += '<div class="quiet">No brief recorded for this theater on this day.</div>';
+      h += '<div class="kicker bev">Events logged (' + evs.length + ')</div>';
+      if (!evs.length) h += '<div class="quiet">No sourced events logged for this theater on this day. That means none were found in the sources checked &mdash; not that nothing happened.</div>';
+      h += evs.map((e) => '<div class="bev-item"><div class="bev-h"><img class="evi" alt="" src="' + icon(e, false) + '"><b>' + esc(shortPlace(e.place)) + '</b>' +
+        (e.claim_type === 'belligerent_claim' ? ' <span class="clm">claim</span>' : '') + '<span class="kicker"> ' + esc(e.confidence) + ' confidence</span></div><p>' + esc(e.summary) + '</p>' +
+        '<div class="bev-l"><a href="' + esc(safeUrl(e.source_url)) + '" target="_blank" rel="noopener noreferrer">Source: ' + esc(e.source_name) + ' &#8599;</a>' +
+        (e.extra_sources || []).map((x) => ' &middot; <a href="' + esc(safeUrl(x.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(x.name) + '</a>').join('') +
+        ' &middot; <button type="button" class="linkbtn" data-act="showev" data-id="' + esc(e.id) + '">Show on globe</button></div>' + mediaHtml(e) + '</div>').join('');
+      h += '</section>';
+    });
+    return h;
+  }
+  function setBrief(open) {
+    open = !!open; if (state.briefOpen === open) { renderPanel(); return; }
+    state.briefOpen = open;
+    if (isMobile()) { renderPanel(); setSheet($('panel'), open ? sheetStops()[2] : sheetStops()[1]); setTab('brief'); $('pane-brief').scrollTop = 0; }
+    else renderBriefModal();
+    writeHash();
+  }
+  let briefFocus = null;
+  function renderBriefModal() {
+    const m = $('briefFull'); if (!m) return;
+    const cur = state.dates[state.idx], day = state.days[cur];
+    if (!state.briefOpen || !day || isMobile()) { if (!m.hidden) { m.hidden = true; document.body.classList.remove('bm-open'); if (briefFocus && briefFocus.focus) briefFocus.focus(); } renderPanel(); return; }
+    const wasHidden = m.hidden; if (wasHidden) briefFocus = document.activeElement;
+    m.querySelector('.bm-title').textContent = 'Full daily brief';
+    m.querySelector('.bm-body').innerHTML = fullBriefHtml(day, cur);
+    m.hidden = false; document.body.classList.add('bm-open'); renderPanel();
+    if (wasHidden) { m.querySelector('.bm-body').scrollTop = 0; m.querySelector('.bm-x').focus(); }
+  }
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-act]'); if (!b) return;
+    const act = b.dataset.act;
+    if (act === 'briefopen') setBrief(true);
+    else if (act === 'briefclose') setBrief(false);
+    else if (act === 'embed') openEmbed(b);
+    else if (act === 'showev') { const ev = allEvents().find((x) => x.id === b.dataset.id); if (!ev) return;
+      if (isMobile()) setSheet($('panel'), sheetStops()[0]); else { state.briefOpen = false; renderBriefModal(); writeHash(); }
+      selectEvent(ev, true); }
+  });
+  $('briefFull').addEventListener('click', (e) => { if (e.target === $('briefFull')) setBrief(false); });
+  $('briefFull').addEventListener('keydown', (e) => {   // keep Tab inside the dialog
+    if (e.key !== 'Tab') return; const f = [...$('briefFull').querySelectorAll('a[href],button')].filter((x) => x.offsetParent); if (!f.length) return;
+    const first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); } else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  });
+
   // ---------- panel ----------
   function srcLinks(arr) { return '<ul class="src-list">' + (arr || []).map((s) => '<li><a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + '</a></li>').join('') + '</ul>'; }
   function renderPanel() {
@@ -331,8 +464,13 @@
     const T = THEATERS[state.theater];
     const br = day.briefs && day.briefs[state.theater];
     let h = '<p class="kicker">' + esc(fmtDate(cur)) + ' &middot; ' + esc(T.label) + '</p>';
+    if (state.briefOpen && isMobile()) {   // mobile: the full brief fills the sheet
+      $('pane-brief').innerHTML = '<div class="bm-bar"><button type="button" class="briefbtn" data-act="briefclose">&#9650; Collapse brief</button></div>' + fullBriefHtml(day, cur);
+      renderEventsList(cur); return;
+    }
     if (br) {
-      h += '<h2>' + esc(br.headline) + '</h2>' + br.text.map((p) => '<p>' + esc(p) + '</p>').join('');
+      h += '<h2>' + esc(br.headline) + '</h2><p>' + esc(shortText(br)) + '</p>' +
+        '<button type="button" class="briefbtn" data-act="briefopen" aria-haspopup="dialog">&#9660; Read full brief</button> <span class="kicker">all theaters, every event and its sources</span>';
       h += '<h3>Brief sources</h3>' + srcLinks(br.sources);
     } else h += '<div class="quiet">No brief recorded for this theater on this day.</div>';
     const evs = day.events.filter((e) => e.theater === state.theater);
@@ -342,14 +480,16 @@
     }
     h += '<h3>How to read this</h3><p class="kicker">Each marker is one reported event with its own source link. <b style="color:#c9a227">CLAIM</b> = a statement by a party to the conflict (Ukraine, Russia, IDF, IRGC, Houthis, etc.), not independently verified. Markers with coarse locations are placeholders, shown with an uncertainty ring when selected.</p>';
     $('pane-brief').innerHTML = h;
-    // events list
+    renderEventsList(cur);
+  }
+  function renderEventsList(cur) {
     const cats = state.cats; let eh = '', n = 0;
     const days = state.dates.filter((d) => d === cur || (state.prevDays && d < cur)).sort().reverse();
     for (const d of days) {
-      const list = (state.days[d] ? state.days[d].events : []).filter((e) => e.theater === state.theater && cats.has(e.category)); if (!list.length) continue;
+      const list = (state.days[d] ? state.days[d].events : []).filter((e) => e.theater === state.theater && cats.has(e.category) && (!state.onlyMedia || hasMedia(e))); if (!list.length) continue;
       eh += '<div class="dayhead">' + esc(fmtDate(d)) + '</div>';
       for (const e of list) { n++;
-        eh += '<button type="button" class="ev' + (state.selected && state.selected.id === e.id ? ' sel' : '') + '" data-id="' + esc(e.id) + '"><span class="dot" style="background:' + CATS[e.category].color + '"></span><span><b>' + esc(e.place) + '</b><small>' + esc(CATS[e.category].short) + (e.claim_type === 'belligerent_claim' ? ' &middot; <span class="claim-tag">CLAIM</span>' : '') + ' &middot; ' + esc(e.source_name.replace(/ – .*$/, '')) + '</small></span></button>'; }
+        eh += '<button type="button" class="ev' + (state.selected && state.selected.id === e.id ? ' sel' : '') + '" data-id="' + esc(e.id) + '"><span class="dot" style="background:' + CATS[e.category].color + '"></span><span><b>' + esc(e.place) + '</b><small>' + esc(CATS[e.category].short) + (e.claim_type === 'belligerent_claim' ? ' &middot; <span class="claim-tag">CLAIM</span>' : '') + ' &middot; ' + esc(e.source_name.replace(/ – .*$/, '')) + (hasMedia(e) ? ' &middot; <span class="media-tag" title="Linked source photo/video">\ud83d\udcf7 media</span>' : '') + '</small></span></button>'; }
     }
     $('pane-events').innerHTML = eh || '<div class="quiet">No events match the current filters.</div>';
     $('evCount').textContent = n;
@@ -387,6 +527,7 @@
         (ev.elev_m != null ? '<br><span class="kicker">Approx. ground elevation at marker: ' + esc(ev.elev_m) + ' m (coarse DEM).</span>' : '') + '</div>';
     }
     h += '<a class="srcbtn" href="' + esc(safeUrl(ev.source_url)) + '" target="_blank" rel="noopener noreferrer">Source: ' + esc(ev.source_name) + ' &#8599;</a>';
+    h += mediaHtml(ev);
     if (ev.extra_sources && ev.extra_sources.length) h += '<div class="kicker" style="margin-top:.4rem">Also: ' + ev.extra_sources.map((s) => '<a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + '</a>').join(' &middot; ') + '</div>';
     h += '<div class="cardfoot"><button type="button" class="copylink" data-ev="' + esc(ev.id) + '">Copy link</button><span class="kicker">ID ' + esc(ev.id) + '</span></div>';
     const card = $('card'); card.innerHTML = h; card.hidden = false; card.querySelector('.x').onclick = closeCard; card.scrollTop = 0;
@@ -477,7 +618,7 @@
     const hit = pickId(scene.pick(m.endPosition));
     viewer.canvas.style.cursor = hit ? 'pointer' : 'default';
   }, C.ScreenSpaceEventType.MOUSE_MOVE);
-  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeCard(); hideChooser(); } });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (state.briefOpen && !isMobile()) { setBrief(false); return; } closeCard(); hideChooser(); } });
 
   // ---------- share links: #date=YYYY-MM-DD&event=ID&view=lon,lat,height[,heading,pitch] ----------
   let hashReady = false;
@@ -488,6 +629,7 @@
     const v = (q.get('view') || '').split(',').map(Number);
     if (v.length >= 3 && v.slice(0, 3).every(isFinite) && Math.abs(v[0]) <= 180 && Math.abs(v[1]) <= 90 && v[2] > 0) o.view = v;
     const t = q.get('theater'); if (t && THEATERS[t]) o.theater = t;
+    if (q.get('brief') === 'open') o.brief = true;
     return o;
   }
   function viewParam() {
@@ -500,6 +642,7 @@
     q.set('date', state.dates[state.idx]);
     const ev = extra && 'event' in extra ? extra.event : (state.selected && state.selected.id);
     if (ev) q.set('event', ev);
+    if (state.briefOpen) q.set('brief', 'open');
     const v = viewParam(); if (v) q.set('view', v);
     return '#' + q.toString().replace(/%2C/g, ',').replace(/%3A/g, ':');
   }
@@ -512,6 +655,7 @@
   }
   async function applyHash(o) {
     if (o.theater) setTheater(o.theater, false);
+    if (!!o.brief !== state.briefOpen) setBrief(!!o.brief);
     let ev = null;
     if (o.event && !o.event.startsWith('fl:')) ev = allEvents().find((x) => x.id === o.event) || null;
     const d = o.date && state.dates.includes(o.date) ? o.date : (ev ? ev.date : null);
@@ -607,10 +751,10 @@
     if (window.WarSat) {
       warSat = window.WarSat.init(viewer, { toast: toast });
     }
-    if (hs.date || hs.event || hs.view || hs.theater) await applyHash(hs);
+    if (hs.date || hs.event || hs.view || hs.theater || hs.brief) await applyHash(hs);
     hashReady = true; writeHash();
     window.__ready = true;
   }
-  window.__app = { setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; } };
+  window.__app = { setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; } };
   load();
 })();

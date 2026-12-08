@@ -98,7 +98,15 @@
      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066587/"
     }
    ],
-   "elev_m": 145
+   "elev_m": 145,
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/kpszsu/103050",
+     "kind": "photo",
+     "label": "Ukrainian Air Force overnight drone summary (official Telegram channel, 06:00 UTC)"
+    }
+   ]
   },
   {
    "id": "2026-12-08-ukr-02",
@@ -123,7 +131,15 @@
      "url": "https://hromadske.ua/en/war/275688-russian-drones-hit-apartment-building-in-poltava-kill-man-in-kherson"
     }
    ],
-   "elev_m": 136
+   "elev_m": 136,
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/dsns_telegram/82727",
+     "kind": "photo",
+     "label": "State Emergency Service of Ukraine post on the Poltava apartment-building strike (photo)"
+    }
+   ]
   },
   {
    "id": "2026-12-08-ukr-03",
@@ -187,7 +203,15 @@
      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066595/"
     }
    ],
-   "elev_m": 94
+   "elev_m": 94,
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43114",
+     "kind": "video",
+     "label": "Ukrainian General Staff 08:00 situation update (official Telegram channel, video summary)"
+    }
+   ]
   },
   {
    "id": "2026-12-08-ukr-06",
