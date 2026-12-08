@@ -8,6 +8,7 @@
 - [Geospatial (GIS)](https://geoknightgis.com/solutions/geospatial.html)
 - [Unique Maps](https://geoknightgis.com/solutions/unique-maps.html): fantasy and game-world maps, geologic block diagrams, and the Cape Canaveral poster series
 - [Cape Canaveral in 3D](https://geoknightgis.com/geospatial/cape-canaveral-3d/): live 3D map of Cape Canaveral and Merritt Island with terrain, seafloor, launch corridors, Coast Guard hazard areas and sea-level rise
+- [Florida Coast Green Space Change, 2017–2026](https://geoknightgis.com/geospatial/florida-change/): green space lost to built or bare ground in 19 cities from Jacksonville to Ponce Inlet, from Sentinel-2 satellite comparisons
 - [Full-Stack Integration](https://geoknightgis.com/solutions/integrations.html)
 - [Photogrammetry](https://geoknightgis.com/solutions/photogrammetry.html)
 - [Deployable GIS](https://geoknightgis.com/solutions/deployable-gis.html): on-site GIS server appliances and custom portable GIS drives, loaded with your data
