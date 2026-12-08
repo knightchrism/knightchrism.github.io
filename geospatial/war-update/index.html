@@ -35,7 +35,7 @@ image: /geospatial/war-update/og/war-globe-og.png
   <header id="top">
     <div class="brandrow">
       <div class="brand"><img class="brand-mark" src="/assets/img/logo-mark-gold-mono.svg" alt="" width="19" height="24"><span class="brand-name">GeoKnight GIS</span></div>
-      <h1>Daily War Update</h1>
+      <div class="titlecol"><h1>Daily War Update</h1><div id="dayStamp" class="daystamp" aria-live="polite"></div><button type="button" id="newDay" class="newday" hidden></button></div>
     </div>
     <div class="controls">
       <div class="theaters" role="group" aria-label="Jump to theater">
@@ -122,6 +122,7 @@ image: /geospatial/war-update/og/war-globe-og.png
   <div class="bm-body"></div></div>
 </div>
 <script src="vendor/cesium-1.147.0/Cesium.js"></script>
+<script src="js/linetiles.js"></script>
 <script src="js/layers.js"></script>
 <script src="js/frontline.js"></script>
 <script src="js/satellite.js"></script>

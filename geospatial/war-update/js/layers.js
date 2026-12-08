@@ -4,6 +4,10 @@
   const C = Cesium;
 
   const NE_CREDIT = 'Made with <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (public domain, 1:10m, de facto view).';
+  const GB_CREDIT = 'Boundaries: <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener">geoBoundaries</a>, William &amp; Mary geoLab (CGAZ ADM0, gbOpen ADM1; CC BY / ODbL, &copy; OpenStreetMap contributors for ODbL units).';
+  // border tiers: [west, south, east, north]
+  const REG_UKR = [20, 41, 48, 57], REG_ME = [33, 24, 63, 41];
+  const DETAIL_FROM = 6;
   const WD_CREDIT = 'Site coordinates: <a href="https://www.wikidata.org/" target="_blank" rel="noopener">Wikidata</a> (CC0).';
 
   const SITE_TYPES = {
@@ -43,38 +47,6 @@
     }
     g.fill(); g.stroke();
     return cv.toDataURL();
-  }
-
-  function addLineSource(viewer, geojson, opts) {
-    const ds = new C.CustomDataSource(opts.id);
-    const color = C.Color.fromCssColorString(opts.color);
-    const mat = opts.dash
-      ? new C.PolylineDashMaterialProperty({ color: color, dashLength: opts.dashLength || 14, gapColor: C.Color.TRANSPARENT })
-      : color;
-    const feats = geojson.features || [];
-    feats.forEach((f, i) => {
-      const g = f.geometry; if (!g) return;
-      const parts = g.type === 'LineString' ? [g.coordinates]
-        : g.type === 'MultiLineString' ? g.coordinates : [];
-      parts.forEach((coords, j) => {
-        if (!coords || coords.length < 2) return;
-        const positions = C.Cartesian3.fromDegreesArray([].concat(...coords.map((c) => [c[0], c[1]])));
-        ds.entities.add({
-          id: opts.id + '-' + i + '-' + j,
-          polyline: {
-            positions: positions,
-            width: opts.width,
-            material: mat,
-            clampToGround: true,
-            arcType: C.ArcType.GEODESIC,
-            classificationType: C.ClassificationType.TERRAIN,
-            zIndex: opts.z || 0
-          }
-        });
-      });
-    });
-    viewer.dataSources.add(ds);
-    return ds;
   }
 
   function init(viewer, hooks) {
@@ -139,25 +111,50 @@
       siteRecs.push(rec);
     }
 
-    let countriesDs, disputedDs, admin1Ds;
+    let bordersLayer = null, borderSets = [];
+
+    // Borders are drawn into one canvas-tile imagery layer (js/linetiles.js): continuous at every zoom, draped on terrain, no clamped geometry.
+    function buildBorders(disputed) {
+      const WL = window.WarLines; if (!WL) { console.warn('WarLines missing'); return; }
+      const style = (color, w, minL, dash) => (level) => level < minL ? null : { color: color, width: w, dash: dash };
+      const both = [REG_UKR, REG_ME];
+      const mk = (id, url, minLevel, maxLevel, clip, st, dash) => WL.makeSet({ id: id, url: url, minLevel: minLevel, maxLevel: maxLevel, clip: clip, style: st, dash: dash });
+      const dispSet = WL.makeSet({ id: 'ne-disputed', minLevel: 0, dash: true, style: (level) => ({ color: '#c9a227', width: 2.6, dash: [14, 9] }) });
+      dispSet.setParts(WL.lonLatParts(disputed));
+      borderSets = [
+        mk('adm1-coarse-far', 'layers/borders/admin1_coarse.geojson', 5, DETAIL_FROM - 1, null, style('rgba(232,237,245,0.50)', 1.2, 5)),
+        mk('adm1-coarse-out', 'layers/borders/admin1_coarse.geojson', DETAIL_FROM, 99, { outside: both }, style('rgba(232,237,245,0.50)', 1.2, 5)),
+        mk('adm1-ukraine', 'layers/borders/admin1_ukraine.geojson', DETAIL_FROM, 99, { inside: [REG_UKR] }, style('rgba(232,237,245,0.50)', 1.2, 5)),
+        mk('adm1-mideast', 'layers/borders/admin1_mideast.geojson', DETAIL_FROM, 99, { inside: [REG_ME] }, style('rgba(232,237,245,0.50)', 1.2, 5)),
+        mk('ctry-coarse-far', 'layers/borders/countries_coarse.geojson', 0, DETAIL_FROM - 1, null, style('rgba(244,241,232,0.95)', 1.9, 0)),
+        mk('ctry-coarse-out', 'layers/borders/countries_coarse.geojson', DETAIL_FROM, 99, { outside: both }, style('rgba(244,241,232,0.95)', 2.0, 0)),
+        mk('ctry-ukraine', 'layers/borders/countries_ukraine.geojson', DETAIL_FROM, 99, { inside: [REG_UKR] }, style('rgba(244,241,232,0.95)', 2.0, 0)),
+        mk('ctry-mideast', 'layers/borders/countries_mideast.geojson', DETAIL_FROM, 99, { inside: [REG_ME] }, style('rgba(244,241,232,0.95)', 2.0, 0)),
+        dispSet
+      ];
+      const r = WL.addLayer(viewer, borderSets, { maxLevel: 15, tileSize: 512 });
+      bordersLayer = r.layer; bordersLayer.show = state.boundaries;
+      state.bordersProvider = r.provider;
+      // keep the line layers above the Sentinel-2 swipe imagery that satellite.js adds later
+      viewer.imageryLayers.layerAdded.addEventListener(function () {
+        if (state.locLayerRaise) state.locLayerRaise();
+        viewer.imageryLayers.raiseToTop(bordersLayer);
+      });
+    }
 
     async function load() {
-      const [countries, disputed, admin1, lab, sites] = await Promise.all([
-        fetch('layers/countries.geojson').then((r) => r.json()),
+      const [disputed, lab, sites] = await Promise.all([
         fetch('layers/disputed.geojson').then((r) => r.json()),
-        fetch('layers/admin1.geojson').then((r) => r.json()),
         fetch('layers/labels.json').then((r) => r.json()),
         fetch('layers/sites.json').then((r) => r.json())
       ]);
       state.data = { lab: lab, sites: sites };
-      countriesDs = addLineSource(viewer, countries, { id: 'ne-countries', color: 'rgba(244,241,232,0.95)', width: 1.4, z: 1 });
-      disputedDs = addLineSource(viewer, disputed, { id: 'ne-disputed', color: '#c9a227', width: 2.0, dash: true, dashLength: 16, z: 2 });
-      admin1Ds = addLineSource(viewer, admin1, { id: 'ne-admin1', color: 'rgba(232,237,245,0.45)', width: 0.9, z: 0 });
+      buildBorders(disputed);
 
       try {
         const cd = viewer.creditDisplay;
         const add = cd.addStaticCredit ? cd.addStaticCredit.bind(cd) : (cd.addDefaultCredit ? cd.addDefaultCredit.bind(cd) : null);
-        if (add) { add(new C.Credit(NE_CREDIT, true)); add(new C.Credit(WD_CREDIT, true)); }
+        if (add) { add(new C.Credit(GB_CREDIT, true)); add(new C.Credit(NE_CREDIT, true)); add(new C.Credit(WD_CREDIT, true)); }
       } catch (e) { console.warn('boundary credits', e); }
 
       (lab.countries || []).forEach((c) => makeLabel(tidyName(c.name), c.lon, c.lat, 'country', c.rank || 5, c));
@@ -174,9 +171,7 @@
     function applyVisibility() {
       const onB = state.boundaries, onS = state.sites;
       const h = heightM(viewer);
-      if (countriesDs) countriesDs.show = onB;
-      if (disputedDs) disputedDs.show = onB;
-      if (admin1Ds) admin1Ds.show = onB && h < 2800000;
+      if (bordersLayer) bordersLayer.show = onB;
       const occluder = new C.EllipsoidalOccluder(C.Ellipsoid.WGS84, viewer.camera.positionWC);
       siteRecs.forEach((r) => {
         const pos = r.bill.position;
@@ -363,16 +358,10 @@
           const t = L.text || '';
           if (/Crimea|Sevastopol/.test(t)) crimea.push({ text: t, show: !!L.show });
         }
-        let disputed = { found: false, entities: 0, dashed: false, show: false };
-        for (let i = 0; i < viewer.dataSources.length; i++) {
-          const ds = viewer.dataSources.get(i);
-          if (ds.name === 'ne-disputed') {
-            const ent = ds.entities.values[0];
-            const mat = ent && ent.polyline && ent.polyline.material;
-            disputed = { found: true, entities: ds.entities.values.length, show: !!ds.show, dashed: !!(mat && mat.dashLength) };
-          }
-        }
-        return { ready: state.ready, nLabels: labels.length, nRecords: records.length, nSites: siteRecs.length, shown: shown, h: heightM(viewer), bounds: state.boundaries, sitesOn: state.sites, crimea: crimea, disputed: disputed };
+        const ds = borderSets.find((x) => x.id === 'ne-disputed');
+        const disputed = { found: !!ds, entities: ds && ds.chunks ? ds.chunks.length : 0, dashed: !!(ds && ds.dash), show: !!(bordersLayer && bordersLayer.show) };
+        const bp = state.bordersProvider;
+        return { ready: state.ready, nLabels: labels.length, nRecords: records.length, nSites: siteRecs.length, shown: shown, h: heightM(viewer), bounds: state.boundaries, sitesOn: state.sites, crimea: crimea, disputed: disputed, borderTiles: bp ? { drawn: bp.drawn, failed: bp.failed } : null, borderSets: borderSets.map((x) => ({ id: x.id, loaded: !!x.chunks, n: x.chunks ? x.chunks.length : 0 })) };
       }
     };
   }
