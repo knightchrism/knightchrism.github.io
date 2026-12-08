@@ -113,6 +113,22 @@
       "added": "2026-12-08"
     },
     {
+      "id": "rustgis",
+      "title": "RustGIS",
+      "category": "desktop",
+      "tags": ["rust", "webassembly", "desktop", "web"],
+      "description": "A GIS written in Rust for mapping, analyzing, and sharing geospatial data. The same app runs on Windows, macOS, and Linux and in the browser through WebAssembly, draws on the GPU, and includes a plugin registry and a Python package.",
+      "links": [
+        {"label": "Docs", "url": "https://rustgis.app"},
+        {"label": "Web app", "url": "https://web.rustgis.app"},
+        {"label": "Source", "url": "https://github.com/opengeos/RustGIS"},
+        {"label": "Plugins", "url": "https://plugins.rustgis.app"},
+        {"label": "Python package", "url": "https://pypi.org/project/rustgis/"}
+      ],
+      "credit": {"maintainer": "opengeos", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
       "id": "saga-gis",
       "title": "SAGA GIS",
       "category": "desktop",
