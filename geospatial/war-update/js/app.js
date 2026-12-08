@@ -301,10 +301,21 @@
     box.querySelectorAll('.chg-t').forEach((b) => b.onclick = () => setTheater(b.dataset.theater, true));
     box.querySelectorAll('.chg-ev').forEach((b) => b.onclick = () => selectEvent(allEvents().find((x) => x.id === b.dataset.id), true));
   }
-  $('slider').oninput = (e) => setDate(Number(e.target.value));
-  $('dateSel').onchange = (e) => setDate(state.dates.indexOf(e.target.value));
-  $('prev').onclick = () => setDate(state.idx - 1);
-  $('next').onclick = () => setDate(state.idx + 1);
+  $('slider').oninput = (e) => { setPlaying(false); setDate(Number(e.target.value)); };
+  $('dateSel').onchange = (e) => { setPlaying(false); setDate(state.dates.indexOf(e.target.value)); };
+  $('prev').onclick = () => { setPlaying(false); setDate(state.idx - 1); };
+  $('next').onclick = () => { setPlaying(false); setDate(state.idx + 1); };
+  // Timeline playback: steps through index.json's days on the existing slider, ~1.5 s per day.
+  let playT = null;
+  function setPlaying(on) {
+    clearInterval(playT); playT = null;
+    if (on && state.dates.length > 1) {
+      if (state.idx >= state.dates.length - 1) setDate(0);
+      playT = setInterval(() => { if (state.idx >= state.dates.length - 1) { setPlaying(false); return; } setDate(state.idx + 1); }, 1500);
+    }
+    const b = $('play'); b.setAttribute('aria-pressed', String(!!playT)); b.setAttribute('aria-label', playT ? 'Pause timeline' : 'Play timeline');
+  }
+  $('play').onclick = () => setPlaying(!playT);
   $('prevDays').onchange = (e) => { state.prevDays = e.target.checked; rebuildMarkers(); renderPanel(); };
   document.querySelectorAll('.tabs button').forEach((b) => b.onclick = () => setTab(b.dataset.tab));
   function setTab(t) {
@@ -565,6 +576,6 @@
     hashReady = true; writeHash();
     window.__ready = true;
   }
-  window.__app = { buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; } };
+  window.__app = { setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; } };
   load();
 })();

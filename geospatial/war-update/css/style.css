@@ -202,3 +202,9 @@ img.evi{width:18px;height:18px;flex:none;vertical-align:middle}
 .updated{color:#9fd8a8;border:1px solid rgba(159,216,168,.45);border-radius:999px;padding:.1rem .5rem}
 .updated.stale{color:#ffcf7a;border-color:rgba(255,207,122,.5)}
 .howlink{color:var(--gold);text-decoration:underline;text-underline-offset:2px}
+/* polish: playback */
+.playbtn{display:inline-grid;place-items:center}
+.playbtn .pa{display:none}
+.playbtn[aria-pressed=true] .pl{display:none}
+.playbtn[aria-pressed=true] .pa{display:inline}
+.playbtn[aria-pressed=true]{border-color:var(--gold);color:var(--gold)}
