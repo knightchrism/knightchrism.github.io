@@ -404,6 +404,41 @@
     const cut = t.slice(0, 300), i = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('; '));
     return (i > 120 ? cut.slice(0, i + 1) : cut.replace(/\s+\S*$/, '') + '\u2026');
   }
+  // ISW-look: bold the first sentence of each brief paragraph (presentation only; text nodes are only re-parented, never changed).
+  const LEAD_ABBR = new Set(('mr mrs ms dr prof gen lt col sgt capt maj adm gov sen rep st mt ft jr sr no nos vs etc inc ltd co corp dept approx est ' +
+    'jan feb mar apr jun jul aug sep sept oct nov dec u s a k e g i c b n r p v x al ave blvd rd').split(' '));
+  function leadEnd(t) {   // index just after the first sentence-ending punctuation, or -1
+    const re = /([.;!?])(\s+)(?=["“'(\[]?[A-Z\u00C0-\u024F\u0400-\u04FF0-9])/g; let m;
+    while ((m = re.exec(t))) {
+      const i = m.index;
+      if (m[1] === '.') {
+        const w = (t.slice(0, i).match(/([A-Za-z\u00C0-\u024F]+)$/) || [])[1] || '';
+        if (w.length === 1 && /[A-Z\u00C0-\u024F]/.test(w) && /(?:^|[\s("“'\[])[A-Z\u00C0-\u024F]$/.test(t.slice(0, i)) && /^\.\s+[A-Z\u00C0-\u024F][a-z\u00E0-\u024F]/.test(t.slice(i))) continue;   // initials: "J. Smith"
+        if (LEAD_ABBR.has(w.toLowerCase())) continue;               // Gen., Lt., Col., No., St., Jan.-Dec. ...
+      }
+      return i + 1;
+    }
+    return -1;
+  }
+  function markLeads(root) {
+    if (!root) return;
+    root.querySelectorAll('.bsec > p, #pane-brief > p:not(.kicker)').forEach((p) => {
+      if (p.classList.contains('kicker') || p.closest('.bev-item') || p.querySelector('.lead')) return;
+      const t = p.textContent; if (t.length < 60) return;
+      const end = leadEnd(t); if (end < 0 || end >= t.replace(/\s+$/, '').length) return;   // no boundary, or the paragraph is a single sentence
+      if (end < 25) return;
+      const lead = document.createElement('strong'); lead.className = 'lead';
+      // move the leading characters into <strong> by splitting text nodes; nothing else in the paragraph is touched
+      let left = end;
+      while (left > 0 && p.firstChild) {
+        const n = p.firstChild;
+        if (n.nodeType !== 3) { lead.appendChild(n); continue; }
+        if (n.data.length <= left) { left -= n.data.length; lead.appendChild(n); }
+        else { lead.appendChild(document.createTextNode(n.data.slice(0, left))); n.data = n.data.slice(left); left = 0; }
+      }
+      p.insertBefore(lead, p.firstChild);
+    });
+  }
   function fullBriefHtml(day, cur) {
     let h = '<p class="kicker">' + esc(fmtDate(cur)) + ' &middot; all theaters</p>';
     Object.keys(THEATERS).forEach((k) => {
@@ -436,7 +471,7 @@
     if (!state.briefOpen || !day || isMobile()) { if (!m.hidden) { m.hidden = true; document.body.classList.remove('bm-open'); if (briefFocus && briefFocus.focus) briefFocus.focus(); } renderPanel(); return; }
     const wasHidden = m.hidden; if (wasHidden) briefFocus = document.activeElement;
     m.querySelector('.bm-title').textContent = 'Full daily brief';
-    m.querySelector('.bm-body').innerHTML = fullBriefHtml(day, cur);
+    m.querySelector('.bm-body').innerHTML = fullBriefHtml(day, cur); markLeads(m.querySelector('.bm-body'));
     m.hidden = false; document.body.classList.add('bm-open'); renderPanel();
     if (wasHidden) { m.querySelector('.bm-body').scrollTop = 0; m.querySelector('.bm-x').focus(); }
   }
@@ -465,7 +500,7 @@
     const br = day.briefs && day.briefs[state.theater];
     let h = '<p class="kicker">' + esc(fmtDate(cur)) + ' &middot; ' + esc(T.label) + '</p>';
     if (state.briefOpen && isMobile()) {   // mobile: the full brief fills the sheet
-      $('pane-brief').innerHTML = '<div class="bm-bar"><button type="button" class="briefbtn" data-act="briefclose">&#9650; Collapse brief</button></div>' + fullBriefHtml(day, cur);
+      $('pane-brief').innerHTML = '<div class="bm-bar"><button type="button" class="briefbtn" data-act="briefclose">&#9650; Collapse brief</button></div>' + fullBriefHtml(day, cur); markLeads($('pane-brief'));
       renderEventsList(cur); return;
     }
     if (br) {
@@ -479,7 +514,7 @@
       h += '<h3>Front line</h3><p class="kicker">GeoKnight&rsquo;s own sourced front line is a <b>pilot</b> for the Pokrovsk&ndash;Myrnohrad sector only (toggle &ldquo;Front line (GeoKnight, pilot)&rdquo;). Third-party daily front-line datasets are not openly licensed for commercial reuse, so for the rest of the front open them at the source:</p>' + srcLinks(day.external_links.ukraine);
     }
     h += '<h3>How to read this</h3><p class="kicker">Each marker is one reported event with its own source link. <b style="color:#c9a227">CLAIM</b> = a statement by a party to the conflict (Ukraine, Russia, IDF, IRGC, Houthis, etc.), not independently verified. Markers with coarse locations are placeholders, shown with an uncertainty ring when selected.</p>';
-    $('pane-brief').innerHTML = h;
+    $('pane-brief').innerHTML = h; markLeads($('pane-brief'));
     renderEventsList(cur);
   }
   function renderEventsList(cur) {
