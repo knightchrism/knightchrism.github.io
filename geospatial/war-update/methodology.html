@@ -62,12 +62,23 @@ image: /geospatial/war-update/og/war-globe-og.png
 <li>The burn signal also drops with harvest and seasonal change. Clouds and haze hide optical scenes and fires.</li>
 <li>The public radar archive runs about 10 days behind, so satellite layers are older than the daily events.</li>
 </ul>
+<h2 id="loc">Lines of communication</h2>
+<p>The optional <b>Lines of communication</b> layers show the main railways, major roads, bridges, airfields and seaports in Ukraine, Moldova, southern Belarus, Crimea and western Russia to about 41&deg;E (Bryansk, Kursk, Belgorod, Voronezh and Rostov regions, plus the Kerch Strait and Novorossiysk). They are built by GeoKnight GIS from <b>OpenStreetMap</b> (Geofabrik extracts), with open-source tools only (osmium, Python, Shapely). Build date is in <code>layers/loc/meta.json</code>.</p>
+<ul>
+<li><b>Railways:</b> <code>railway=rail</code> with <code>usage=main</code> or <code>branch</code>. Sidings, yards, spurs, industrial track, trams and disused lines are left out. Main lines show at all zoom levels, branch lines only close in.</li>
+<li><b>Major roads:</b> motorways, trunk roads and primary roads, with their national (M-, H-, Р-, А-) and E-route numbers. Motorways and trunk roads show at all zoom levels, primary roads only close in.</li>
+<li><b>Bridges:</b> bridge sections of those railways and roads that cross a mapped river or are at least 100&nbsp;m long. Split or twin carriageways are merged into one bridge. The marker sits on the midpoint and the bridge itself is highlighted. Length is the span of the mapped bridge ways, not an engineering figure.</li>
+<li><b>Airfields:</b> <code>aeroway=aerodrome</code> with an IATA or ICAO code, a paved runway of at least 800&nbsp;m, or a military tag (<code>military=airfield</code>, a military aerodrome type, or inside a mapped military area). Marked civil, military or joint. Abandoned fields are left out.</li>
+<li><b>Seaports:</b> port areas, harbours and berths on the Black Sea, the Sea of Azov, their estuaries and the Danube, grouped by town. Marinas and yacht harbours are left out.</li>
+</ul>
+<p>Lines are simplified to about 60&ndash;90&nbsp;m, so they are for orientation at map scale, not for navigation. A click card lists the daily events we logged within 10&nbsp;km in the last 30 days, worked out in your browser from the published daily files. OpenStreetMap shows what volunteers have mapped; it can be out of date, and it does not show damage, closures or repairs unless someone has mapped them. <b>This is public open data for context, not a targeting product.</b></p>
 <h2>Licences and attribution</h2>
 <ul>
 <li>Basemap: Sentinel-2 cloudless 2016 by EOX IT Services GmbH (EOxCloudless), CC BY 4.0. Contains modified Copernicus Sentinel data 2016 &amp; 2017. Fallback: &copy; OpenStreetMap contributors (ODbL).</li>
 <li>Satellite layers: contains modified Copernicus Sentinel data 2026, processed by GeoKnight GIS. Sentinel-1 RTC via Microsoft Planetary Computer, and Sentinel-2 L2A via Element84 Earth Search (AWS Open Data).</li>
 <li>Fires: we acknowledge the use of data and imagery from NASA&rsquo;s Fire Information for Resource Management System (FIRMS), part of NASA&rsquo;s Earth Science Data and Information System (ESDIS).</li>
 <li>Boundaries and place names: Natural Earth (public domain, de facto view; not a recognition map). Site coordinates: Wikidata (CC0). Settlement points: &copy; OpenStreetMap contributors (ODbL).</li>
+<li>Lines of communication (railways, roads, bridges, airfields, seaports): &copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>, available under the Open Database License (ODbL 1.0). The derived layers in <code>layers/loc/</code> are under the same licence.</li>
 <li>Terrain: AWS Terrain Tiles (Mapzen/Tilezen; SRTM, GMTED2010, ETOPO1 and others). Globe engine: CesiumJS (Apache 2.0). No Cesium ion and no API keys.</li>
 <li>Event text, front line and analysis: &copy; GeoKnight GIS 2026. Linked reports belong to their publishers.</li>
 </ul>

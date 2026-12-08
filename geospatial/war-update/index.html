@@ -67,6 +67,14 @@ image: /geospatial/war-update/og/war-globe-og.png
         <label><input type="checkbox" id="boundariesOn" checked> Boundaries &amp; labels</label>
         <label><input type="checkbox" id="sitesOn" checked> Major sites</label>
         <span class="flrow"><label><input type="checkbox" id="frontOn" checked> Front line (GeoKnight, pilot)</label><button type="button" id="frontInfo" class="flinfo" aria-label="How the front line is made" aria-expanded="false" aria-controls="frontPop">i</button></span>
+        <details class="satgrp locgrp" id="locGrp"><summary>Lines of communication</summary>
+          <label><input type="checkbox" id="locRail" checked> <i class="lsw rail" aria-hidden="true"></i>Railways <span class="kicker">main &middot; branch</span></label>
+          <label><input type="checkbox" id="locRoads"> <i class="lsw road" aria-hidden="true"></i>Major roads <span class="kicker">motorway/trunk &middot; primary</span></label>
+          <label><input type="checkbox" id="locBridges"> <i class="lsw bridge" aria-hidden="true"></i>Bridges</label>
+          <label><input type="checkbox" id="locAir"> <i class="lsw air" aria-hidden="true"></i>Airfields <span class="kicker"><i class="ldot civ"></i>civil <i class="ldot mil"></i>military <i class="ldot jnt"></i>joint</span></label>
+          <label><input type="checkbox" id="locPorts" checked> <i class="lsw port" aria-hidden="true"></i>Seaports</label>
+          <div class="kicker">Main lines show when zoomed out; branch lines, primary roads and smaller sites appear as you zoom in. &copy; OpenStreetMap contributors (ODbL). <a href="methodology.html#loc">How it&rsquo;s built</a></div>
+        </details>
         <details class="satgrp"><summary>Satellite evidence</summary>
           <label><input type="checkbox" id="s1On"> Satellite change (Sentinel-1)</label>
           <label><input type="checkbox" id="dnbrOn"> Burn signal (Sentinel-2 dNBR)</label>
@@ -117,6 +125,7 @@ image: /geospatial/war-update/og/war-globe-og.png
 <script src="js/layers.js"></script>
 <script src="js/frontline.js"></script>
 <script src="js/satellite.js"></script>
+<script src="js/loc.js"></script>
 <script src="js/app.js"></script>
 </body>
 </html>
