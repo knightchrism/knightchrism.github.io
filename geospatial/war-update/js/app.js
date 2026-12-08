@@ -273,8 +273,14 @@
     box.appendChild(mc);
   }
   const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+  function longDate(d) {
+    const t = Date.parse(d + 'T12:00:00Z'); if (!isFinite(t)) return '';
+    return new Date(t).toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+  }
   function setDate(i) {
     state.idx = Math.max(0, Math.min(state.dates.length - 1, i));
+    const ds = $('dayStamp'); if (ds) ds.textContent = longDate(state.dates[state.idx]);
+    if (live && live.pending && state.dates[state.idx] === live.pending) hideNewDayChip();
     $('slider').value = state.idx; $('dateSel').value = state.dates[state.idx];
     $('prev').disabled = state.idx === 0; $('next').disabled = state.idx === state.dates.length - 1;
     closeCard(); rebuildMarkers(); renderPanel(); renderChanges(); if (state.briefOpen && !isMobile()) renderBriefModal(); writeHashSoon();
@@ -535,7 +541,7 @@
       '<p><a class="srcbtn" href="methodology.html">How we source, grades and corrections log &rarr;</a></p>' +
       '<p>A daily, source-linked 3D globe of conflict events for Ukraine, the Middle East and Europe/NATO. Every marker links to the report it came from. Events are logged by hand from public reporting (ISW, GOV.UK, EUNAVFOR, Times of Israel, BBC, Guardian, AP, Reuters-linked outlets, Politico, Kyiv Independent, Interfax-Ukraine and others). No ACLED or other non-commercial datasets are used.</p>' +
       '<h3>Labels</h3><p class="kicker"><b style="color:#c9a227">CLAIM</b> statement by a party to the conflict, unverified &middot; <b>Independent assessment</b> analyst finding &middot; <b>Media report</b> &middot; <b>Official statement</b> from a non-belligerent body. Confidence (high / medium / low) reflects source quality and corroboration.</p>' +
-      '<h3>Boundaries and labels</h3><p class="kicker">Country borders and names come from <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> 1:10m (public domain), using the default <b>de facto</b> view &mdash; who NE codes as administering a place today, not a legal recognition map. Solid pale lines are ordinary international land boundaries. <b>Dashed gold lines</b> are boundaries NE classifies as disputed, breakaway, a line of control, or indefinite, plus outlines of Crimea, the Golan Heights, the West Bank and Gaza, Kosovo, Northern Cyprus, Abkhazia, South Ossetia and Transnistria. In that de facto view Crimea is drawn with Russia; we dash its outline and label it &ldquo;Crimea (disputed)&rdquo;. NE still ships 2014-era Donetsk/Luhansk breakaway polygons; those are <b>not drawn</b>, because they are not a current front line. Province lines appear as you zoom in (Ukraine, Russia&rsquo;s border oblasts, Israel/Palestine, Lebanon, Syria, Iran, Estonia, Lithuania). Labels are collision-aware and thin out at globe scale. See <code>layers/README.md</code>.</p>' +
+      '<h3>Boundaries and labels</h3><p class="kicker">Country borders and province lines come from <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener">geoBoundaries</a> (William &amp; Mary geoLab): the <b>CGAZ ADM0</b> composite for countries, which follows the U.S. State Department&rsquo;s treatment of disputed areas (Crimea, Donetsk and Luhansk are inside Ukraine), and <b>gbOpen ADM1</b> for provinces. Only <b>shared edges</b> between neighbouring polygons are drawn, so coasts are left to the imagery. A coarse set serves the whole globe; a finely detailed set loads as you zoom into Ukraine and the Middle East. Lines are drawn into the imagery, so they follow the terrain at any relief setting. <b>Dashed gold lines</b> are Natural Earth boundaries classed as disputed, breakaway or indefinite (Crimea, Golan Heights, West Bank and Gaza, Kosovo, Northern Cyprus, Abkhazia, South Ossetia, Transnistria); Crimea keeps its &ldquo;(disputed)&rdquo; label. This is not a legal recognition map and not a front line. Province data is under mixed open licences (ODbL, CC BY, CC0, public domain) listed in <code>layers/borders/meta.json</code>. Labels are collision-aware and thin out at globe scale. See <code>layers/borders/README.md</code>.</p>' +
       '<h3>Major sites</h3><p class="kicker">Capitals and major cities are Natural Earth populated places. Nuclear plants, ports, chokepoints and named air bases are pinned from <b>Wikidata coordinates (CC0)</b>, each with a source link. Cape Chauda is the cape, not a sourced airfield point. No coordinates were invented.</p>' +
       '<h3>Limits</h3><p class="kicker">Not for operational use. Locations are geocoded to the named place; precision is shown on each card. Casualty figures are as reported and change. Terrain is a coarse (2&ndash;4&nbsp;km) elevation model with adjustable vertical exaggeration, for context only. The front-line layer is a <b>pilot</b> for the Pokrovsk&ndash;Myrnohrad sector only.</p>' +
       '<h3>Front line (GeoKnight, pilot)</h3><p class="kicker">GeoKnight GIS draws its own contact line from dated, sourced claims about individual settlements (settlement points from OpenStreetMap, ODbL). Each settlement and line segment carries an A&ndash;D confidence grade and its source links; infiltration never counts as control. No geometry from DeepState, ISW/CTP maps, Military Summary or ACLED is used. Method: <code>layers/frontline/METHODOLOGY.md</code>. &copy; GeoKnight GIS 2026.</p>' +
@@ -581,6 +587,7 @@
     if (fh) return { type: 'front', hit: fh };
     const sh = warSat && warSat.pick(p);
     if (sh) return { type: 'sat', hit: sh };
+    if (p.__loc) return { type: 'loc', hit: p.__loc };
     const lh = warLoc && warLoc.pick(p);
     if (lh) return { type: 'loc', hit: lh };
     if (p.id && p.id.properties && p.id.properties.ev) return { type: 'event', ev: p.id.properties.ev.getValue() };
@@ -646,6 +653,7 @@
   handler.setInputAction((click) => {
     const picks = scene.drillPick(click.position, 10, 6, 6);
     const all = [], seen = new Set();
+    if (warLoc && warLoc.pickAt) warLoc.pickAt(click.position).forEach((f) => picks.push({ __loc: f }));
     picks.forEach((p) => { const h = pickId(p); if (!h) return; const k = hitKey(h); if (seen.has(k)) return; seen.add(k); all.push(h); });
     const isBg = (h) => (h.type === 'front' && warFront && warFront.isBackground(h.hit)) || (h.type === 'sat' && warSat && warSat.isBackground(h.hit)) || (h.type === 'loc' && warLoc && warLoc.isBackground(h.hit));
     const isGray = (h) => h.type === 'front' && warFront && warFront.isBackground(h.hit);
@@ -767,6 +775,57 @@
     el.classList.toggle('stale', m > 18 * 60); el.hidden = false;
   }
 
+  // ---------- live refresh: poll data/index.json (tiny, cache-busted) every 10 min and on tab focus ----------
+  const live = { last: 0, busy: false, pending: null };
+  const flash = (el) => { if (!el) return; el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 2800); };
+  function showNewDayChip(d) {
+    const b = $('newDay'); if (!b) return;
+    live.pending = d; b.textContent = 'New day available \u2192 jump'; b.title = 'Jump to ' + longDate(d); b.hidden = false;
+  }
+  function hideNewDayChip() { const b = $('newDay'); if (b) b.hidden = true; live.pending = null; }
+  async function checkForUpdate(force) {
+    if (live.busy || !state.dates.length) return;
+    if (!force && document.visibilityState === 'hidden') return;
+    if (!force && Date.now() - live.last < 55000) return;      // focus/visibility bursts: at most one check a minute
+    live.busy = true; live.last = Date.now();
+    try {
+      const r = await fetch('data/index.json?t=' + Date.now(), { cache: 'no-store' });
+      if (!r.ok) return;
+      const idx = await r.json();
+      const dates = (idx.dates || []).slice().sort(); if (!dates.length) return;
+      const oldLast = state.dates[state.dates.length - 1], newLast = dates[dates.length - 1];
+      const changed = idx.updated !== state.updated || dates.length !== state.dates.length;
+      if (!changed) { renderUpdated(); return; }
+      const onLatest = state.idx === state.dates.length - 1 && !playT;
+      const curDate = state.dates[state.idx];
+      // fetch new days, and re-fetch the newest known day (it is edited through the day)
+      const need = dates.filter((d) => !state.days[d] || d === oldLast || d === newLast);
+      await Promise.all(need.map(async (d) => { const rr = await fetch('data/' + d + '.json?t=' + Date.now(), { cache: 'no-store' }); if (rr.ok) state.days[d] = await rr.json(); }));
+      const sel = $('dateSel');
+      dates.forEach((d) => { if (!state.dates.includes(d)) { state.dates.push(d); } });
+      state.dates.sort();
+      sel.innerHTML = ''; state.dates.forEach((d) => sel.add(new Option(fmtDate(d), d)));
+      $('slider').max = state.dates.length - 1;
+      state.updated = idx.updated; renderUpdated(); flash($('updated'));
+      const newDay = newLast > oldLast;
+      if (newDay && onLatest) {
+        hideNewDayChip(); setDate(state.dates.indexOf(newLast)); flash($('dayStamp'));
+      } else if (newDay) {
+        state.idx = state.dates.indexOf(curDate); $('slider').value = state.idx; sel.value = curDate;
+        $('prev').disabled = state.idx === 0; $('next').disabled = state.idx === state.dates.length - 1;
+        showNewDayChip(newLast);
+      } else {
+        state.idx = state.dates.indexOf(curDate);
+        if (curDate === newLast && $('card').hidden) setDate(state.idx);      // same day, fresher events: refresh quietly unless a card is open
+      }
+    } catch (e) { /* offline or transient: try again next tick */ }
+    finally { live.busy = false; }
+  }
+  $('newDay').onclick = () => { const d = live.pending; hideNewDayChip(); if (d) { setPlaying(false); setDate(state.dates.indexOf(d)); } };
+  setInterval(() => checkForUpdate(false), 10 * 60000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { renderUpdated(); checkForUpdate(false); } });
+  window.addEventListener('focus', () => { renderUpdated(); checkForUpdate(false); });
+
   // ---------- data ----------
   async function load() {
     buildFilters(); renderAbout(); flyTheater('ukraine', true);
@@ -805,6 +864,6 @@
     hashReady = true; writeHash();
     window.__ready = true;
   }
-  window.__app = { setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; }, loc: function () { return warLoc; } };
+  window.__app = { checkForUpdate, setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; }, loc: function () { return warLoc; } };
   load();
 })();

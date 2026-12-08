@@ -3,6 +3,7 @@
 (function (global) {
   'use strict';
   const C = Cesium;
+  const WL = global.WarLines, D2R_ = Math.PI / 180;
   const BASE = 'layers/loc/';
   const OSM_CREDIT = 'Lines of communication: &copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap contributors</a> (ODbL).';
   const LAYERS = {
@@ -24,6 +25,7 @@
   };
   const AIR = { civil: '#a9c8ff', military: '#c5db6e', joint: '#e6d47a' };
   const PORT = '#43d1c1';
+  const LV = { t1: 3, t2: 7 };   // imagery tile levels at which tier-1 / tier-2 lines appear
   const H_TIER2_LINES = 900000, H_TIER1_LINES = 7000000;
   const DDC = { bridges: [350000, 1200000], airports: [700000, 3000000], ports: [1300000, 5000000] };   // [tier2 max, tier1 max] camera distance
 
@@ -102,23 +104,28 @@
       try { const cd = viewer.creditDisplay; (cd.addStaticCredit || cd.addDefaultCredit).call(cd, new C.Credit(OSM_CREDIT, true)); } catch (e) { /* ignore */ }
     }
 
-    function lineMaterial(sty, dash) {
-      return dash
-        ? C.Material.fromType('PolylineDash', { color: C.Color.fromCssColorString(sty.color).withAlpha(sty.alpha), gapColor: C.Color.fromCssColorString(sty.gap).withAlpha(sty.alpha), dashLength: 14 })
-        : C.Material.fromType('Color', { color: C.Color.fromCssColorString(sty.color).withAlpha(sty.alpha) });
+    // Lines are drawn into imagery tiles (js/linetiles.js): they drape on terrain at any exaggeration, never drop out while terrain
+    // tiles stream, and are hidden on the far side by the globe. Imagery is not pickable, so clicks use pickAt() below.
+    const css = (c, a) => C.Color.fromCssColorString(c).withAlpha(a).toCssColorString();
+    function lset(id, parts, sty, minLevel) {
+      const dash = sty.dash || null;
+      const s = WL.makeSet({ id: id, minLevel: minLevel, dash: dash, style: function () {
+        const o = { color: css(sty.color, sty.alpha), width: sty.width, dash: dash };
+        if (sty.gap) o.casing = { color: css(sty.gap, sty.alpha), extra: 0 };
+        return o;
+      } });
+      s.setParts(parts.map((p) => ({ c: p.coords, t: 1, id: p.id })));
+      return s;
     }
-    function linePrim(parts, sty, dash, z) {
-      const inst = [];
-      parts.forEach((p) => {
-        if (!p.coords || p.coords.length < 2) return;
-        inst.push(new C.GeometryInstance({ id: p.id, geometry: new C.GroundPolylineGeometry({ positions: C.Cartesian3.fromDegreesArray([].concat(...p.coords)), width: sty.width, arcType: C.ArcType.GEODESIC }) }));
-      });
-      if (!inst.length) return null;
-      const prim = new C.GroundPolylinePrimitive({ geometryInstances: inst, appearance: new C.PolylineMaterialAppearance({ material: lineMaterial(sty, dash), translucent: true }),
-        classificationType: C.ClassificationType.TERRAIN, asynchronous: true, allowPicking: true, zIndex: z || 0 });
-      prim.show = false;
-      scene.groundPrimitives.add(prim);
-      return prim;
+    function lineLayer(sets, credit) {
+      const r = WL.addLayer(viewer, sets, { maxLevel: 15, tileSize: 512 });
+      return r.layer;
+    }
+    function linePrim(parts, sty, dash, z, minLevel) {
+      const sets = [lset('x' + Math.random(), parts, Object.assign({}, sty, { dash: dash ? [10, 7] : null }), minLevel || 0)];
+      const layer = lineLayer(sets);
+      layer.show = false;
+      return { layer: layer, sets: sets };
     }
 
     function buildLines(layer, gj) {
@@ -129,8 +136,8 @@
         p._lines = lines; st.feats[p.id] = p;
         lines.forEach((c) => (p.t === 1 ? t1 : t2).push({ id: 'loc:' + p.id, coords: c }));
       });
-      if (layer === 'rail') st.prims.rail = [{ prim: linePrim(t1, STYLE.rail1, true, 4), maxH: H_TIER1_LINES }, { prim: linePrim(t2, STYLE.rail2, true, 3), maxH: H_TIER2_LINES }];
-      else st.prims.roads = [{ prim: linePrim(t1, STYLE.road1, false, 2), maxH: H_TIER1_LINES }, { prim: linePrim(t2, STYLE.road2, false, 1), maxH: H_TIER2_LINES }];
+      if (layer === 'rail') st.prims.rail = [{ prim: linePrim(t1, STYLE.rail1, true, 4, LV.t1), maxH: H_TIER1_LINES }, { prim: linePrim(t2, STYLE.rail2, true, 3, LV.t2), maxH: H_TIER2_LINES }];
+      else st.prims.roads = [{ prim: linePrim(t1, STYLE.road1, false, 2, LV.t1), maxH: H_TIER1_LINES }, { prim: linePrim(t2, STYLE.road2, false, 1, LV.t2), maxH: H_TIER2_LINES }];
     }
     function buildPoints(layer, gj) {
       const segs1 = [], segs2 = [];
@@ -146,7 +153,7 @@
         billRecs.push({ b: b, layer: layer });
         if (layer === 'bridges' && p.seg) p.seg.forEach((s) => (p.t === 1 ? segs1 : segs2).push({ id: 'loc:' + p.id, coords: s }));
       });
-      if (layer === 'bridges') st.prims.bridges = [{ prim: linePrim(segs1, STYLE.bridge, false, 6), maxH: 1200000 }, { prim: linePrim(segs2, STYLE.bridge, false, 6), maxH: 350000 }];
+      if (layer === 'bridges') st.prims.bridges = [{ prim: linePrim(segs1, STYLE.bridge, false, 6, 6), maxH: 1200000 }, { prim: linePrim(segs2, STYLE.bridge, false, 6, 8), maxH: 350000 }];
     }
 
     async function load(layer) {
@@ -163,7 +170,7 @@
 
     function apply() {
       const h = H();
-      Object.keys(st.prims).forEach((layer) => (st.prims[layer] || []).forEach((x) => { if (x.prim) x.prim.show = !!st.on[layer] && h < x.maxH; }));
+      Object.keys(st.prims).forEach((layer) => (st.prims[layer] || []).forEach((x) => { if (x.prim) x.prim.layer.show = !!st.on[layer]; }));
     }
     // per-frame: tier switching for lines + far-side cull for the billboards (same EllipsoidalOccluder test the other layers use)
     const occ = new C.EllipsoidalOccluder(C.Ellipsoid.WGS84, C.Cartesian3.ZERO);
@@ -194,6 +201,24 @@
       if (!id || id.indexOf('loc:') !== 0) return null;
       const f = st.feats[id.slice(4)];
       return f && st.on[f._layer] ? f : null;
+    }
+    // click-position pick for the imagery-drawn lines: nearest line within ~8 px of the clicked ground point
+    function pickAt(pos) {
+      try {
+        const ray = viewer.camera.getPickRay(pos); if (!ray) return [];
+        const cart = scene.globe.pick(ray, scene); if (!cart) return [];
+        const mpp = viewer.camera.getPixelSize(new C.BoundingSphere(cart, 1), scene.drawingBufferWidth, scene.drawingBufferHeight);
+        const cg = C.Cartographic.fromCartesian(cart), X = WL.mx(cg.longitude / D2R_), Y = WL.my(cg.latitude / D2R_);
+        const tol = Math.max(30, mpp * 8) / Math.max(0.05, Math.cos(cg.latitude));    // mercator meters
+        const out = [];
+        ['bridges', 'rail', 'roads'].forEach((layer) => {
+          if (!st.on[layer] || !st.prims[layer]) return;
+          let best = null;
+          st.prims[layer].forEach((x) => { if (!x.prim || !x.prim.layer.show) return; const r = x.prim.sets[0].pickNear(X, Y, tol); if (r && (!best || r.d < best.d)) best = r; });
+          if (best) { const f = st.feats[String(best.id).slice(4)]; if (f) out.push(f); }
+        });
+        return out;
+      } catch (e) { return []; }
     }
     const isBackground = (f) => f._layer === 'rail' || f._layer === 'roads';
     const hitKey = (f) => 'loc:' + f.id;
@@ -230,7 +255,7 @@
       const lines = f._lines;
       if (f._layer !== 'airports' && f._layer !== 'ports') {
         const parts = lines.filter((c) => c.length > 1).map((c) => ({ id: 'locsel:' + f.id, coords: c }));
-        st.selPrim = linePrim(parts, STYLE.sel, false, 30); if (st.selPrim) st.selPrim.show = true;
+        st.selPrim = linePrim(parts, STYLE.sel, false, 30, 0); if (st.selPrim) st.selPrim.layer.show = true;
       }
       let rows = '';
       let kind = '';
@@ -280,7 +305,7 @@
     }
     function clear(keepCard) {
       st.selected = null;
-      if (st.selPrim) { scene.groundPrimitives.remove(st.selPrim); st.selPrim = null; }
+      if (st.selPrim) { viewer.imageryLayers.remove(st.selPrim.layer, true); st.selPrim = null; }
     }
     async function openById(id, fly) {
       const layer = PREFIX[String(id).split('-')[0]]; if (!layer) return false;
@@ -295,10 +320,10 @@
     Promise.all(defaults.map((k) => set(k, true))).catch(() => {}).then(() => resolveReady());
 
     return {
-      set: set, selectedId: () => (st.selected ? st.selected.id : null), pick: pick, open: open, openById: openById, clear: clear, isBackground: isBackground, hitKey: hitKey, hitLabel: hitLabel, ready: ready,
+      set: set, selectedId: () => (st.selected ? st.selected.id : null), pick: pick, pickAt: pickAt, open: open, openById: openById, clear: clear, isBackground: isBackground, hitKey: hitKey, hitLabel: hitLabel, ready: ready,
       debug: function () {
         const prims = {};
-        Object.keys(st.prims).forEach((k) => { prims[k] = st.prims[k].map((x) => x.prim ? { show: x.prim.show, ready: !!x.prim.ready } : null); });
+        Object.keys(st.prims).forEach((k) => { prims[k] = st.prims[k].map((x) => x.prim ? { show: x.prim.layer.show, ready: !!x.prim.sets[0].chunks, parts: x.prim.sets[0].chunks ? x.prim.sets[0].chunks.length : 0 } : null); });
         let shownBills = 0; billRecs.forEach((r) => { if (r.b.show) shownBills++; });
         const counts = {}; Object.keys(st.data).forEach((k) => { counts[k] = st.data[k].features.length; });
         return { on: Object.assign({}, st.on), counts: counts, prims: prims, bills: billRecs.length, shownBills: shownBills, loadMs: st.t0, selected: st.selected && st.selected.id };

@@ -1,5 +1,7 @@
 # Basemap layers (Natural Earth + Wikidata)
 
+> Country and province **lines** now come from geoBoundaries, see `borders/README.md`. `countries.geojson` and `admin1.geojson` below are superseded and not loaded. `disputed.geojson` (dashed gold) and labels are still Natural Earth.
+
 Static, locally shipped geometry and site points. **Not written by the daily routine** (`data/*.json` is unchanged).
 
 Source: [Natural Earth](https://www.naturalearthdata.com/) 1:10m cultural vectors, **public domain**. The default **de facto** (“who administers it today”) view is used, not a UN-membership or claimant point-of-view shapefile.
