@@ -339,3 +339,26 @@ img.evi{width:18px;height:18px;flex:none;vertical-align:middle}
   .bm-body,#pane-brief .bsec{font-size:16px;line-height:1.7}
   .bsec{padding-top:1.1rem;margin-top:1.3rem}
 }
+
+/* lines of communication */
+.locgrp .kicker{max-width:250px}
+.locgrp .kicker a{color:var(--gold)}
+.lsw{display:inline-block;width:18px;height:10px;flex:none;vertical-align:middle}
+.lsw.rail{height:0;border-top:3px dashed #c7aef5;box-shadow:0 0 0 1px #2e2250}
+.lsw.road{height:0;border-top:3px solid #e39a63}
+.lsw.bridge{height:0;border-top:4px solid #5fe3ea}
+.lsw.air{width:11px;height:11px;border-radius:50%;border:2px solid #a9c8ff;background:#07152a}
+.lsw.port{width:11px;height:11px;border:2px solid #43d1c1;background:#07152a}
+.ldot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-left:.2rem}
+.ldot.civ{background:#a9c8ff}.ldot.mil{background:#c5db6e}.ldot.jnt{background:#e6d47a}
+.loc-pill{color:#0b1f3a}
+.loc-pill.loc-rail{background:#c7aef5}.loc-pill.loc-roads{background:#e39a63}.loc-pill.loc-bridges{background:#5fe3ea}.loc-pill.loc-airports{background:#a9c8ff}.loc-pill.loc-ports{background:#43d1c1}
+table.loctab{width:100%;border-collapse:collapse;margin:.5rem 0;font-size:.82rem}
+table.loctab th{text-align:left;font-weight:600;color:var(--muted);padding:.18rem .5rem .18rem 0;vertical-align:top;width:40%}
+table.loctab td{padding:.18rem 0}
+#card h3.loch{font-size:.88rem;margin:.7rem 0 .3rem}
+ul.locev{list-style:none;padding:0;margin:.2rem 0 .5rem}
+ul.locev li{margin:.15rem 0}
+.locevbtn{background:transparent;border:1px solid var(--line);color:var(--ink);border-radius:6px;padding:.2rem .45rem;font-size:.78rem;cursor:pointer;text-align:left}
+.locevbtn:hover,.locevbtn:focus-visible{border-color:var(--gold)}
+@media (max-width:700px){ .locevbtn{padding:.45rem .6rem;font-size:.85rem} }
