@@ -40,6 +40,7 @@ The home hero is the 3D night globe restored from the live site (MapLibre GL 5.2
 
 ## Change log
 
+- 2026-12-08: Added GeoLibre to the Open-Source GIS feed. AI-assisted; no secrets.
 - 2026-12-08: Added RustGIS to the Open-Source GIS feed. AI-assisted; no secrets.
 - 2026-12-08: Added the Open-Source GIS feed (`/open-source-gis/`, `data/oss-gis-feed.json`). AI-assisted; no secrets.
 - 2026-11-01: Added roof-permit globe card to homepage and work page, plus README row. AI-assisted; no secrets.
