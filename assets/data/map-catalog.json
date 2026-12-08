@@ -1,3 +1,18 @@
 {
-  "posts": []
+  "posts": [
+    {
+      "id": "every-hurricane-since-1851",
+      "title": "Every Hurricane Since 1851",
+      "series": "",
+      "caption": "Built in Rust (GeoRust geo and proj, tiny-skia) from NOAA's HURDAT2 storm tracks, 1851–2025.",
+      "tags": [
+        "#hurricanes",
+        "#noaa",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/every-hurricane-since-1851-thumb-800.webp",
+      "link": "/assets/img/map-catalog/every-hurricane-since-1851-1600.webp",
+      "date": ""
+    }
+  ]
 }
