@@ -35,7 +35,11 @@ The home hero is the 3D night globe restored from the live site (MapLibre GL 5.2
 ## Request form (request.html)
 `request.html` posts to [Web3Forms](https://web3forms.com) (plain HTML POST, no inline JS; the CSP on that page allows `https://api.web3forms.com` for form-action/connect-src only). The Web3Forms public access key (tied to info@geoknightgis.com, where submissions are emailed) is set in `request.html`; it is designed to be public in HTML. To change it, create a new key at web3forms.com and replace the `access_key` value. Successful submissions redirect to `request-thanks.html`. Pricing buttons link to `request.html?plan=...`; `assets/js/request.js` preselects the plan.
 
+## Open-Source GIS feed
+`/open-source-gis/` is a curated list of open-source GIS projects. Entries live in `data/oss-gis-feed.json`. How to add one is in `data/oss-gis-feed.README.md`. The page credits each project's maintainers and license. GeoKnight GIS keeps the master copy and republishes it here.
+
 ## Change log
 
+- 2026-12-08: Added the Open-Source GIS feed (`/open-source-gis/`, `data/oss-gis-feed.json`). AI-assisted; no secrets.
 - 2026-11-01: Added roof-permit globe card to homepage and work page, plus README row. AI-assisted; no secrets.
 - 2026-11-02: Removed public links to the roof-permit globe (now behind login); More work grid set to 2 columns. AI-assisted; no secrets.
