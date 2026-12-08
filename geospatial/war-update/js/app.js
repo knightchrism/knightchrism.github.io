@@ -493,7 +493,7 @@
   function viewParam() {
     const c = scene.globe.ellipsoid.cartesianToCartographic(viewer.camera.positionWC); if (!c) return null;
     const f = (x, n) => Number(x.toFixed(n));
-    return [f(C.Math.toDegrees(c.longitude), 4), f(C.Math.toDegrees(c.latitude), 4), Math.round(c.height), f(C.Math.toDegrees(viewer.camera.heading) % 360, 1), f(C.Math.toDegrees(viewer.camera.pitch), 1)].join(',');
+    return [f(C.Math.toDegrees(c.longitude), 4), f(C.Math.toDegrees(c.latitude), 4), Math.round(c.height), (Math.round(C.Math.toDegrees(viewer.camera.heading) * 10) / 10) % 360, f(C.Math.toDegrees(viewer.camera.pitch), 1)].join(',');
   }
   function buildHash(extra) {
     const q = new URLSearchParams();
