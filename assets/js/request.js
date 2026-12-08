@@ -3,7 +3,11 @@
   var SERVICES = {
     "custom maps & dashboards": "Custom maps & dashboards",
     "data preparation & automation": "Data preparation & automation",
-    "managed hosting & maintenance": "Managed hosting & maintenance"
+    "managed hosting & maintenance": "Managed hosting & maintenance",
+    "full-stack integration": "Full-Stack Integration",
+    "full-stack integration assessment": "Full-Stack Integration",
+    "full-stack integration build": "Full-Stack Integration",
+    "full-stack integration support": "Full-Stack Integration"
   };
   var LEGACY = {
     "starter map": "Custom maps & dashboards",
