@@ -36,7 +36,7 @@
   const toast = (m) => { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 7000); };
 
   const state = { dates: [], idx: 0, theater: 'ukraine', cats: new Set(Object.keys(CATS)), days: {}, selected: null, prevDays: true, tab: 'brief', briefOpen: false, onlyMedia: false };
-  let warLayers = null, warFront = null, warSat = null;
+  let warLayers = null, warFront = null, warSat = null, warLoc = null;
 
   // ---------- viewer ----------
   const viewer = new C.Viewer('globe', {
@@ -544,10 +544,11 @@
   }
 
   // ---------- event card ----------
-  function closeCard() { $('card').hidden = true; state.selected = null; ring.show = false; refreshSelectedIcon(); document.querySelectorAll('.ev.sel').forEach((b) => b.classList.remove('sel')); if (warLayers) warLayers.clearSite(); writeHashSoon(); }
+  function closeCard() { $('card').hidden = true; state.selected = null; ring.show = false; refreshSelectedIcon(); document.querySelectorAll('.ev.sel').forEach((b) => b.classList.remove('sel')); if (warLayers) warLayers.clearSite(); if (warLoc) warLoc.clear(); writeHashSoon(); }
   function selectEvent(ev, fly) {
     if (!ev) return;
     if (warLayers) warLayers.clearSite();
+    if (warLoc) warLoc.clear();
     state.selected = ev;
     if (ev.theater !== state.theater) { state.theater = ev.theater; document.querySelectorAll('.tbtn').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.theater === ev.theater))); }
     const ct = CLAIM[ev.claim_type] || CLAIM.media_report, cat = CATS[ev.category] || CATS.ground;
@@ -580,6 +581,8 @@
     if (fh) return { type: 'front', hit: fh };
     const sh = warSat && warSat.pick(p);
     if (sh) return { type: 'sat', hit: sh };
+    const lh = warLoc && warLoc.pick(p);
+    if (lh) return { type: 'loc', hit: lh };
     if (p.id && p.id.properties && p.id.properties.ev) return { type: 'event', ev: p.id.properties.ev.getValue() };
     const raw = (p.id && p.id._id) || p.id || (p.primitive && p.id);
     const sid = warLayers && warLayers.pickSite(typeof raw === 'string' ? raw : (raw && raw.id));
@@ -595,7 +598,9 @@
   // Several distinct things under the cursor -> a small chooser.
   function openHit(hit) {
     hideChooser();
+    if (warLoc && hit.type !== 'loc' && hit.type !== 'cluster') warLoc.clear();
     if (hit.type === 'cluster') { openCluster(hit); return; }
+    if (hit.type === 'loc') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warLoc.open(hit.hit); return; }
     if (hit.type === 'event') { if (warLayers) warLayers.clearSite(); selectEvent(hit.ev, false); }
     else if (hit.type === 'front') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warFront.open(hit.hit); }
     else if (hit.type === 'site') { state.selected = null; ring.show = false; refreshSelectedIcon(); warLayers.openSite(hit.site); }
@@ -617,6 +622,7 @@
     if (h.type === 'event') return 'ev:' + h.ev.id;
     if (h.type === 'site') return 'site:' + h.site.id;
     if (h.type === 'sat') return warSat.hitKey(h.hit);
+    if (h.type === 'loc') return warLoc.hitKey(h.hit);
     return 'fr:' + (warFront ? warFront.hitKey(h.hit) : '');
   }
   function hitLabel(h) {
@@ -624,6 +630,7 @@
     if (h.type === 'event') return 'Event: ' + h.ev.place;
     if (h.type === 'site') return 'Site: ' + h.site.name;
     if (h.type === 'sat') return warSat.hitLabel(h.hit);
+    if (h.type === 'loc') return warLoc.hitLabel(h.hit);
     return warFront ? warFront.hitLabel(h.hit) : 'Front line';
   }
   function hideChooser() { const m = $('pickMenu'); if (m) m.hidden = true; }
@@ -640,7 +647,7 @@
     const picks = scene.drillPick(click.position, 10, 6, 6);
     const all = [], seen = new Set();
     picks.forEach((p) => { const h = pickId(p); if (!h) return; const k = hitKey(h); if (seen.has(k)) return; seen.add(k); all.push(h); });
-    const isBg = (h) => (h.type === 'front' && warFront && warFront.isBackground(h.hit)) || (h.type === 'sat' && warSat && warSat.isBackground(h.hit));
+    const isBg = (h) => (h.type === 'front' && warFront && warFront.isBackground(h.hit)) || (h.type === 'sat' && warSat && warSat.isBackground(h.hit)) || (h.type === 'loc' && warLoc && warLoc.isBackground(h.hit));
     const isGray = (h) => h.type === 'front' && warFront && warFront.isBackground(h.hit);
     // Points, segments, events and sites first; satellite polygons next; the gray zone only if nothing else is there.
     let hits = all.filter((h) => !isBg(h));
@@ -675,7 +682,7 @@
   function buildHash(extra) {
     const q = new URLSearchParams();
     q.set('date', state.dates[state.idx]);
-    const ev = extra && 'event' in extra ? extra.event : (state.selected && state.selected.id);
+    const ev = extra && 'event' in extra ? extra.event : ((state.selected && state.selected.id) || (warLoc && warLoc.selectedId() ? 'loc:' + warLoc.selectedId() : null));
     if (ev) q.set('event', ev);
     if (state.briefOpen) q.set('brief', 'open');
     const v = viewParam(); if (v) q.set('view', v);
@@ -692,12 +699,13 @@
     if (o.theater) setTheater(o.theater, false);
     if (!!o.brief !== state.briefOpen) setBrief(!!o.brief);
     let ev = null;
-    if (o.event && !o.event.startsWith('fl:')) ev = allEvents().find((x) => x.id === o.event) || null;
+    if (o.event && !o.event.startsWith('fl:') && !o.event.startsWith('loc:')) ev = allEvents().find((x) => x.id === o.event) || null;
     const d = o.date && state.dates.includes(o.date) ? o.date : (ev ? ev.date : null);
     if (d && d !== state.dates[state.idx]) setDate(state.dates.indexOf(d));
     if (o.view) applyView(o.view);
     if (ev) selectEvent(ev, !o.view);
     else if (o.event && o.event.startsWith('fl:') && warFront) { await warFront.ready; warFront.openById(o.event.slice(3)); }
+    else if (o.event && o.event.startsWith('loc:') && warLoc) { await warLoc.openById(o.event.slice(4), !o.view); }
     else if (!o.view && o.theater) flyTheater(o.theater, true);
   }
   window.addEventListener('hashchange', () => { if (location.hash !== buildHash()) applyHash(parseHash()); });
@@ -747,6 +755,7 @@
     scene.fog.density = 3.0e-4;
     markers.clustering.pixelRange = 40;
     const sv = $('sitesOn'); if (sv) sv.checked = false;   // fewer labels by default
+    ['locRail', 'locPorts'].forEach((id) => { const e = $(id); if (e) e.checked = false; });   // LOC layers off on phones (lighter load)
   }
 
   // ---------- "Updated X hours ago" badge from index.json ----------
@@ -786,10 +795,16 @@
     if (window.WarSat) {
       warSat = window.WarSat.init(viewer, { toast: toast });
     }
+    if (window.WarLOC) {
+      warLoc = window.WarLOC.init(viewer, { toast: toast, events: allEvents, curDate: () => state.dates[state.idx],
+        openEvent: (id) => { const ev = allEvents().find((x) => x.id === id); if (ev) selectEvent(ev, true); },
+        onOpen: () => { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); writeHashSoon(); },
+        onClose: () => writeHashSoon() });
+    }
     if (hs.date || hs.event || hs.view || hs.theater || hs.brief) await applyHash(hs);
     hashReady = true; writeHash();
     window.__ready = true;
   }
-  window.__app = { setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; } };
+  window.__app = { setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; }, loc: function () { return warLoc; } };
   load();
 })();

@@ -1143,8 +1143,8 @@ a.btn-call:hover {
 /* Map Catalog top-nav link (review/map-catalog) */
 .nav nav>a.navcat{display:inline-flex;align-items:center;padding:8px;border-radius:8px;white-space:nowrap}
 .nav nav>a.navcat[aria-current="page"]{color:#c9a227;text-decoration:underline;text-decoration-color:#c9a227;text-decoration-thickness:2px;text-underline-offset:.28em}
-/* Keep the desktop nav on one row with the extra link: tighter gaps 760-1279px */
-@media (min-width:760px) and (max-width:1279.98px){
+/* Keep the desktop nav on one row with the extra links (Map Catalog + Open-Source GIS): tighter gaps 760-1359px */
+@media (min-width:760px) and (max-width:1359.98px){
 .nav nav{gap:4px 8px}
 .nav .navdd-btn{padding-left:5px;padding-right:5px}
 .nav nav>a.navcat{padding-left:5px;padding-right:5px}
@@ -1160,8 +1160,8 @@ a.btn-call:hover {
 }
 @media (max-width:759.98px){.nav.has-toggle nav>a.navcat{display:flex;width:100%;padding:12px 4px;border-radius:0}}
 
-/* review/map-catalog: use the hamburger menu below 1100px so the mid-size nav never wraps or overlaps the logo */
-@media (min-width:760px) and (max-width:1099.98px){
+/* review/map-catalog: use the hamburger menu below 1280px so the mid-size nav (now with Map Catalog + Open-Source GIS) never wraps or overlaps the logo */
+@media (min-width:760px) and (max-width:1279.98px){
 .navin{flex-wrap:nowrap;min-height:60px;padding-top:0;padding-bottom:0}
 .navtoggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:10px;margin-right:-8px;background:none;border:0;border-radius:8px;cursor:pointer}
 .navtoggle span{display:block;height:2px;width:24px;background:#fff;border-radius:2px;transition:transform .2s,opacity .2s}
