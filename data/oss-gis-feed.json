@@ -99,6 +99,22 @@
       "added": "2026-12-08"
     },
     {
+      "id": "geolibre",
+      "title": "GeoLibre",
+      "category": "desktop",
+      "tags": ["web", "desktop", "mobile", "jupyter", "cloud-native"],
+      "description": "A lightweight, cloud-native GIS for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
+      "links": [
+        {"label": "Homepage", "url": "https://geolibre.app"},
+        {"label": "Source", "url": "https://github.com/opengeos/GeoLibre"},
+        {"label": "Web app", "url": "https://web.geolibre.app"},
+        {"label": "Plugins", "url": "https://plugins.geolibre.app"},
+        {"label": "R interface", "url": "https://r.geolibre.app"}
+      ],
+      "credit": {"maintainer": "Qiusheng Wu (opengeos)", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
       "id": "qfield",
       "title": "QField",
       "category": "desktop",
