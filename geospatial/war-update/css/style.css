@@ -164,3 +164,21 @@ ul.satnotes{padding-left:1.1rem;margin:.25rem 0;font-size:.8rem}
 @media (max-width:860px){ #satInfo{display:none} }
 .fllegend .satleg{display:none}
 body.sat-on .fllegend .satleg{display:inline-flex}
+
+/* polish: what changed strip + clusters */
+.changes{position:absolute;right:.6rem;top:.6rem;z-index:4;width:min(340px,calc(100% - 1.2rem));background:rgba(7,21,42,.92);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:.4rem .55rem;font-size:.76rem;backdrop-filter:blur(4px)}
+.changes[hidden]{display:none}
+.chg-h{display:flex;align-items:baseline;gap:.45rem}
+.chg-h .kicker{flex:1;font-size:.68rem}
+.chg-x{background:none;border:0;color:var(--muted);font-size:1.1rem;line-height:1;cursor:pointer;padding:0 .2rem}
+.chg-row{display:flex;flex-wrap:wrap;gap:.3rem;margin:.3rem 0 .15rem}
+.chg-t{background:rgba(255,255,255,.06);border:1px solid var(--line);color:var(--ink);border-radius:999px;padding:.12rem .5rem;font-size:.72rem;cursor:pointer}
+.chg-t i{font-style:normal;margin-left:.25rem;color:var(--muted);font-size:.68rem}
+.chg-t i.up{color:#ff9f6b}.chg-t i.dn{color:#7fd1ff}
+.chg-top{margin:.2rem 0 0;padding-left:1.1rem}
+.chg-top li{margin:.08rem 0}
+.chg-ev{background:none;border:0;color:var(--ink);text-align:left;cursor:pointer;padding:.1rem 0;font-size:.74rem;display:inline-flex;align-items:center;gap:.3rem}
+.chg-ev:hover{color:var(--gold)}
+.chg-ev .dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
+.chg-ev .clm{font-size:.62rem;color:#c9a227;border:1px dashed #c9a227;border-radius:3px;padding:0 .2rem}
+@media (max-width:860px){ .changes{top:auto;bottom:auto;right:.4rem;left:.4rem;width:auto;top:2.4rem;font-size:.7rem} .chg-top{display:none} }

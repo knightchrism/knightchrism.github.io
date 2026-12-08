@@ -144,6 +144,22 @@
 
   // ---------- markers ----------
   const markers = new C.CustomDataSource('events'); viewer.dataSources.add(markers);
+  // Screen-space clustering when zoomed out; clusters split automatically as you zoom in.
+  markers.clustering.enabled = true; markers.clustering.pixelRange = 30; markers.clustering.minimumClusterSize = 3;
+  const clusterIcons = {};
+  function clusterIcon(n) {
+    if (clusterIcons[n]) return clusterIcons[n];
+    const S = 48, cv = document.createElement('canvas'); cv.width = cv.height = S; const g = cv.getContext('2d');
+    g.beginPath(); g.arc(S / 2, S / 2, 19, 0, Math.PI * 2); g.fillStyle = 'rgba(11,31,58,.92)'; g.fill();
+    g.lineWidth = 3; g.strokeStyle = '#c9a227'; g.stroke();
+    g.fillStyle = '#fff'; g.font = '700 ' + (n > 99 ? 14 : 17) + 'px Inter, Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(n), S / 2, S / 2 + 1);
+    return (clusterIcons[n] = cv.toDataURL());
+  }
+  markers.clustering.clusterEvent.addEventListener((ents, cluster) => {
+    cluster.label.show = false; cluster.point.show = false;
+    const b = cluster.billboard; b.show = true; b.id = cluster.label.id; b.image = clusterIcon(ents.length);
+    b.width = b.height = 40; b.verticalOrigin = C.VerticalOrigin.CENTER; b.disableDepthTestDistance = Number.POSITIVE_INFINITY;
+  });
   const ring = viewer.entities.add({ show: false, position: C.Cartesian3.fromDegrees(32, 48),
     ellipse: { semiMajorAxis: 1000, semiMinorAxis: 1000, material: C.Color.fromCssColorString('#c9a227').withAlpha(0.14),
       outline: true, outlineColor: C.Color.fromCssColorString('#c9a227'), outlineWidth: 2, height: 0 } });
@@ -239,7 +255,33 @@
     state.idx = Math.max(0, Math.min(state.dates.length - 1, i));
     $('slider').value = state.idx; $('dateSel').value = state.dates[state.idx];
     $('prev').disabled = state.idx === 0; $('next').disabled = state.idx === state.dates.length - 1;
-    closeCard(); rebuildMarkers(); renderPanel();
+    closeCard(); rebuildMarkers(); renderPanel(); renderChanges();
+  }
+  // ---------- "What changed since yesterday" strip (client-side from the daily files) ----------
+  const RANK_CONF = { high: 3, medium: 2, low: 1 };
+  const RANK_PREC = { exact: 3, neighborhood: 3, town: 3, city: 2, region: 1, country: 0, sea_area: 0 };
+  function topEvents(evs, n) {
+    return evs.slice().sort((a, b) => ((RANK_CONF[b.confidence] || 0) * 2 + (b.claim_type === 'belligerent_claim' ? 0 : 1) + (RANK_PREC[b.location_precision] || 0)) -
+      ((RANK_CONF[a.confidence] || 0) * 2 + (a.claim_type === 'belligerent_claim' ? 0 : 1) + (RANK_PREC[a.location_precision] || 0))).slice(0, n);
+  }
+  const shortPlace = (t) => { t = String(t || '').replace(/\s*\([^)]*\)/g, ''); return t.length > 46 ? t.slice(0, 44) + '\u2026' : t; };
+  function renderChanges() {
+    const box = $('changes'); if (!box || box.dataset.closed === '1') return;
+    const cur = state.dates[state.idx], prev = state.dates[state.idx - 1];
+    const today = (state.days[cur] || {}).events || [], yday = prev ? ((state.days[prev] || {}).events || []) : null;
+    const per = Object.keys(THEATERS).map((k) => {
+      const a = today.filter((e) => e.theater === k).length, b = yday ? yday.filter((e) => e.theater === k).length : null;
+      const d = b == null ? '' : a - b > 0 ? '<i class="up">+' + (a - b) + '</i>' : a - b < 0 ? '<i class="dn">&minus;' + (b - a) + '</i>' : '<i>=</i>';
+      return '<button type="button" class="chg-t" data-theater="' + k + '">' + esc(k === 'middle_east' ? 'Middle East' : k === 'europe' ? 'Europe' : THEATERS[k].label) + ' <b>' + a + '</b>' + d + '</button>';
+    }).join('');
+    const top = Object.keys(THEATERS).map((k) => topEvents(today.filter((e) => e.theater === k), 1)[0]).filter(Boolean).map((e) => '<li><button type="button" class="chg-ev" data-id="' + esc(e.id) + '"><i class="dot" style="background:' + (CATS[e.category] || CATS.ground).color + '"></i>' +
+      esc(shortPlace(e.place)) + (e.claim_type === 'belligerent_claim' ? ' <span class="clm">claim</span>' : '') + '</button></li>').join('');
+    box.innerHTML = '<div class="chg-h"><b>' + (prev ? 'Since yesterday' : 'Today') + '</b><span class="kicker">' + esc(fmtDate(cur)) + (prev ? ' vs ' + esc(fmtDate(prev).replace(/, \d{4}$/, '')) : '') + '</span>' +
+      '<button type="button" class="chg-x" aria-label="Hide summary">&times;</button></div><div class="chg-row">' + per + '</div>' + (top ? '<ol class="chg-top">' + top + '</ol>' : '');
+    box.hidden = false;
+    box.querySelector('.chg-x').onclick = () => { box.hidden = true; box.dataset.closed = '1'; };
+    box.querySelectorAll('.chg-t').forEach((b) => b.onclick = () => setTheater(b.dataset.theater, true));
+    box.querySelectorAll('.chg-ev').forEach((b) => b.onclick = () => selectEvent(allEvents().find((x) => x.id === b.dataset.id), true));
   }
   $('slider').oninput = (e) => setDate(Number(e.target.value));
   $('dateSel').onchange = (e) => setDate(state.dates.indexOf(e.target.value));
@@ -326,6 +368,7 @@
   }
   function pickId(p) {
     if (!C.defined(p)) return null;
+    if (Array.isArray(p.id)) { const evs = p.id.filter((e) => e && e.properties && e.properties.ev); if (evs.length) return { type: 'cluster', ents: evs }; }
     const fh = warFront && warFront.pick(p);
     if (fh) return { type: 'front', hit: fh };
     const sh = warSat && warSat.pick(p);
@@ -345,18 +388,32 @@
   // Several distinct things under the cursor -> a small chooser.
   function openHit(hit) {
     hideChooser();
+    if (hit.type === 'cluster') { openCluster(hit); return; }
     if (hit.type === 'event') { if (warLayers) warLayers.clearSite(); selectEvent(hit.ev, false); }
     else if (hit.type === 'front') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warFront.open(hit.hit); }
     else if (hit.type === 'site') { state.selected = null; ring.show = false; refreshSelectedIcon(); warLayers.openSite(hit.site); }
     else if (hit.type === 'sat') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warSat.open(hit.hit); }
   }
+  function openCluster(hit) {
+    const t = viewer.clock.currentTime, pts = hit.ents.map((e) => e.position.getValue(t)).filter(Boolean);
+    const bs = C.BoundingSphere.fromPoints(pts);
+    const camH = scene.globe.ellipsoid.cartesianToCartographic(viewer.camera.positionWC).height;
+    if (bs.radius < 3000 || camH < 120000) {   // stacked on one spot: list them instead of zooming forever
+      const hits = hit.ents.slice(0, 12).map((e) => ({ type: 'event', ev: e.properties.ev.getValue() }));
+      const w = C.SceneTransforms.worldToWindowCoordinates(scene, bs.center) || new C.Cartesian2(80, 80);
+      showChooser(hits, w); return;
+    }
+    viewer.camera.flyToBoundingSphere(bs, { offset: new C.HeadingPitchRange(0, C.Math.toRadians(-60), Math.max(bs.radius * 3.2, 60000)), duration: 1.2 });
+  }
   function hitKey(h) {
+    if (h.type === 'cluster') return 'cl:' + h.ents.map((e) => e.id).join(',');
     if (h.type === 'event') return 'ev:' + h.ev.id;
     if (h.type === 'site') return 'site:' + h.site.id;
     if (h.type === 'sat') return warSat.hitKey(h.hit);
     return 'fr:' + (warFront ? warFront.hitKey(h.hit) : '');
   }
   function hitLabel(h) {
+    if (h.type === 'cluster') return h.ents.length + ' events here (zoom in)';
     if (h.type === 'event') return 'Event: ' + h.ev.place;
     if (h.type === 'site') return 'Site: ' + h.site.name;
     if (h.type === 'sat') return warSat.hitLabel(h.hit);
