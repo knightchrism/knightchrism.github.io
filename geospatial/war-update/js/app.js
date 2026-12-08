@@ -17,7 +17,7 @@
     diplomatic:  { label: 'Diplomatic / political',         short: 'Diplomatic', color: '#c9a227', shape: 'square' }
   };
   const THEATERS = {
-    ukraine:     { label: 'Ukraine', center: [34.5, 49.0], range: 1900000, pitch: -62, heading: 0 },
+    ukraine:     { label: 'Ukraine', center: [32.6, 48.2], range: 1550000, pitch: -62, heading: 0 },
     middle_east: { label: 'Israel / Iran / Middle East', center: [43.5, 25.0], range: 3300000, pitch: -72, heading: 0 },
     europe:      { label: 'Europe / NATO', center: [19.0, 50.0], range: 2700000, pitch: -70, heading: 0 }
   };
@@ -346,6 +346,7 @@
   }
   function renderAbout() {
     $('pane-about').innerHTML = '<h2>About this tool</h2>' +
+      '<p><a class="srcbtn" href="methodology.html">How we source, grades and corrections log &rarr;</a></p>' +
       '<p>A daily, source-linked 3D globe of conflict events for Ukraine, the Middle East and Europe/NATO. Every marker links to the report it came from. Events are logged by hand from public reporting (ISW, GOV.UK, EUNAVFOR, Times of Israel, BBC, Guardian, AP, Reuters-linked outlets, Politico, Kyiv Independent, Interfax-Ukraine and others). No ACLED or other non-commercial datasets are used.</p>' +
       '<h3>Labels</h3><p class="kicker"><b style="color:#c9a227">CLAIM</b> statement by a party to the conflict, unverified &middot; <b>Independent assessment</b> analyst finding &middot; <b>Media report</b> &middot; <b>Official statement</b> from a non-belligerent body. Confidence (high / medium / low) reflects source quality and corroboration.</p>' +
       '<h3>Boundaries and labels</h3><p class="kicker">Country borders and names come from <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> 1:10m (public domain), using the default <b>de facto</b> view &mdash; who NE codes as administering a place today, not a legal recognition map. Solid pale lines are ordinary international land boundaries. <b>Dashed gold lines</b> are boundaries NE classifies as disputed, breakaway, a line of control, or indefinite, plus outlines of Crimea, the Golan Heights, the West Bank and Gaza, Kosovo, Northern Cyprus, Abkhazia, South Ossetia and Transnistria. In that de facto view Crimea is drawn with Russia; we dash its outline and label it &ldquo;Crimea (disputed)&rdquo;. NE still ships 2014-era Donetsk/Luhansk breakaway polygons; those are <b>not drawn</b>, because they are not a current front line. Province lines appear as you zoom in (Ukraine, Russia&rsquo;s border oblasts, Israel/Palestine, Lebanon, Syria, Iran, Estonia, Lithuania). Labels are collision-aware and thin out at globe scale. See <code>layers/README.md</code>.</p>' +
@@ -524,12 +525,22 @@
     if (!ok) toast(url);
   });
 
+  // ---------- "Updated X hours ago" badge from index.json ----------
+  function renderUpdated() {
+    const el = $('updated'), t = Date.parse(state.updated || ''); if (!el || !isFinite(t)) return;
+    const m = Math.max(0, Math.round((Date.now() - t) / 60000));
+    const txt = m < 2 ? 'just now' : m < 60 ? m + ' min ago' : m < 48 * 60 ? Math.round(m / 60) + (Math.round(m / 60) === 1 ? ' hour ago' : ' hours ago') : Math.round(m / 1440) + ' days ago';
+    el.textContent = 'Updated ' + txt; el.title = 'Data last published ' + new Date(t).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'America/New_York' }) + ' ET';
+    el.classList.toggle('stale', m > 18 * 60); el.hidden = false;
+  }
+
   // ---------- data ----------
   async function load() {
     buildFilters(); renderAbout(); flyTheater('ukraine', true);
     try {
       const idx = await (await fetch('data/index.json', { cache: 'no-cache' })).json();
       state.dates = idx.dates.slice().sort();
+      state.updated = idx.updated; renderUpdated(); setInterval(renderUpdated, 60000);
       await Promise.all(state.dates.map(async (d) => { state.days[d] = await (await fetch('data/' + d + '.json', { cache: 'no-cache' })).json(); }));
     } catch (e) { toast('Could not load data: ' + e.message); return; }
     const sel = $('dateSel'); state.dates.forEach((d) => sel.add(new Option(fmtDate(d), d)));

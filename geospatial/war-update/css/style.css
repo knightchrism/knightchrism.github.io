@@ -197,3 +197,8 @@ img.evi{width:18px;height:18px;flex:none;vertical-align:middle}
 .copylink{background:transparent;border:1px solid var(--gold);color:var(--gold);border-radius:6px;padding:.3rem .65rem;font-size:.76rem;font-weight:600;cursor:pointer;margin-top:.35rem}
 .copylink:hover,.copylink:focus-visible{background:rgba(201,162,39,.15)}
 .cardfoot .copylink{margin-top:0}
+/* polish: trust badge */
+.trust{display:flex;align-items:center;gap:.5rem;font-size:.72rem;white-space:nowrap}
+.updated{color:#9fd8a8;border:1px solid rgba(159,216,168,.45);border-radius:999px;padding:.1rem .5rem}
+.updated.stale{color:#ffcf7a;border-color:rgba(255,207,122,.5)}
+.howlink{color:var(--gold);text-decoration:underline;text-underline-offset:2px}
