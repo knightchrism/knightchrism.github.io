@@ -24,8 +24,8 @@
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="stylesheet" href="/assets/css/brief.css">
-<link rel="stylesheet" href="vendor/maplibre-gl.css">
-<script src="vendor/maplibre-gl.js"></script>
+<link rel="stylesheet" href="/analytics/military/vendor/maplibre-gl.css">
+<script src="/analytics/military/vendor/maplibre-gl.js"></script>
 <script src="data/data.js"></script>
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 <style>
@@ -65,8 +65,9 @@ ol.kt li::marker{font:700 17px "Space Grotesk";color:var(--navy)}
 .legend h4{margin:0 0 7px;padding-bottom:6px;border-bottom:1px solid var(--line);font:700 12px "Space Grotesk";letter-spacing:1.8px;text-transform:uppercase;color:var(--navy)}
 .legend .r{display:flex;align-items:center;gap:8px;margin:5px 0}
 .sw{width:26px;height:14px;flex:none;border:1px solid rgba(0,0,0,.3)}
-.src{position:absolute;left:0;right:0;bottom:0;z-index:2;background:rgba(255,255,255,.92);font:400 11.5px Inter;color:#3d4757;padding:5px 12px 5px 110px;border-top:1px solid var(--line)}
-.home{position:absolute;left:10px;bottom:30px;z-index:4;background:var(--navy);color:#fff;border:2px solid var(--gold);text-decoration:none;font:600 13px "Space Grotesk";letter-spacing:1px;padding:7px 14px;text-transform:uppercase}
+.src{font:400 12px/1.45 Inter;color:#3d4757;margin:4px 0 0;white-space:normal}
+
+.home{position:absolute;left:10px;bottom:12px;z-index:4;background:var(--navy);color:#fff;border:2px solid var(--gold);text-decoration:none;font:600 13px "Space Grotesk";letter-spacing:1px;padding:7px 14px;text-transform:uppercase}
 .home:hover{background:#132d52}
 .cap{font:500 14px Inter;color:var(--muted);margin:6px 0 0}
 table{width:100%;border-collapse:collapse;font:400 14.5px/1.4 Inter;margin:8px 0}
@@ -139,8 +140,8 @@ h3{font:700 21px/1.35 "Libre Baskerville",Georgia,serif;color:var(--navy);margin
   <div class="r"><span class="sw" style="background:repeating-linear-gradient(45deg,#6b7280 0 2px,#e5e7eb 2px 6px)"></span>Not assessed (inland Volusia)</div>
   <div class="r"><span class="sw" style="background:#1e5aa8"></span>Change pixels (selected city)</div></div>
  <a class="home" href="https://geoknightgis.com">Home</a>
- <div class="src">Sources: Copernicus Sentinel-2 (ESA), U.S. Census TIGER/Line 2024, ESA WorldCover. Basemap &copy; OpenFreeMap, &copy; OpenStreetMap contributors.</div>
 </div>
+<div class="src">Sources: Copernicus Sentinel-2 (ESA), U.S. Census TIGER/Line 2024, ESA WorldCover. Basemap &copy; OpenFreeMap, &copy; OpenStreetMap contributors.</div>
 <p class="cap">Click a city to see its change pixels: red is green space to built or bare ground, teal-blue is built or bare ground to green.</p>
 </div>
 
@@ -223,7 +224,13 @@ map.on('load',()=>{
  map.addSource('inc',{type:'geojson',data:D.inc});
  map.addLayer({id:'inc',type:'fill',source:'inc',paint:{'fill-color':['step',['get','pct'],'#f6d3d7',0.5,'#e8838f',1.5,'#c8102e',3,'#7a0a1d'],'fill-opacity':.78}});
  map.addLayer({id:'inc-l',type:'line',source:'inc',paint:{'line-color':'#0b1f3a','line-width':1.4}});
- map.addLayer({id:'lab',type:'symbol',source:'inc',layout:{'text-field':['get','NAME'],'text-font':['Noto Sans Bold'],'text-size':12,'text-allow-overlap':false},paint:{'text-color':'#0b1f3a','text-halo-color':'#fff','text-halo-width':1.6}});
+ map.addSource('labels',{type:'geojson',data:D.labels});
+ map.addLayer({id:'lab',type:'symbol',source:'labels',layout:{'text-field':['get','NAME'],'text-font':['Noto Sans Bold'],
+  'text-size':['interpolate',['linear'],['zoom'],6,9.5,8,12,11,14],
+  'text-allow-overlap':false,'text-ignore-placement':false,'text-padding':3,
+  'text-anchor':['get','anchor'],'text-offset':['get','off'],'text-justify':'auto','text-max-width':8,
+  'symbol-sort-key':['-',0,['coalesce',['get','pct'],0]]},
+  paint:{'text-color':'#0b1f3a','text-halo-color':'#fff','text-halo-width':1.8}});
  map.on('click','inc',e=>{const s=e.features[0].properties.slug;const c=C.find(k=>k.slug===s);if(!c)return;show(c);
   new maplibregl.Popup().setLngLat(e.lngLat).setHTML(`<b style="font-family:'Libre Baskerville',serif">${c.city}</b><br>~${ap(c.g2b_pct)}% green &rarr; built/bare<br><a href="#c-${c.slug}">Read assessment</a>`).addTo(map);});
  map.on('mouseenter','inc',()=>map.getCanvas().style.cursor='pointer');map.on('mouseleave','inc',()=>map.getCanvas().style.cursor='');
