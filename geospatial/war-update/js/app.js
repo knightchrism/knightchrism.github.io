@@ -17,7 +17,7 @@
     diplomatic:  { label: 'Diplomatic / political',         short: 'Diplomatic', color: '#c9a227', shape: 'square' }
   };
   const THEATERS = {
-    ukraine:     { label: 'Ukraine', center: [34.5, 49.0], range: 1900000, pitch: -62, heading: 0 },
+    ukraine:     { label: 'Ukraine', center: [32.6, 48.2], range: 1550000, pitch: -62, heading: 0 },
     middle_east: { label: 'Israel / Iran / Middle East', center: [43.5, 25.0], range: 3300000, pitch: -72, heading: 0 },
     europe:      { label: 'Europe / NATO', center: [19.0, 50.0], range: 2700000, pitch: -70, heading: 0 }
   };
@@ -144,25 +144,59 @@
 
   // ---------- markers ----------
   const markers = new C.CustomDataSource('events'); viewer.dataSources.add(markers);
+  // Screen-space clustering when zoomed out; clusters split automatically as you zoom in.
+  markers.clustering.enabled = true; markers.clustering.pixelRange = 30; markers.clustering.minimumClusterSize = 3;
+  const clusterIcons = {};
+  function clusterIcon(n) {
+    if (clusterIcons[n]) return clusterIcons[n];
+    const S = 48, cv = document.createElement('canvas'); cv.width = cv.height = S; const g = cv.getContext('2d');
+    g.beginPath(); g.arc(S / 2, S / 2, 19, 0, Math.PI * 2); g.fillStyle = 'rgba(11,31,58,.92)'; g.fill();
+    g.lineWidth = 3; g.strokeStyle = '#c9a227'; g.stroke();
+    g.fillStyle = '#fff'; g.font = '700 ' + (n > 99 ? 14 : 17) + 'px Inter, Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(String(n), S / 2, S / 2 + 1);
+    return (clusterIcons[n] = cv.toDataURL());
+  }
+  markers.clustering.clusterEvent.addEventListener((ents, cluster) => {
+    cluster.label.show = false; cluster.point.show = false;
+    const b = cluster.billboard; b.show = true; b.id = cluster.label.id; b.image = clusterIcon(ents.length);
+    b.width = b.height = 40; b.verticalOrigin = C.VerticalOrigin.CENTER; b.disableDepthTestDistance = Number.POSITIVE_INFINITY;
+  });
   const ring = viewer.entities.add({ show: false, position: C.Cartesian3.fromDegrees(32, 48),
     ellipse: { semiMajorAxis: 1000, semiMinorAxis: 1000, material: C.Color.fromCssColorString('#c9a227').withAlpha(0.14),
       outline: true, outlineColor: C.Color.fromCssColorString('#c9a227'), outlineWidth: 2, height: 0 } });
-  const icons = {};
-  function icon(cat, faded, sel) {
-    const key = cat + (faded ? 'f' : '') + (sel ? 's' : '');
-    if (icons[key]) return icons[key];
-    const S = 44, m = S / 2, r = sel ? 15 : 12, cv = document.createElement('canvas'); cv.width = cv.height = S;
-    const g = cv.getContext('2d'); const d = CATS[cat]; g.globalAlpha = faded ? 0.5 : 1;
-    g.beginPath();
-    if (d.shape === 'circle') g.arc(m, m, r, 0, Math.PI * 2);
-    else if (d.shape === 'square') g.rect(m - r * .85, m - r * .85, r * 1.7, r * 1.7);
-    else if (d.shape === 'diamond') { g.moveTo(m, m - r * 1.15); g.lineTo(m + r * 1.15, m); g.lineTo(m, m + r * 1.15); g.lineTo(m - r * 1.15, m); g.closePath(); }
-    else if (d.shape === 'triangle') { g.moveTo(m, m - r * 1.1); g.lineTo(m + r * 1.1, m + r * .85); g.lineTo(m - r * 1.1, m + r * .85); g.closePath(); }
-    else if (d.shape === 'hex') { for (let i = 0; i < 6; i++) { const a = Math.PI / 3 * i; g.lineTo(m + r * 1.1 * Math.cos(a), m + r * 1.1 * Math.sin(a)); } g.closePath(); }
-    g.fillStyle = d.color; g.fill(); g.lineWidth = sel ? 4 : 2.5; g.strokeStyle = sel ? '#ffffff' : '#07152a'; g.stroke();
-    if (!sel) { g.lineWidth = 1.2; g.strokeStyle = 'rgba(255,255,255,.85)'; g.stroke(); }
-    return (icons[key] = cv.toDataURL());
+  // Marker icons: inline SVG data URIs (CSP img-src allows data:). One glyph per event kind;
+  // belligerent claims are hollow with a dashed ring, reported/assessed events are solid.
+  const GLYPH = {
+    strike: '<path d="M16 6l3 3-1.2 6.2 3.4 3.4-2 2-3.4-3.4L9.6 18.4l-1.9-1.9L9.9 10z" fill="FG"/><path d="M8.2 21.6l2.3-.6-1.7-1.7z" fill="FG"/>',
+    drone: '<path d="M16 9l7.5 7.5-2.2.6L16 14l-5.3 3.1-2.2-.6z" fill="FG"/><path d="M14.6 14.2h2.8l.7 7.3-2.1-1.4-2.1 1.4z" fill="FG"/>',
+    ground: '<path d="M9 9l14 14M23 9L9 23" stroke="FG" stroke-width="2.6" stroke-linecap="round"/><path d="M8 20.5l3.5 3.5M24 20.5L20.5 24" stroke="FG" stroke-width="2.6" stroke-linecap="round"/>',
+    naval: '<circle cx="16" cy="9.6" r="1.9" fill="none" stroke="FG" stroke-width="1.8"/><path d="M16 11.5v11.3M11.8 14h8.4M9.5 18.5c.6 3 3.4 4.6 6.5 4.6s5.9-1.6 6.5-4.6" fill="none" stroke="FG" stroke-width="2" stroke-linecap="round"/>',
+    air_defense: '<path d="M16 7.5l7 2.6v5.1c0 4.4-3 7.6-7 9.3-4-1.7-7-4.9-7-9.3v-5.1z" fill="none" stroke="FG" stroke-width="2"/><path d="M16 11.5v7.5M12.8 15.6L16 11.5l3.2 4.1" fill="none" stroke="FG" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>',
+    diplomatic: '<path d="M10 8v16" stroke="FG" stroke-width="2" stroke-linecap="round"/><path d="M11 9h11l-2.5 3.6L22 16H11z" fill="FG"/>'
+  };
+  const KIND_COLOR = { strike: '#e5383b', drone: '#ff5d8f', ground: '#ff7a1a', naval: '#2ec4b6', air_defense: '#3fa7ff', diplomatic: '#c9a227' };
+  const KIND_LABEL = { strike: 'Missile / air strike', drone: 'Drone strike', ground: 'Ground fighting', naval: 'Naval', air_defense: 'Air defense', diplomatic: 'Diplomatic' };
+  function kindOf(ev) {
+    if (ev.category !== 'strike') return ev.category in GLYPH ? ev.category : 'ground';
+    const t = (ev.summary || '') + ' ' + (ev.place || '');
+    return /drone|uav|shahed|geran|loitering/i.test(t) && !/missile|ballistic|cruise|iskander|kinzhal|kalibr|air strike|airstrike|bomb/i.test(t) ? 'drone' : 'strike';
   }
+  const isClaim = (ev) => ev.claim_type === 'belligerent_claim';
+  const icons = {};
+  function iconFor(kind, claim, sel) {
+    const key = kind + (claim ? 'c' : '') + (sel ? 's' : '');
+    if (icons[key]) return icons[key];
+    const col = KIND_COLOR[kind];
+    const ring = claim
+      ? '<circle cx="16" cy="16" r="13.2" fill="#07152a" fill-opacity=".82"/><circle cx="16" cy="16" r="13.2" fill="' + col + '" fill-opacity=".22" stroke="' + col + '" stroke-width="2.6" stroke-dasharray="4.2 2.6"/>'
+      : '<circle cx="16" cy="16" r="13.6" fill="' + col + '" stroke="#07152a" stroke-width="2"/><circle cx="16" cy="16" r="14.6" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1"/>';
+    const selRing = sel ? '<circle cx="16" cy="16" r="15.2" fill="none" stroke="#fff" stroke-width="1.6"/>' : '';
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 32 32">' + ring + selRing + GLYPH[kind].replace(/FG/g, claim ? col : '#fff') + '</svg>';
+    return (icons[key] = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg));
+  }
+  const icon = (ev, sel) => iconFor(kindOf(ev), isClaim(ev), sel);
+  const AGE_ALPHA = [1, 0.72, 0.52, 0.38];
+  function ageDays(ev) { return Math.round((Date.parse(state.dates[state.idx] + 'T00:00:00Z') - Date.parse(ev.date + 'T00:00:00Z')) / 864e5); }
+  const ageAlpha = (ev) => { const a = ageDays(ev); return a <= 0 ? 1 : (AGE_ALPHA[a] || 0.25); };
   function rebuildMarkers() {
     markers.entities.removeAll();
     const hr = terrainReady && $('terrainOn').checked ? C.HeightReference.CLAMP_TO_GROUND : C.HeightReference.NONE;
@@ -172,9 +206,8 @@
       const day = state.days[d]; if (!day) continue;
       for (const ev of day.events) {
         if (!state.cats.has(ev.category)) continue;
-        const faded = d !== cur;
         markers.entities.add({ id: ev.id, position: C.Cartesian3.fromDegrees(ev.lon, ev.lat),
-          billboard: { image: icon(ev.category, faded, false), width: 30, height: 30, heightReference: hr,
+          billboard: { image: icon(ev, false), width: 30, height: 30, heightReference: hr, color: C.Color.WHITE.withAlpha(ageAlpha(ev)),
             disableDepthTestDistance: Number.POSITIVE_INFINITY, verticalOrigin: C.VerticalOrigin.CENTER },
           properties: { ev: ev } });
       }
@@ -183,8 +216,8 @@
   }
   function refreshSelectedIcon() {
     markers.entities.values.forEach((e) => { const ev = e.properties.ev.getValue();
-      const faded = ev.date !== state.dates[state.idx];
-      e.billboard.image = icon(ev.category, faded && !(state.selected && state.selected.id === ev.id), state.selected && state.selected.id === ev.id);
+      const sel = !!(state.selected && state.selected.id === ev.id);
+      e.billboard.image = icon(ev, sel); e.billboard.color = C.Color.WHITE.withAlpha(sel ? 1 : ageAlpha(ev));
       e.billboard.width = e.billboard.height = (state.selected && state.selected.id === ev.id) ? 40 : 30; });
   }
   // Horizon cull. Billboards use disableDepthTestDistance Infinity so nearby
@@ -228,7 +261,8 @@
     const box = $('filters'); box.innerHTML = '';
     Object.entries(CATS).forEach(([k, c]) => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.setAttribute('aria-pressed', 'true'); b.dataset.cat = k;
-      b.innerHTML = '<i style="background:' + c.color + '"></i>' + esc(c.short);
+      const kinds = k === 'strike' ? ['strike', 'drone'] : [k];
+      b.innerHTML = kinds.map((kk) => '<img alt="" src="' + iconFor(kk, false, false) + '">').join('') + esc(c.short);
       b.title = c.label;
       b.onclick = () => { if (state.cats.has(k)) state.cats.delete(k); else state.cats.add(k); b.setAttribute('aria-pressed', String(state.cats.has(k))); rebuildMarkers(); renderPanel(); if (state.selected && !state.cats.has(state.selected.category)) closeCard(); };
       box.appendChild(b);
@@ -239,12 +273,49 @@
     state.idx = Math.max(0, Math.min(state.dates.length - 1, i));
     $('slider').value = state.idx; $('dateSel').value = state.dates[state.idx];
     $('prev').disabled = state.idx === 0; $('next').disabled = state.idx === state.dates.length - 1;
-    closeCard(); rebuildMarkers(); renderPanel();
+    closeCard(); rebuildMarkers(); renderPanel(); renderChanges(); writeHashSoon();
   }
-  $('slider').oninput = (e) => setDate(Number(e.target.value));
-  $('dateSel').onchange = (e) => setDate(state.dates.indexOf(e.target.value));
-  $('prev').onclick = () => setDate(state.idx - 1);
-  $('next').onclick = () => setDate(state.idx + 1);
+  // ---------- "What changed since yesterday" strip (client-side from the daily files) ----------
+  const RANK_CONF = { high: 3, medium: 2, low: 1 };
+  const RANK_PREC = { exact: 3, neighborhood: 3, town: 3, city: 2, region: 1, country: 0, sea_area: 0 };
+  function topEvents(evs, n) {
+    return evs.slice().sort((a, b) => ((RANK_CONF[b.confidence] || 0) * 2 + (b.claim_type === 'belligerent_claim' ? 0 : 1) + (RANK_PREC[b.location_precision] || 0)) -
+      ((RANK_CONF[a.confidence] || 0) * 2 + (a.claim_type === 'belligerent_claim' ? 0 : 1) + (RANK_PREC[a.location_precision] || 0))).slice(0, n);
+  }
+  const shortPlace = (t) => { t = String(t || '').replace(/\s*\([^)]*\)/g, ''); return t.length > 46 ? t.slice(0, 44) + '\u2026' : t; };
+  function renderChanges() {
+    const box = $('changes'); if (!box || box.dataset.closed === '1') return;
+    const cur = state.dates[state.idx], prev = state.dates[state.idx - 1];
+    const today = (state.days[cur] || {}).events || [], yday = prev ? ((state.days[prev] || {}).events || []) : null;
+    const per = Object.keys(THEATERS).map((k) => {
+      const a = today.filter((e) => e.theater === k).length, b = yday ? yday.filter((e) => e.theater === k).length : null;
+      const d = b == null ? '' : a - b > 0 ? '<i class="up">+' + (a - b) + '</i>' : a - b < 0 ? '<i class="dn">&minus;' + (b - a) + '</i>' : '<i>=</i>';
+      return '<button type="button" class="chg-t" data-theater="' + k + '">' + esc(k === 'middle_east' ? 'Middle East' : k === 'europe' ? 'Europe' : THEATERS[k].label) + ' <b>' + a + '</b>' + d + '</button>';
+    }).join('');
+    const top = Object.keys(THEATERS).map((k) => topEvents(today.filter((e) => e.theater === k), 1)[0]).filter(Boolean).map((e) => '<li><button type="button" class="chg-ev" data-id="' + esc(e.id) + '"><img class="evi" alt="" src="' + icon(e, false) + '">' +
+      esc(shortPlace(e.place)) + (e.claim_type === 'belligerent_claim' ? ' <span class="clm">claim</span>' : '') + '</button></li>').join('');
+    box.innerHTML = '<div class="chg-h"><b>' + (prev ? 'Since yesterday' : 'Today') + '</b><span class="kicker">' + esc(fmtDate(cur)) + (prev ? ' vs ' + esc(fmtDate(prev).replace(/, \d{4}$/, '')) : '') + '</span>' +
+      '<button type="button" class="chg-x" aria-label="Hide summary">&times;</button></div><div class="chg-row">' + per + '</div>' + (top ? '<ol class="chg-top">' + top + '</ol>' : '');
+    box.hidden = false;
+    box.querySelector('.chg-x').onclick = () => { box.hidden = true; box.dataset.closed = '1'; };
+    box.querySelectorAll('.chg-t').forEach((b) => b.onclick = () => setTheater(b.dataset.theater, true));
+    box.querySelectorAll('.chg-ev').forEach((b) => b.onclick = () => selectEvent(allEvents().find((x) => x.id === b.dataset.id), true));
+  }
+  $('slider').oninput = (e) => { setPlaying(false); setDate(Number(e.target.value)); };
+  $('dateSel').onchange = (e) => { setPlaying(false); setDate(state.dates.indexOf(e.target.value)); };
+  $('prev').onclick = () => { setPlaying(false); setDate(state.idx - 1); };
+  $('next').onclick = () => { setPlaying(false); setDate(state.idx + 1); };
+  // Timeline playback: steps through index.json's days on the existing slider, ~1.5 s per day.
+  let playT = null;
+  function setPlaying(on) {
+    clearInterval(playT); playT = null;
+    if (on && state.dates.length > 1) {
+      if (state.idx >= state.dates.length - 1) setDate(0);
+      playT = setInterval(() => { if (state.idx >= state.dates.length - 1) { setPlaying(false); return; } setDate(state.idx + 1); }, 1500);
+    }
+    const b = $('play'); b.setAttribute('aria-pressed', String(!!playT)); b.setAttribute('aria-label', playT ? 'Pause timeline' : 'Play timeline');
+  }
+  $('play').onclick = () => setPlaying(!playT);
   $('prevDays').onchange = (e) => { state.prevDays = e.target.checked; rebuildMarkers(); renderPanel(); };
   document.querySelectorAll('.tabs button').forEach((b) => b.onclick = () => setTab(b.dataset.tab));
   function setTab(t) {
@@ -286,6 +357,7 @@
   }
   function renderAbout() {
     $('pane-about').innerHTML = '<h2>About this tool</h2>' +
+      '<p><a class="srcbtn" href="methodology.html">How we source, grades and corrections log &rarr;</a></p>' +
       '<p>A daily, source-linked 3D globe of conflict events for Ukraine, the Middle East and Europe/NATO. Every marker links to the report it came from. Events are logged by hand from public reporting (ISW, GOV.UK, EUNAVFOR, Times of Israel, BBC, Guardian, AP, Reuters-linked outlets, Politico, Kyiv Independent, Interfax-Ukraine and others). No ACLED or other non-commercial datasets are used.</p>' +
       '<h3>Labels</h3><p class="kicker"><b style="color:#c9a227">CLAIM</b> statement by a party to the conflict, unverified &middot; <b>Independent assessment</b> analyst finding &middot; <b>Media report</b> &middot; <b>Official statement</b> from a non-belligerent body. Confidence (high / medium / low) reflects source quality and corroboration.</p>' +
       '<h3>Boundaries and labels</h3><p class="kicker">Country borders and names come from <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> 1:10m (public domain), using the default <b>de facto</b> view &mdash; who NE codes as administering a place today, not a legal recognition map. Solid pale lines are ordinary international land boundaries. <b>Dashed gold lines</b> are boundaries NE classifies as disputed, breakaway, a line of control, or indefinite, plus outlines of Crimea, the Golan Heights, the West Bank and Gaza, Kosovo, Northern Cyprus, Abkhazia, South Ossetia and Transnistria. In that de facto view Crimea is drawn with Russia; we dash its outline and label it &ldquo;Crimea (disputed)&rdquo;. NE still ships 2014-era Donetsk/Luhansk breakaway polygons; those are <b>not drawn</b>, because they are not a current front line. Province lines appear as you zoom in (Ukraine, Russia&rsquo;s border oblasts, Israel/Palestine, Lebanon, Syria, Iran, Estonia, Lithuania). Labels are collision-aware and thin out at globe scale. See <code>layers/README.md</code>.</p>' +
@@ -297,7 +369,7 @@
   }
 
   // ---------- event card ----------
-  function closeCard() { $('card').hidden = true; state.selected = null; ring.show = false; refreshSelectedIcon(); document.querySelectorAll('.ev.sel').forEach((b) => b.classList.remove('sel')); if (warLayers) warLayers.clearSite(); }
+  function closeCard() { $('card').hidden = true; state.selected = null; ring.show = false; refreshSelectedIcon(); document.querySelectorAll('.ev.sel').forEach((b) => b.classList.remove('sel')); if (warLayers) warLayers.clearSite(); writeHashSoon(); }
   function selectEvent(ev, fly) {
     if (!ev) return;
     if (warLayers) warLayers.clearSite();
@@ -306,7 +378,7 @@
     const ct = CLAIM[ev.claim_type] || CLAIM.media_report, cat = CATS[ev.category] || CATS.ground;
     const txtColor = '#0b1f3a';
     let h = '<button class="x" aria-label="Close card" type="button">&times;</button><h2>' + esc(ev.place) + '</h2>' +
-      '<div class="meta"><span class="pill" style="background:' + cat.color + ';color:' + txtColor + '">' + esc(cat.label) + '</span><span>' + esc(fmtDate(ev.date)) + '</span><span>' + esc(THEATERS[ev.theater].label) + '</span></div>' +
+      '<div class="meta"><span class="pill" style="background:' + KIND_COLOR[kindOf(ev)] + ';color:' + txtColor + '">' + esc(ev.category === 'strike' ? KIND_LABEL[kindOf(ev)] : cat.label) + '</span><span>' + esc(fmtDate(ev.date)) + '</span><span>' + esc(THEATERS[ev.theater].label) + '</span></div>' +
       '<p>' + esc(ev.summary) + '</p>' +
       '<span class="badge ' + ct.cls + '"><b>' + esc(ct.title) + '</b> &mdash; ' + esc(ct.text) + '<br><b>Claimed / reported by:</b> ' + esc((ev.claimed_by || []).join('; ')) + '</span>' +
       '<div class="meta"><span>Location: ' + esc(PREC[ev.location_precision] || ev.location_precision) + '</span><span>Confidence: <b>' + esc(ev.confidence) + '</b></span></div>';
@@ -316,16 +388,18 @@
     }
     h += '<a class="srcbtn" href="' + esc(safeUrl(ev.source_url)) + '" target="_blank" rel="noopener noreferrer">Source: ' + esc(ev.source_name) + ' &#8599;</a>';
     if (ev.extra_sources && ev.extra_sources.length) h += '<div class="kicker" style="margin-top:.4rem">Also: ' + ev.extra_sources.map((s) => '<a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + '</a>').join(' &middot; ') + '</div>';
-    h += '<div class="kicker" style="margin-top:.4rem">ID ' + esc(ev.id) + '</div>';
+    h += '<div class="cardfoot"><button type="button" class="copylink" data-ev="' + esc(ev.id) + '">Copy link</button><span class="kicker">ID ' + esc(ev.id) + '</span></div>';
     const card = $('card'); card.innerHTML = h; card.hidden = false; card.querySelector('.x').onclick = closeCard; card.scrollTop = 0;
     const r = PREC_RADIUS[ev.location_precision] || 5000;
     ring.position = C.Cartesian3.fromDegrees(ev.lon, ev.lat); ring.ellipse.semiMajorAxis = r; ring.ellipse.semiMinorAxis = r;
     ring.show = ev.location_precision !== 'exact';
     refreshSelectedIcon(); renderPanel();
     if (fly) flyEvent(ev);
+    writeHashSoon();
   }
   function pickId(p) {
     if (!C.defined(p)) return null;
+    if (Array.isArray(p.id)) { const evs = p.id.filter((e) => e && e.properties && e.properties.ev); if (evs.length) return { type: 'cluster', ents: evs }; }
     const fh = warFront && warFront.pick(p);
     if (fh) return { type: 'front', hit: fh };
     const sh = warSat && warSat.pick(p);
@@ -345,18 +419,32 @@
   // Several distinct things under the cursor -> a small chooser.
   function openHit(hit) {
     hideChooser();
+    if (hit.type === 'cluster') { openCluster(hit); return; }
     if (hit.type === 'event') { if (warLayers) warLayers.clearSite(); selectEvent(hit.ev, false); }
     else if (hit.type === 'front') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warFront.open(hit.hit); }
     else if (hit.type === 'site') { state.selected = null; ring.show = false; refreshSelectedIcon(); warLayers.openSite(hit.site); }
     else if (hit.type === 'sat') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warSat.open(hit.hit); }
   }
+  function openCluster(hit) {
+    const t = viewer.clock.currentTime, pts = hit.ents.map((e) => e.position.getValue(t)).filter(Boolean);
+    const bs = C.BoundingSphere.fromPoints(pts);
+    const camH = scene.globe.ellipsoid.cartesianToCartographic(viewer.camera.positionWC).height;
+    if (bs.radius < 3000 || camH < 120000) {   // stacked on one spot: list them instead of zooming forever
+      const hits = hit.ents.slice(0, 12).map((e) => ({ type: 'event', ev: e.properties.ev.getValue() }));
+      const w = C.SceneTransforms.worldToWindowCoordinates(scene, bs.center) || new C.Cartesian2(80, 80);
+      showChooser(hits, w); return;
+    }
+    viewer.camera.flyToBoundingSphere(bs, { offset: new C.HeadingPitchRange(0, C.Math.toRadians(-60), Math.max(bs.radius * 3.2, 60000)), duration: 1.2 });
+  }
   function hitKey(h) {
+    if (h.type === 'cluster') return 'cl:' + h.ents.map((e) => e.id).join(',');
     if (h.type === 'event') return 'ev:' + h.ev.id;
     if (h.type === 'site') return 'site:' + h.site.id;
     if (h.type === 'sat') return warSat.hitKey(h.hit);
     return 'fr:' + (warFront ? warFront.hitKey(h.hit) : '');
   }
   function hitLabel(h) {
+    if (h.type === 'cluster') return h.ents.length + ' events here (zoom in)';
     if (h.type === 'event') return 'Event: ' + h.ev.place;
     if (h.type === 'site') return 'Site: ' + h.site.name;
     if (h.type === 'sat') return warSat.hitLabel(h.hit);
@@ -391,12 +479,113 @@
   }, C.ScreenSpaceEventType.MOUSE_MOVE);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeCard(); hideChooser(); } });
 
+  // ---------- share links: #date=YYYY-MM-DD&event=ID&view=lon,lat,height[,heading,pitch] ----------
+  let hashReady = false;
+  function parseHash() {
+    const q = new URLSearchParams(location.hash.replace(/^#/, '')), o = {};
+    const d = q.get('date'); if (d && /^\d{4}-\d{2}-\d{2}$/.test(d)) o.date = d;
+    const e = q.get('event'); if (e && e.length < 120) o.event = e;
+    const v = (q.get('view') || '').split(',').map(Number);
+    if (v.length >= 3 && v.slice(0, 3).every(isFinite) && Math.abs(v[0]) <= 180 && Math.abs(v[1]) <= 90 && v[2] > 0) o.view = v;
+    const t = q.get('theater'); if (t && THEATERS[t]) o.theater = t;
+    return o;
+  }
+  function viewParam() {
+    const c = scene.globe.ellipsoid.cartesianToCartographic(viewer.camera.positionWC); if (!c) return null;
+    const f = (x, n) => Number(x.toFixed(n));
+    return [f(C.Math.toDegrees(c.longitude), 4), f(C.Math.toDegrees(c.latitude), 4), Math.round(c.height), (Math.round(C.Math.toDegrees(viewer.camera.heading) * 10) / 10) % 360, f(C.Math.toDegrees(viewer.camera.pitch), 1)].join(',');
+  }
+  function buildHash(extra) {
+    const q = new URLSearchParams();
+    q.set('date', state.dates[state.idx]);
+    const ev = extra && 'event' in extra ? extra.event : (state.selected && state.selected.id);
+    if (ev) q.set('event', ev);
+    const v = viewParam(); if (v) q.set('view', v);
+    return '#' + q.toString().replace(/%2C/g, ',').replace(/%3A/g, ':');
+  }
+  function writeHash() { if (!hashReady) return; const h = buildHash(); if (h !== location.hash) history.replaceState(null, '', h); }
+  let hashT = null; const writeHashSoon = () => { clearTimeout(hashT); hashT = setTimeout(writeHash, 350); };
+  viewer.camera.moveEnd.addEventListener(writeHashSoon);
+  function applyView(v) {
+    viewer.camera.setView({ destination: C.Cartesian3.fromDegrees(v[0], v[1], v[2]),
+      orientation: { heading: C.Math.toRadians(isFinite(v[3]) ? v[3] : 0), pitch: C.Math.toRadians(isFinite(v[4]) ? v[4] : -90), roll: 0 } });
+  }
+  async function applyHash(o) {
+    if (o.theater) setTheater(o.theater, false);
+    let ev = null;
+    if (o.event && !o.event.startsWith('fl:')) ev = allEvents().find((x) => x.id === o.event) || null;
+    const d = o.date && state.dates.includes(o.date) ? o.date : (ev ? ev.date : null);
+    if (d && d !== state.dates[state.idx]) setDate(state.dates.indexOf(d));
+    if (o.view) applyView(o.view);
+    if (ev) selectEvent(ev, !o.view);
+    else if (o.event && o.event.startsWith('fl:') && warFront) { await warFront.ready; warFront.openById(o.event.slice(3)); }
+    else if (!o.view && o.theater) flyTheater(o.theater, true);
+  }
+  window.addEventListener('hashchange', () => { if (location.hash !== buildHash()) applyHash(parseHash()); });
+  async function copyText(t) {
+    try { await navigator.clipboard.writeText(t); return true; } catch (e) {
+      const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+      let ok = false; try { ok = document.execCommand('copy'); } catch (e2) { ok = false; } ta.remove(); return ok;
+    }
+  }
+  $('card').addEventListener('click', async (e) => {
+    const b = e.target.closest('.copylink'); if (!b) return;
+    const url = location.href.split('#')[0] + buildHash({ event: b.dataset.ev });
+    const ok = await copyText(url);
+    b.textContent = ok ? 'Link copied' : 'Copy failed'; b.dataset.url = url; setTimeout(() => { b.textContent = 'Copy link'; }, 2200);
+    if (!ok) toast(url);
+  });
+
+  // ---------- mobile (<700px): draggable bottom sheets for the panel and cards; lighter rendering ----------
+  const mobileMQ = window.matchMedia('(max-width:700px)');
+  const isMobile = () => mobileMQ.matches;
+  function sheetStops() { const H = window.innerHeight; return [128, Math.round(H * 0.5), Math.round(H * 0.88)]; }
+  function setSheet(el, h) { el.style.setProperty('--sheet-h', h + 'px'); el.dataset.h = h; }
+  function makeSheet(el, startIdx) {
+    let y0 = 0, h0 = 0, drag = false, moved = false;
+    el.addEventListener('pointerdown', (e) => {
+      if (!isMobile()) return;
+      const r = el.getBoundingClientRect(); if (e.clientY - r.top > 30) return;   // only the handle strip drags
+      drag = true; moved = false; y0 = e.clientY; h0 = Number(el.dataset.h) || sheetStops()[startIdx]; el.classList.add('dragging'); el.setPointerCapture(e.pointerId); e.preventDefault();
+    });
+    el.addEventListener('pointermove', (e) => { if (!drag) return; const dy = y0 - e.clientY; if (Math.abs(dy) > 4) moved = true;
+      setSheet(el, Math.max(70, Math.min(sheetStops()[2], h0 + dy))); });
+    const end = () => { if (!drag) return; drag = false; el.classList.remove('dragging');
+      const st = sheetStops(), cur = Number(el.dataset.h);
+      if (!moved) { setSheet(el, cur < st[1] ? st[1] : st[0]); return; }   // tap on the handle toggles peek / half
+      if (el.id === 'card' && cur < 100) { closeCard(); return; }
+      setSheet(el, st.reduce((a, b) => Math.abs(b - cur) < Math.abs(a - cur) ? b : a)); };
+    el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end);
+    setSheet(el, sheetStops()[startIdx]);
+  }
+  makeSheet($('panel'), 0); makeSheet($('card'), 1);
+  $('voToggle').onclick = () => { const on = !document.body.classList.contains('vo-open'); document.body.classList.toggle('vo-open', on); $('voToggle').setAttribute('aria-expanded', String(on)); };
+  new MutationObserver(() => { if (isMobile() && !$('card').hidden) setSheet($('card'), sheetStops()[1]); }).observe($('card'), { attributes: true, attributeFilter: ['hidden'] });
+  if (isMobile()) {
+    scene.globe.maximumScreenSpaceError = 4;          // coarser terrain/imagery tiles
+    viewer.useBrowserRecommendedResolution = true;    // render at CSS pixels, not device pixels
+    viewer.resolutionScale = window.devicePixelRatio >= 2 ? 0.9 : 1;
+    scene.fog.density = 3.0e-4;
+    markers.clustering.pixelRange = 40;
+    const sv = $('sitesOn'); if (sv) sv.checked = false;   // fewer labels by default
+  }
+
+  // ---------- "Updated X hours ago" badge from index.json ----------
+  function renderUpdated() {
+    const el = $('updated'), t = Date.parse(state.updated || ''); if (!el || !isFinite(t)) return;
+    const m = Math.max(0, Math.round((Date.now() - t) / 60000));
+    const txt = m < 2 ? 'just now' : m < 60 ? m + ' min ago' : m < 48 * 60 ? Math.round(m / 60) + (Math.round(m / 60) === 1 ? ' hour ago' : ' hours ago') : Math.round(m / 1440) + ' days ago';
+    el.textContent = 'Updated ' + txt; el.title = 'Data last published ' + new Date(t).toLocaleString('en-US', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'America/New_York' }) + ' ET';
+    el.classList.toggle('stale', m > 18 * 60); el.hidden = false;
+  }
+
   // ---------- data ----------
   async function load() {
     buildFilters(); renderAbout(); flyTheater('ukraine', true);
     try {
       const idx = await (await fetch('data/index.json', { cache: 'no-cache' })).json();
       state.dates = idx.dates.slice().sort();
+      state.updated = idx.updated; renderUpdated(); setInterval(renderUpdated, 60000);
       await Promise.all(state.dates.map(async (d) => { state.days[d] = await (await fetch('data/' + d + '.json', { cache: 'no-cache' })).json(); }));
     } catch (e) { toast('Could not load data: ' + e.message); return; }
     const sel = $('dateSel'); state.dates.forEach((d) => sel.add(new Option(fmtDate(d), d)));
@@ -407,8 +596,10 @@
     if (qt && THEATERS[qt]) { setTheater(qt, false); flyTheater(qt, true); }
     await initTerrain();
     rebuildMarkers();
+    const hs = parseHash();
     if (window.WarLayers) {
       warLayers = window.WarLayers.init(viewer, { toast: toast, onSiteOpen: function () { /* event card replaced */ } });
+      if (isMobile()) warLayers.setSites(false);
     }
     if (window.WarFront) {
       warFront = window.WarFront.init(viewer, { toast: toast });
@@ -416,8 +607,10 @@
     if (window.WarSat) {
       warSat = window.WarSat.init(viewer, { toast: toast });
     }
+    if (hs.date || hs.event || hs.view || hs.theater) await applyHash(hs);
+    hashReady = true; writeHash();
     window.__ready = true;
   }
-  window.__app = { openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; } };
+  window.__app = { setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; } };
   load();
 })();
