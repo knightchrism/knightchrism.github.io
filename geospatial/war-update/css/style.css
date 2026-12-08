@@ -211,3 +211,45 @@ img.evi{width:18px;height:18px;flex:none;vertical-align:middle}
 /* polish: front line */
 .fllegend .tri{display:inline-block;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;border-bottom:9px solid #ffd23f}
 .flchg{color:#ffd23f;font-weight:700}
+/* polish: mobile (<700px) - full-height map, draggable bottom sheets, 44px tap targets */
+@media (max-width:700px){
+  #main{position:relative}
+  #mapwrap{flex:1 1 auto}
+  #panel,#card{position:fixed;left:0;right:0;bottom:0;top:auto;width:auto;height:88dvh;max-height:none;z-index:9;border-radius:14px 14px 0 0;
+    border:1px solid var(--gold);border-bottom:0;background:rgba(7,21,42,.98);box-shadow:0 -6px 24px rgba(0,0,0,.5);
+    transform:translateY(calc(88dvh - var(--sheet-h, 128px)));transition:transform .22s ease;padding-top:26px;overflow:hidden}
+  #panel.dragging,#card.dragging{transition:none}
+  #panel::before,#card::before{content:"";position:absolute;top:9px;left:50%;width:44px;height:5px;margin-left:-22px;border-radius:3px;background:var(--muted);opacity:.8}
+  #panel .pane{overflow:auto;max-height:calc(var(--sheet-h, 128px) - 26px - 48px);padding-bottom:1rem}
+  #card{padding:26px .9rem .9rem;overflow:auto;z-index:10;bottom:0!important;left:0!important;right:0!important}
+  #card[hidden]{display:none}
+  .tabs button,.tbtn,.datebar button,.chip,.copylink,.chg-t,#card .x,.flinfo,#pickMenu button,.ev{min-height:44px}
+  .datebar button{width:44px;height:44px;font-size:.85rem}
+  .tbtn{padding:.3rem .75rem}
+  .chip{padding:.2rem .6rem .2rem .45rem}
+  #card .x{width:44px;height:44px;top:.2rem;right:.2rem}
+  #viewopts label{min-height:36px}
+  .theaters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .trust{font-size:.66rem}
+  .changes{top:3.6rem}
+  #legend,#flLegend,.cesium-viewer-bottom{bottom:136px}
+  .gk-home{bottom:140px}
+  #toast{bottom:150px}
+}
+.votoggle{display:none}
+@media (max-width:700px){
+  .votoggle{display:block;background:transparent;border:0;color:var(--gold);font-weight:700;font-size:.74rem;min-height:40px;padding:0 .3rem;text-align:right}
+  body:not(.vo-open) #viewopts > :not(#voToggle){display:none}
+  body:not(.vo-open) #legend,body:not(.vo-open) #flLegend{display:none}
+  #viewopts{padding:.1rem .45rem;max-width:62%}
+  .tbtn{white-space:nowrap;flex:none}
+  #panel,#card{background:#07152a}
+  .chg-h .kicker{display:none}
+  .changes{left:.4rem;right:auto;width:auto;max-width:calc(100% - 9.5rem);top:3.5rem}
+}
+@media (max-width:700px){
+  #viewopts{top:.55rem!important;bottom:auto!important;max-height:calc(100% - 200px);overflow:auto}
+  .chg-row{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}
+  .chg-t{flex:none;padding:.1rem .45rem}
+  .changes{max-width:calc(100% - 10rem)}
+}

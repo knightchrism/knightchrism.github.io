@@ -536,6 +536,40 @@
     if (!ok) toast(url);
   });
 
+  // ---------- mobile (<700px): draggable bottom sheets for the panel and cards; lighter rendering ----------
+  const mobileMQ = window.matchMedia('(max-width:700px)');
+  const isMobile = () => mobileMQ.matches;
+  function sheetStops() { const H = window.innerHeight; return [128, Math.round(H * 0.5), Math.round(H * 0.88)]; }
+  function setSheet(el, h) { el.style.setProperty('--sheet-h', h + 'px'); el.dataset.h = h; }
+  function makeSheet(el, startIdx) {
+    let y0 = 0, h0 = 0, drag = false, moved = false;
+    el.addEventListener('pointerdown', (e) => {
+      if (!isMobile()) return;
+      const r = el.getBoundingClientRect(); if (e.clientY - r.top > 30) return;   // only the handle strip drags
+      drag = true; moved = false; y0 = e.clientY; h0 = Number(el.dataset.h) || sheetStops()[startIdx]; el.classList.add('dragging'); el.setPointerCapture(e.pointerId); e.preventDefault();
+    });
+    el.addEventListener('pointermove', (e) => { if (!drag) return; const dy = y0 - e.clientY; if (Math.abs(dy) > 4) moved = true;
+      setSheet(el, Math.max(70, Math.min(sheetStops()[2], h0 + dy))); });
+    const end = () => { if (!drag) return; drag = false; el.classList.remove('dragging');
+      const st = sheetStops(), cur = Number(el.dataset.h);
+      if (!moved) { setSheet(el, cur < st[1] ? st[1] : st[0]); return; }   // tap on the handle toggles peek / half
+      if (el.id === 'card' && cur < 100) { closeCard(); return; }
+      setSheet(el, st.reduce((a, b) => Math.abs(b - cur) < Math.abs(a - cur) ? b : a)); };
+    el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end);
+    setSheet(el, sheetStops()[startIdx]);
+  }
+  makeSheet($('panel'), 0); makeSheet($('card'), 1);
+  $('voToggle').onclick = () => { const on = !document.body.classList.contains('vo-open'); document.body.classList.toggle('vo-open', on); $('voToggle').setAttribute('aria-expanded', String(on)); };
+  new MutationObserver(() => { if (isMobile() && !$('card').hidden) setSheet($('card'), sheetStops()[1]); }).observe($('card'), { attributes: true, attributeFilter: ['hidden'] });
+  if (isMobile()) {
+    scene.globe.maximumScreenSpaceError = 4;          // coarser terrain/imagery tiles
+    viewer.useBrowserRecommendedResolution = true;    // render at CSS pixels, not device pixels
+    viewer.resolutionScale = window.devicePixelRatio >= 2 ? 0.9 : 1;
+    scene.fog.density = 3.0e-4;
+    markers.clustering.pixelRange = 40;
+    const sv = $('sitesOn'); if (sv) sv.checked = false;   // fewer labels by default
+  }
+
   // ---------- "Updated X hours ago" badge from index.json ----------
   function renderUpdated() {
     const el = $('updated'), t = Date.parse(state.updated || ''); if (!el || !isFinite(t)) return;
@@ -565,6 +599,7 @@
     const hs = parseHash();
     if (window.WarLayers) {
       warLayers = window.WarLayers.init(viewer, { toast: toast, onSiteOpen: function () { /* event card replaced */ } });
+      if (isMobile()) warLayers.setSites(false);
     }
     if (window.WarFront) {
       warFront = window.WarFront.init(viewer, { toast: toast });
