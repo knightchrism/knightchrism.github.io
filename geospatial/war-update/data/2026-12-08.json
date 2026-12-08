@@ -1,0 +1,391 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T06:20:00-05:00",
+ "briefs": {
+  "ukraine": {
+   "headline": "129 drones overnight, 96 downed; Poltava apartment block hit, man killed in Kherson, Chernihiv loses power; 102 clashes on Dec 7, Kostiantynivka busiest; Netherlands pledges €350M; Zelensky at Helsinki shelter summit",
+   "text": [
+    "Ukraine's Air Force said Russia launched 129 drones (76 jet-powered) overnight into Dec 8 and that 96 were downed or suppressed, with hits at 15 locations. A drone hit an apartment building in Poltava (local authorities: over 200 apartments damaged, eight injured), a man was killed in an industrial area of Kherson, and Chernihiv lost electricity after strikes on energy infrastructure. Kyiv Independent, citing local authorities, put the past day's toll at 7 killed and 49 injured nationwide. Russia's MoD claimed 59 Ukrainian drones were downed over Russian regions and the Black Sea overnight.",
+    "Front: the General Staff reported 102 combat engagements on Dec 7. The Kostiantynivka (13), Lyman (10) and Sloviansk (9) directions were the busiest, and no assaults were reported on the Kupiansk, Kramatorsk, Orikhiv or Prydniprovske directions. ISW's Dec 7 assessment focused on Commander-in-Chief Drapatyi's statement that Ukrainian casualties are down 25% since July, and on Ukraine's strike campaigns against Russian logistics. It reported no major front-line change in the excerpt reviewed. ISW's Dec 8 assessment was not out yet.",
+    "Aid and diplomacy: the Netherlands announced €350 million for NATO's PURL mechanism, with a focus on air defense. Finland pledged €10 million to the Civil Protection Shelter Coalition at the Dec 8 Helsinki summit, where Zelensky said Ukraine needs at least 1,200 mobile shelters this winter."
+   ],
+   "sources": [
+    {
+     "name": "Hromadske, Dec 8 2026",
+     "url": "https://hromadske.ua/en/war/275688-russian-drones-hit-apartment-building-in-poltava-kill-man-in-kherson"
+    },
+    {
+     "name": "Kyiv Independent, Dec 8 2026",
+     "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/"
+    },
+    {
+     "name": "Ukrainian General Staff, Dec 8 2026",
+     "url": "https://www.zsu.gov.ua/en/news/situation-update-as-of-8-am-december-8-2026"
+    },
+    {
+     "name": "ISW/CTP, Dec 7 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-7-2026"
+    }
+   ]
+  },
+  "middle_east": {
+   "headline": "Houthis say Saudi airstrikes intensify on Sanaa and Mocha; local media report strike on Gaza hospital medicine tent; ISW says Hezbollah protests are shrinking",
+   "text": [
+    "Houthi-run media said a new wave of Saudi-led coalition airstrikes on Dec 8 hit commercial, industrial and telecoms sites in Sanaa and Taiz. They said one person was killed and 10 wounded at a poultry plant in Sanaa, Mocha's port and airport were struck repeatedly, and Houthi forces shot down five Saudi drones. These are Houthi claims and have not been independently verified. The coalition had not commented in the sources reviewed.",
+    "Gaza: local media reported an Israeli drone strike on a medicine-storage tent at Shuhada al-Aqsa Hospital in Deir al-Balah that injured three people (single outlet, low confidence). ISW-CTP's Dec 7 Iran Update assessed that pro-Hezbollah protests in Lebanon are smaller than in Dec 1–4. It also found no evidence that Iran has fielded the networked missiles the IRGC claims. No new Iran–Israel or Iran–US strikes were found in this window."
+   ],
+   "sources": [
+    {
+     "name": "Xinhua, Dec 8 2026",
+     "url": "https://english.news.cn/20261208/fad312713e234295a6f4d9d387149633/c.html"
+    },
+    {
+     "name": "Saba (Houthi-run), Dec 8 2026",
+     "url": "https://www.saba.ye/en/news3853549.htm"
+    },
+    {
+     "name": "ISW-CTP Iran Update, Dec 7 2026",
+     "url": "https://understandingwar.org/research/middle-east/iran-update-december-7-2026/"
+    }
+   ]
+  },
+  "europe": {
+   "headline": "Rutte: NATO's eastern posture is not on the table in Ukraine peace talks",
+   "text": [
+    "NATO Secretary General Mark Rutte said on Dec 7 that Russia's demand for NATO to pull forces back from its eastern members is 'absolutely unacceptable' and that NATO infrastructure and posture are not under consideration in Ukraine peace talks. No new NATO airspace violations or Baltic incidents were found in this window. Otherwise quiet."
+   ],
+   "sources": [
+    {
+     "name": "Reuters via Investing.com, Dec 7 2026",
+     "url": "https://www.investing.com/news/world-news/natos-eastern-positions-not-up-for-discussion-in-any-peace-talks-rutte-says-5071540"
+    }
+   ]
+  }
+ },
+ "external_links": {
+  "ukraine": [
+   {
+    "name": "ISW control-of-terrain map, Dec 7 2026",
+    "url": "https://understandingwar.org/map/assessed-control-of-terrain-in-the-russo-ukrainian-war-december-7-2026-at-130-pm-et/"
+   },
+   {
+    "name": "DeepState map (external, not embedded)",
+    "url": "https://deepstatemap.live"
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-08-ukr-01",
+   "date": "2026-12-08",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 49,
+   "lon": 31.3,
+   "location_precision": "country",
+   "place": "Ukraine (nationwide; placeholder marker)",
+   "summary": "Ukraine's Air Force said Russia launched 129 drones overnight into Dec 8, including 76 jet-powered drones plus Gerbera and Parodiya decoys. It said 96 were downed or suppressed by 08:00 Kyiv time, with hits at 15 locations and falling debris at eight.",
+   "claimed_by": [
+    "Ukrainian Air Force (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Hromadske, Dec 8 2026",
+   "source_url": "https://hromadske.ua/en/war/275688-russian-drones-hit-apartment-building-in-poltava-kill-man-in-kherson",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Ukrainska Pravda, Dec 8 2026",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066587/"
+    }
+   ],
+   "elev_m": 145
+  },
+  {
+   "id": "2026-12-08-ukr-02",
+   "date": "2026-12-08",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.5883,
+   "lon": 34.5514,
+   "location_precision": "city",
+   "place": "Poltava (marker at city)",
+   "summary": "A Russian drone hit an apartment building in Poltava overnight into Dec 8. Emergency workers rescued eight people, and five were injured, including a child. Kyiv Independent, citing local authorities, reported over 200 apartments damaged and eight people injured.",
+   "claimed_by": [
+    "Ukrainian local authorities (as reported by Hromadske and Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent, Dec 8 2026",
+   "source_url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "Hromadske, Dec 8 2026",
+     "url": "https://hromadske.ua/en/war/275688-russian-drones-hit-apartment-building-in-poltava-kill-man-in-kherson"
+    }
+   ],
+   "elev_m": 136
+  },
+  {
+   "id": "2026-12-08-ukr-03",
+   "date": "2026-12-08",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 46.6354,
+   "lon": 32.6169,
+   "location_precision": "city",
+   "place": "Kherson (marker at city; industrial area)",
+   "summary": "Russian drones struck an industrial area of Kherson around midnight into Dec 8 and killed a 52-year-old man at his workplace, according to Hromadske citing local authorities. Governor Prokudin said Russian attacks on Kherson and 21 other settlements over the past day killed one person and injured six.",
+   "claimed_by": [
+    "Kherson Oblast authorities (as reported by Hromadske and Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Hromadske, Dec 8 2026",
+   "source_url": "https://hromadske.ua/en/war/275688-russian-drones-hit-apartment-building-in-poltava-kill-man-in-kherson",
+   "confidence": "medium",
+   "terrain_note": "Kherson sits on the right bank of the Dnipro, directly across the river from Russian-held territory, so it is within drone and artillery range.",
+   "elev_m": 28
+  },
+  {
+   "id": "2026-12-08-ukr-04",
+   "date": "2026-12-08",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 51.4982,
+   "lon": 31.2893,
+   "location_precision": "city",
+   "place": "Chernihiv (marker at city)",
+   "summary": "Chernihiv lost electricity and suspended trolleybus service after strikes. Regional Governor Viacheslav Chaus said Russian forces had targeted energy infrastructure over the past 24 hours. A strike also set fire to a disused school in a village in the oblast.",
+   "claimed_by": [
+    "Chernihiv Oblast Governor Viacheslav Chaus (as reported by Hromadske)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Hromadske, Dec 8 2026",
+   "source_url": "https://hromadske.ua/en/war/275688-russian-drones-hit-apartment-building-in-poltava-kill-man-in-kherson",
+   "confidence": "medium",
+   "elev_m": 130
+  },
+  {
+   "id": "2026-12-08-ukr-05",
+   "date": "2026-12-08",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.5277,
+   "lon": 37.7069,
+   "location_precision": "region",
+   "place": "Kostiantynivka direction, Donetsk Oblast (marker at Kostiantynivka)",
+   "summary": "Ukraine's General Staff reported 102 combat engagements on Dec 7. The busiest directions were Kostiantynivka (13 attacks), Lyman (10, toward Borova and Lyman and near Kolodiazi and Zarichne) and Sloviansk (9, near Yampil and toward Ozerne and Pyskunivka). It reported 256 glide bombs dropped and no assaults on the Kupiansk, Kramatorsk, Orikhiv or Prydniprovske directions.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff, Dec 8 2026",
+   "source_url": "https://www.zsu.gov.ua/en/news/situation-update-as-of-8-am-december-8-2026",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Ukrainska Pravda, Dec 8 2026",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066595/"
+    }
+   ],
+   "elev_m": 94
+  },
+  {
+   "id": "2026-12-08-ukr-06",
+   "date": "2026-12-08",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "location_precision": "country",
+   "place": "Ukraine (assessment; placeholder marker at Kyiv)",
+   "summary": "ISW's Dec 7 assessment highlighted Commander-in-Chief Mykhailo Drapatyi's Dec 6 statement that Ukrainian casualties are down 25% since July. It also assessed that Ukraine's intermediate-range strikes on Russian logistics and drone operators are setting conditions for local counteroffensives. Drapatyi said strikes on logistics in occupied Crimea and the land corridor will continue, and that Starshield restrictions mean two or three drones are now needed per rear-area target.",
+   "claimed_by": [
+    "ISW/CTP (assessment)",
+    "Gen. Mykhailo Drapatyi (claim, as cited by ISW)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW/CTP, Dec 7 2026",
+   "source_url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-7-2026",
+   "confidence": "medium",
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-08-ukr-07",
+   "date": "2026-12-08",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 51.672,
+   "lon": 39.1843,
+   "location_precision": "region",
+   "place": "Western and southern Russia (placeholder marker at Voronezh)",
+   "summary": "Russia's Ministry of Defence claimed its air defenses downed 59 Ukrainian fixed-wing drones overnight into Dec 8. It listed Belgorod, Voronezh, Kursk, Rostov, Ryazan, Samara, Saratov and Ulyanovsk oblasts, Krasnodar Krai, Tatarstan and the Black Sea. It gave no details of damage.",
+   "claimed_by": [
+    "Russian Ministry of Defence (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kommersant, Dec 8 2026",
+   "source_url": "https://www.kommersant.ru/doc/9165796",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Vedomosti, Dec 8 2026",
+     "url": "https://www.vedomosti.ru/politics/news/2026/12/08/1418844-nad-rossiei-sbili"
+    }
+   ],
+   "elev_m": 153
+  },
+  {
+   "id": "2026-12-08-ukr-08",
+   "date": "2026-12-08",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 52.0705,
+   "lon": 4.3007,
+   "location_precision": "city",
+   "place": "The Hague, Netherlands (marker at city)",
+   "summary": "Dutch Defence Minister Dilan Yesilgoz-Zegerius announced on Dec 7 a €350 million (about $380 million) military aid package for Ukraine. It goes through NATO's PURL mechanism for US-made weapons, and she said air defense is a priority this winter.",
+   "claimed_by": [
+    "Dutch Ministry of Defence"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Kyiv Independent, Dec 8 2026",
+   "source_url": "https://kyivindependent.com/we-will-not-leave-ukrainians-out-in-the-cold-netherlands-to-provide-380-million-in-military-aid-to-ukraine/",
+   "confidence": "high",
+   "elev_m": 3
+  },
+  {
+   "id": "2026-12-08-ukr-09",
+   "date": "2026-12-08",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 60.1699,
+   "lon": 24.9384,
+   "location_precision": "city",
+   "place": "Helsinki, Finland (marker at city)",
+   "summary": "At the Dec 8 Helsinki summit of the Civil Protection Shelter Coalition for Ukraine, Finnish PM Petteri Orpo announced a new €10 million pledge for mobile shelters and protective containers for rescue workers. President Zelensky attended and said Ukraine needs at least 1,200 mobile shelters this winter.",
+   "claimed_by": [
+    "Finnish Prime Minister Petteri Orpo",
+    "President Zelensky (statement)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Ukrinform, Dec 8 2026",
+   "source_url": "https://www.ukrinform.net/rubric-society/4192936-shelter-coalition-finland-allocates-eur-10m-to-protect-civilians-in-ukraine.html",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "UATV, Dec 8 2026",
+     "url": "https://uatv.ua/en/ukraine-needs-at-least-1-200-mobile-shelters-as-soon-as-this-winter-zelenskyy-tells-civil-protection-coalition-summit-in-finland-says-kyiv-wants-to-adopt-finnish-shelter-standards/"
+    }
+   ],
+   "elev_m": 10
+  },
+  {
+   "id": "2026-12-08-mea-01",
+   "date": "2026-12-08",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 15.3694,
+   "lon": 44.191,
+   "location_precision": "city",
+   "place": "Sanaa, Yemen (marker at city)",
+   "summary": "Houthi-run Al-Masirah said a new wave of Saudi-led coalition airstrikes on Dec 8 hit commercial, industrial and telecoms sites in Sanaa and other provinces. It said one person was killed and 10 wounded at a poultry processing facility in northern Sanaa. Saba, quoting a Houthi military source, said Houthi forces shot down five Saudi drones. These are Houthi claims, not independently verified.",
+   "claimed_by": [
+    "Houthi-run Al-Masirah / Saba (claim, as reported by Xinhua)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Xinhua, Dec 8 2026",
+   "source_url": "https://english.news.cn/20261208/fad312713e234295a6f4d9d387149633/c.html",
+   "confidence": "medium",
+   "elev_m": 2264
+  },
+  {
+   "id": "2026-12-08-mea-02",
+   "date": "2026-12-08",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 13.3203,
+   "lon": 43.2495,
+   "location_precision": "town",
+   "place": "Mocha (al-Mukha), Taiz Governorate, Yemen",
+   "summary": "Houthi-run Saba said Saudi-led coalition aircraft struck Mocha's port and airport more than 40 times on Dec 8. Houthi-affiliated outlets also reported six civilians killed in Mocha. Both are Houthi claims and are not independently verified.",
+   "claimed_by": [
+    "Houthi-run Saba (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Saba (Houthi-run), Dec 8 2026",
+   "source_url": "https://www.saba.ye/en/news3853549.htm",
+   "confidence": "low",
+   "terrain_note": "Mocha is a Red Sea port on the coastal plain about 80 km north of the Bab el-Mandeb strait, which Houthi forces recently took control of.",
+   "extra_sources": [
+    {
+     "name": "Xinhua, Dec 8 2026",
+     "url": "https://english.news.cn/20261208/fad312713e234295a6f4d9d387149633/c.html"
+    }
+   ],
+   "elev_m": 4
+  },
+  {
+   "id": "2026-12-08-mea-03",
+   "date": "2026-12-08",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 31.4176,
+   "lon": 34.3507,
+   "location_precision": "town",
+   "place": "Shuhada al-Aqsa Hospital, Deir al-Balah, Gaza (marker at town)",
+   "summary": "Ilke News Agency, citing local media, reported an Israeli drone strike on Dec 8 on a tent used for medicine storage inside Shuhada al-Aqsa Hospital in Deir al-Balah, injuring three people. The IDF had not commented in the sources reviewed.",
+   "claimed_by": [
+    "Gaza local media (as reported by Ilke News Agency)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Ilke News Agency, Dec 8 2026",
+   "source_url": "https://ilkha.com/english/world/israeli-drone-strike-hits-medicine-warehouse-at-gaza-hospital-injuring-three-558454",
+   "confidence": "low",
+   "elev_m": 23
+  },
+  {
+   "id": "2026-12-08-mea-04",
+   "date": "2026-12-08",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "location_precision": "city",
+   "place": "Beirut, Lebanon (marker at city)",
+   "summary": "ISW-CTP's Dec 7 Iran Update assessed that Hezbollah is trying to portray Lebanon's government as corrupt and sectarian, and that its protests in Beirut, southern Lebanon and the Bekaa are smaller than in Dec 1–4. It also assessed that IRGC claims of networked cruise missiles signal intent to improve mass-fire capabilities, but found no evidence Iran has tested or fielded them.",
+   "claimed_by": [
+    "ISW-CTP (assessment)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW-CTP Iran Update, Dec 7 2026",
+   "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-7-2026/",
+   "confidence": "medium",
+   "elev_m": 44
+  },
+  {
+   "id": "2026-12-08-eur-01",
+   "date": "2026-12-08",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "location_precision": "city",
+   "place": "Brussels (marker at city; NATO HQ)",
+   "summary": "NATO Secretary General Mark Rutte said on Dec 7 that Russia's demand for NATO to withdraw forces from its eastern members was 'absolutely unacceptable'. He said NATO's infrastructure and posture are not under consideration in Ukraine peace talks, and that Russia is 'not willing to really engage in peace talks'.",
+   "claimed_by": [
+    "NATO Secretary General Mark Rutte"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Reuters via Investing.com, Dec 7 2026",
+   "source_url": "https://www.investing.com/news/world-news/natos-eastern-positions-not-up-for-discussion-in-any-peace-talks-rutte-says-5071540",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "TVP World, Dec 7 2026",
+     "url": "https://tvpworld.com/96931507/rutte-natos-eastern-positions-not-up-for-discussion-in-any-peace-talks"
+    }
+   ],
+   "elev_m": 73
+  }
+ ]
+}
