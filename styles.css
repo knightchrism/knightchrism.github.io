@@ -1139,3 +1139,47 @@ a.btn-call:hover {
 /* Site-wide development note */
 .devnote{background:#c9a227;color:#0b1f3a;text-align:center;font-size:.875rem;font-weight:600;line-height:1.4;padding:.4em .8em;letter-spacing:.01em}
 @media print{.devnote{display:none}}
+
+/* Map Catalog top-nav link (review/map-catalog) */
+.nav nav>a.navcat{display:inline-flex;align-items:center;padding:8px;border-radius:8px;white-space:nowrap}
+.nav nav>a.navcat[aria-current="page"]{color:#c9a227;text-decoration:underline;text-decoration-color:#c9a227;text-decoration-thickness:2px;text-underline-offset:.28em}
+/* Keep the desktop nav on one row with the extra links (Map Catalog + Open-Source GIS): tighter gaps 760-1359px */
+@media (min-width:760px) and (max-width:1359.98px){
+.nav nav{gap:4px 8px}
+.nav .navdd-btn{padding-left:5px;padding-right:5px}
+.nav nav>a.navcat{padding-left:5px;padding-right:5px}
+.nav nav>.btn.btn-sm{padding-left:12px;padding-right:12px}
+}
+/* 960-1179px: slightly tighter link tracking and smaller CTA so all nav items stay on one row */
+@media (min-width:960px) and (max-width:1179.98px){
+.nav nav>.navdd>.navdd-btn,.nav nav>a.navcat,.nav .btn.nav-login{letter-spacing:.05em}
+.nav nav>.btn.btn-sm:not(.nav-login){padding-left:10px;padding-right:10px}
+.nav:not(.nav-home) .brand{flex-shrink:0}
+.nav .navin{padding-left:16px;padding-right:16px}
+.navin{gap:8px}
+}
+@media (max-width:759.98px){.nav.has-toggle nav>a.navcat{display:flex;width:100%;padding:12px 4px;border-radius:0}}
+
+/* review/map-catalog: use the hamburger menu below 1280px so the mid-size nav (now with Map Catalog + Open-Source GIS) never wraps or overlaps the logo */
+@media (min-width:760px) and (max-width:1279.98px){
+.navin{flex-wrap:nowrap;min-height:60px;padding-top:0;padding-bottom:0}
+.navtoggle{display:inline-flex;flex-direction:column;justify-content:center;gap:5px;width:44px;height:44px;padding:10px;margin-right:-8px;background:none;border:0;border-radius:8px;cursor:pointer}
+.navtoggle span{display:block;height:2px;width:24px;background:#fff;border-radius:2px;transition:transform .2s,opacity .2s}
+.navtoggle:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.nav.open .navtoggle span:nth-child(1){transform:translateY(7px) rotate(45deg)}.nav.open .navtoggle span:nth-child(2){opacity:0}.nav.open .navtoggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+.nav.has-toggle nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;gap:0;padding:8px clamp(16px,4vw,28px) 16px;background:var(--navy);border-bottom:3px solid var(--gold);box-shadow:0 12px 24px rgba(0,0,0,.25);font-size:1.05rem}
+.nav.has-toggle.open nav{display:flex}
+.nav.has-toggle nav a{padding:12px 4px;border-bottom:1px solid rgba(255,255,255,.08)}
+.nav.has-toggle nav .btn-sm{display:flex;width:100%;margin-top:12px;padding:.7em 20px;border:1px solid #c9a227;text-align:center;justify-content:center}
+.nav.has-toggle nav .navdd{display:block;width:100%;position:static}
+.nav.has-toggle nav .navdd-btn{width:100%;justify-content:space-between;padding:12px 4px;border-radius:0;border-bottom:1px solid rgba(255,255,255,.08);color:#dbe4f3}
+.nav.has-toggle nav .navdd-btn:hover,.nav.has-toggle nav .navdd.open .navdd-btn{color:#fff}
+.nav.has-toggle nav .navdd-panel{position:static;left:auto;right:auto;min-width:0;max-width:none;width:100%;margin:0 0 8px;box-shadow:none;border:1px solid rgba(255,255,255,.1);background:rgba(8,20,40,.6)}
+.nav.has-toggle nav .navdd-item{padding:10px 12px;border-bottom:0}
+#dd-panel-work:not([hidden]){grid-template-columns:1fr;min-width:0;max-width:none}
+.nav.has-toggle nav>.btn-sm{display:flex;width:100%}
+.nav.has-toggle nav>a.navcat{display:flex;width:100%;padding:12px 4px;border-radius:0}
+}
+/* Logo wordmark stays on one line at every width */
+.nav .brand{flex-shrink:0}
+.nav .brand span{white-space:nowrap}
