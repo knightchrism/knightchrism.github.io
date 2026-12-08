@@ -182,3 +182,13 @@ body.sat-on .fllegend .satleg{display:inline-flex}
 .chg-ev .dot{width:8px;height:8px;border-radius:50%;display:inline-block;flex:none}
 .chg-ev .clm{font-size:.62rem;color:#c9a227;border:1px dashed #c9a227;border-radius:3px;padding:0 .2rem}
 @media (max-width:860px){ .changes{top:auto;bottom:auto;right:.4rem;left:.4rem;width:auto;top:2.4rem;font-size:.7rem} .chg-top{display:none} }
+
+/* polish: marker icons + legend */
+.chip img{width:16px;height:16px;margin-right:-.1rem}
+img.evi{width:18px;height:18px;flex:none;vertical-align:middle}
+.chg-ev img.evi{width:15px;height:15px}
+.evlegend{display:inline-flex;flex-wrap:wrap;align-items:center;gap:.25rem .35rem}
+.evk{display:inline-block;width:11px;height:11px;border-radius:50%;vertical-align:middle}
+.evk.solid{background:#e5383b;border:1.5px solid #fff}
+.evk.claim{background:rgba(229,56,59,.2);border:1.5px dashed #e5383b}
+.evk.fade{background:#e5383b;opacity:.4;border:1.5px solid #fff}

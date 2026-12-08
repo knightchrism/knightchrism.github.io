@@ -163,22 +163,40 @@
   const ring = viewer.entities.add({ show: false, position: C.Cartesian3.fromDegrees(32, 48),
     ellipse: { semiMajorAxis: 1000, semiMinorAxis: 1000, material: C.Color.fromCssColorString('#c9a227').withAlpha(0.14),
       outline: true, outlineColor: C.Color.fromCssColorString('#c9a227'), outlineWidth: 2, height: 0 } });
-  const icons = {};
-  function icon(cat, faded, sel) {
-    const key = cat + (faded ? 'f' : '') + (sel ? 's' : '');
-    if (icons[key]) return icons[key];
-    const S = 44, m = S / 2, r = sel ? 15 : 12, cv = document.createElement('canvas'); cv.width = cv.height = S;
-    const g = cv.getContext('2d'); const d = CATS[cat]; g.globalAlpha = faded ? 0.5 : 1;
-    g.beginPath();
-    if (d.shape === 'circle') g.arc(m, m, r, 0, Math.PI * 2);
-    else if (d.shape === 'square') g.rect(m - r * .85, m - r * .85, r * 1.7, r * 1.7);
-    else if (d.shape === 'diamond') { g.moveTo(m, m - r * 1.15); g.lineTo(m + r * 1.15, m); g.lineTo(m, m + r * 1.15); g.lineTo(m - r * 1.15, m); g.closePath(); }
-    else if (d.shape === 'triangle') { g.moveTo(m, m - r * 1.1); g.lineTo(m + r * 1.1, m + r * .85); g.lineTo(m - r * 1.1, m + r * .85); g.closePath(); }
-    else if (d.shape === 'hex') { for (let i = 0; i < 6; i++) { const a = Math.PI / 3 * i; g.lineTo(m + r * 1.1 * Math.cos(a), m + r * 1.1 * Math.sin(a)); } g.closePath(); }
-    g.fillStyle = d.color; g.fill(); g.lineWidth = sel ? 4 : 2.5; g.strokeStyle = sel ? '#ffffff' : '#07152a'; g.stroke();
-    if (!sel) { g.lineWidth = 1.2; g.strokeStyle = 'rgba(255,255,255,.85)'; g.stroke(); }
-    return (icons[key] = cv.toDataURL());
+  // Marker icons: inline SVG data URIs (CSP img-src allows data:). One glyph per event kind;
+  // belligerent claims are hollow with a dashed ring, reported/assessed events are solid.
+  const GLYPH = {
+    strike: '<path d="M16 6l3 3-1.2 6.2 3.4 3.4-2 2-3.4-3.4L9.6 18.4l-1.9-1.9L9.9 10z" fill="FG"/><path d="M8.2 21.6l2.3-.6-1.7-1.7z" fill="FG"/>',
+    drone: '<path d="M16 9l7.5 7.5-2.2.6L16 14l-5.3 3.1-2.2-.6z" fill="FG"/><path d="M14.6 14.2h2.8l.7 7.3-2.1-1.4-2.1 1.4z" fill="FG"/>',
+    ground: '<path d="M9 9l14 14M23 9L9 23" stroke="FG" stroke-width="2.6" stroke-linecap="round"/><path d="M8 20.5l3.5 3.5M24 20.5L20.5 24" stroke="FG" stroke-width="2.6" stroke-linecap="round"/>',
+    naval: '<circle cx="16" cy="9.6" r="1.9" fill="none" stroke="FG" stroke-width="1.8"/><path d="M16 11.5v11.3M11.8 14h8.4M9.5 18.5c.6 3 3.4 4.6 6.5 4.6s5.9-1.6 6.5-4.6" fill="none" stroke="FG" stroke-width="2" stroke-linecap="round"/>',
+    air_defense: '<path d="M16 7.5l7 2.6v5.1c0 4.4-3 7.6-7 9.3-4-1.7-7-4.9-7-9.3v-5.1z" fill="none" stroke="FG" stroke-width="2"/><path d="M16 11.5v7.5M12.8 15.6L16 11.5l3.2 4.1" fill="none" stroke="FG" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>',
+    diplomatic: '<path d="M10 8v16" stroke="FG" stroke-width="2" stroke-linecap="round"/><path d="M11 9h11l-2.5 3.6L22 16H11z" fill="FG"/>'
+  };
+  const KIND_COLOR = { strike: '#e5383b', drone: '#ff5d8f', ground: '#ff7a1a', naval: '#2ec4b6', air_defense: '#3fa7ff', diplomatic: '#c9a227' };
+  const KIND_LABEL = { strike: 'Missile / air strike', drone: 'Drone strike', ground: 'Ground fighting', naval: 'Naval', air_defense: 'Air defense', diplomatic: 'Diplomatic' };
+  function kindOf(ev) {
+    if (ev.category !== 'strike') return ev.category in GLYPH ? ev.category : 'ground';
+    const t = (ev.summary || '') + ' ' + (ev.place || '');
+    return /drone|uav|shahed|geran|loitering/i.test(t) && !/missile|ballistic|cruise|iskander|kinzhal|kalibr|air strike|airstrike|bomb/i.test(t) ? 'drone' : 'strike';
   }
+  const isClaim = (ev) => ev.claim_type === 'belligerent_claim';
+  const icons = {};
+  function iconFor(kind, claim, sel) {
+    const key = kind + (claim ? 'c' : '') + (sel ? 's' : '');
+    if (icons[key]) return icons[key];
+    const col = KIND_COLOR[kind];
+    const ring = claim
+      ? '<circle cx="16" cy="16" r="13.2" fill="#07152a" fill-opacity=".82"/><circle cx="16" cy="16" r="13.2" fill="' + col + '" fill-opacity=".22" stroke="' + col + '" stroke-width="2.6" stroke-dasharray="4.2 2.6"/>'
+      : '<circle cx="16" cy="16" r="13.6" fill="' + col + '" stroke="#07152a" stroke-width="2"/><circle cx="16" cy="16" r="14.6" fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="1"/>';
+    const selRing = sel ? '<circle cx="16" cy="16" r="15.2" fill="none" stroke="#fff" stroke-width="1.6"/>' : '';
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 32 32">' + ring + selRing + GLYPH[kind].replace(/FG/g, claim ? col : '#fff') + '</svg>';
+    return (icons[key] = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg));
+  }
+  const icon = (ev, sel) => iconFor(kindOf(ev), isClaim(ev), sel);
+  const AGE_ALPHA = [1, 0.72, 0.52, 0.38];
+  function ageDays(ev) { return Math.round((Date.parse(state.dates[state.idx] + 'T00:00:00Z') - Date.parse(ev.date + 'T00:00:00Z')) / 864e5); }
+  const ageAlpha = (ev) => { const a = ageDays(ev); return a <= 0 ? 1 : (AGE_ALPHA[a] || 0.25); };
   function rebuildMarkers() {
     markers.entities.removeAll();
     const hr = terrainReady && $('terrainOn').checked ? C.HeightReference.CLAMP_TO_GROUND : C.HeightReference.NONE;
@@ -188,9 +206,8 @@
       const day = state.days[d]; if (!day) continue;
       for (const ev of day.events) {
         if (!state.cats.has(ev.category)) continue;
-        const faded = d !== cur;
         markers.entities.add({ id: ev.id, position: C.Cartesian3.fromDegrees(ev.lon, ev.lat),
-          billboard: { image: icon(ev.category, faded, false), width: 30, height: 30, heightReference: hr,
+          billboard: { image: icon(ev, false), width: 30, height: 30, heightReference: hr, color: C.Color.WHITE.withAlpha(ageAlpha(ev)),
             disableDepthTestDistance: Number.POSITIVE_INFINITY, verticalOrigin: C.VerticalOrigin.CENTER },
           properties: { ev: ev } });
       }
@@ -199,8 +216,8 @@
   }
   function refreshSelectedIcon() {
     markers.entities.values.forEach((e) => { const ev = e.properties.ev.getValue();
-      const faded = ev.date !== state.dates[state.idx];
-      e.billboard.image = icon(ev.category, faded && !(state.selected && state.selected.id === ev.id), state.selected && state.selected.id === ev.id);
+      const sel = !!(state.selected && state.selected.id === ev.id);
+      e.billboard.image = icon(ev, sel); e.billboard.color = C.Color.WHITE.withAlpha(sel ? 1 : ageAlpha(ev));
       e.billboard.width = e.billboard.height = (state.selected && state.selected.id === ev.id) ? 40 : 30; });
   }
   // Horizon cull. Billboards use disableDepthTestDistance Infinity so nearby
@@ -244,7 +261,8 @@
     const box = $('filters'); box.innerHTML = '';
     Object.entries(CATS).forEach(([k, c]) => {
       const b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.setAttribute('aria-pressed', 'true'); b.dataset.cat = k;
-      b.innerHTML = '<i style="background:' + c.color + '"></i>' + esc(c.short);
+      const kinds = k === 'strike' ? ['strike', 'drone'] : [k];
+      b.innerHTML = kinds.map((kk) => '<img alt="" src="' + iconFor(kk, false, false) + '">').join('') + esc(c.short);
       b.title = c.label;
       b.onclick = () => { if (state.cats.has(k)) state.cats.delete(k); else state.cats.add(k); b.setAttribute('aria-pressed', String(state.cats.has(k))); rebuildMarkers(); renderPanel(); if (state.selected && !state.cats.has(state.selected.category)) closeCard(); };
       box.appendChild(b);
@@ -274,7 +292,7 @@
       const d = b == null ? '' : a - b > 0 ? '<i class="up">+' + (a - b) + '</i>' : a - b < 0 ? '<i class="dn">&minus;' + (b - a) + '</i>' : '<i>=</i>';
       return '<button type="button" class="chg-t" data-theater="' + k + '">' + esc(k === 'middle_east' ? 'Middle East' : k === 'europe' ? 'Europe' : THEATERS[k].label) + ' <b>' + a + '</b>' + d + '</button>';
     }).join('');
-    const top = Object.keys(THEATERS).map((k) => topEvents(today.filter((e) => e.theater === k), 1)[0]).filter(Boolean).map((e) => '<li><button type="button" class="chg-ev" data-id="' + esc(e.id) + '"><i class="dot" style="background:' + (CATS[e.category] || CATS.ground).color + '"></i>' +
+    const top = Object.keys(THEATERS).map((k) => topEvents(today.filter((e) => e.theater === k), 1)[0]).filter(Boolean).map((e) => '<li><button type="button" class="chg-ev" data-id="' + esc(e.id) + '"><img class="evi" alt="" src="' + icon(e, false) + '">' +
       esc(shortPlace(e.place)) + (e.claim_type === 'belligerent_claim' ? ' <span class="clm">claim</span>' : '') + '</button></li>').join('');
     box.innerHTML = '<div class="chg-h"><b>' + (prev ? 'Since yesterday' : 'Today') + '</b><span class="kicker">' + esc(fmtDate(cur)) + (prev ? ' vs ' + esc(fmtDate(prev).replace(/, \d{4}$/, '')) : '') + '</span>' +
       '<button type="button" class="chg-x" aria-label="Hide summary">&times;</button></div><div class="chg-row">' + per + '</div>' + (top ? '<ol class="chg-top">' + top + '</ol>' : '');
@@ -348,7 +366,7 @@
     const ct = CLAIM[ev.claim_type] || CLAIM.media_report, cat = CATS[ev.category] || CATS.ground;
     const txtColor = '#0b1f3a';
     let h = '<button class="x" aria-label="Close card" type="button">&times;</button><h2>' + esc(ev.place) + '</h2>' +
-      '<div class="meta"><span class="pill" style="background:' + cat.color + ';color:' + txtColor + '">' + esc(cat.label) + '</span><span>' + esc(fmtDate(ev.date)) + '</span><span>' + esc(THEATERS[ev.theater].label) + '</span></div>' +
+      '<div class="meta"><span class="pill" style="background:' + KIND_COLOR[kindOf(ev)] + ';color:' + txtColor + '">' + esc(ev.category === 'strike' ? KIND_LABEL[kindOf(ev)] : cat.label) + '</span><span>' + esc(fmtDate(ev.date)) + '</span><span>' + esc(THEATERS[ev.theater].label) + '</span></div>' +
       '<p>' + esc(ev.summary) + '</p>' +
       '<span class="badge ' + ct.cls + '"><b>' + esc(ct.title) + '</b> &mdash; ' + esc(ct.text) + '<br><b>Claimed / reported by:</b> ' + esc((ev.claimed_by || []).join('; ')) + '</span>' +
       '<div class="meta"><span>Location: ' + esc(PREC[ev.location_precision] || ev.location_precision) + '</span><span>Confidence: <b>' + esc(ev.confidence) + '</b></span></div>';
