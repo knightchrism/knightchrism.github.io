@@ -131,6 +131,7 @@
       h += '<p>' + esc(p.note) + '</p>';
       h += satBlock(p.satellite);
       if (p.sources && p.sources.length) h += '<h3>Sources</h3>' + srcList(p.sources);
+      h += '<button type="button" class="copylink" data-ev="fl:' + esc(p.id) + '">Copy link</button>';
       h += '<div class="kicker">' + esc(p.id) + ' &middot; point &copy; OpenStreetMap contributors (ODbL)</div>';
       showCard(h);
     }
@@ -143,7 +144,7 @@
         '<span>Confidence <b>' + esc(p.confidence) + '</b></span><span>Nearest evidence ' + esc(p.nearest_evidence_km) + ' km</span></div>' +
         '<p class="kicker">' + esc(CONF[p.confidence]) + '. A segment takes the weakest confidence among the nearest Ukrainian-held, Russian-held and contested settlements that drive it.</p>' +
         '<p><b>Driven by:</b> ' + names + '</p>' + satBlock(p.satellite) +
-        '<h3>Sources</h3>' + srcList(p.sources || []);
+        '<h3>Sources</h3>' + srcList(p.sources || []) + '<button type="button" class="copylink" data-ev="fl:' + esc(p.id) + '">Copy link</button>';
       showCard(h);
     }
     function openGray() {

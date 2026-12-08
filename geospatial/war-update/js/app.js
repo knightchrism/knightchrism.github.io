@@ -273,7 +273,7 @@
     state.idx = Math.max(0, Math.min(state.dates.length - 1, i));
     $('slider').value = state.idx; $('dateSel').value = state.dates[state.idx];
     $('prev').disabled = state.idx === 0; $('next').disabled = state.idx === state.dates.length - 1;
-    closeCard(); rebuildMarkers(); renderPanel(); renderChanges();
+    closeCard(); rebuildMarkers(); renderPanel(); renderChanges(); writeHashSoon();
   }
   // ---------- "What changed since yesterday" strip (client-side from the daily files) ----------
   const RANK_CONF = { high: 3, medium: 2, low: 1 };
@@ -357,7 +357,7 @@
   }
 
   // ---------- event card ----------
-  function closeCard() { $('card').hidden = true; state.selected = null; ring.show = false; refreshSelectedIcon(); document.querySelectorAll('.ev.sel').forEach((b) => b.classList.remove('sel')); if (warLayers) warLayers.clearSite(); }
+  function closeCard() { $('card').hidden = true; state.selected = null; ring.show = false; refreshSelectedIcon(); document.querySelectorAll('.ev.sel').forEach((b) => b.classList.remove('sel')); if (warLayers) warLayers.clearSite(); writeHashSoon(); }
   function selectEvent(ev, fly) {
     if (!ev) return;
     if (warLayers) warLayers.clearSite();
@@ -376,13 +376,14 @@
     }
     h += '<a class="srcbtn" href="' + esc(safeUrl(ev.source_url)) + '" target="_blank" rel="noopener noreferrer">Source: ' + esc(ev.source_name) + ' &#8599;</a>';
     if (ev.extra_sources && ev.extra_sources.length) h += '<div class="kicker" style="margin-top:.4rem">Also: ' + ev.extra_sources.map((s) => '<a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + '</a>').join(' &middot; ') + '</div>';
-    h += '<div class="kicker" style="margin-top:.4rem">ID ' + esc(ev.id) + '</div>';
+    h += '<div class="cardfoot"><button type="button" class="copylink" data-ev="' + esc(ev.id) + '">Copy link</button><span class="kicker">ID ' + esc(ev.id) + '</span></div>';
     const card = $('card'); card.innerHTML = h; card.hidden = false; card.querySelector('.x').onclick = closeCard; card.scrollTop = 0;
     const r = PREC_RADIUS[ev.location_precision] || 5000;
     ring.position = C.Cartesian3.fromDegrees(ev.lon, ev.lat); ring.ellipse.semiMajorAxis = r; ring.ellipse.semiMinorAxis = r;
     ring.show = ev.location_precision !== 'exact';
     refreshSelectedIcon(); renderPanel();
     if (fly) flyEvent(ev);
+    writeHashSoon();
   }
   function pickId(p) {
     if (!C.defined(p)) return null;
@@ -466,6 +467,63 @@
   }, C.ScreenSpaceEventType.MOUSE_MOVE);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeCard(); hideChooser(); } });
 
+  // ---------- share links: #date=YYYY-MM-DD&event=ID&view=lon,lat,height[,heading,pitch] ----------
+  let hashReady = false;
+  function parseHash() {
+    const q = new URLSearchParams(location.hash.replace(/^#/, '')), o = {};
+    const d = q.get('date'); if (d && /^\d{4}-\d{2}-\d{2}$/.test(d)) o.date = d;
+    const e = q.get('event'); if (e && e.length < 120) o.event = e;
+    const v = (q.get('view') || '').split(',').map(Number);
+    if (v.length >= 3 && v.slice(0, 3).every(isFinite) && Math.abs(v[0]) <= 180 && Math.abs(v[1]) <= 90 && v[2] > 0) o.view = v;
+    const t = q.get('theater'); if (t && THEATERS[t]) o.theater = t;
+    return o;
+  }
+  function viewParam() {
+    const c = scene.globe.ellipsoid.cartesianToCartographic(viewer.camera.positionWC); if (!c) return null;
+    const f = (x, n) => Number(x.toFixed(n));
+    return [f(C.Math.toDegrees(c.longitude), 4), f(C.Math.toDegrees(c.latitude), 4), Math.round(c.height), f(C.Math.toDegrees(viewer.camera.heading) % 360, 1), f(C.Math.toDegrees(viewer.camera.pitch), 1)].join(',');
+  }
+  function buildHash(extra) {
+    const q = new URLSearchParams();
+    q.set('date', state.dates[state.idx]);
+    const ev = extra && 'event' in extra ? extra.event : (state.selected && state.selected.id);
+    if (ev) q.set('event', ev);
+    const v = viewParam(); if (v) q.set('view', v);
+    return '#' + q.toString().replace(/%2C/g, ',').replace(/%3A/g, ':');
+  }
+  function writeHash() { if (!hashReady) return; const h = buildHash(); if (h !== location.hash) history.replaceState(null, '', h); }
+  let hashT = null; const writeHashSoon = () => { clearTimeout(hashT); hashT = setTimeout(writeHash, 350); };
+  viewer.camera.moveEnd.addEventListener(writeHashSoon);
+  function applyView(v) {
+    viewer.camera.setView({ destination: C.Cartesian3.fromDegrees(v[0], v[1], v[2]),
+      orientation: { heading: C.Math.toRadians(isFinite(v[3]) ? v[3] : 0), pitch: C.Math.toRadians(isFinite(v[4]) ? v[4] : -90), roll: 0 } });
+  }
+  async function applyHash(o) {
+    if (o.theater) setTheater(o.theater, false);
+    let ev = null;
+    if (o.event && !o.event.startsWith('fl:')) ev = allEvents().find((x) => x.id === o.event) || null;
+    const d = o.date && state.dates.includes(o.date) ? o.date : (ev ? ev.date : null);
+    if (d && d !== state.dates[state.idx]) setDate(state.dates.indexOf(d));
+    if (o.view) applyView(o.view);
+    if (ev) selectEvent(ev, !o.view);
+    else if (o.event && o.event.startsWith('fl:') && warFront) { await warFront.ready; warFront.openById(o.event.slice(3)); }
+    else if (!o.view && o.theater) flyTheater(o.theater, true);
+  }
+  window.addEventListener('hashchange', () => { if (location.hash !== buildHash()) applyHash(parseHash()); });
+  async function copyText(t) {
+    try { await navigator.clipboard.writeText(t); return true; } catch (e) {
+      const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select();
+      let ok = false; try { ok = document.execCommand('copy'); } catch (e2) { ok = false; } ta.remove(); return ok;
+    }
+  }
+  $('card').addEventListener('click', async (e) => {
+    const b = e.target.closest('.copylink'); if (!b) return;
+    const url = location.href.split('#')[0] + buildHash({ event: b.dataset.ev });
+    const ok = await copyText(url);
+    b.textContent = ok ? 'Link copied' : 'Copy failed'; b.dataset.url = url; setTimeout(() => { b.textContent = 'Copy link'; }, 2200);
+    if (!ok) toast(url);
+  });
+
   // ---------- data ----------
   async function load() {
     buildFilters(); renderAbout(); flyTheater('ukraine', true);
@@ -482,6 +540,7 @@
     if (qt && THEATERS[qt]) { setTheater(qt, false); flyTheater(qt, true); }
     await initTerrain();
     rebuildMarkers();
+    const hs = parseHash();
     if (window.WarLayers) {
       warLayers = window.WarLayers.init(viewer, { toast: toast, onSiteOpen: function () { /* event card replaced */ } });
     }
@@ -491,8 +550,10 @@
     if (window.WarSat) {
       warSat = window.WarSat.init(viewer, { toast: toast });
     }
+    if (hs.date || hs.event || hs.view || hs.theater) await applyHash(hs);
+    hashReady = true; writeHash();
     window.__ready = true;
   }
-  window.__app = { openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; } };
+  window.__app = { buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; } };
   load();
 })();
