@@ -6,6 +6,7 @@
 - [AI Agents & Automation](https://geoknightgis.com/solutions/ai-agents.html)
 - [Data Analytics](https://geoknightgis.com/solutions/data-analytics.html)
 - [Geospatial (GIS)](https://geoknightgis.com/solutions/geospatial.html)
+- [Map Catalog](https://geoknightgis.com/map-catalog.html): catalog of the custom maps made by GeoKnight GIS, including the 3D geologic block diagrams, the Cape Canaveral series and the fantasy maps
 - [Unique Maps](https://geoknightgis.com/solutions/unique-maps.html): fantasy and game-world maps, geologic block diagrams, and the Cape Canaveral poster series
 - [Cape Canaveral in 3D](https://geoknightgis.com/geospatial/cape-canaveral-3d/): live 3D map of Cape Canaveral and Merritt Island with terrain, seafloor, launch corridors, Coast Guard hazard areas and sea-level rise
 - [Full-Stack Integration](https://geoknightgis.com/solutions/integrations.html)

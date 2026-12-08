@@ -1139,3 +1139,23 @@ a.btn-call:hover {
 /* Site-wide development note */
 .devnote{background:#c9a227;color:#0b1f3a;text-align:center;font-size:.875rem;font-weight:600;line-height:1.4;padding:.4em .8em;letter-spacing:.01em}
 @media print{.devnote{display:none}}
+
+/* Map Catalog top-nav link (review/map-catalog) */
+.nav nav>a.navcat{display:inline-flex;align-items:center;padding:8px;border-radius:8px;white-space:nowrap}
+.nav nav>a.navcat[aria-current="page"]{color:#c9a227;text-decoration:underline;text-decoration-color:#c9a227;text-decoration-thickness:2px;text-underline-offset:.28em}
+/* Keep the desktop nav on one row with the extra link: tighter gaps 760-1279px */
+@media (min-width:760px) and (max-width:1279.98px){
+.nav nav{gap:4px 8px}
+.nav .navdd-btn{padding-left:5px;padding-right:5px}
+.nav nav>a.navcat{padding-left:5px;padding-right:5px}
+.nav nav>.btn.btn-sm{padding-left:12px;padding-right:12px}
+}
+/* 960-1179px: slightly tighter link tracking and smaller CTA so all nav items stay on one row */
+@media (min-width:960px) and (max-width:1179.98px){
+.nav nav>.navdd>.navdd-btn,.nav nav>a.navcat,.nav .btn.nav-login{letter-spacing:.05em}
+.nav nav>.btn.btn-sm:not(.nav-login){padding-left:10px;padding-right:10px}
+.nav:not(.nav-home) .brand{flex-shrink:0}
+.nav .navin{padding-left:16px;padding-right:16px}
+.navin{gap:8px}
+}
+@media (max-width:759.98px){.nav.has-toggle nav>a.navcat{display:flex;width:100%;padding:12px 4px;border-radius:0}}
