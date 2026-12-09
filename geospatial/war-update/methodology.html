@@ -45,15 +45,15 @@ image: /geospatial/war-update/og/war-globe-og.png
 <p>Assessments, media reports and official statements are drawn as solid markers. Every card shows who made or reported the claim.</p>
 <h2>Confidence and location precision</h2>
 <p>Each event has a confidence level (high, medium or low). It reflects how good the source is and whether other sources back it up. Locations are geocoded to the named place, and each card says how precise the location is: exact site, neighbourhood, town, city centre, region, or country or sea area, where the marker is only a placeholder. Imprecise locations get a shaded ring on the map. Casualty figures are given as first reported and often change.</p>
-<h2>Front line (GeoKnight pilot) and evidence grades</h2>
-<p>For the Pokrovsk&ndash;Myrnohrad sector only, we draw our own front line from dated, sourced claims about who controls each settlement. We never copy a line from DeepState, ISW/CTP maps, Military Summary or ACLED. Their <i>text</i> reports may be cited as sources. Each settlement and line segment carries a grade:</p>
+<h2>Front line (GeoKnight) and evidence grades</h2>
+<p>For the whole front, from the Kinburn spit and the Dnipro to the Sumy border, we draw our own front line from dated, sourced claims about who controls each settlement. The base layer is the Ukrainian government&rsquo;s official List of territories (Order 2291 of 24 Oct 2026): places listed as temporarily occupied count as Russian-held (grade B, the defending side concedes them) and the rest as Ukrainian-held (grade C). Newer General Staff, ISW text, official and news claims override it. In Kherson the Dnipro river (OpenStreetMap) is the line. Most of the front is coarse (key settlements every 5&ndash;15&nbsp;km); the Pokrovsk&ndash;Myrnohrad sector is detailed. We never copy a line from DeepState, ISW/CTP maps, Military Summary or ACLED. Their <i>text</i> reports may be cited as sources. Each settlement and line segment carries a grade:</p>
 <ul>
 <li><b>A</b>: geolocated footage verified by a named geolocator.</li>
 <li><b>B</b>: both sides agree, an independent outlet confirms, or the opposing side concedes.</li>
 <li><b>C</b>: a single official claim.</li>
 <li><b>D</b>: a single unverified report.</li>
 </ul>
-<p>Infiltration never counts as control. A lone capture claim makes a place contested, not captured. The line is solid where the evidence driving it is A or B, and dashed for C or D. The full method is in the <a href="/geospatial/war-update/layers/frontline/METHODOLOGY.md">front-line methodology file</a>.</p>
+<p>Infiltration never counts as control. A lone capture claim makes a place contested, not captured. The line is solid where the evidence driving it is A or B, dashed for C, and faded where it is D or interpolated (no sourced settlement on one side within 10&nbsp;km). The full method is in the <a href="/geospatial/war-update/layers/frontline/METHODOLOGY.md">front-line methodology file</a>.</p>
 <h2>Satellite evidence and its limits</h2>
 <p>In the pilot sector we add Sentinel-1 radar change, a Sentinel-2 before/after image and burn signal (dNBR), and NASA FIRMS fire hotspots. A settlement or segment marked <b>&ldquo;S&rdquo;</b> has one of these within 1.5&nbsp;km. This is supporting context only, <b>never proof of who controls the ground</b>.</p>
 <ul>

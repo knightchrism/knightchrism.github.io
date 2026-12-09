@@ -1,0 +1,14 @@
+# Front-line build (whole front)
+
+Rebuilds `layers/frontline/front_<date>.geojson`, `settlements_front.geojson` and `front_latest.json`.
+
+1. Official list (only when the Ministry publishes a new order): download the English PDF of the
+   "List of territories where hostilities are (were) conducted or temporarily occupied", then
+   `pdftotext -layout list.pdf $FRONT_CACHE/tot.txt`, `python3 parse_tot.py $FRONT_CACHE/tot.txt $FRONT_CACHE/tot.json`,
+   `python3 geocode_tot.py` (needs `gaz.json`: OSM place nodes from a Geofabrik Ukraine extract via osmium, and the
+   geoBoundaries gb_UKR ADM1 file in `$BOUNDARY_CACHE`). Update `SOURCES['L1']` in `claims_front.py`.
+2. Claims: edit `claims_front.py` (dated text claims; newest wins; see METHODOLOGY.md for grades and wording rules).
+3. Build: `python3 build_front.py ../../layers/frontline 2026-12-09` (needs `tot_geo.json`, `gaz.json`, `dnipro.json`
+   in `$FRONT_CACHE`; `gb_UKR.geojson` and `gb_RUS.geojson` in `$BOUNDARY_CACHE`).
+
+Python: numpy, scipy, shapely 2, pyproj, matplotlib. No API keys. No third-party map geometry is read.
