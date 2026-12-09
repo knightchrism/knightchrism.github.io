@@ -201,6 +201,7 @@
       const card = $('card'); card.innerHTML = '<button class="x" aria-label="Close card" type="button">&times;</button>' + h;
       card.hidden = false; card.scrollTop = 0;
       card.querySelector('.x').onclick = () => { card.hidden = true; };
+      if (global.WarOrbat) global.WarOrbat.decorate(card, p.id, p.side);
       card.querySelectorAll('.srcref').forEach((a) => { a.onclick = (e) => { e.preventDefault(); const t = card.querySelector('#sec-src-' + a.dataset.ref); if (t) { t.scrollIntoView({ block: 'nearest' }); t.classList.add('flash'); setTimeout(() => t.classList.remove('flash'), 1200); } }; });
       if (hooks.onOpen) hooks.onOpen();
     }

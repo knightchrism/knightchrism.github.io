@@ -1,0 +1,74 @@
+/* Daily War Update - task organization (order of battle) pilot: sector-card tab (#card, dark) and orbat/ page (light). */
+.ob-tabs{display:flex;gap:.3rem;margin:0 2rem .7rem 0;border-bottom:1px solid rgba(201,162,39,.45)}
+.ob-tab{font:inherit;font-size:.82rem;font-weight:700;padding:.35rem .7rem;border:0;border-bottom:3px solid transparent;background:none;color:inherit;opacity:.75;cursor:pointer}
+.ob-tab[aria-selected="true"]{opacity:1;border-bottom-color:#c9a227}
+.ob-tab:focus-visible,.ob-sbtn:focus-visible{outline:2px solid #c9a227;outline-offset:2px}
+.ob-pilot{font-size:.62rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;padding:0 .35rem;border-radius:999px;background:#c9a227;color:#0b1f3a;vertical-align:middle}
+.ob-pane[hidden]{display:none}
+.ob-sidesw{display:inline-flex;gap:.3rem;margin:.5rem .6rem .4rem 0;flex-wrap:wrap}
+.ob-sbtn{font:inherit;font-size:.8rem;font-weight:700;padding:.3rem .8rem;border-radius:999px;border:1px solid currentColor;background:none;color:inherit;cursor:pointer;opacity:.8}
+.ob-sbtn[aria-pressed="true"]{opacity:1;color:#fff;border-color:transparent}
+.ob-sb-ru[aria-pressed="true"]{background:#c62f32}
+.ob-sb-ua[aria-pressed="true"]{background:#2f6fd6}
+.ob-sb-both[aria-pressed="true"]{background:#0b1f3a}
+.ob-filter{display:inline-flex;flex-wrap:wrap;gap:.4rem .7rem;align-items:center;border:0;margin:.3rem 0;padding:0;min-width:0}
+.ob-filter legend{float:left;font-size:.7rem;text-transform:uppercase;letter-spacing:.08em;font-weight:700;margin-right:.5rem;opacity:.8}
+.ob-chk{display:inline-flex;align-items:center;gap:.25rem;font-size:.8rem;cursor:pointer}
+.ob-sel{display:inline-flex;align-items:center;gap:.4rem;font-size:.8rem;font-weight:700;margin:.3rem .6rem .3rem 0}
+.ob-sel select,.ob-sel input{font:inherit;font-weight:400;padding:.3rem .5rem;border-radius:6px;border:1px solid #9aa6b8;background:#fff;color:#0b1f3a;max-width:100%}
+.ob-tree,.ob-kids{list-style:none;margin:0;padding:0}
+.ob-tree{margin:.5rem 0 .8rem}
+.ob-kids{margin-left:.85rem;padding-left:.75rem;border-left:1px dashed rgba(127,140,160,.55)}
+.ob-node{margin:.25rem 0}
+.ob-row{display:flex;gap:.5rem;align-items:flex-start;padding:.3rem .35rem;border-radius:6px}
+.ob-row:hover{background:rgba(127,140,160,.12)}
+.ob-sym{flex:0 0 auto;width:34px;height:26px;object-fit:contain;margin-top:.1rem}
+.ob-nosym{display:inline-block;border:1px solid currentColor;border-radius:3px;opacity:.4}
+.ob-main{min-width:0;flex:1}
+.ob-name{font-weight:700;font-size:.88rem;line-height:1.25}
+.ob-ech-group>.ob-row .ob-name,.ob-ech-army>.ob-row .ob-name,.ob-ech-corps>.ob-row .ob-name{font-size:.92rem}
+.ob-meta{display:flex;flex-wrap:wrap;gap:.25rem .45rem;align-items:center;font-size:.72rem;margin-top:.15rem}
+.ob-echl{text-transform:uppercase;letter-spacing:.06em;font-weight:700;opacity:.75}
+.ob-status{display:inline-block;padding:0 .4rem;border-radius:999px;font-size:.68rem;font-weight:700;line-height:1.5;color:#07152a}
+.ob-current{background:#7bd389}
+.ob-likely{background:#f2c94c}
+.ob-historical{background:#b8c0cc}
+.ob-last{opacity:.85}
+.ob-grade{display:inline-block;min-width:1.3em;text-align:center;padding:0 .3rem;border-radius:4px;font-size:.68rem;font-weight:800;line-height:1.5;border:1px solid currentColor}
+.ob-gA{background:#1f7a3a;color:#fff;border-color:#1f7a3a}.ob-gB{background:#3f8cff;color:#fff;border-color:#3f8cff}
+.ob-gC{background:#c9a227;color:#0b1f3a;border-color:#c9a227}.ob-gD{background:transparent}
+.ob-sg{display:inline-block;margin:.05rem .25rem .05rem 0;padding:0 .4rem;border-radius:999px;font-size:.64rem;font-weight:700;line-height:1.45;color:#07152a;white-space:nowrap;vertical-align:middle;background:#ccc}
+.ob-sg-ukraine_official{background:#3f8cff}.ob-sg-ukraine_milblogger{background:#9cc3ff}.ob-sg-russia_official{background:#e5383b;color:#fff}
+.ob-sg-russia_milblogger{background:#ff9a8f}.ob-sg-independent{background:#f3e6b3}.ob-sg-western_official{background:#b39ddb}.ob-sg-other_official{background:#b0bec5}
+.ob-src{margin-top:.25rem;font-size:.76rem}
+.ob-src summary{cursor:pointer;opacity:.9}
+.ob-src ul{margin:.3rem 0 .2rem;padding-left:1rem}
+.ob-src li{margin:.35rem 0}
+.ob-sdate{font-weight:700;margin-right:.25rem}
+.ob-note{margin:.15rem 0;line-height:1.4}
+.ob-inferred{font-size:.72rem;font-style:italic;opacity:.75;margin:.15rem 0 0}
+.ob-guard,.ob-held{border-left:3px solid #c9a227;padding-left:.5rem}
+.ob-dis{display:grid;gap:.6rem;margin:.4rem 0 .8rem}
+.ob-disrow{border:1px solid rgba(127,140,160,.45);border-radius:8px;padding:.5rem .6rem}
+.ob-disrow>p{margin:0 0 .4rem;font-size:.82rem}
+.ob-sbs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:.5rem}
+.ob-sbsc{font-size:.76rem;border-left:3px solid rgba(127,140,160,.6);padding-left:.45rem}
+#card .ob-tabs{margin-top:-.2rem}
+#card h3{margin-top:.8rem}
+/* standalone page (light) */
+.obpage .ob-controls{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem 1rem;padding:14px 16px;margin:0 0 18px;border:1px solid var(--line,#d9dee7);border-radius:6px;background:var(--alt,#f5f7fa)}
+.obpage .ob-search input{min-width:220px}
+.obpage .ob-sbtn{color:#0b1f3a}
+.obpage .ob-sbtn[aria-pressed="true"]{color:#fff}
+.obpage .ob-cols{display:grid;gap:22px}
+.obpage .ob-cols.ob-n2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+.obpage .ob-col{border:1px solid var(--line,#d9dee7);border-radius:6px;padding:12px 14px;background:#fff;min-width:0}
+.obpage .ob-colh{font-size:1.15rem;margin:0 0 .3rem;padding-bottom:.35rem;border-bottom:3px solid #999}
+.obpage .ob-colh-ru{border-bottom-color:#c62f32}.obpage .ob-colh-ua{border-bottom-color:#2f6fd6}
+.obpage .ob-gD{color:#0b1f3a}
+.obpage .ob-asof{margin:.2rem 0 .6rem}
+.obpage .kicker{font-size:.8rem;color:#5b6678}
+.obpage .ob-gaps li{margin:.2rem 0}
+.obpage .ob-guardbox{border-left:4px solid #c9a227;background:#fffaf0;padding:.7rem 1rem;margin:0 0 18px;font-size:.92rem}
+@media (max-width:600px){.obpage .ob-search input{min-width:0;width:100%}.obpage .ob-search{width:100%}.ob-kids{margin-left:.4rem;padding-left:.5rem}}
+@media (max-width:389px){.trust .ob-hl{display:none}}
