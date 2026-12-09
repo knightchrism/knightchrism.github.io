@@ -434,3 +434,25 @@ ul.locev li{margin:.15rem 0}
 #card a.srcref{font-size:.7rem;color:var(--gold);text-decoration:none;border:1px solid rgba(201,162,39,.5);border-radius:3px;padding:0 .2rem;margin-left:.1rem}
 #card li.flash{background:rgba(201,162,39,.25)}
 @media (max-width:700px){ .secmodes label{min-height:44px} #card a.srcref{padding:.1rem .35rem} }
+
+/* Weapons & Capabilities auto-links (js/weapons-link.js) */
+.wlink{color:inherit;text-decoration:underline dotted #c9a227;text-decoration-thickness:2px;text-underline-offset:2px}
+.wlink:hover,.wlink:focus-visible{color:#c9a227;text-decoration-style:solid}
+
+/* Compact map chrome (phones, small tablets, landscape phones): one scrolling chip row, collapsed "Layers & legend",
+   and the "Since yesterday" box placed under the chips by js/chrome-layout.js, so nothing overlaps. */
+@media (max-width:860px), (max-height:520px){
+  #filters{left:.4rem;top:.55rem;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;-webkit-overflow-scrolling:touch;max-width:calc(100% - 9.2rem)}
+  #filters::-webkit-scrollbar{display:none}
+  #filters .chip{flex:none;white-space:nowrap}
+  .votoggle{display:block;background:transparent;border:0;color:var(--gold);font-weight:700;font-size:.74rem;min-height:40px;padding:0 .3rem;text-align:right}
+  body:not(.vo-open) #viewopts > :not(#voToggle){display:none}
+  body:not(.vo-open) #legend,body:not(.vo-open) #flLegend{display:none}
+  #viewopts{right:.4rem;left:auto;top:.55rem!important;bottom:auto!important;padding:.1rem .45rem;max-width:62%;overflow:auto}
+  .changes{left:.4rem;right:auto;width:auto;max-width:calc(100% - 9rem)}
+  body.vo-open .changes{display:none}
+}
+@media (max-height:520px){ #viewopts{max-height:calc(100% - 1rem)} }
+@media (min-width:701px) and (max-width:860px), (min-width:701px) and (max-height:520px){
+  .sgpanel{position:fixed;left:.4rem;top:calc(var(--flt-b,3.4rem) + .3rem);width:min(330px,calc(100% - .8rem));max-height:calc(100dvh - var(--flt-b,3.4rem) - 1rem)}
+}

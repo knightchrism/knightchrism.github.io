@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-08",
+  "updated": "2026-12-09",
   "categories": [
     {
       "key": "desktop",
@@ -819,7 +819,8 @@
         {"label": "Homepage", "url": "https://docs.protomaps.com/pmtiles/"},
         {"label": "Source", "url": "https://github.com/protomaps/go-pmtiles"},
         {"label": "Docs", "url": "https://docs.protomaps.com/pmtiles/"},
-        {"label": "Example map", "url": "https://maps.protomaps.com"}
+        {"label": "Example map", "url": "https://maps.protomaps.com"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/host-a-vector-map-with-no-server/"}
       ],
       "credit": {"maintainer": "Protomaps", "license": "BSD-3-Clause"},
       "added": "2026-12-08"
