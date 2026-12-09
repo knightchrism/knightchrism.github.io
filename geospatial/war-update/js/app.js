@@ -36,7 +36,7 @@
   const toast = (m) => { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 7000); };
 
   const state = { dates: [], idx: 0, theater: 'ukraine', cats: new Set(Object.keys(CATS)), days: {}, selected: null, prevDays: true, tab: 'brief', briefOpen: false, onlyMedia: false, groups: null };
-  let warLayers = null, warFront = null, warSat = null, warLoc = null;
+  let warLayers = null, warFront = null, warSat = null, warLoc = null, warSectors = null;
   // ---------- "Claimed by" source groups (js/sourcegroups.js) ----------
   const SG = window.WarSG, SG_KEY = 'wu.claimedBy';
   function loadGroups() {
@@ -612,6 +612,7 @@
       '<h3>Major sites</h3><p class="kicker">Capitals and major cities are Natural Earth populated places. Nuclear plants, ports, chokepoints and named air bases are pinned from <b>Wikidata coordinates (CC0)</b>, each with a source link. Cape Chauda is the cape, not a sourced airfield point. No coordinates were invented.</p>' +
       '<h3>Limits</h3><p class="kicker">Not for operational use. Locations are geocoded to the named place; precision is shown on each card. Casualty figures are as reported and change. Terrain is a coarse (2&ndash;4&nbsp;km) elevation model with adjustable vertical exaggeration, for context only. The front line is coarse outside the detailed sectors (key settlements every 5&ndash;15&nbsp;km); faded stretches are interpolated.</p>' +
       '<h3>Front line (GeoKnight)</h3><p class="kicker">GeoKnight GIS draws its own contact line for the whole front from dated, sourced claims about individual settlements (settlement points from OpenStreetMap, ODbL). The base layer is the Ukrainian government&rsquo;s official List of territories (Order 2291); newer General Staff, ISW text and news claims override it, and the Dnipro river is the line in Kherson. Each settlement and line segment carries an A&ndash;D confidence grade and its source links; infiltration never counts as control. No geometry from DeepState, ISW/CTP maps, Military Summary or ACLED is used. Method: <code>layers/frontline/METHODOLOGY.md</code>. &copy; GeoKnight GIS 2026.</p>' +
+      '<h3>Military sectors (GeoKnight, approximate)</h3><p class="kicker">The &ldquo;Sectors&rdquo; chip shows each side&rsquo;s own way of dividing the front: Russia&rsquo;s six Groups of Forces (Sever, Zapad, Yug, Tsentr, Vostok, Dnepr) as named in every Russian MoD briefing, and the Ukrainian General Staff&rsquo;s named directions with the force grouping and corps reported in each. Zones are drawn by GeoKnight as bands behind our own front line, split where text sources place the seams; each carries a B&ndash;D grade, its claimants and source links. They are approximations, not official boundaries, and nothing is traced from ISW, DeepState or any other map. Method: <a href="methodology.html#sectors">methodology</a>.</p>' +
       '<h3>Satellite evidence (pilot sector)</h3><p class="kicker">Under &ldquo;Satellite evidence&rdquo;: Sentinel-1 radar change (both polarisations, &ge;3&nbsp;dB local change), a Sentinel-2 before/after image with a swipe, a Sentinel-2 burn signal (dNBR) and NASA FIRMS fire hotspots from the last 7 days. An &ldquo;S&rdquo; on a settlement or segment means one of these lies within 1.5&nbsp;km. It is supporting context only, never proof of control: 10&ndash;20&nbsp;m pixels show no troops or vehicles, and rain, frost and farm work also change the signal. Contains modified Copernicus Sentinel data 2026. We acknowledge the use of data from NASA FIRMS, part of NASA ESDIS.</p>' +
       '<h3>Data licences &amp; credits</h3><p class="kicker">Imagery: EOxCloudless (Sentinel-2, 2016) &ndash; CC BY 4.0, &copy; EOX IT Services GmbH, contains modified Copernicus Sentinel data 2016 &amp; 2017. Fallback: ' + OSM_CREDIT + '. Terrain: AWS Terrain Tiles. Boundaries and place names: Made with Natural Earth (public domain). Site coordinates: Wikidata (CC0). Globe engine: CesiumJS (Apache 2.0). Prototype by GeoKnight GIS.</p>';
   }
@@ -657,6 +658,7 @@
     const sh = warSat && warSat.pick(p);
     if (sh) return { type: 'sat', hit: sh };
     if (p.__loc) return { type: 'loc', hit: p.__loc };
+    if (p.__sec) return { type: 'sector', hit: p.__sec };
     const lh = warLoc && warLoc.pick(p);
     if (lh) return { type: 'loc', hit: lh };
     if (p.id && p.id.properties && p.id.properties.ev) return { type: 'event', ev: p.id.properties.ev.getValue() };
@@ -680,6 +682,7 @@
     if (hit.type === 'event') { if (warLayers) warLayers.clearSite(); selectEvent(hit.ev, false); }
     else if (hit.type === 'front') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warFront.open(hit.hit); }
     else if (hit.type === 'site') { state.selected = null; ring.show = false; refreshSelectedIcon(); warLayers.openSite(hit.site); }
+    else if (hit.type === 'sector') { warSectors.open(hit.hit); }
     else if (hit.type === 'sat') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warSat.open(hit.hit); }
   }
   function openCluster(hit) {
@@ -699,6 +702,7 @@
     if (h.type === 'site') return 'site:' + h.site.id;
     if (h.type === 'sat') return warSat.hitKey(h.hit);
     if (h.type === 'loc') return warLoc.hitKey(h.hit);
+    if (h.type === 'sector') return warSectors.hitKey(h.hit);
     return 'fr:' + (warFront ? warFront.hitKey(h.hit) : '');
   }
   function hitLabel(h) {
@@ -707,6 +711,7 @@
     if (h.type === 'site') return 'Site: ' + h.site.name;
     if (h.type === 'sat') return warSat.hitLabel(h.hit);
     if (h.type === 'loc') return warLoc.hitLabel(h.hit);
+    if (h.type === 'sector') return warSectors.hitLabel(h.hit);
     return warFront ? warFront.hitLabel(h.hit) : 'Front line';
   }
   function hideChooser() { const m = $('pickMenu'); if (m) m.hidden = true; }
@@ -724,13 +729,14 @@
     const all = [], seen = new Set();
     if (warLoc && warLoc.pickAt) warLoc.pickAt(click.position).forEach((f) => picks.push({ __loc: f }));
     if (warFront && warFront.pickAt) warFront.pickAt(click.position).forEach((h) => picks.push({ __front: h }));
+    if (warSectors && warSectors.pickAt) warSectors.pickAt(click.position).forEach((h) => picks.push({ __sec: h }));
     picks.forEach((p) => { const h = pickId(p); if (!h) return; const k = hitKey(h); if (seen.has(k)) return; seen.add(k); all.push(h); });
-    const isBg = (h) => (h.type === 'front' && warFront && warFront.isBackground(h.hit)) || (h.type === 'sat' && warSat && warSat.isBackground(h.hit)) || (h.type === 'loc' && warLoc && warLoc.isBackground(h.hit));
-    const isGray = (h) => h.type === 'front' && warFront && warFront.isBackground(h.hit);
+    const isBg = (h) => h.type === 'sector' || (h.type === 'front' && warFront && warFront.isBackground(h.hit)) || (h.type === 'sat' && warSat && warSat.isBackground(h.hit)) || (h.type === 'loc' && warLoc && warLoc.isBackground(h.hit));
+    const isGray = (h) => h.type === 'sector' || (h.type === 'front' && warFront && warFront.isBackground(h.hit));
     // Points, segments, events and sites first; satellite polygons next; the gray zone only if nothing else is there.
     let hits = all.filter((h) => !isBg(h));
     if (!hits.length) hits = all.filter((h) => isBg(h) && !isGray(h));
-    if (!hits.length) hits = all.filter(isGray).slice(0, 1);
+    if (!hits.length) hits = all.filter(isGray).slice(0, 3);   // gray zone and/or sector zones
     if (!hits.length) { hideChooser(); return; }
     if (hits.length === 1) openHit(hits[0]); else showChooser(hits, click.position);
   }, C.ScreenSpaceEventType.LEFT_CLICK);
@@ -780,12 +786,13 @@
     if (o.theater) setTheater(o.theater, false);
     if (!!o.brief !== state.briefOpen) setBrief(!!o.brief);
     let ev = null;
-    if (o.event && !o.event.startsWith('fl:') && !o.event.startsWith('loc:')) ev = allEvents().find((x) => x.id === o.event) || null;
+    if (o.event && !o.event.startsWith('fl:') && !o.event.startsWith('loc:') && !o.event.startsWith('sec:')) ev = allEvents().find((x) => x.id === o.event) || null;
     const d = o.date && state.dates.includes(o.date) ? o.date : (ev ? ev.date : null);
     if (d && d !== state.dates[state.idx]) setDate(state.dates.indexOf(d));
     if (o.view) applyView(o.view);
     if (ev) selectEvent(ev, !o.view);
     else if (o.event && o.event.startsWith('fl:') && warFront) { await warFront.ready; warFront.openById(o.event.slice(3)); }
+    else if (o.event && o.event.startsWith('sec:') && warSectors) { await warSectors.openById(o.event.slice(4)); }
     else if (o.event && o.event.startsWith('loc:') && warLoc) { await warLoc.openById(o.event.slice(4), !o.view); }
     else if (!o.view && o.theater) flyTheater(o.theater, true);
   }
@@ -922,7 +929,11 @@
       if (isMobile()) warLayers.setSites(false);
     }
     if (window.WarFront) {
-      warFront = window.WarFront.init(viewer, { toast: toast });
+      warFront = window.WarFront.init(viewer, { toast: toast, sectorHtml: (lon, lat) => (warSectors ? warSectors.lineHtml(lon, lat) : '') });
+    }
+    if (window.WarSectors) {
+      warSectors = window.WarSectors.init(viewer, { toast: toast, frontReady: () => (warFront ? warFront.ready : null), frontLayer: () => (warFront && warFront.layer ? warFront.layer() : null),
+        onOpen: () => { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); if (warLoc) warLoc.clear(); writeHashSoon(); } });
     }
     if (window.WarSat) {
       warSat = window.WarSat.init(viewer, { toast: toast });
@@ -937,6 +948,6 @@
     hashReady = true; writeHash();
     window.__ready = true;
   }
-  window.__app = { checkForUpdate, setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; }, loc: function () { return warLoc; } };
+  window.__app = { checkForUpdate, setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; }, loc: function () { return warLoc; }, sectors: function () { return warSectors; } };
   load();
 })();
