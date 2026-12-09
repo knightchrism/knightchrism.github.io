@@ -11,6 +11,7 @@
 - [Cape Canaveral in 3D](https://geoknightgis.com/geospatial/cape-canaveral-3d/): live 3D map of Cape Canaveral and Merritt Island with terrain, seafloor, launch corridors, Coast Guard hazard areas and sea-level rise
 - [Florida Coast Green Space Change, 2017–2026](https://geoknightgis.com/geospatial/florida-change/): green space lost to built or bare ground in 19 cities from Jacksonville to Ponce Inlet, from Sentinel-2 satellite comparisons
 - [Full-Stack Integration](https://geoknightgis.com/solutions/integrations.html)
+- [Open-source stack and cost comparison](https://geoknightgis.com/solutions/open-source-stack.html): the open-source GIS stack GeoKnight runs, layer by layer next to its Esri equivalent, with a cost comparison from published prices
 - [Photogrammetry](https://geoknightgis.com/solutions/photogrammetry.html)
 - [Deployable GIS](https://geoknightgis.com/solutions/deployable-gis.html): on-site GIS server appliances and custom portable GIS drives, loaded with your data
 - [Services](https://geoknightgis.com/services.html)
