@@ -55,9 +55,22 @@
     baseLayer: false, baseLayerPicker: false, geocoder: false, homeButton: false, sceneModePicker: false,
     navigationHelpButton: false, animation: false, timeline: false, fullscreenButton: false,
     infoBox: false, selectionIndicator: false, terrainProvider: new C.EllipsoidTerrainProvider(),
-    requestRenderMode: false, skyAtmosphere: new C.SkyAtmosphere()
+    requestRenderMode: true, maximumRenderTimeChange: Infinity, skyAtmosphere: new C.SkyAtmosphere()
   });
   const scene = viewer.scene;
+  // Render on demand, not 60 times a second. Cesium requests a frame itself for camera moves, tile loads and entity
+  // changes; on top of that we keep drawing every frame for 2 s after any input/DOM change (covers fly-to, panels,
+  // toggles and the hand-managed cull listeners) and tick a 2 Hz heartbeat so nothing can stay stale for long.
+  (function renderGovernor() {
+    let until = 0, raf = 0;
+    function pump() { raf = 0; scene.requestRender(); if (performance.now() < until) raf = requestAnimationFrame(pump); }
+    function boost(ms) { until = Math.max(until, performance.now() + (ms || 2000)); if (!raf) raf = requestAnimationFrame(pump); }
+    ['pointerdown', 'pointermove', 'pointerup', 'wheel', 'keydown', 'touchstart', 'touchmove', 'click', 'input', 'change', 'resize', 'hashchange', 'visibilitychange'].forEach((ev) => window.addEventListener(ev, () => boost(ev === 'pointermove' ? 600 : 2000), { passive: true, capture: true }));
+    viewer.camera.moveStart.addEventListener(() => boost(1500));
+    viewer.camera.changed.addEventListener(() => boost(400));
+    setInterval(() => scene.requestRender(), 500);
+    window.__boostRender = boost; boost(4000);
+  })();
   scene.globe.baseColor = C.Color.fromCssColorString('#0b1f3a');
   scene.globe.enableLighting = true;
   scene.globe.depthTestAgainstTerrain = false;

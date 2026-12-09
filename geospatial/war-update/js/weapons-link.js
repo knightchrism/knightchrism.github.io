@@ -50,7 +50,7 @@
     linkify(el); obs.takeRecords();
   }
   function init(targets) {
-    fetch('weapons/aliases.json', { cache: 'no-cache' }).then((r) => r.ok ? r.json() : null).then((j) => {
+    fetch('weapons/aliases.json').then((r) => r.ok ? r.json() : null).then((j) => {
       if (!j || !j.a) return; compile(j); (targets || []).forEach((sel) => watch(document.querySelector(sel)));
     }).catch(() => {});
   }
