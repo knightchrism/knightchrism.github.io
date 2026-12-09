@@ -125,7 +125,10 @@
      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066587/"
     }
    ],
-   "elev_m": 145
+   "elev_m": 145,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-08-ukr-02",
@@ -150,7 +153,10 @@
      "url": "https://hromadske.ua/en/war/275688-russian-drones-hit-apartment-building-in-poltava-kill-man-in-kherson"
     }
    ],
-   "elev_m": 136
+   "elev_m": 136,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-08-ukr-03",
@@ -170,7 +176,10 @@
    "source_url": "https://hromadske.ua/en/war/275688-russian-drones-hit-apartment-building-in-poltava-kill-man-in-kherson",
    "confidence": "medium",
    "terrain_note": "Kherson sits on the right bank of the Dnipro, directly across the river from Russian-held territory, so it is within drone and artillery range.",
-   "elev_m": 28
+   "elev_m": 28,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-08-ukr-04",
@@ -189,7 +198,10 @@
    "source_name": "Hromadske, Dec 8 2026",
    "source_url": "https://hromadske.ua/en/war/275688-russian-drones-hit-apartment-building-in-poltava-kill-man-in-kherson",
    "confidence": "medium",
-   "elev_m": 130
+   "elev_m": 130,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-08-ukr-05",
@@ -214,7 +226,10 @@
      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066595/"
     }
    ],
-   "elev_m": 94
+   "elev_m": 94,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-08-ukr-06",
@@ -234,7 +249,11 @@
    "source_name": "ISW/CTP, Dec 7 2026",
    "source_url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-7-2026",
    "confidence": "medium",
-   "elev_m": 150
+   "elev_m": 150,
+   "source_groups": [
+    "ukraine_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-08-ukr-07",
@@ -259,7 +278,10 @@
      "url": "https://www.vedomosti.ru/politics/news/2026/12/08/1418844-nad-rossiei-sbili"
     }
    ],
-   "elev_m": 153
+   "elev_m": 153,
+   "source_groups": [
+    "russia_official"
+   ]
   },
   {
    "id": "2026-12-08-ukr-08",
@@ -278,7 +300,10 @@
    "source_name": "Kyiv Independent, Dec 8 2026",
    "source_url": "https://kyivindependent.com/we-will-not-leave-ukrainians-out-in-the-cold-netherlands-to-provide-380-million-in-military-aid-to-ukraine/",
    "confidence": "high",
-   "elev_m": 3
+   "elev_m": 3,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-08-ukr-09",
@@ -308,7 +333,11 @@
      "url": "https://kyivindependent.com/ukraine-secures-funding-for-shelters-air-defense-during-zelenskys-visit-to-finland/"
     }
    ],
-   "elev_m": 10
+   "elev_m": 10,
+   "source_groups": [
+    "ukraine_official",
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-08-mea-01",
@@ -327,7 +356,10 @@
    "source_name": "Xinhua, Dec 8 2026",
    "source_url": "https://english.news.cn/20261208/fad312713e234295a6f4d9d387149633/c.html",
    "confidence": "medium",
-   "elev_m": 2264
+   "elev_m": 2264,
+   "source_groups": [
+    "houthi_official"
+   ]
   },
   {
    "id": "2026-12-08-mea-02",
@@ -353,7 +385,10 @@
      "url": "https://english.news.cn/20261208/fad312713e234295a6f4d9d387149633/c.html"
     }
    ],
-   "elev_m": 4
+   "elev_m": 4,
+   "source_groups": [
+    "houthi_official"
+   ]
   },
   {
    "id": "2026-12-08-mea-03",
@@ -372,7 +407,10 @@
    "source_name": "Ilke News Agency, Dec 8 2026",
    "source_url": "https://ilkha.com/english/world/israeli-drone-strike-hits-medicine-warehouse-at-gaza-hospital-injuring-three-558454",
    "confidence": "low",
-   "elev_m": 23
+   "elev_m": 23,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-08-mea-04",
@@ -391,7 +429,10 @@
    "source_name": "ISW-CTP Iran Update, Dec 7 2026",
    "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-7-2026/",
    "confidence": "medium",
-   "elev_m": 44
+   "elev_m": 44,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-08-eur-01",
@@ -416,7 +457,10 @@
      "url": "https://tvpworld.com/96931507/rutte-natos-eastern-positions-not-up-for-discussion-in-any-peace-talks"
     }
    ],
-   "elev_m": 73
+   "elev_m": 73,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-08-ukr-10",
@@ -441,7 +485,10 @@
      "url": "https://www.pravda.com.ua/eng/news/2026/12/08/8066655/"
     }
    ],
-   "elev_m": 272
+   "elev_m": 272,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-08-ukr-11",
@@ -460,7 +507,10 @@
    "source_name": "Kyiv Post, Dec 8 2026",
    "source_url": "https://www.kyivpost.com/post/92394",
    "confidence": "medium",
-   "elev_m": 62
+   "elev_m": 62,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-08-ukr-12",
@@ -480,7 +530,10 @@
    "source_name": "Kyiv Independent, Dec 8 2026",
    "source_url": "https://kyivindependent.com/ukraine-war-latest-ukraine-says-ai-guided-interceptor-drone-downed-russian-jet-powered-geran-5-in-head-on-strike/",
    "confidence": "medium",
-   "elev_m": 150
+   "elev_m": 150,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-08-ukr-13",
@@ -499,7 +552,10 @@
    "source_name": "Kyiv Independent, Dec 8 2026",
    "source_url": "https://kyivindependent.com/ukraine-war-latest-ukraine-says-ai-guided-interceptor-drone-downed-russian-jet-powered-geran-5-in-head-on-strike/",
    "confidence": "medium",
-   "elev_m": 150
+   "elev_m": 150,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-08-mea-05",
@@ -526,7 +582,10 @@
     }
    ],
    "terrain_note": "Khamis Mushait sits on the Asir plateau at about 2,000 m, close to the Yemeni border and home to the King Khalid Air Base.",
-   "elev_m": 2012
+   "elev_m": 2012,
+   "source_groups": [
+    "other_official"
+   ]
   },
   {
    "id": "2026-12-08-mea-06",
@@ -545,7 +604,10 @@
    "source_name": "Reuters via Yahoo News, Dec 8 2026",
    "source_url": "https://www.yahoo.com/news/articles/houthi-drone-hits-saudi-gas-195438634.html",
    "confidence": "medium",
-   "elev_m": 616
+   "elev_m": 616,
+   "source_groups": [
+    "houthi_official"
+   ]
   },
   {
    "id": "2026-12-08-mea-07",
@@ -564,7 +626,10 @@
    "source_name": "Anadolu Agency, Dec 8 2026",
    "source_url": "https://www.aa.com.tr/en/middle-east/israel-targets-homes-shells-several-areas-in-southern-lebanon/4151249",
    "confidence": "medium",
-   "elev_m": 471
+   "elev_m": 471,
+   "source_groups": [
+    "other_official"
+   ]
   },
   {
    "id": "2026-12-08-eur-02",
@@ -583,7 +648,10 @@
    "source_name": "Kyiv Independent, Dec 8 2026",
    "source_url": "https://kyivindependent.com/youre-not-attacking-anyone-zelensky-urges-partners-to-shoot-down-russian-missiles-over-ukraine/",
    "confidence": "medium",
-   "elev_m": 195
+   "elev_m": 195,
+   "source_groups": [
+    "ukraine_official"
+   ]
   }
  ]
 }

@@ -352,6 +352,7 @@ meta = dict(name='GeoKnight GIS front line - whole front (coarse)', as_of=AS_OF,
 json.dump(dict(type='FeatureCollection', name='front_' + AS_OF, metadata=meta, features=feats), open(OUT / f'front_{AS_OF}.geojson', 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(dict(type='FeatureCollection', name='settlements_front', metadata=meta, sources=srcs, features=pubs), open(OUT / 'settlements_front.geojson', 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(dict(line=f'front_{AS_OF}.geojson', points='settlements_front.geojson', as_of=AS_OF), open(OUT / 'front_latest.json', 'w'))
+import tag_groups; tag_groups.main(str(OUT))   # add "Claimed by" source_groups to sources, settlements and segments
 print(json.dumps(meta, ensure_ascii=False, indent=1))
 for D in DET:
     cx, cy = xy(*D['center']); c2 = collections.Counter(); old_ = []

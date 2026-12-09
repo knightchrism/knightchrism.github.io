@@ -141,7 +141,10 @@
      "url": "https://www.ukrinform.net/rubric-ato/4191944-ukraine-downs-25-russian-cruise-missiles-and-92-drones-in-overnight-barrage.html"
     }
    ],
-   "elev_m": 224
+   "elev_m": 224,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-05-ukr-02",
@@ -171,7 +174,11 @@
      "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
     }
    ],
-   "elev_m": 150
+   "elev_m": 150,
+   "source_groups": [
+    "ukraine_official",
+    "russia_official"
+   ]
   },
   {
    "id": "2026-12-05-ukr-03",
@@ -202,7 +209,10 @@
      "url": "https://www.aljazeera.com/news/2026/12/5/two-killed-and-at-least-11-wounded-in-russian-missile-attack-on-kyiv"
     }
    ],
-   "elev_m": 88
+   "elev_m": 88,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-05-ukr-04",
@@ -222,7 +232,11 @@
    "source_name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/",
    "confidence": "medium",
-   "elev_m": 99
+   "elev_m": 99,
+   "source_groups": [
+    "ukraine_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-05-ukr-05",
@@ -241,7 +255,10 @@
    "source_name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/",
    "confidence": "medium",
-   "elev_m": 129
+   "elev_m": 129,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-05-ukr-06",
@@ -260,7 +277,10 @@
    "source_name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/",
    "confidence": "medium",
-   "elev_m": 91
+   "elev_m": 91,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-05-mea-01",
@@ -290,7 +310,11 @@
      "url": "https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html"
     }
    ],
-   "elev_m": 0
+   "elev_m": 0,
+   "source_groups": [
+    "iran_official",
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-05-mea-02",
@@ -311,7 +335,10 @@
    "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-4-2026/",
    "confidence": "medium",
    "terrain_note": "The Musandam Peninsula forms the southern shore of the Strait of Hormuz's narrowest stretch, where the inbound and outbound shipping lanes run.",
-   "elev_m": 0
+   "elev_m": 0,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-05-eur-01",
@@ -330,7 +357,11 @@
    "claim_type": "independent_assessment",
    "source_name": "ISW – Russian Offensive Campaign Assessment, Dec 4 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-4-2026/",
-   "confidence": "medium"
+   "confidence": "medium",
+   "source_groups": [
+    "russia_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-05-ukr-07",
@@ -349,7 +380,10 @@
    "source_name": "Reuters, Dec 5 2026",
    "source_url": "https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
    "confidence": "medium",
-   "elev_m": 72
+   "elev_m": 72,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-05-ukr-08",
@@ -369,7 +403,10 @@
    "source_name": "The Guardian, Dec 5 2026",
    "source_url": "https://www.theguardian.com/world/2026/dec/05/russian-drones-target-people-gathering-round-christmas-tree-in-zaporizhzhia",
    "confidence": "high",
-   "elev_m": 72
+   "elev_m": 72,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-05-ukr-09",
@@ -388,7 +425,10 @@
    "source_name": "Reuters, Dec 5 2026",
    "source_url": "https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
    "confidence": "medium",
-   "elev_m": 76
+   "elev_m": 76,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-05-ukr-10",
@@ -407,7 +447,10 @@
    "source_name": "Reuters, Dec 5 2026",
    "source_url": "https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
    "confidence": "medium",
-   "elev_m": 212
+   "elev_m": 212,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-05-ukr-11",
@@ -426,7 +469,10 @@
    "source_name": "Reuters, Dec 5 2026",
    "source_url": "https://www.reuters.com/5f374b32b07b/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
    "confidence": "medium",
-   "elev_m": 67
+   "elev_m": 67,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-05-ukr-12",
@@ -445,7 +491,10 @@
    "source_name": "Ukrinform (General Staff report), Dec 5 2026",
    "source_url": "https://www.ukrinform.ua/rubric-ato/4192125-na-fronti-109-zitknen-zsu-zneskodili-ponad-60-okupantiv-na-pokrovskomu-napramku.html",
    "confidence": "medium",
-   "elev_m": 127
+   "elev_m": 127,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-05-eur-02",
@@ -464,7 +513,10 @@
    "source_name": "Kyiv Independent, Dec 5 2026",
    "source_url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
    "confidence": "medium",
-   "elev_m": 203
+   "elev_m": 203,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-05-eur-03",
@@ -490,7 +542,11 @@
      "url": "https://www.kyivpost.com/post/92134"
     }
    ],
-   "elev_m": 73
+   "elev_m": 73,
+   "source_groups": [
+    "western_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-05-mea-03",
@@ -516,7 +572,11 @@
      "url": "https://www.aa.com.tr/en/world/saudi-led-coalition-says-it-thwarted-houthi-attack-on-farasan-power-station-after-strike-on-port-pier/4148723"
     }
    ],
-   "elev_m": 15
+   "elev_m": 15,
+   "source_groups": [
+    "houthi_official",
+    "other_official"
+   ]
   },
   {
    "id": "2026-12-05-mea-04",
@@ -537,7 +597,11 @@
    "source_name": "Al Jazeera, Dec 5 2026",
    "source_url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition",
    "confidence": "medium",
-   "elev_m": 2262
+   "elev_m": 2262,
+   "source_groups": [
+    "houthi_official",
+    "other_official"
+   ]
   },
   {
    "id": "2026-12-05-mea-05",
@@ -557,7 +621,11 @@
    "source_name": "Al Jazeera Arabic, Dec 5 2026",
    "source_url": "https://www.aljazeera.net/news/2026/12/5/%d8%aa%d8%b2%d8%a7%d9%85%d9%86%d8%a7-%d9%85%d8%b9-%d8%b2%d9%8a%d8%a7%d8%b1%d8%a9-%d9%85%d9%84%d9%83-%d8%a8%d9%84%d8%ac%d9%8a%d9%83%d8%a7-%d8%a7%d9%84%d8%ac%d9%8a%d8%b4",
    "confidence": "medium",
-   "elev_m": 790
+   "elev_m": 790,
+   "source_groups": [
+    "israel_official",
+    "other_official"
+   ]
   },
   {
    "id": "2026-12-05-mea-06",
@@ -576,7 +644,10 @@
    "source_name": "Iran International, Dec 5 2026",
    "source_url": "https://www.iranintl.com/en/202612053478",
    "confidence": "low",
-   "elev_m": 22
+   "elev_m": 22,
+   "source_groups": [
+    "independent"
+   ]
   }
  ]
 }

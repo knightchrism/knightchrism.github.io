@@ -6,7 +6,8 @@
    "headline": "76 jet drones and ballistic missiles overnight; Chernivtsi near Romanian border hit; missile strike in Zaporizhzhia kills 1; ISW sees no advances",
    "text": [
     "Ukraine's Air Force said Russia attacked overnight into Dec 9 with Iskander-M/S-400/Zircon ballistic missiles and 76 Shahed-type drones, all jet-powered, claiming 50 drones downed or suppressed by 07:30, with hits at 24 locations. Chernivtsi Oblast on the Romanian and Moldovan borders was targeted, with fires at six locations. Zaporizhzhia's governor said a ballistic missile strike killed one and injured 11. Over the past day, Kyiv Independent tallied 4 killed and 41 injured nationwide, including the earlier strike near Vinnytsia (already on the Dec 8 map).",
-    "Front: the General Staff reported 149 engagements on Dec 8, heaviest on the Kostiantynivka (15) and Pokrovsk (11) directions, followed by Lyman (8) and Hulyaipole (6). ISW assessed that neither side advanced on Dec 8. These are belligerent and analyst figures, not independently verified."
+    "Front: the General Staff reported 149 engagements on Dec 8, heaviest on the Kostiantynivka (15) and Pokrovsk (11) directions, followed by Lyman (8) and Hulyaipole (6). ISW assessed that neither side advanced on Dec 8. These are belligerent and analyst figures, not independently verified.",
+    "Russian side: the Russian MoD claimed overnight hits on a powder-metallurgy plant and a drone maker in Brovary, the Zaporizhstal mill and Chernivtsi logistics and power sites, and 322 drones downed. Russia's General Staff chief Gerasimov told Putin Orikhiv was taken and troops were under 2 km from Zaporizhzhia; Ukrainian officials and DeepState deny it, and several Russian milbloggers (Rybar, Military Informant, Two Majors) openly doubted the report. Use the 'Claimed by' filter to compare sides."
    ],
    "sources": [
     {
@@ -24,6 +25,22 @@
     {
      "name": "ISW, Dec 8 2026",
      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-8-2026/"
+    },
+    {
+     "name": "Russian MoD (Telegram), Dec 9 2026",
+     "url": "https://t.me/mod_russia_en/30998"
+    },
+    {
+     "name": "Russian MoD: Gerasimov report, Dec 9 2026",
+     "url": "https://t.me/mod_russia_en/31009"
+    },
+    {
+     "name": "Ukrinform: Orikhiv denial, Dec 9 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4193466-orikhiv-remains-under-ukrainian-control-zaporizhzhia-regional-military-administration.html"
+    },
+    {
+     "name": "Rybar (Telegram), Dec 9 2026",
+     "url": "https://t.me/rybar/85240"
     }
    ]
   },
@@ -31,7 +48,8 @@
    "headline": "Houthi attack damages Riyadh's Kingdom Tower, 13 injured; Israeli strikes in south Lebanon; report of US aid freeze to Israel",
    "text": [
     "Saudi authorities said a Houthi attack on the night of Dec 8 damaged Riyadh's Kingdom Tower and injured 13, a day after the Houthis issued an evacuation warning; the coalition said it intercepted two ballistic missiles. It is the latest in a string of Houthi strikes on Riyadh landmarks.",
-    "Lebanese sources reported Israeli airstrikes and shelling in the Nabatieh and Tyre districts on Dec 9. The Jerusalem Post reported, citing Israeli officers, that the US has suspended military aid transfers to Israel; there is no US confirmation. Iran's foreign minister visited Baghdad, calling for Iraq's help reducing tensions. No new direct Israel-Iran strikes were reported in this window."
+    "Lebanese sources reported Israeli airstrikes and shelling in the Nabatieh and Tyre districts on Dec 9. The Jerusalem Post reported, citing Israeli officers, that the US has suspended military aid transfers to Israel; there is no US confirmation. Iran's foreign minister visited Baghdad, calling for Iraq's help reducing tensions. No new direct Israel-Iran strikes were reported in this window.",
+    "Other voices: Houthi spokesman Yahya Saree claimed five operations in Saudi Arabia (Kingdom Tower, Jeddah port, Jizan, Khamis Mushait, Farasan); only the Riyadh hit is confirmed. The IDF said troops raided and demolished a late Hezbollah commander's home in Haddatha. IRGC spokesman Hossein Mohebbi said Hormuz will stay under Iranian control and missile output has increased."
    ],
    "sources": [
     {
@@ -45,6 +63,18 @@
     {
      "name": "The Defense Post, Dec 9 2026",
      "url": "https://thedefensepost.com/2026/12/09/us-freezes-military-aid-israel/"
+    },
+    {
+     "name": "Yemen Press Agency: Saree statement, Dec 9 2026",
+     "url": "https://en.ypagency.net/413110"
+    },
+    {
+     "name": "Times of Israel: IDF Haddatha raid, Dec 9 2026",
+     "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-troops-raided-home-of-top-hezbollah-commander-killed-in-2024/"
+    },
+    {
+     "name": "Mehr: IRGC spokesman, Dec 9 2026",
+     "url": "https://en.mehrnews.com/news/250014/Hormuz-to-remain-under-Iranian-control-forever-IRGC-spox"
     }
    ]
   },
@@ -105,7 +135,13 @@
      "label": "Ukrainian Air Force (kpszsu): overnight Dec 9 attack summary graphic (claim)"
     }
    ],
-   "elev_m": 163
+   "elev_m": 163,
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-09-ukr-09"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -139,7 +175,13 @@
      "label": "Kyiv Independent: aftermath in Chernivtsi (photo credited to Ukraine's State Emergency Service)"
     }
    ],
-   "elev_m": 180
+   "elev_m": 180,
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-09-ukr-12"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -164,7 +206,13 @@
      "url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/"
     }
    ],
-   "elev_m": 62
+   "elev_m": 62,
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-09-ukr-11"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -184,7 +232,10 @@
    "source_url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/",
    "confidence": "medium",
    "terrain_note": "Nikopol sits on the north bank of the former Kakhovka Reservoir, across from the Russian-occupied Zaporizhzhia Nuclear Power Plant at Enerhodar.",
-   "elev_m": 23
+   "elev_m": 23,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -203,7 +254,10 @@
    "source_name": "Kyiv Independent, Dec 9 2026",
    "source_url": "https://kyivindependent.com/russian-attacks-kill-4-injure-41-across-ukraine-over-past-day-as-chernivtsi-oblast-on-romanian-moldovan-borders-targeted/",
    "confidence": "medium",
-   "elev_m": 28
+   "elev_m": 28,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -223,7 +277,14 @@
    "source_url": "https://www.zsu.gov.ua/news/situation-update-as-of-8-am-december-9-2026",
    "confidence": "medium",
    "terrain_note": "Kostiantynivka is one of the last large towns before the Sloviansk-Kramatorsk urban belt, the main Ukrainian-held urban area in Donetsk Oblast.",
-   "elev_m": 94
+   "elev_m": 94,
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-09-ukr-08",
+    "2026-12-09-ukr-18"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -242,7 +303,13 @@
    "source_name": "ISW Russian Offensive Campaign Assessment, Dec 8 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-8-2026/",
    "confidence": "high",
-   "elev_m": 155
+   "elev_m": 155,
+   "source_groups": [
+    "independent"
+   ],
+   "related": [
+    "2026-12-09-ukr-08"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -277,7 +344,13 @@
      "label": "BBC News video: smoke rising near Riyadh's Kingdom Tower after the reported Houthi attack"
     }
    ],
-   "elev_m": 616
+   "elev_m": 616,
+   "source_groups": [
+    "other_official"
+   ],
+   "related": [
+    "2026-12-09-mea-05"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -296,7 +369,10 @@
    "source_name": "Ilke News Agency, Dec 9 2026",
    "source_url": "https://ilkha.com/english/world/israeli-airstrikes-target-residential-areas-in-southern-lebanon-557914",
    "confidence": "low",
-   "elev_m": 602
+   "elev_m": 602,
+   "source_groups": [
+    "other_official"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -321,7 +397,10 @@
      "url": "https://www.jpost.com/israel-news/article-917421"
     }
    ],
-   "elev_m": 22
+   "elev_m": 22,
+   "source_groups": [
+    "israel_official"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -341,7 +420,10 @@
    "source_name": "Al Jazeera live blog, Dec 9 2026",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh",
    "confidence": "medium",
-   "elev_m": 39
+   "elev_m": 39,
+   "source_groups": [
+    "iran_official"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -369,7 +451,10 @@
      "label": "The Defense Post: Swedish Patriot launchers in Poland (photo credited to Swedish Armed Forces)"
     }
    ],
-   "elev_m": 194
+   "elev_m": 194,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "date": "2026-12-09",
@@ -388,7 +473,498 @@
    "claim_type": "independent_assessment",
    "source_name": "ISW Russian Offensive Campaign Assessment, Dec 8 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-8-2026/",
-   "confidence": "high"
+   "confidence": "high",
+   "source_groups": [
+    "russia_official",
+    "independent"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-08",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.3,
+   "lon": 37.3,
+   "location_precision": "region",
+   "place": "Front-wide (Russian MoD daily summary; placeholder marker in Donetsk Oblast)",
+   "summary": "Russia's Defence Ministry said in its Dec 9 daily summary that all six of its groups of forces (Sever, Zapad, Yuzhnaya, Tsentr, Vostok, Dnepr) 'improved positions' or advanced, naming fighting near Kramatorsk and Sloviansk, Kostiantynivka-area villages, Velykyi Burluk (Kharkiv Oblast), Korenok (Sumy Oblast) and Kirove/Razumivka (Zaporizhzhia Oblast). It claimed air defences downed 3 Neptune missiles and 322 drones and put Ukrainian losses at about 1,050 troops over the day. All figures are Russian claims and not independently verified.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian Defence Ministry (Telegram, English), Dec 9 2026",
+   "source_url": "https://t.me/mod_russia_en/30998",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-09-ukr-06",
+    "2026-12-09-ukr-07"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-09",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.5111,
+   "lon": 30.79,
+   "location_precision": "town",
+   "place": "Brovary, Kyiv Oblast (marker at town; Russian MoD target claims)",
+   "summary": "Russia's Defence Ministry said a 'massive' overnight strike with precision weapons and drones hit the State Powder Metallurgy Plant in Brovary, which it said makes solid rocket-fuel components, a Brovary drone maker it named as 'Aviation New Generation Patriot-UA', and the 110 kV Kaharlyk substation in Kyiv Oblast. These target descriptions are Russian claims. Ukrainian officials reported damage to industrial buildings in Brovary with no casualties (see the linked Ukrainian report).",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian Defence Ministry (Telegram, English), Dec 9 2026",
+   "source_url": "https://t.me/mod_russia_en/30995",
+   "confidence": "medium",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "TASS, Dec 9 2026 (MoD statement)",
+     "url": "https://tass.com/defense/2231709"
+    }
+   ],
+   "related": [
+    "2026-12-09-ukr-10",
+    "2026-12-09-ukr-01",
+    "2026-12-09-ukr-11"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-10",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.5035,
+   "lon": 30.8105,
+   "location_precision": "town",
+   "place": "Brovary, Kyiv Oblast (marker at town; Ukrainian account)",
+   "summary": "Brovary Mayor Ihor Sapozhko said the overnight Russian attack damaged several industrial enterprises, road surfaces in the industrial zone and vehicles; no fires broke out, five people were evacuated and there were no casualties. Kyiv Oblast's military administration said two production and warehouse buildings were damaged, one significantly. Ukrainian officials did not identify the facilities.",
+   "claimed_by": [
+    "Brovary Mayor Ihor Sapozhko and Kyiv Oblast Military Administration (as reported by Ukrinform)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Ukrinform, Dec 9 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4193240-russian-attack-damages-industrial-facilities-in-brovary.html",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-09-ukr-09"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-11",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8475,
+   "lon": 35.1205,
+   "location_precision": "city",
+   "place": "Zaporizhzhia (marker in city; Russian MoD target claims: Zaporizhstal, locomotive)",
+   "summary": "Russia's Defence Ministry said its overnight strike hit the Zaporizhstal steel mill (SCM group), which it said supplies Ukrainian defence plants, and a railway locomotive it said carried military cargo. These are Russian claims. Ukraine's regional governor reported a ballistic missile strike on the city that killed one person and injured 11 (see the related Ukrainian report).",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian Defence Ministry (Telegram, English), Dec 9 2026",
+   "source_url": "https://t.me/mod_russia_en/30995",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "TASS, Dec 9 2026 (MoD statement)",
+     "url": "https://tass.com/defense/2231709"
+    }
+   ],
+   "related": [
+    "2026-12-09-ukr-03",
+    "2026-12-09-ukr-09"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-12",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.2985,
+   "lon": 25.9265,
+   "location_precision": "city",
+   "place": "Chernivtsi (marker in city; Russian MoD and milblogger claims)",
+   "summary": "Russia's Defence Ministry said daytime drone strikes on Dec 9 hit an Epicentr logistics centre in Chernivtsi that it said stored supplies for Ukraine's army, a 110 kV substation in Chernivtsi and a 330 kV substation at Khmilnytsia, Chernihiv Oblast. The Russian milblogger channel Military Informant posted what it called the aftermath of a 'Geran-5' strike on the Epicentr store, saying it was destroyed. Both are claims; Ukrainian officials reported strikes on Chernivtsi Oblast (see the related report).",
+   "claimed_by": [
+    "Russian MoD (claim)",
+    "Military Informant, Russian milblogger channel (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian Defence Ministry (Telegram, English), Dec 9 2026",
+   "source_url": "https://t.me/mod_russia_en/31018",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official",
+    "russia_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "Military Informant (Telegram), Dec 9 2026",
+     "url": "https://t.me/milinfolive/184500"
+    }
+   ],
+   "related": [
+    "2026-12-09-ukr-02"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-13",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.5754,
+   "lon": 35.7855,
+   "location_precision": "town",
+   "place": "Orikhiv, Zaporizhzhia Oblast (Russian General Staff claim)",
+   "summary": "Russia's Chief of the General Staff Valery Gerasimov told Vladimir Putin that the 42nd Motorised Rifle Division had 'completed the liberation' of Orikhiv, that forward units were less than 2 km from Zaporizhzhia city with an operation to take it 'prepared', that up to four Ukrainian battalions were encircled near Kirove, and that Russia has taken more than 8,100 sq km in 2026. Ukrainian officials deny the Orikhiv claim, and ISW's Dec 1 count of Russian gains this year is about 2,444 sq km. Russian claim, not independently verified.",
+   "claimed_by": [
+    "Russian Chief of General Staff Valery Gerasimov / Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian Defence Ministry (Telegram, English), Dec 9 2026",
+   "source_url": "https://t.me/mod_russia_en/31009",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "TASS, Dec 9 2026 (General Staff report)",
+     "url": "https://tass.com/defense/2232007"
+    },
+    {
+     "name": "BBC News Ukrainian, Dec 9 2026 (fact-check)",
+     "url": "https://www.bbc.com/ukrainian/articles/cm62px1wq3e4o"
+    }
+   ],
+   "related": [
+    "2026-12-09-ukr-14",
+    "2026-12-09-ukr-15",
+    "2026-12-09-ukr-16",
+    "2026-12-09-ukr-17"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-14",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.5705,
+   "lon": 35.7935,
+   "location_precision": "town",
+   "place": "Orikhiv, Zaporizhzhia Oblast (Ukrainian denial)",
+   "summary": "Acting Zaporizhzhia regional head Mykhailo Semikin said 'Orikhiv has not been captured' and Ukrainian forces are holding the line, calling the Russian report disinformation meant to spread panic. Ukraine's General Staff mockingly 'thanked' Gerasimov for misleading Putin and inflating results. A General Staff source told BBC Ukrainian that Russian sabotage groups reach Zaporizhzhia's outskirts but the front line is about 30 km from the city. Ukrainian claims.",
+   "claimed_by": [
+    "Zaporizhzhia Regional Military Administration, Mykhailo Semikin (claim)",
+    "General Staff of the Armed Forces of Ukraine (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform, Dec 9 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4193466-orikhiv-remains-under-ukrainian-control-zaporizhzhia-regional-military-administration.html",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "General Staff of the Armed Forces of Ukraine (Telegram), Dec 9 2026",
+     "url": "https://t.me/GeneralStaffZSU/43123"
+    },
+    {
+     "name": "Ukrainska Pravda, Dec 9 2026",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/09/8066930/"
+    }
+   ],
+   "related": [
+    "2026-12-09-ukr-13",
+    "2026-12-09-ukr-16",
+    "2026-12-09-ukr-17"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-15",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.7099,
+   "lon": 35.6154,
+   "location_precision": "town",
+   "place": "Odarivka (Russian: Odarovka), Zaporizhzhia Oblast",
+   "summary": "Russia's Defence Ministry said Vostok Group units took Odarivka and with it a Ukrainian defence area with strongholds on commanding heights, claiming Ukrainian losses of 4 armoured vehicles, 8 ground robots, more than 30 heavy 'Baba Yaga' drones and more than a company of troops, and saying this creates conditions to encircle Ukrainian forces near Orikhiv. It later posted video it said was filmed in Orikhiv and Odarivka. Russian claim; no Ukrainian confirmation found.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian Defence Ministry (Telegram, English), Dec 9 2026",
+   "source_url": "https://t.me/mod_russia_en/31019",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/mod_russia_en/31013",
+     "kind": "video",
+     "label": "Russian MoD: video it says shows Orikhiv and Odarivka after capture (claim)"
+    }
+   ],
+   "related": [
+    "2026-12-09-ukr-13"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-16",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.5815,
+   "lon": 35.7775,
+   "location_precision": "town",
+   "place": "Orikhiv, Zaporizhzhia Oblast (Russian milbloggers question the claim)",
+   "summary": "Several prominent Russian milbloggers publicly doubted Gerasimov's Orikhiv report. Rybar called it 'Schrödinger's Orekhov', saying the front is now a wide drone-dominated gray zone where flag-raisings prove little. Military Informant said even the most optimistic Russian maps showed Russian control of only the northern part of the town. Two Majors said many fighters and commanders on the Zaporizhzhia front question the report. WarGonzo's morning summary had said fighting was still under way in Orikhiv. Milblogger claims, low confidence.",
+   "claimed_by": [
+    "Rybar (Russian milblogger, claim)",
+    "Military Informant (Russian milblogger, claim)",
+    "Two Majors (Russian milblogger, claim)",
+    "WarGonzo (Russian war correspondent, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Rybar (Telegram), Dec 9 2026",
+   "source_url": "https://t.me/rybar/85240",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "Military Informant (Telegram), Dec 9 2026",
+     "url": "https://t.me/milinfolive/184492"
+    },
+    {
+     "name": "Two Majors (Telegram), Dec 9 2026",
+     "url": "https://t.me/dva_majors/103204"
+    },
+    {
+     "name": "WarGonzo morning summary (Telegram), Dec 9 2026",
+     "url": "https://t.me/wargonzo/38886"
+    }
+   ],
+   "related": [
+    "2026-12-09-ukr-13",
+    "2026-12-09-ukr-14"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-17",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.5655,
+   "lon": 35.7765,
+   "location_precision": "town",
+   "place": "Orikhiv, Zaporizhzhia Oblast (DeepState comparison)",
+   "summary": "The Ukrainian monitoring project DeepState posted a comparison of Gerasimov's claimed gains with its own map, indicating no Russian capture of Orikhiv; outlets citing it put Russian forces roughly 15-30 km from Zaporizhzhia city. DeepState text claim only; its map geometry is not used here.",
+   "claimed_by": [
+    "DeepState (Ukrainian monitoring project, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "DeepState (Telegram), Dec 9 2026",
+   "source_url": "https://t.me/DeepStateUA/24174",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "Kyiv Post, Dec 9 2026",
+     "url": "https://www.kyivpost.com/post/92492"
+    }
+   ],
+   "related": [
+    "2026-12-09-ukr-13",
+    "2026-12-09-ukr-14"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-18",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.5349,
+   "lon": 37.6924,
+   "location_precision": "city",
+   "place": "Kostiantynivka, Donetsk Oblast (DeepState map update)",
+   "summary": "DeepState said in its evening Dec 8 map update (posted 4:50 PM EST) that Russian forces advanced in Kostiantynivka; it gave no further detail. WarGonzo, a Russian war correspondent channel, reported fighting inside Kostiantynivka and on its flanks on the morning of Dec 9. Text claims from monitoring and milblogger channels, low confidence; ISW assessed no advances on Dec 8.",
+   "claimed_by": [
+    "DeepState (Ukrainian monitoring project, claim)",
+    "WarGonzo (Russian war correspondent, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "DeepState (Telegram), Dec 8 2026",
+   "source_url": "https://t.me/DeepStateUA/24170",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger",
+    "russia_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "WarGonzo morning summary (Telegram), Dec 9 2026",
+     "url": "https://t.me/wargonzo/38886"
+    }
+   ],
+   "related": [
+    "2026-12-09-ukr-06"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-19",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 50.7713,
+   "lon": 35.2563,
+   "location_precision": "town",
+   "place": "Krasnopillia, Sumy Oblast (Russian milblogger claim)",
+   "summary": "WarGonzo's Dec 9 morning summary said Russian forces reached the eastern outskirts of Krasnopillia and continue to push toward Korenok, and claimed advances near Kolonne-Mezheve and north of Serhiivka on the Dobropillia axis. Russian milblogger claim, not confirmed by Ukrainian or independent sources.",
+   "claimed_by": [
+    "WarGonzo (Russian war correspondent, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "WarGonzo morning summary (Telegram), Dec 9 2026",
+   "source_url": "https://t.me/wargonzo/38886",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ]
+  },
+  {
+   "id": "2026-12-09-ukr-20",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.9805,
+   "lon": 36.7496,
+   "location_precision": "town",
+   "place": "Komar, Donetsk Oblast (Ukrainian Air Assault Forces claim, shared by Butusov)",
+   "summary": "Ukraine's Air Assault Forces command, in a post shared by journalist Yurii Butusov's channel, said its 79th Brigade's capture of Komar during Operation 'Whale' on the Oleksandrivka axis drew Russian forces away from Zaporizhzhia and Pokrovsk, and claimed the brigade freed 8 settlements and inflicted 1,813 Russian personnel losses in the operation's second phase. Retrospective Ukrainian claim; figures not verified.",
+   "claimed_by": [
+    "Ukrainian Air Assault Forces command (claim)",
+    "Yurii Butusov (Ukrainian journalist/milblogger, relaying)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Butusov Plus (Telegram), Dec 9 2026",
+   "source_url": "https://t.me/ButusovPlus/35385",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_official",
+    "ukraine_milblogger"
+   ]
+  },
+  {
+   "id": "2026-12-09-mea-05",
+   "date": "2026-12-09",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 24.7139,
+   "lon": 46.6772,
+   "location_precision": "city",
+   "place": "Riyadh, Saudi Arabia (Houthi claim; marker near Kingdom Tower)",
+   "summary": "Houthi military spokesman Yahya Saree said Houthi forces carried out five operations inside Saudi Arabia: 'direct, precise' hits on Riyadh's Kingdom Tower, Jeddah port, a power station in Jizan, a gas station in Khamis Mushait and a power station on Farasan island, calling them retaliation for Saudi strikes on Yemen. Only the Kingdom Tower hit is confirmed by Saudi authorities; the other targets are Houthi claims.",
+   "claimed_by": [
+    "Houthi military spokesman Yahya Saree (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Yemen Press Agency (Houthi-aligned), Dec 9 2026",
+   "source_url": "https://en.ypagency.net/413110",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Saba, Dec 9 2026 (announcement)",
+     "url": "https://www.saba.ye/en/news3854699.htm"
+    },
+    {
+     "name": "AFP, Dec 9 2026",
+     "url": "https://www.afp.com/en/houthis-hit-saudi-landmark-after-warning"
+    }
+   ],
+   "related": [
+    "2026-12-09-mea-01"
+   ]
+  },
+  {
+   "id": "2026-12-09-mea-06",
+   "date": "2026-12-09",
+   "theater": "middle_east",
+   "category": "ground",
+   "lat": 33.1561,
+   "lon": 35.3912,
+   "location_precision": "town",
+   "place": "Haddatha, Bint Jbeil district, south Lebanon",
+   "summary": "The IDF said Kfir Brigade reconnaissance troops raided the home of Muhammad Nimah Nasser, the Hezbollah Aziz unit commander killed in a July 2024 airstrike, in Haddatha inside Israel's buffer zone, found weapons and documents, and then demolished the house. IDF claim.",
+   "claimed_by": [
+    "IDF (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "The Times of Israel, Dec 9 2026",
+   "source_url": "https://www.timesofisrael.com/liveblog_entry/idf-says-troops-raided-home-of-top-hezbollah-commander-killed-in-2024/",
+   "confidence": "medium",
+   "source_groups": [
+    "israel_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Israel National News, Dec 9 2026",
+     "url": "https://www.israelnationalnews.com/flashes/699915"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-09-mea-07",
+   "date": "2026-12-09",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 35.6038,
+   "lon": 53.4344,
+   "location_precision": "exact",
+   "place": "Semnan University, Semnan, Iran (IRGC spokesman remarks)",
+   "summary": "IRGC spokesman Brig. Gen. Hossein Mohebbi said the Strait of Hormuz will 'remain under Iran's control permanently' under Iranian management, that Iran's missile stocks are not depleted and production has increased since the war, and that the IRGC Aerospace Force has produced three air-defence systems. Iranian official claims.",
+   "claimed_by": [
+    "IRGC spokesman Hossein Mohebbi (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Mehr News Agency, Dec 9 2026",
+   "source_url": "https://en.mehrnews.com/news/250014/Hormuz-to-remain-under-Iranian-control-forever-IRGC-spox",
+   "confidence": "medium",
+   "source_groups": [
+    "iran_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Tasnim (Persian), Dec 9 2026",
+     "url": "https://www.tasnimnews.ir/fa/news/1405/09/18/3768691/"
+    }
+   ]
   }
  ]
 }

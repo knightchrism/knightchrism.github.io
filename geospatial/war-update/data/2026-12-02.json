@@ -100,7 +100,10 @@
      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
     }
    ],
-   "elev_m": 139
+   "elev_m": 139,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-02-ukr-02",
@@ -131,7 +134,12 @@
      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
     }
    ],
-   "elev_m": 171
+   "elev_m": 171,
+   "source_groups": [
+    "ukraine_official",
+    "russia_official",
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-02-ukr-03",
@@ -157,7 +165,10 @@
      "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates"
     }
    ],
-   "elev_m": 141
+   "elev_m": 141,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-02-ukr-04",
@@ -184,7 +195,11 @@
      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
     }
    ],
-   "elev_m": 70
+   "elev_m": 70,
+   "source_groups": [
+    "ukraine_official",
+    "ukraine_milblogger"
+   ]
   },
   {
    "id": "2026-12-02-ukr-05",
@@ -203,7 +218,10 @@
    "source_name": "BBC News – German embassy in Kyiv damaged as 25 killed in Russian attacks",
    "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
    "confidence": "medium",
-   "elev_m": 72
+   "elev_m": 72,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-02-ukr-06",
@@ -224,7 +242,11 @@
    "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
    "confidence": "medium",
    "terrain_note": "Odesa is Ukraine's main Black Sea port hub; ISW reports Russian drones for the region launch from Crimea (Hvardiiske, Cape Chauda airfields).",
-   "elev_m": 39
+   "elev_m": 39,
+   "source_groups": [
+    "ukraine_official",
+    "russia_official"
+   ]
   },
   {
    "id": "2026-12-02-ukr-07",
@@ -243,7 +265,10 @@
    "source_name": "BBC News – German embassy in Kyiv damaged as 25 killed in Russian attacks",
    "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
    "confidence": "medium",
-   "elev_m": 136
+   "elev_m": 136,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-02-ukr-08",
@@ -262,7 +287,10 @@
    "source_name": "BBC News – German embassy in Kyiv damaged as 25 killed in Russian attacks",
    "source_url": "https://www.bbc.com/news/articles/cx7v2m90p87qo",
    "confidence": "low",
-   "elev_m": 0
+   "elev_m": 0,
+   "source_groups": [
+    "russia_official"
+   ]
   },
   {
    "id": "2026-12-02-ukr-09",
@@ -289,7 +317,12 @@
      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
     }
    ],
-   "elev_m": 129
+   "elev_m": 129,
+   "source_groups": [
+    "russia_official",
+    "ukraine_milblogger",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-02-ukr-10",
@@ -315,7 +348,10 @@
      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
     }
    ],
-   "elev_m": 42
+   "elev_m": 42,
+   "source_groups": [
+    "russia_official"
+   ]
   },
   {
    "id": "2026-12-02-ukr-11",
@@ -336,7 +372,11 @@
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/",
    "confidence": "high",
    "terrain_note": "Southern anchor of the Fortress Belt on the Kazenyi Torets corridor; ISW notes Russian forces have not completed its seizure after over a year of fighting.",
-   "elev_m": 127
+   "elev_m": 127,
+   "source_groups": [
+    "russia_milblogger",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-02-ukr-12",
@@ -357,7 +397,11 @@
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/",
    "confidence": "medium",
    "terrain_note": "ISW lists cutting the T-0514 Dobropillya–Kramatorsk highway as an unrealised Russian objective, and the Dobropillya direction was where most Russian attacks were concentrated in November.",
-   "elev_m": 188
+   "elev_m": 188,
+   "source_groups": [
+    "ukraine_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-02-ukr-13",
@@ -377,7 +421,11 @@
    "source_name": "ISW Russian Offensive Campaign Assessment, Dec 2 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/",
    "confidence": "medium",
-   "elev_m": 112
+   "elev_m": 112,
+   "source_groups": [
+    "ukraine_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-02-eur-01",
@@ -403,7 +451,10 @@
      "url": "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/"
     }
    ],
-   "elev_m": 48
+   "elev_m": 48,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-02-eur-02",
@@ -422,7 +473,11 @@
    "claim_type": "belligerent_claim",
    "source_name": "ISW Russian Offensive Campaign Assessment, Dec 2 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/",
-   "confidence": "high"
+   "confidence": "high",
+   "source_groups": [
+    "russia_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-02-eur-03",
@@ -441,7 +496,10 @@
    "source_name": "The Guardian live blog, Dec 2 2026",
    "source_url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
    "confidence": "low",
-   "elev_m": 9
+   "elev_m": 9,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-02-eur-04",
@@ -460,7 +518,10 @@
    "source_name": "The Guardian live blog, Dec 2 2026",
    "source_url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
    "confidence": "low",
-   "elev_m": 85
+   "elev_m": 85,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-02-mea-01",
@@ -481,7 +542,11 @@
    "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
    "confidence": "high",
    "terrain_note": "Political rather than kinetic: Beirut's southern suburbs (Dahiyeh) and Ouzai lie on the coastal plain near the airport road.",
-   "elev_m": 44
+   "elev_m": 44,
+   "source_groups": [
+    "armed_group",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-02-mea-02",
@@ -501,7 +566,10 @@
    "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
    "confidence": "medium",
    "terrain_note": "Jazan borders Yemen on the Red Sea coastal plain beneath the Asir escarpment, within short range of Houthi-held highlands.",
-   "elev_m": 6
+   "elev_m": 6,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-02-mea-03",
@@ -521,7 +589,10 @@
    "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
    "confidence": "medium",
    "terrain_note": "Hudaydah is Yemen's main Red Sea port city; the Tihama coastal plain rises quickly to the highlands where Hajjah sits.",
-   "elev_m": 11
+   "elev_m": 11,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-02-mea-04",
@@ -543,7 +614,12 @@
    "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
    "confidence": "medium",
    "terrain_note": "Hormuz is the chokepoint between the Persian Gulf and the Gulf of Oman, roughly 40 km wide at its narrowest.",
-   "elev_m": 0
+   "elev_m": 0,
+   "source_groups": [
+    "iran_official",
+    "western_official",
+    "independent"
+   ]
   }
  ]
 }

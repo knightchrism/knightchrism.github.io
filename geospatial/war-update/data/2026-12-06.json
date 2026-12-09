@@ -145,7 +145,10 @@
      "url": "https://www.pravda.com.ua/eng/news/2026/12/06/8066266/"
     }
    ],
-   "elev_m": 224
+   "elev_m": 224,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-06-ukr-02",
@@ -170,7 +173,10 @@
      "url": "https://prm.ua/en/russia-attacked-ukraine-with-127-drones-20-people-injured-in-zaporizhzhia/"
     }
    ],
-   "elev_m": 62
+   "elev_m": 62,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-06-ukr-03",
@@ -189,7 +195,10 @@
    "source_name": "UNITED24 Media, Dec 6 2026",
    "source_url": "https://united24media.com/war-in-ukraine/on-st-nicholas-day-russian-attacks-across-ukraine-leave-at-least-24-injured-including-four-children-24986",
    "confidence": "medium",
-   "elev_m": 118
+   "elev_m": 118,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-06-ukr-04",
@@ -214,7 +223,10 @@
      "url": "https://hromadske.ua/viyna/275594-rosiia-vdaryla-po-kilkokh-rehionakh-ukrayiny-ye-poraneni-zruynovani-oseli-ta-poshkodzeni-pidpryyemstva"
     }
    ],
-   "elev_m": 123
+   "elev_m": 123,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-06-ukr-05",
@@ -233,7 +245,10 @@
    "source_name": "Kyiv Independent, Dec 6 2026",
    "source_url": "https://kyivindependent.com/ukrainian-missiles-drones-target-russian-chemical-plant-in-tver-oblast/",
    "confidence": "low",
-   "terrain_note": "About 130 km north of Moscow and roughly 500 km from Ukraine, on the Moscow–Tver corridor."
+   "terrain_note": "About 130 km north of Moscow and roughly 500 km from Ukraine, on the Moscow–Tver corridor.",
+   "source_groups": [
+    "ukraine_milblogger"
+   ]
   },
   {
    "id": "2026-12-06-ukr-06",
@@ -253,7 +268,10 @@
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-5-2026/",
    "confidence": "high",
    "terrain_note": "Border settlement on the Kharkiv–Belgorod rail line, a few kilometres from the Russian border.",
-   "elev_m": 136
+   "elev_m": 136,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-06-ukr-07",
@@ -273,7 +291,10 @@
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-5-2026/",
    "confidence": "high",
    "terrain_note": "Kostiantynivka is the southern anchor of Ukraine's Donetsk 'Fortress Belt' (Kostiantynivka–Druzhkivka–Kramatorsk–Sloviansk).",
-   "elev_m": 157
+   "elev_m": 157,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-06-ukr-08",
@@ -293,7 +314,11 @@
    "source_name": "ISW, Dec 5 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-5-2026/",
    "confidence": "medium",
-   "elev_m": 112
+   "elev_m": 112,
+   "source_groups": [
+    "ukraine_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-06-ukr-09",
@@ -312,7 +337,10 @@
    "source_name": "Ukrinform, Dec 6 2026",
    "source_url": "https://www.ukrinform.net/rubric-ato/4192156-war-update-117-clashes-over-past-day-heaviest-fighting-on-kostiantynivka-axis.html",
    "confidence": "medium",
-   "elev_m": 94
+   "elev_m": 94,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-06-mea-01",
@@ -338,7 +366,11 @@
      "url": "https://aa.com.tr/en/middle-east/houthis-report-airstrikes-on-oil-facility-in-yemen-s-capital-sanaa/4149071"
     }
    ],
-   "elev_m": 616
+   "elev_m": 616,
+   "source_groups": [
+    "houthi_official",
+    "other_official"
+   ]
   },
   {
    "id": "2026-12-06-mea-02",
@@ -365,7 +397,11 @@
     }
    ],
    "terrain_note": "The strait's shipping lanes pass between Iran's coast and Oman's Musandam Peninsula; Fujairah, on the UAE's Gulf of Oman coast, is a major tanker anchorage and bunkering hub.",
-   "elev_m": 0
+   "elev_m": 0,
+   "source_groups": [
+    "iran_official",
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-06-mea-03",
@@ -386,7 +422,11 @@
    "source_name": "Al Jazeera, Dec 6 2026",
    "source_url": "https://www.aljazeera.com/news/2026/12/6/lebanons-aoun-urges-calm-after-days-of-pro-hezbollah-protests",
    "confidence": "high",
-   "elev_m": 44
+   "elev_m": 44,
+   "source_groups": [
+    "armed_group",
+    "other_official"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -405,7 +445,10 @@
    "source_name": "Kyiv Independent, Dec 6 2026",
    "source_url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/",
    "confidence": "medium",
-   "elev_m": 120
+   "elev_m": 120,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -424,7 +467,10 @@
    "source_name": "Kyiv Independent, Dec 6 2026",
    "source_url": "https://kyivindependent.com/russian-attacks-kill-13-and-injure-62-over-past-day-as-drones-target-crowd-near-christmas-tree/",
    "confidence": "medium",
-   "elev_m": 141
+   "elev_m": 141,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -444,7 +490,10 @@
    "source_url": "https://www.ukrinform.ua/rubric-ato/4192391-na-fronti-82-zitknenna-zsu-zneskodili-30-okupantiv-na-pokrovskomu-napramku.html",
    "confidence": "medium",
    "terrain_note": "Kostiantynivka sits on the Kryvyi Torets valley at the southern approach to the Druzhkivka–Kramatorsk–Sloviansk urban belt.",
-   "elev_m": 94
+   "elev_m": 94,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -463,7 +512,10 @@
    "source_name": "Kyiv Independent, Dec 6 2026",
    "source_url": "https://kyivindependent.com/ukraine-now-shooting-down-80-of-russias-jet-powered-drones-drapatyi-says/",
    "confidence": "medium",
-   "elev_m": 150
+   "elev_m": 150,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -482,7 +534,10 @@
    "source_name": "Ukrinform, Dec 6 2026",
    "source_url": "https://www.ukrinform.net/rubric-society/4192176-zelensky-attends-celebrations-marking-armed-forces-day.html",
    "confidence": "medium",
-   "elev_m": 150
+   "elev_m": 150,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -510,7 +565,12 @@
     }
    ],
    "terrain_note": "The tower is on King Fahd Road in central Riyadh, about 900 km from Houthi-held northern Yemen.",
-   "elev_m": 611
+   "elev_m": 611,
+   "source_groups": [
+    "houthi_official",
+    "other_official",
+    "independent"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -535,7 +595,10 @@
      "url": "https://www.stripes.com/theaters/middle_east/2026-12-06/us-military-disables-commercial-tanker-23681995.html"
     }
    ],
-   "elev_m": 0
+   "elev_m": 0,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -555,7 +618,11 @@
    "source_name": "France 24, Dec 6 2026",
    "source_url": "https://www.france24.com/en/middle-east/20261206-hezbollah-supporters-block-beirut-airport-route-amid-government-clashes",
    "confidence": "high",
-   "elev_m": 14
+   "elev_m": 14,
+   "source_groups": [
+    "armed_group",
+    "other_official"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -580,7 +647,10 @@
      "url": "https://www.gov.uk/government/news/ukraines-air-force-gets-stronger-with-specialist-uk-training-as-defence-secretary-welcomes-president-zelenskyy-to-raf-brize-norton"
     }
    ],
-   "elev_m": 86
+   "elev_m": 86,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "date": "2026-12-06",
@@ -599,7 +669,10 @@
    "source_name": "Polskie Radio 24, Dec 6 2026",
    "source_url": "https://polskieradio24.pl/polska/rosyjski-dron-uderzyl-2-km-od-polskiej-granicy-wojsko-wydalo-komunikat",
    "confidence": "high",
-   "elev_m": 172
+   "elev_m": 172,
+   "source_groups": [
+    "western_official"
+   ]
   }
  ]
 }
