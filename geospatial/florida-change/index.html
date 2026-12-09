@@ -111,7 +111,7 @@ h3{font:700 21px/1.35 "Libre Baskerville",Georgia,serif;color:var(--navy);margin
 </head>
 <body>
 <div class="bar"><a href="https://geoknightgis.com"><img src="/assets/img/logo-horizontal-light.png" alt="GeoKnight GIS"></a><span class="sp"></span>
-<nav><a href="#overview">Map</a><a class="x" href="#table">Rankings</a><a href="#analytics">Analytics</a><a class="x" href="#cities">Cities</a><a href="#methods">Methods</a></nav></div>
+<nav><a href="#overview">Map</a><a class="x" href="#table">Rankings</a><a href="#analytics">Analytics</a><a href="#housing">Housing</a><a class="x" href="#cities">Cities</a><a class="x" href="#methods">Methods</a></nav></div>
 
 <div class="wrap">
 <div class="kicker">Special Report <span>&middot; Florida Cities Change Tracker</span></div>
@@ -172,6 +172,48 @@ h3{font:700 21px/1.35 "Libre Baskerville",Georgia,serif;color:var(--navy);margin
 </div>
 <div class="an-panel an-tbl" style="margin-top:18px;border-top-color:var(--gold)"><div class="an-kick">All the numbers</div><h3>Sortable table</h3><p class="an-sub">Click a column heading to sort. Values are computed from the same run as the charts.</p><div class="tscroll"><table id="anTable"></table></div></div>
 <div class="an-limits" id="anLimits"></div>
+</div>
+
+<div class="wide" id="housing">
+<div class="an-head"><div class="an-kick">Housing &amp; Economy</div>
+<h2 style="margin-top:6px">Does losing green space track rising home costs?</h2>
+<p>We matched each place's green-to-built change with public home values, inflation and building permits over the same window. Short answer: green loss follows new building, but it does not explain which places got more expensive.</p></div>
+<div id="hoStatus" class="an-note" role="status" aria-live="polite">Charts load as you scroll here.</div>
+<div class="an-kpis" id="hoKpis"></div>
+<div class="an-grid">
+<div class="an-panel full"><div class="an-kick">The main test</div><h3>Green space lost vs home value growth</h3><div class="an-seg" id="hoSegScat" role="group" aria-label="Growth measure"></div><div class="an-chart" id="hScat" role="img" aria-label="Scatter of percent of land converted against home value growth, with a fitted line"></div><p class="an-take" id="hoTkScat"></p><p class="an-note">Bubble area shows acres converted. Typical home value is the Zillow Home Value Index (all homes, middle tier, smoothed, seasonally adjusted), averaged Jan 2017&ndash;Dec 2018 and Jan 2025&ndash;Oct 2026. Real growth divides by U.S. CPI-U over the same months.</p></div>
+<div class="an-panel"><div class="an-kick">Does one place drive it?</div><h3>The answer holds when outliers are removed</h3><div class="an-seg" id="hoSegForest" role="group" aria-label="Correlation type"></div><div class="an-chart" id="hForest" role="img" aria-label="Correlation estimates with 95 percent intervals for six versions of the test"></div><p class="an-take" id="hoTkForest"></p><p class="an-note">Intervals are 10,000-draw bootstrap resamples of places. p-values are two-sided.</p></div>
+<div class="an-panel"><div class="an-kick">Reality check</div><h3>Is green loss really new building?</h3><div class="an-chart" id="hPerm" role="img" aria-label="Scatter of housing units permitted against acres converted, log scales"></div><p class="an-take" id="hoTkPerm"></p><p class="an-note">Permits are U.S. Census Building Permits Survey annual place totals for 2018&ndash;2025, all unit types. Jacksonville's permits cover the consolidated city-county outside the beach towns and Baldwin.</p></div>
+<div class="an-panel full"><div class="an-kick">Timeline</div><h3>Home values, inflation and Florida's tax changes</h3><div class="an-chart" id="hTime" role="img" aria-label="Index lines of home values for five places and consumer prices, with tax change markers"></div><p class="an-take" id="hoTkTime"></p><p class="an-note">Yearly averages; 2026 covers January to October. U.S. CPI-U for October 2025 was not published (federal funding lapse), so the 2025 average uses 11 months.</p></div>
+</div>
+<div class="an-panel an-tbl" style="margin-top:18px;border-top-color:var(--gold)"><div class="an-kick">By place</div><h3>Home values and green loss</h3><p class="an-sub">Click a column heading to sort.</p><div class="tscroll"><table id="hoTable"></table></div><p class="an-note" id="hoNTable"></p></div>
+
+<div class="an-limits" style="border-left-color:var(--gold)"><h3>What Florida's tax changes actually did</h3><ul>
+<li><b>Amendment 5 (approved Nov 5, 2024; in effect Jan 1, 2025).</b> The second $25,000 homestead exemption, which applies to non-school taxes, now rises with CPI each year ($25,722 for 2025). Affects homestead owners only. <a href="https://floridarevenue.com/property/Documents/PTO_BUL_24-20.pdf" rel="noopener">FL DOR bulletin PTO 24-20</a> &middot; <a href="https://www.flsenate.gov/Laws/Statutes/2025/196.031" rel="noopener">s. 196.031, F.S.</a></li>
+<li><b>HB 7031 (signed June 30, 2025).</b> Repealed the sales tax on commercial rent from Oct 1, 2025, and added a permanent August back-to-school sales tax holiday plus permanent exemptions on hurricane supplies. Affects businesses that lease space, and shoppers. It is not a tax on homes. <a href="https://www.flsenate.gov/Session/Bill/2025/7031" rel="noopener">Bill page</a> &middot; <a href="https://floridarevenue.com/taxes/tips/documents/TIP_25A01-04.pdf" rel="noopener">FL DOR TIP 25A01-04</a> &middot; <a href="https://www.flsenate.gov/Laws/Statutes/2025/212.031" rel="noopener">s. 212.031, F.S.</a></li>
+<li><b>Amendment 3 / CS/HJR 1-F (approved Nov 3, 2026, 61.98% yes; takes effect Jan 1, 2027).</b> Raises the non-school homestead exemption to $150,000 in 2027 and $250,000 in 2028, then indexes it to inflation. It cuts the yearly assessment cap on non-homestead property from 10% to 5% for non-school taxes. People who were not Florida residents on Dec 31, 2026 get the smaller exemption until their fifth year. <a href="https://www.flsenate.gov/Session/Bill/2026F/HJR1/" rel="noopener">Joint resolution</a> &middot; <a href="https://floridaelectionwatch.gov/Amendments" rel="noopener">Official results</a></li>
+<li><b>What the data can show:</b> nothing causal. Every place here is under the same state law at the same time, so there is no comparison group. Amendment 3 starts after the last data point, and the rent tax repeal covers only the final 13 months. Watch 2027&ndash;2028 home values and tax rolls for its effect.</li>
+</ul></div>
+
+<div class="an-limits"><h3>What would sharpen this</h3><ol style="margin:0;padding-left:20px">
+<li><b>Parcel sales and just values</b>, FL Dept. of Revenue NAL and SDF files (<a href="https://floridarevenue.com/property/dataportal/Pages/default.aspx" rel="noopener">data portal</a>). Free; every parcel; yearly rolls, with sales dated by month. Do homes next to newly cleared land sell for more or less? Used without owner names, and with confidential records left out.</li>
+<li><b>Address-level building permits</b> from each county and city permit office. Usually free; per permit; daily. Which flagged pixels are permitted homes, and which are timber or land clearing? The <a href="https://www.census.gov/construction/bps/" rel="noopener">Census BPS</a> totals used above only go to place level.</li>
+<li><b>Parcel-scale change</b> from USDA <a href="https://naip-usdaonline.hub.arcgis.com/" rel="noopener">NAIP</a> aerial photos (free; 0.6&ndash;1 m; every 2&ndash;3 years) with Florida <a href="https://geodata.floridagio.gov/" rel="noopener">statewide parcels</a> (free; yearly). This splits city totals into subdivisions and single lots.</li>
+<li><b>Land-use code changes</b> in the same DOR files (free; parcel; yearly). They show when farm or timber parcels become residential, which is the clearest sign of new building.</li>
+<li><b>Rents</b>, Zillow ZORI (<a href="https://www.zillow.com/research/data/" rel="noopener">Zillow Research</a>; free; city and ZIP; monthly) and HUD <a href="https://www.huduser.gov/portal/datasets/fmr.html" rel="noopener">Fair Market Rents</a> (free; county or metro; yearly). Did renters feel the change differently from owners?</li>
+<li><b>Population and migration</b>, Census <a href="https://www.census.gov/programs-surveys/popest.html" rel="noopener">Population Estimates</a> (free; place; yearly), <a href="https://www.census.gov/programs-surveys/acs" rel="noopener">ACS</a> (free; place and tract; 5-year) and <a href="https://www.irs.gov/statistics/soi-tax-stats-migration-data" rel="noopener">IRS migration data</a> (free; county; yearly). Demand is the likely driver of both prices and building.</li>
+<li><b>Flood risk and insurance</b>, FEMA <a href="https://www.fema.gov/flood-maps/national-flood-hazard-layer" rel="noopener">flood maps</a> (free; parcel scale; updated as studies finish) and OpenFEMA <a href="https://www.fema.gov/openfema-data-page/fima-nfip-redacted-policies-v2" rel="noopener">NFIP policies</a> (free; census tract; per policy). Are buyers paying less near flood zones, and is new building moving inland?</li>
+<li><b>Mortgage rates</b>, Freddie Mac <a href="https://www.freddiemac.com/pmms" rel="noopener">PMMS</a> (free; national; weekly). Likely part of why prices flattened after 2022, but it is the same for every place, so it can't explain differences between them.</li>
+<li><b>A second price index</b>, FHFA <a href="https://www.fhfa.gov/data/hpi/datasets" rel="noopener">HPI</a> (free; ZIP and county; yearly). It is a repeat-sales cross-check on Zillow.</li>
+</ol></div>
+
+<div class="an-limits"><h3>Sources, method and limits</h3><ul>
+<li><b>Home values:</b> Zillow Home Value Index, city and ZIP files (all homes, middle tier, smoothed, seasonally adjusted), monthly through Oct 2026, from <a href="https://www.zillow.com/research/data/" rel="noopener">Zillow Research</a>. 17 places use their own city series. Beverly Beach and Marineland have none and use a shared ZIP, so they are kept out of the main tests.</li>
+<li><b>Inflation:</b> BLS CPI-U, U.S. city average, all items, not seasonally adjusted (series CUUR0000SA0), from the <a href="https://www.bls.gov/cpi/" rel="noopener">BLS CPI program</a>. The South region series (CUUR0300SA0) gives the same 31.8% rise over this window.</li>
+<li><b>Building permits:</b> U.S. Census Building Permits Survey, annual place files for 2018&ndash;2025 (<a href="https://www.census.gov/construction/bps/" rel="noopener">census.gov/construction/bps</a>).</li>
+<li><b>Green space change:</b> this tracker's Sentinel-2 run for 2017&ndash;18 vs 2025&ndash;26, with the same caveats as above.</li>
+<li><b>Limits:</b> 17 to 19 places is a small sample, and the places differ in size by hundreds of times. City-wide averages hide what happens next to the cleared land. Correlation is not causation: if anything, the direction runs from demand to building, as people move in, builders clear land, and prices rise because of that demand, not because green space disappeared.</li>
+</ul></div>
 </div>
 
 <div class="wrap" id="cities">
@@ -263,5 +305,6 @@ function show(c){if(map.getLayer('ov')){map.removeLayer('ov');map.removeSource('
  map.setPaintProperty('inc','fill-opacity',['case',['==',['get','slug'],c.slug],0.05,0.78]);}
 </script>
 <script src="js/analytics.js" defer></script>
+<script src="js/housing.js" defer></script>
 </body>
 </html>

@@ -253,12 +253,13 @@ function build(){
   var t;window.addEventListener('resize',function(){clearTimeout(t);t=setTimeout(function(){Object.keys(charts).forEach(function(k){charts[k].resize()})},150)});
 }
 function ld(src,cb){var s=document.createElement('script');s.src=src;s.onload=cb;s.onerror=function(){$('anStatus').textContent='Could not load analytics.'};document.head.appendChild(s)}
+function ec(cb){if(window.echarts)return cb();var q=window.__ecQ;if(q){q.push(cb);return}q=window.__ecQ=[cb];ld('/assets/vendor/echarts.min.js',function(){q.forEach(function(f){f()})})}
 function start(){
   if(loading)return;loading=true;$('anStatus').textContent='Loading charts...';
-  ld('data/analytics.js',function(){ld('/assets/vendor/echarts.min.js',function(){$('anStatus').textContent='';build()})});
+  ld('data/analytics.js',function(){ec(function(){$('anStatus').textContent='';build()})});
 }
 var el=$('analytics');
-if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e[0].isIntersecting){io.disconnect();start()}},{rootMargin:'600px 0px'});io.observe(el)}else start();
+if('IntersectionObserver' in window){var io=new IntersectionObserver(function(e){if(e.some(function(x){return x.isIntersecting})){io.disconnect();start()}},{rootMargin:'600px 0px'});io.observe(el)}else start();
 if(location.hash==='#analytics')start();
 window.__fcaStart=start;
 })();
