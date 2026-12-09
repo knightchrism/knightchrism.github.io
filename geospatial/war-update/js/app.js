@@ -35,8 +35,20 @@
   const safeUrl = (u) => /^https?:\/\//i.test(u) ? u : '#';
   const toast = (m) => { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 7000); };
 
-  const state = { dates: [], idx: 0, theater: 'ukraine', cats: new Set(Object.keys(CATS)), days: {}, selected: null, prevDays: true, tab: 'brief', briefOpen: false, onlyMedia: false };
-  let warLayers = null, warFront = null, warSat = null, warLoc = null;
+  const state = { dates: [], idx: 0, theater: 'ukraine', cats: new Set(Object.keys(CATS)), days: {}, selected: null, prevDays: true, tab: 'brief', briefOpen: false, onlyMedia: false, groups: null };
+  let warLayers = null, warFront = null, warSat = null, warLoc = null, warSectors = null;
+  // ---------- "Claimed by" source groups (js/sourcegroups.js) ----------
+  const SG = window.WarSG, SG_KEY = 'wu.claimedBy';
+  function loadGroups() {
+    let v = null; try { v = JSON.parse(localStorage.getItem(SG_KEY) || 'null'); } catch (e) { v = null; }
+    return new Set(Array.isArray(v) ? v.filter((g) => SG.BY[g]) : SG.ids);
+  }
+  function saveGroups() { try { if (allGroupsOn()) localStorage.removeItem(SG_KEY); else localStorage.setItem(SG_KEY, JSON.stringify([...state.groups])); } catch (e) { /* private mode */ } }
+  state.groups = loadGroups();
+  const allGroupsOn = () => SG.ids.every((g) => state.groups.has(g));
+  const evGroups = (ev) => (ev.source_groups && ev.source_groups.length ? ev.source_groups : ['independent']);
+  const groupOk = (ev) => evGroups(ev).some((g) => state.groups.has(g));
+  const passes = (ev) => state.cats.has(ev.category) && (!state.onlyMedia || hasMedia(ev)) && groupOk(ev);
 
   // ---------- viewer ----------
   const viewer = new C.Viewer('globe', {
@@ -205,7 +217,7 @@
       if (d > cur || (d !== cur && !state.prevDays)) continue;
       const day = state.days[d]; if (!day) continue;
       for (const ev of day.events) {
-        if (!state.cats.has(ev.category) || (state.onlyMedia && !hasMedia(ev))) continue;
+        if (!passes(ev)) continue;
         markers.entities.add({ id: ev.id, position: C.Cartesian3.fromDegrees(ev.lon, ev.lat),
           billboard: { image: icon(ev, false), width: 30, height: 30, heightReference: hr, color: C.Color.WHITE.withAlpha(ageAlpha(ev)),
             disableDepthTestDistance: Number.POSITIVE_INFINITY, verticalOrigin: C.VerticalOrigin.CENTER },
@@ -264,20 +276,69 @@
       const kinds = k === 'strike' ? ['strike', 'drone'] : [k];
       b.innerHTML = kinds.map((kk) => '<img alt="" src="' + iconFor(kk, false, false) + '">').join('') + esc(c.short);
       b.title = c.label;
-      b.onclick = () => { if (state.cats.has(k)) state.cats.delete(k); else state.cats.add(k); b.setAttribute('aria-pressed', String(state.cats.has(k))); rebuildMarkers(); renderPanel(); if (state.selected && !state.cats.has(state.selected.category)) closeCard(); };
+      b.onclick = () => { if (state.cats.has(k)) state.cats.delete(k); else state.cats.add(k); b.setAttribute('aria-pressed', String(state.cats.has(k))); applyFilters(); };
       box.appendChild(b);
     });
     const mc = document.createElement('button'); mc.type = 'button'; mc.className = 'chip mediachip'; mc.setAttribute('aria-pressed', 'false'); mc.title = 'Only events with linked source photos or videos';
     mc.innerHTML = '<span aria-hidden="true">\ud83d\udcf7</span>Has media';
-    mc.onclick = () => { state.onlyMedia = !state.onlyMedia; mc.setAttribute('aria-pressed', String(state.onlyMedia)); rebuildMarkers(); renderPanel(); if (state.briefOpen && !isMobile()) renderBriefModal(); if (state.selected && state.onlyMedia && !hasMedia(state.selected)) closeCard(); };
+    mc.onclick = () => { state.onlyMedia = !state.onlyMedia; mc.setAttribute('aria-pressed', String(state.onlyMedia)); applyFilters(); };
     box.appendChild(mc);
+    // "Claimed by" multi-select
+    const sb = document.createElement('button'); sb.type = 'button'; sb.id = 'sgBtn'; sb.className = 'chip sgchip'; sb.setAttribute('aria-expanded', 'false'); sb.setAttribute('aria-controls', 'sgPanel');
+    sb.title = 'Filter by who makes the claim'; box.insertBefore(sb, box.firstChild);
+    const pn = document.createElement('div'); pn.id = 'sgPanel'; pn.className = 'sgpanel'; pn.hidden = true; pn.setAttribute('role', 'group'); pn.setAttribute('aria-label', 'Claimed by');
+    let h = '<div class="sgp-h"><b>Claimed by</b><span class="sgp-q"><button type="button" data-sg="all">All</button><button type="button" data-sg="none">None</button></span><button type="button" class="sgp-x" aria-label="Close">&times;</button></div>' +
+      '<p class="kicker">Who makes the claim (not the outlet that relays it). Pick one, several, or all. Numbers: events that day claimed by each group.</p>';
+    let sect = '';
+    SG.GROUPS.forEach((g) => {
+      if (g.sect !== sect) { sect = g.sect; h += '<div class="sgp-s">' + esc(sect) + '</div>'; }
+      h += '<div class="sgp-r"><label><input type="checkbox" value="' + g.id + '"><i style="background:' + g.color + '"></i>' + esc(g.label) + ' <span class="sgp-n" data-n="' + g.id + '"></span></label><button type="button" class="sgp-only" data-only="' + g.id + '" aria-label="Only ' + esc(g.label) + '">only</button></div>';
+    });
+    pn.innerHTML = h; box.appendChild(pn);
+    sb.onclick = (e) => { e.stopPropagation(); setSgPanel(pn.hidden); };
+    pn.querySelector('.sgp-x').onclick = () => setSgPanel(false);
+    pn.addEventListener('change', (e) => { const i = e.target; if (!i.value) return; if (i.checked) state.groups.add(i.value); else state.groups.delete(i.value); applyFilters(); });
+    pn.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return;
+      if (b.dataset.sg === 'all') state.groups = new Set(SG.ids); else if (b.dataset.sg === 'none') state.groups = new Set();
+      else if (b.dataset.only) state.groups = new Set([b.dataset.only]); else return;
+      applyFilters();
+    });
+    document.addEventListener('click', (e) => { if (!pn.hidden && !e.target.closest('#sgPanel') && !e.target.closest('#sgBtn')) setSgPanel(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !pn.hidden) { setSgPanel(false); sb.focus(); } });
+    syncSgUi();
+  }
+  function setSgPanel(open) { const pn = $('sgPanel'), sb = $('sgBtn'); if (!pn) return; pn.hidden = !open; $('filters').classList.toggle('sg-open', !!open); sb.setAttribute('aria-expanded', String(!!open)); if (open) { syncSgUi(); const f = pn.querySelector('input'); if (f) f.focus(); } }
+  function syncSgUi() {
+    const sb = $('sgBtn'), pn = $('sgPanel'); if (!sb || !pn) return;
+    const n = state.groups.size, all = allGroupsOn();
+    sb.setAttribute('aria-pressed', String(!all));
+    sb.innerHTML = '<span class="sgdots" aria-hidden="true">' + SG.GROUPS.filter((g) => state.groups.has(g.id)).slice(0, 4).map((g) => '<i style="background:' + g.color + '"></i>').join('') + '</span>Claimed by: ' +
+      (all ? 'all' : n === 0 ? 'none' : n === 1 ? esc(SG.BY[[...state.groups][0]].short) : n + ' groups') + ' <span aria-hidden="true">&#9662;</span>';
+    pn.querySelectorAll('input[type=checkbox]').forEach((i) => { i.checked = state.groups.has(i.value); });
+    // counts for the current day (all theaters), ignoring the group filter itself
+    const day = state.days[state.dates[state.idx]], cnt = {};
+    if (day) day.events.forEach((e) => { if (state.cats.has(e.category) && (!state.onlyMedia || hasMedia(e))) evGroups(e).forEach((g) => { cnt[g] = (cnt[g] || 0) + 1; }); });
+    pn.querySelectorAll('.sgp-n').forEach((s) => { s.textContent = cnt[s.dataset.n] ? '(' + cnt[s.dataset.n] + ')' : '(0)'; });
+  }
+  function applyFilters() {
+    saveGroups(); syncSgUi(); rebuildMarkers(); renderPanel(); renderChanges();
+    if (state.briefOpen && !isMobile()) renderBriefModal();
+    if (state.selected && !passes(state.selected)) closeCard();
+    writeHashSoon();
   }
   const fmtDate = (d) => new Date(d + 'T12:00:00Z').toLocaleDateString('en-US', { weekday: 'short', month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
+  function longDate(d) {
+    const t = Date.parse(d + 'T12:00:00Z'); if (!isFinite(t)) return '';
+    return new Date(t).toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
+  }
   function setDate(i) {
     state.idx = Math.max(0, Math.min(state.dates.length - 1, i));
+    const ds = $('dayStamp'); if (ds) ds.textContent = longDate(state.dates[state.idx]);
+    if (live && live.pending && state.dates[state.idx] === live.pending) hideNewDayChip();
     $('slider').value = state.idx; $('dateSel').value = state.dates[state.idx];
     $('prev').disabled = state.idx === 0; $('next').disabled = state.idx === state.dates.length - 1;
-    closeCard(); rebuildMarkers(); renderPanel(); renderChanges(); if (state.briefOpen && !isMobile()) renderBriefModal(); writeHashSoon();
+    closeCard(); rebuildMarkers(); renderPanel(); renderChanges(); syncSgUi(); if (state.briefOpen && !isMobile()) renderBriefModal(); writeHashSoon();
   }
   // ---------- "What changed since yesterday" strip (client-side from the daily files) ----------
   const RANK_CONF = { high: 3, medium: 2, low: 1 };
@@ -292,11 +353,11 @@
     const cur = state.dates[state.idx], prev = state.dates[state.idx - 1];
     const today = (state.days[cur] || {}).events || [], yday = prev ? ((state.days[prev] || {}).events || []) : null;
     const per = Object.keys(THEATERS).map((k) => {
-      const a = today.filter((e) => e.theater === k).length, b = yday ? yday.filter((e) => e.theater === k).length : null;
+      const a = today.filter((e) => e.theater === k && passes(e)).length, b = yday ? yday.filter((e) => e.theater === k && passes(e)).length : null;
       const d = b == null ? '' : a - b > 0 ? '<i class="up">+' + (a - b) + '</i>' : a - b < 0 ? '<i class="dn">&minus;' + (b - a) + '</i>' : '<i>=</i>';
       return '<button type="button" class="chg-t" data-theater="' + k + '">' + esc(k === 'middle_east' ? 'Middle East' : k === 'europe' ? 'Europe' : THEATERS[k].label) + ' <b>' + a + '</b>' + d + '</button>';
     }).join('');
-    const top = Object.keys(THEATERS).map((k) => topEvents(today.filter((e) => e.theater === k), 1)[0]).filter(Boolean).map((e) => '<li><button type="button" class="chg-ev" data-id="' + esc(e.id) + '"><img class="evi" alt="" src="' + icon(e, false) + '">' +
+    const top = Object.keys(THEATERS).map((k) => topEvents(today.filter((e) => e.theater === k && passes(e)), 1)[0]).filter(Boolean).map((e) => '<li><button type="button" class="chg-ev" data-id="' + esc(e.id) + '"><img class="evi" alt="" src="' + icon(e, false) + '">' +
       esc(shortPlace(e.place)) + (e.claim_type === 'belligerent_claim' ? ' <span class="clm">claim</span>' : '') + '</button></li>').join('');
     box.innerHTML = '<div class="chg-h"><b>' + (prev ? 'Since yesterday' : 'Today') + '</b><span class="kicker">' + esc(fmtDate(cur)) + (prev ? ' vs ' + esc(fmtDate(prev).replace(/, \d{4}$/, '')) : '') + '</span>' +
       '<button type="button" class="chg-x" aria-label="Hide summary">&times;</button></div><div class="chg-row">' + per + '</div>' + (top ? '<ol class="chg-top">' + top + '</ol>' : '');
@@ -442,14 +503,14 @@
   function fullBriefHtml(day, cur) {
     let h = '<p class="kicker">' + esc(fmtDate(cur)) + ' &middot; all theaters</p>';
     Object.keys(THEATERS).forEach((k) => {
-      const br = day.briefs && day.briefs[k], evs = day.events.filter((e) => e.theater === k);
+      const br = day.briefs && day.briefs[k], all = day.events.filter((e) => e.theater === k), evs = all.filter(groupOk);
       h += '<section class="bsec" id="bsec-' + k + '"><h3 class="bth">' + esc(THEATERS[k].label) + '</h3>';
       if (br) h += '<h4>' + esc(br.headline) + '</h4>' + br.text.map((p) => '<p>' + esc(p) + '</p>').join('') + '<div class="kicker">Brief sources</div>' + srcLinks(br.sources);
       else h += '<div class="quiet">No brief recorded for this theater on this day.</div>';
-      h += '<div class="kicker bev">Events logged (' + evs.length + ')</div>';
+      h += '<div class="kicker bev">Events logged (' + (evs.length === all.length ? evs.length : evs.length + ' of ' + all.length + ', &ldquo;Claimed by&rdquo; filter on') + ')</div>';
       if (!evs.length) h += '<div class="quiet">No sourced events logged for this theater on this day. That means none were found in the sources checked &mdash; not that nothing happened.</div>';
       h += evs.map((e) => '<div class="bev-item"><div class="bev-h"><img class="evi" alt="" src="' + icon(e, false) + '"><b>' + esc(shortPlace(e.place)) + '</b>' +
-        (e.claim_type === 'belligerent_claim' ? ' <span class="clm">claim</span>' : '') + '<span class="kicker"> ' + esc(e.confidence) + ' confidence</span></div><p>' + esc(e.summary) + '</p>' +
+        (e.claim_type === 'belligerent_claim' ? ' <span class="clm">claim</span>' : '') + SG.tags(evGroups(e)) + '<span class="kicker"> ' + esc(e.confidence) + ' confidence</span></div><p>' + esc(e.summary) + '</p>' +
         '<div class="bev-l"><a href="' + esc(safeUrl(e.source_url)) + '" target="_blank" rel="noopener noreferrer">Source: ' + esc(e.source_name) + ' &#8599;</a>' +
         (e.extra_sources || []).map((x) => ' &middot; <a href="' + esc(safeUrl(x.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(x.name) + '</a>').join('') +
         ' &middot; <button type="button" class="linkbtn" data-act="showev" data-id="' + esc(e.id) + '">Show on globe</button></div>' + mediaHtml(e) + '</div>').join('');
@@ -481,6 +542,7 @@
     if (act === 'briefopen') setBrief(true);
     else if (act === 'briefclose') setBrief(false);
     else if (act === 'embed') openEmbed(b);
+    else if (act === 'sgall') { state.groups = new Set(SG.ids); applyFilters(); }
     else if (act === 'showev') { const ev = allEvents().find((x) => x.id === b.dataset.id); if (!ev) return;
       if (isMobile()) setSheet($('panel'), sheetStops()[0]); else { state.briefOpen = false; renderBriefModal(); writeHash(); }
       selectEvent(ev, true); }
@@ -511,34 +573,46 @@
     const evs = day.events.filter((e) => e.theater === state.theater);
     if (!evs.length) h += '<div class="quiet">No sourced events logged for this theater on this day. That means none were found in the sources checked &mdash; not that nothing happened.</div>';
     if (state.theater === 'ukraine' && day.external_links && day.external_links.ukraine) {
-      h += '<h3>Front line</h3><p class="kicker">GeoKnight&rsquo;s own sourced front line is a <b>pilot</b> for the Pokrovsk&ndash;Myrnohrad sector only (toggle &ldquo;Front line (GeoKnight, pilot)&rdquo;). Third-party daily front-line datasets are not openly licensed for commercial reuse, so for the rest of the front open them at the source:</p>' + srcLinks(day.external_links.ukraine);
+      h += '<h3>Front line</h3><p class="kicker">GeoKnight&rsquo;s own sourced front line now covers the whole front, from the Kinburn spit and the Dnipro to the Sumy border (toggle &ldquo;Front line (GeoKnight)&rdquo;). Most of it is coarse; faded stretches are interpolated. Third-party daily front-line maps are not openly licensed for commercial reuse, so to compare, open them at the source:</p>' + srcLinks(day.external_links.ukraine);
     }
-    h += '<h3>How to read this</h3><p class="kicker">Each marker is one reported event with its own source link. <b style="color:#c9a227">CLAIM</b> = a statement by a party to the conflict (Ukraine, Russia, IDF, IRGC, Houthis, etc.), not independently verified. Markers with coarse locations are placeholders, shown with an uncertainty ring when selected.</p>';
+    h += '<h3>How to read this</h3><p class="kicker">Each marker is one reported event with its own source link. <b style="color:#c9a227">CLAIM</b> = a statement by a party to the conflict (Ukraine, Russia, IDF, IRGC, Houthis, etc.), not independently verified. Markers with coarse locations are placeholders, shown with an uncertainty ring when selected. Use <b>Claimed by</b> on the map to show one side, several, or all; where both sides report the same strike or town, the card links the other claims.</p>';
     $('pane-brief').innerHTML = h; markLeads($('pane-brief'));
     renderEventsList(cur);
   }
   function renderEventsList(cur) {
-    const cats = state.cats; let eh = '', n = 0;
+    let eh = '', n = 0;
     const days = state.dates.filter((d) => d === cur || (state.prevDays && d < cur)).sort().reverse();
     for (const d of days) {
-      const list = (state.days[d] ? state.days[d].events : []).filter((e) => e.theater === state.theater && cats.has(e.category) && (!state.onlyMedia || hasMedia(e))); if (!list.length) continue;
+      const list = (state.days[d] ? state.days[d].events : []).filter((e) => e.theater === state.theater && passes(e)); if (!list.length) continue;
       eh += '<div class="dayhead">' + esc(fmtDate(d)) + '</div>';
       for (const e of list) { n++;
-        eh += '<button type="button" class="ev' + (state.selected && state.selected.id === e.id ? ' sel' : '') + '" data-id="' + esc(e.id) + '"><span class="dot" style="background:' + CATS[e.category].color + '"></span><span><b>' + esc(e.place) + '</b><small>' + esc(CATS[e.category].short) + (e.claim_type === 'belligerent_claim' ? ' &middot; <span class="claim-tag">CLAIM</span>' : '') + ' &middot; ' + esc(e.source_name.replace(/ – .*$/, '')) + (hasMedia(e) ? ' &middot; <span class="media-tag" title="Linked source photo/video">\ud83d\udcf7 media</span>' : '') + '</small></span></button>'; }
+        eh += '<button type="button" class="ev' + (state.selected && state.selected.id === e.id ? ' sel' : '') + '" data-id="' + esc(e.id) + '"><span class="dot" style="background:' + CATS[e.category].color + '"></span><span><b>' + esc(e.place) + '</b><small>' + esc(CATS[e.category].short) + (e.claim_type === 'belligerent_claim' ? ' &middot; <span class="claim-tag">CLAIM</span>' : '') + ' &middot; ' + esc(e.source_name.replace(/ – .*$/, '')) + (hasMedia(e) ? ' &middot; <span class="media-tag" title="Linked source photo/video">\ud83d\udcf7 media</span>' : '') + '<span class="sgrow">' + SG.tags(evGroups(e)) + '</span></small></span></button>'; }
     }
-    $('pane-events').innerHTML = eh || '<div class="quiet">No events match the current filters.</div>';
+    $('pane-events').innerHTML = (allGroupsOn() ? '' : '<div class="sgnote">Claimed by: ' + SG.tags([...state.groups]) + ' <button type="button" class="linkbtn" data-act="sgall">show all</button></div>') + (eh || '<div class="quiet">No events match the current filters.</div>');
     $('evCount').textContent = n;
     $('pane-events').querySelectorAll('.ev').forEach((b) => b.onclick = () => selectEvent(allEvents().find((x) => x.id === b.dataset.id), true));
   }
   function renderAbout() {
     $('pane-about').innerHTML = '<h2>About this tool</h2>' +
-      '<p><a class="srcbtn" href="methodology.html">How we source, grades and corrections log &rarr;</a></p>' +
-      '<p>A daily, source-linked 3D globe of conflict events for Ukraine, the Middle East and Europe/NATO. Every marker links to the report it came from. Events are logged by hand from public reporting (ISW, GOV.UK, EUNAVFOR, Times of Israel, BBC, Guardian, AP, Reuters-linked outlets, Politico, Kyiv Independent, Interfax-Ukraine and others). No ACLED or other non-commercial datasets are used.</p>' +
+      '<p class="tagline"><b>Every side&rsquo;s claims, on one map &mdash; sourced, labeled, and comparable.</b></p>' +
+      '<p><b>Purpose.</b> A daily, source-transparent analysis of the war: a map-based record of what each side and independent observers report, for Ukraine, the Middle East and Europe/NATO. Updated twice a day. Every marker is one reported event and links to the report it came from.</p>' +
+      '<h3>How we show balance</h3><ul class="aboutlist">' +
+      '<li>Every event is tagged with <b>who makes the claim</b> (not the outlet that repeats it), using 11 claimant groups: Ukrainian and Russian officials, Ukrainian and Russian milbloggers, Israel, Iran, the Houthis, other armed groups, US/NATO/Europe, other governments, and independent media and analysts.</li>' +
+      '<li>The <b>Claimed by</b> button on the map shows one group, several, or all. Its numbers show how many of the day&rsquo;s events each group claims.</li>' +
+      '<li>When both sides report the same strike or town, the cards link to each other under <b>&ldquo;Other claims about this&rdquo;</b>.</li>' +
+      '<li>Statements by parties to the conflict are marked <b style="color:#c9a227">CLAIM</b>; each card also gives a <b>confidence grade</b> (high / medium / low).</li>' +
+      '<li>The <b>front line</b> is our own, built from dated claims about who controls each settlement plus the Ukrainian government&rsquo;s official list of territories, with A&ndash;D grades and source links.</li>' +
+      '</ul><p><a class="srcbtn" href="methodology.html#balance">How we source, grades and corrections log &rarr;</a></p>' +
+      '<h3>What this is not</h3><p class="kicker">Not an endorsement of any side&rsquo;s claims. Not real-time targeting information. Not an official assessment.</p>' +
+      '<h3>Known limits</h3><p class="kicker">We can reach sources unevenly: Russian official reporting is often state-controlled, and Ukrainian sources work under wartime restrictions on military information. Independent verification lags behind events, and claims on Telegram and other social media are unverified until other sources back them. If no event is logged for a theater on a day, none was found in the sources we checked, not that nothing happened. No ACLED or other non-commercial datasets are used.</p>' +
+      '<h3>Report an error</h3><p class="kicker">Email <a href="mailto:info@geoknightgis.com">info@geoknightgis.com</a> with a link to the event card (use &ldquo;Copy link&rdquo; on the card). Corrections are listed in the <a href="methodology.html#corrections">corrections log</a>.</p>' +
       '<h3>Labels</h3><p class="kicker"><b style="color:#c9a227">CLAIM</b> statement by a party to the conflict, unverified &middot; <b>Independent assessment</b> analyst finding &middot; <b>Media report</b> &middot; <b>Official statement</b> from a non-belligerent body. Confidence (high / medium / low) reflects source quality and corroboration.</p>' +
-      '<h3>Boundaries and labels</h3><p class="kicker">Country borders and names come from <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> 1:10m (public domain), using the default <b>de facto</b> view &mdash; who NE codes as administering a place today, not a legal recognition map. Solid pale lines are ordinary international land boundaries. <b>Dashed gold lines</b> are boundaries NE classifies as disputed, breakaway, a line of control, or indefinite, plus outlines of Crimea, the Golan Heights, the West Bank and Gaza, Kosovo, Northern Cyprus, Abkhazia, South Ossetia and Transnistria. In that de facto view Crimea is drawn with Russia; we dash its outline and label it &ldquo;Crimea (disputed)&rdquo;. NE still ships 2014-era Donetsk/Luhansk breakaway polygons; those are <b>not drawn</b>, because they are not a current front line. Province lines appear as you zoom in (Ukraine, Russia&rsquo;s border oblasts, Israel/Palestine, Lebanon, Syria, Iran, Estonia, Lithuania). Labels are collision-aware and thin out at globe scale. See <code>layers/README.md</code>.</p>' +
+      '<h3>Labels</h3><p class="kicker"><b style="color:#c9a227">CLAIM</b> statement by a party to the conflict, unverified &middot; <b>Independent assessment</b> analyst finding &middot; <b>Media report</b> &middot; <b>Official statement</b> from a non-belligerent body. Confidence (high / medium / low) reflects source quality and corroboration.</p>' +
+      '<h3>Boundaries and labels</h3><p class="kicker">Country borders and province lines come from <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener">geoBoundaries</a> (William &amp; Mary geoLab): the <b>CGAZ ADM0</b> composite for countries, which follows the U.S. State Department&rsquo;s treatment of disputed areas (Crimea, Donetsk and Luhansk are inside Ukraine), and <b>gbOpen ADM1</b> for provinces. Only <b>shared edges</b> between neighbouring polygons are drawn, so coasts are left to the imagery. A coarse set serves the whole globe; a finely detailed set loads as you zoom into Ukraine and the Middle East. Lines are drawn into the imagery, so they follow the terrain at any relief setting. <b>Dashed gold lines</b> are Natural Earth boundaries classed as disputed, breakaway or indefinite (Crimea, Golan Heights, West Bank and Gaza, Kosovo, Northern Cyprus, Abkhazia, South Ossetia, Transnistria); Crimea keeps its &ldquo;(disputed)&rdquo; label. This is not a legal recognition map and not a front line. Province data is under mixed open licences (ODbL, CC BY, CC0, public domain) listed in <code>layers/borders/meta.json</code>. Labels are collision-aware and thin out at globe scale. See <code>layers/borders/README.md</code>.</p>' +
       '<h3>Major sites</h3><p class="kicker">Capitals and major cities are Natural Earth populated places. Nuclear plants, ports, chokepoints and named air bases are pinned from <b>Wikidata coordinates (CC0)</b>, each with a source link. Cape Chauda is the cape, not a sourced airfield point. No coordinates were invented.</p>' +
-      '<h3>Limits</h3><p class="kicker">Not for operational use. Locations are geocoded to the named place; precision is shown on each card. Casualty figures are as reported and change. Terrain is a coarse (2&ndash;4&nbsp;km) elevation model with adjustable vertical exaggeration, for context only. The front-line layer is a <b>pilot</b> for the Pokrovsk&ndash;Myrnohrad sector only.</p>' +
-      '<h3>Front line (GeoKnight, pilot)</h3><p class="kicker">GeoKnight GIS draws its own contact line from dated, sourced claims about individual settlements (settlement points from OpenStreetMap, ODbL). Each settlement and line segment carries an A&ndash;D confidence grade and its source links; infiltration never counts as control. No geometry from DeepState, ISW/CTP maps, Military Summary or ACLED is used. Method: <code>layers/frontline/METHODOLOGY.md</code>. &copy; GeoKnight GIS 2026.</p>' +
+      '<h3>Limits</h3><p class="kicker">Not for operational use. Locations are geocoded to the named place; precision is shown on each card. Casualty figures are as reported and change. Terrain is a coarse (2&ndash;4&nbsp;km) elevation model with adjustable vertical exaggeration, for context only. The front line is coarse outside the detailed sectors (key settlements every 5&ndash;15&nbsp;km); faded stretches are interpolated.</p>' +
+      '<h3>Front line (GeoKnight)</h3><p class="kicker">GeoKnight GIS draws its own contact line for the whole front from dated, sourced claims about individual settlements (settlement points from OpenStreetMap, ODbL). The base layer is the Ukrainian government&rsquo;s official List of territories (Order 2291); newer General Staff, ISW text and news claims override it, and the Dnipro river is the line in Kherson. Each settlement and line segment carries an A&ndash;D confidence grade and its source links; infiltration never counts as control. No geometry from DeepState, ISW/CTP maps, Military Summary or ACLED is used. Method: <code>layers/frontline/METHODOLOGY.md</code>. &copy; GeoKnight GIS 2026.</p>' +
+      '<h3>Military sectors (GeoKnight, approximate)</h3><p class="kicker">The &ldquo;Sectors&rdquo; chip shows each side&rsquo;s own way of dividing the front: Russia&rsquo;s six Groups of Forces (Sever, Zapad, Yug, Tsentr, Vostok, Dnepr) as named in every Russian MoD briefing, and the Ukrainian General Staff&rsquo;s named directions with the force grouping and corps reported in each. Zones are drawn by GeoKnight as bands behind our own front line, split where text sources place the seams; each carries a B&ndash;D grade, its claimants and source links. They are approximations, not official boundaries, and nothing is traced from ISW, DeepState or any other map. Method: <a href="methodology.html#sectors">methodology</a>.</p>' +
       '<h3>Satellite evidence (pilot sector)</h3><p class="kicker">Under &ldquo;Satellite evidence&rdquo;: Sentinel-1 radar change (both polarisations, &ge;3&nbsp;dB local change), a Sentinel-2 before/after image with a swipe, a Sentinel-2 burn signal (dNBR) and NASA FIRMS fire hotspots from the last 7 days. An &ldquo;S&rdquo; on a settlement or segment means one of these lies within 1.5&nbsp;km. It is supporting context only, never proof of control: 10&ndash;20&nbsp;m pixels show no troops or vehicles, and rain, frost and farm work also change the signal. Contains modified Copernicus Sentinel data 2026. We acknowledge the use of data from NASA FIRMS, part of NASA ESDIS.</p>' +
       '<h3>Data licences &amp; credits</h3><p class="kicker">Imagery: EOxCloudless (Sentinel-2, 2016) &ndash; CC BY 4.0, &copy; EOX IT Services GmbH, contains modified Copernicus Sentinel data 2016 &amp; 2017. Fallback: ' + OSM_CREDIT + '. Terrain: AWS Terrain Tiles. Boundaries and place names: Made with Natural Earth (public domain). Site coordinates: Wikidata (CC0). Globe engine: CesiumJS (Apache 2.0). Prototype by GeoKnight GIS.</p>';
   }
@@ -556,7 +630,7 @@
     let h = '<button class="x" aria-label="Close card" type="button">&times;</button><h2>' + esc(ev.place) + '</h2>' +
       '<div class="meta"><span class="pill" style="background:' + KIND_COLOR[kindOf(ev)] + ';color:' + txtColor + '">' + esc(ev.category === 'strike' ? KIND_LABEL[kindOf(ev)] : cat.label) + '</span><span>' + esc(fmtDate(ev.date)) + '</span><span>' + esc(THEATERS[ev.theater].label) + '</span></div>' +
       '<p>' + esc(ev.summary) + '</p>' +
-      '<span class="badge ' + ct.cls + '"><b>' + esc(ct.title) + '</b> &mdash; ' + esc(ct.text) + '<br><b>Claimed / reported by:</b> ' + esc((ev.claimed_by || []).join('; ')) + '</span>' +
+      '<span class="badge ' + ct.cls + '"><b>' + esc(ct.title) + '</b> &mdash; ' + esc(ct.text) + '<br><b>Claimed / reported by:</b> ' + esc((ev.claimed_by || []).join('; ')) + '</span>' + '<div class="sgrow sgcard">' + SG.tags(evGroups(ev), true) + '</div>' +
       '<div class="meta"><span>Location: ' + esc(PREC[ev.location_precision] || ev.location_precision) + '</span><span>Confidence: <b>' + esc(ev.confidence) + '</b></span></div>';
     if (ev.terrain_note || ev.elev_m != null) {
       h += '<div class="terr"><b>Why this place matters / terrain</b>' + (ev.terrain_note ? esc(ev.terrain_note) : '') +
@@ -565,6 +639,8 @@
     h += '<a class="srcbtn" href="' + esc(safeUrl(ev.source_url)) + '" target="_blank" rel="noopener noreferrer">Source: ' + esc(ev.source_name) + ' &#8599;</a>';
     h += mediaHtml(ev);
     if (ev.extra_sources && ev.extra_sources.length) h += '<div class="kicker" style="margin-top:.4rem">Also: ' + ev.extra_sources.map((s) => '<a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.name) + '</a>').join(' &middot; ') + '</div>';
+    const rel = (ev.related || []).map((id) => allEvents().find((x) => x.id === id)).filter(Boolean);
+    if (rel.length) h += '<div class="relbox"><b>Other claims about this</b>' + rel.map((r) => '<button type="button" class="relbtn" data-act="showev" data-id="' + esc(r.id) + '">' + SG.tags(evGroups(r)) + '<span>' + esc(shortPlace(r.place)) + '</span>' + (passes(r) ? '' : '<span class="kicker"> (hidden by filter)</span>') + '</button>').join('') + '</div>';
     h += '<div class="cardfoot"><button type="button" class="copylink" data-ev="' + esc(ev.id) + '">Copy link</button><span class="kicker">ID ' + esc(ev.id) + '</span></div>';
     const card = $('card'); card.innerHTML = h; card.hidden = false; card.querySelector('.x').onclick = closeCard; card.scrollTop = 0;
     const r = PREC_RADIUS[ev.location_precision] || 5000;
@@ -581,6 +657,8 @@
     if (fh) return { type: 'front', hit: fh };
     const sh = warSat && warSat.pick(p);
     if (sh) return { type: 'sat', hit: sh };
+    if (p.__loc) return { type: 'loc', hit: p.__loc };
+    if (p.__sec) return { type: 'sector', hit: p.__sec };
     const lh = warLoc && warLoc.pick(p);
     if (lh) return { type: 'loc', hit: lh };
     if (p.id && p.id.properties && p.id.properties.ev) return { type: 'event', ev: p.id.properties.ev.getValue() };
@@ -604,6 +682,7 @@
     if (hit.type === 'event') { if (warLayers) warLayers.clearSite(); selectEvent(hit.ev, false); }
     else if (hit.type === 'front') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warFront.open(hit.hit); }
     else if (hit.type === 'site') { state.selected = null; ring.show = false; refreshSelectedIcon(); warLayers.openSite(hit.site); }
+    else if (hit.type === 'sector') { warSectors.open(hit.hit); }
     else if (hit.type === 'sat') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warSat.open(hit.hit); }
   }
   function openCluster(hit) {
@@ -623,6 +702,7 @@
     if (h.type === 'site') return 'site:' + h.site.id;
     if (h.type === 'sat') return warSat.hitKey(h.hit);
     if (h.type === 'loc') return warLoc.hitKey(h.hit);
+    if (h.type === 'sector') return warSectors.hitKey(h.hit);
     return 'fr:' + (warFront ? warFront.hitKey(h.hit) : '');
   }
   function hitLabel(h) {
@@ -631,6 +711,7 @@
     if (h.type === 'site') return 'Site: ' + h.site.name;
     if (h.type === 'sat') return warSat.hitLabel(h.hit);
     if (h.type === 'loc') return warLoc.hitLabel(h.hit);
+    if (h.type === 'sector') return warSectors.hitLabel(h.hit);
     return warFront ? warFront.hitLabel(h.hit) : 'Front line';
   }
   function hideChooser() { const m = $('pickMenu'); if (m) m.hidden = true; }
@@ -646,13 +727,16 @@
   handler.setInputAction((click) => {
     const picks = scene.drillPick(click.position, 10, 6, 6);
     const all = [], seen = new Set();
+    if (warLoc && warLoc.pickAt) warLoc.pickAt(click.position).forEach((f) => picks.push({ __loc: f }));
+    if (warFront && warFront.pickAt) warFront.pickAt(click.position).forEach((h) => picks.push({ __front: h }));
+    if (warSectors && warSectors.pickAt) warSectors.pickAt(click.position).forEach((h) => picks.push({ __sec: h }));
     picks.forEach((p) => { const h = pickId(p); if (!h) return; const k = hitKey(h); if (seen.has(k)) return; seen.add(k); all.push(h); });
-    const isBg = (h) => (h.type === 'front' && warFront && warFront.isBackground(h.hit)) || (h.type === 'sat' && warSat && warSat.isBackground(h.hit)) || (h.type === 'loc' && warLoc && warLoc.isBackground(h.hit));
-    const isGray = (h) => h.type === 'front' && warFront && warFront.isBackground(h.hit);
+    const isBg = (h) => h.type === 'sector' || (h.type === 'front' && warFront && warFront.isBackground(h.hit)) || (h.type === 'sat' && warSat && warSat.isBackground(h.hit)) || (h.type === 'loc' && warLoc && warLoc.isBackground(h.hit));
+    const isGray = (h) => h.type === 'sector' || (h.type === 'front' && warFront && warFront.isBackground(h.hit));
     // Points, segments, events and sites first; satellite polygons next; the gray zone only if nothing else is there.
     let hits = all.filter((h) => !isBg(h));
     if (!hits.length) hits = all.filter((h) => isBg(h) && !isGray(h));
-    if (!hits.length) hits = all.filter(isGray).slice(0, 1);
+    if (!hits.length) hits = all.filter(isGray).slice(0, 3);   // gray zone and/or sector zones
     if (!hits.length) { hideChooser(); return; }
     if (hits.length === 1) openHit(hits[0]); else showChooser(hits, click.position);
   }, C.ScreenSpaceEventType.LEFT_CLICK);
@@ -672,6 +756,7 @@
     if (v.length >= 3 && v.slice(0, 3).every(isFinite) && Math.abs(v[0]) <= 180 && Math.abs(v[1]) <= 90 && v[2] > 0) o.view = v;
     const t = q.get('theater'); if (t && THEATERS[t]) o.theater = t;
     if (q.get('brief') === 'open') o.brief = true;
+    const by = q.get('by'); if (by != null) o.by = by === 'none' ? [] : by.split(',').filter((g) => SG.BY[g]);
     return o;
   }
   function viewParam() {
@@ -685,6 +770,7 @@
     const ev = extra && 'event' in extra ? extra.event : ((state.selected && state.selected.id) || (warLoc && warLoc.selectedId() ? 'loc:' + warLoc.selectedId() : null));
     if (ev) q.set('event', ev);
     if (state.briefOpen) q.set('brief', 'open');
+    if (!allGroupsOn()) q.set('by', state.groups.size ? [...state.groups].join(',') : 'none');
     const v = viewParam(); if (v) q.set('view', v);
     return '#' + q.toString().replace(/%2C/g, ',').replace(/%3A/g, ':');
   }
@@ -696,15 +782,17 @@
       orientation: { heading: C.Math.toRadians(isFinite(v[3]) ? v[3] : 0), pitch: C.Math.toRadians(isFinite(v[4]) ? v[4] : -90), roll: 0 } });
   }
   async function applyHash(o) {
+    if (o.by) { const ns = new Set(o.by); if ([...ns].join() !== [...state.groups].join()) { state.groups = ns; saveGroups(); syncSgUi(); rebuildMarkers(); renderPanel(); renderChanges(); } }
     if (o.theater) setTheater(o.theater, false);
     if (!!o.brief !== state.briefOpen) setBrief(!!o.brief);
     let ev = null;
-    if (o.event && !o.event.startsWith('fl:') && !o.event.startsWith('loc:')) ev = allEvents().find((x) => x.id === o.event) || null;
+    if (o.event && !o.event.startsWith('fl:') && !o.event.startsWith('loc:') && !o.event.startsWith('sec:')) ev = allEvents().find((x) => x.id === o.event) || null;
     const d = o.date && state.dates.includes(o.date) ? o.date : (ev ? ev.date : null);
     if (d && d !== state.dates[state.idx]) setDate(state.dates.indexOf(d));
     if (o.view) applyView(o.view);
     if (ev) selectEvent(ev, !o.view);
     else if (o.event && o.event.startsWith('fl:') && warFront) { await warFront.ready; warFront.openById(o.event.slice(3)); }
+    else if (o.event && o.event.startsWith('sec:') && warSectors) { await warSectors.openById(o.event.slice(4)); }
     else if (o.event && o.event.startsWith('loc:') && warLoc) { await warLoc.openById(o.event.slice(4), !o.view); }
     else if (!o.view && o.theater) flyTheater(o.theater, true);
   }
@@ -767,6 +855,57 @@
     el.classList.toggle('stale', m > 18 * 60); el.hidden = false;
   }
 
+  // ---------- live refresh: poll data/index.json (tiny, cache-busted) every 10 min and on tab focus ----------
+  const live = { last: 0, busy: false, pending: null };
+  const flash = (el) => { if (!el) return; el.classList.remove('flash'); void el.offsetWidth; el.classList.add('flash'); setTimeout(() => el.classList.remove('flash'), 2800); };
+  function showNewDayChip(d) {
+    const b = $('newDay'); if (!b) return;
+    live.pending = d; b.textContent = 'New day available \u2192 jump'; b.title = 'Jump to ' + longDate(d); b.hidden = false;
+  }
+  function hideNewDayChip() { const b = $('newDay'); if (b) b.hidden = true; live.pending = null; }
+  async function checkForUpdate(force) {
+    if (live.busy || !state.dates.length) return;
+    if (!force && document.visibilityState === 'hidden') return;
+    if (!force && Date.now() - live.last < 55000) return;      // focus/visibility bursts: at most one check a minute
+    live.busy = true; live.last = Date.now();
+    try {
+      const r = await fetch('data/index.json?t=' + Date.now(), { cache: 'no-store' });
+      if (!r.ok) return;
+      const idx = await r.json();
+      const dates = (idx.dates || []).slice().sort(); if (!dates.length) return;
+      const oldLast = state.dates[state.dates.length - 1], newLast = dates[dates.length - 1];
+      const changed = idx.updated !== state.updated || dates.length !== state.dates.length;
+      if (!changed) { renderUpdated(); return; }
+      const onLatest = state.idx === state.dates.length - 1 && !playT;
+      const curDate = state.dates[state.idx];
+      // fetch new days, and re-fetch the newest known day (it is edited through the day)
+      const need = dates.filter((d) => !state.days[d] || d === oldLast || d === newLast);
+      await Promise.all(need.map(async (d) => { const rr = await fetch('data/' + d + '.json?t=' + Date.now(), { cache: 'no-store' }); if (rr.ok) state.days[d] = await rr.json(); }));
+      const sel = $('dateSel');
+      dates.forEach((d) => { if (!state.dates.includes(d)) { state.dates.push(d); } });
+      state.dates.sort();
+      sel.innerHTML = ''; state.dates.forEach((d) => sel.add(new Option(fmtDate(d), d)));
+      $('slider').max = state.dates.length - 1;
+      state.updated = idx.updated; renderUpdated(); flash($('updated'));
+      const newDay = newLast > oldLast;
+      if (newDay && onLatest) {
+        hideNewDayChip(); setDate(state.dates.indexOf(newLast)); flash($('dayStamp'));
+      } else if (newDay) {
+        state.idx = state.dates.indexOf(curDate); $('slider').value = state.idx; sel.value = curDate;
+        $('prev').disabled = state.idx === 0; $('next').disabled = state.idx === state.dates.length - 1;
+        showNewDayChip(newLast);
+      } else {
+        state.idx = state.dates.indexOf(curDate);
+        if (curDate === newLast && $('card').hidden) setDate(state.idx);      // same day, fresher events: refresh quietly unless a card is open
+      }
+    } catch (e) { /* offline or transient: try again next tick */ }
+    finally { live.busy = false; }
+  }
+  $('newDay').onclick = () => { const d = live.pending; hideNewDayChip(); if (d) { setPlaying(false); setDate(state.dates.indexOf(d)); } };
+  setInterval(() => checkForUpdate(false), 10 * 60000);
+  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { renderUpdated(); checkForUpdate(false); } });
+  window.addEventListener('focus', () => { renderUpdated(); checkForUpdate(false); });
+
   // ---------- data ----------
   async function load() {
     buildFilters(); renderAbout(); flyTheater('ukraine', true);
@@ -790,7 +929,11 @@
       if (isMobile()) warLayers.setSites(false);
     }
     if (window.WarFront) {
-      warFront = window.WarFront.init(viewer, { toast: toast });
+      warFront = window.WarFront.init(viewer, { toast: toast, sectorHtml: (lon, lat) => (warSectors ? warSectors.lineHtml(lon, lat) : '') });
+    }
+    if (window.WarSectors) {
+      warSectors = window.WarSectors.init(viewer, { toast: toast, frontReady: () => (warFront ? warFront.ready : null), frontLayer: () => (warFront && warFront.layer ? warFront.layer() : null),
+        onOpen: () => { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); if (warLoc) warLoc.clear(); writeHashSoon(); } });
     }
     if (window.WarSat) {
       warSat = window.WarSat.init(viewer, { toast: toast });
@@ -805,6 +948,6 @@
     hashReady = true; writeHash();
     window.__ready = true;
   }
-  window.__app = { setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; }, loc: function () { return warLoc; } };
+  window.__app = { checkForUpdate, setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; }, loc: function () { return warLoc; }, sectors: function () { return warSectors; } };
   load();
 })();

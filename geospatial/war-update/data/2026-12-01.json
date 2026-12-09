@@ -83,7 +83,11 @@
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
    "confidence": "high",
    "terrain_note": "The Dnipro is wide and its crossings are few; a downed bridge on the H-16 Zolotonosha–Cherkasy–Smila–Uman highway lengthens supply routes between the east (left) bank and central Ukraine. ISW frames these strikes as an effort to cut Ukrainian ground lines of communication across the river.",
-   "elev_m": 105
+   "elev_m": 105,
+   "source_groups": [
+    "ukraine_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-01-ukr-02",
@@ -103,7 +107,10 @@
    "source_url": "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
    "confidence": "high",
    "terrain_note": "Kyiv's historic core sits on the high right (west) bank of the Dnipro, with the Dnipro hills overlooking the river.",
-   "elev_m": 150
+   "elev_m": 150,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-01-ukr-03",
@@ -122,7 +129,10 @@
    "source_name": "ISW Russian Offensive Campaign Assessment, Dec 1 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
    "confidence": "medium",
-   "terrain_note": "Deep strike roughly 590 km inside Russia: ISW links such airfields and plants to Russia's long-range strike capability."
+   "terrain_note": "Deep strike roughly 590 km inside Russia: ISW links such airfields and plants to Russia's long-range strike capability.",
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-01-ukr-04",
@@ -141,7 +151,10 @@
    "source_name": "ISW Russian Offensive Campaign Assessment, Dec 1 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
    "confidence": "medium",
-   "elev_m": 9
+   "elev_m": 9,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-01-ukr-05",
@@ -160,7 +173,10 @@
    "source_name": "ISW Russian Offensive Campaign Assessment, Dec 1 2026",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
    "confidence": "medium",
-   "elev_m": 224
+   "elev_m": 224,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-01-ukr-06",
@@ -180,7 +196,10 @@
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
    "confidence": "high",
    "terrain_note": "Southern anchor of the Fortress Belt (Kostyantynivka–Druzhkivka–Kramatorsk–Sloviansk) on the Kazenyi Torets river corridor; ISW lists it as the objective of the Russian 8th Combined Arms Army.",
-   "elev_m": 127
+   "elev_m": 127,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-01-ukr-07",
@@ -200,7 +219,10 @@
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-1-2026/",
    "confidence": "high",
    "terrain_note": "Kupyansk is a rail junction on the Oskil River; ISW's Russian objective here is crossing the Oskil and pushing west.",
-   "elev_m": 73
+   "elev_m": 73,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-01-eur-01",
@@ -219,7 +241,10 @@
    "source_name": "ISW Russian Offensive Campaign Assessment, Dec 2 2026 (Belarus section)",
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/",
    "confidence": "medium",
-   "elev_m": 200
+   "elev_m": 200,
+   "source_groups": [
+    "other_official"
+   ]
   },
   {
    "id": "2026-12-01-eur-02",
@@ -245,7 +270,11 @@
      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
     }
    ],
-   "elev_m": 20
+   "elev_m": 20,
+   "source_groups": [
+    "russia_official",
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-01-eur-03",
@@ -269,6 +298,9 @@
      "name": "ISW Dec 2 assessment",
      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
     }
+   ],
+   "source_groups": [
+    "western_official"
    ]
   },
   {
@@ -295,7 +327,10 @@
      "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-troops-came-under-fire-in-gaza-yesterday-violation-of-the-ceasefire/"
     }
    ],
-   "elev_m": 37
+   "elev_m": 37,
+   "source_groups": [
+    "israel_official"
+   ]
   },
   {
    "id": "2026-12-01-mea-02",
@@ -314,7 +349,10 @@
    "source_name": "Times of Israel liveblog, Dec 1 2026",
    "source_url": "https://www.timesofisrael.com/liveblog-december-1-2026/",
    "confidence": "medium",
-   "elev_m": 725
+   "elev_m": 725,
+   "source_groups": [
+    "israel_official"
+   ]
   },
   {
    "id": "2026-12-01-mea-03",
@@ -333,7 +371,10 @@
    "source_name": "ISW-CTP Iran Update, Dec 2 2026",
    "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-2-2026/",
    "confidence": "medium",
-   "elev_m": 40
+   "elev_m": 40,
+   "source_groups": [
+    "independent"
+   ]
   }
  ]
 }

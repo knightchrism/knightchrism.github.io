@@ -2,7 +2,7 @@
 layout: null
 permalink: /geospatial/war-update/
 title: "Daily War Update – 3D globe | GeoKnight GIS"
-description: "A daily, source-linked 3D globe of current conflict events (Ukraine, Middle East, Europe/NATO) with claims clearly labeled. By GeoKnight GIS."
+description: "Every side's claims, on one map — sourced, labeled, and comparable. A daily, source-transparent 3D globe of reported conflict events (Ukraine, Middle East, Europe/NATO), with every claim labeled by who made it. By GeoKnight GIS."
 image: /geospatial/war-update/og/war-globe-og.png
 ---
 <!doctype html>
@@ -18,12 +18,12 @@ image: /geospatial/war-update/og/war-globe-og.png
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="3D globe of Ukraine with daily conflict event markers and GeoKnight's sourced front-line pilot. Daily War Update by GeoKnight GIS.">
+<meta property="og:image:alt" content="3D globe of Ukraine with daily conflict event markers and GeoKnight's sourced front line. Daily War Update by GeoKnight GIS.">
 <meta name="twitter:site" content="@GeoKnightGIS">
 <meta name="twitter:title" content="{{ page.title | escape }}">
 <meta name="twitter:description" content="{{ page.description | escape }}">
 <meta name="twitter:image" content="{{ site.url }}{{ page.image }}">
-<meta name="twitter:image:alt" content="3D globe of Ukraine with daily conflict event markers and GeoKnight's sourced front-line pilot.">
+<meta name="twitter:image:alt" content="3D globe of Ukraine with daily conflict event markers and GeoKnight's sourced front line.">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="vendor/cesium-1.147.0/Widgets/widgets.css">
 <link rel="stylesheet" href="css/style.css">
@@ -35,7 +35,7 @@ image: /geospatial/war-update/og/war-globe-og.png
   <header id="top">
     <div class="brandrow">
       <div class="brand"><img class="brand-mark" src="/assets/img/logo-mark-gold-mono.svg" alt="" width="19" height="24"><span class="brand-name">GeoKnight GIS</span></div>
-      <h1>Daily War Update</h1>
+      <div class="titlecol"><h1>Daily War Update</h1><div id="dayStamp" class="daystamp" aria-live="polite"></div><button type="button" id="newDay" class="newday" hidden></button></div>
     </div>
     <div class="controls">
       <div class="theaters" role="group" aria-label="Jump to theater">
@@ -66,7 +66,7 @@ image: /geospatial/war-update/og/war-globe-og.png
         <label><input type="checkbox" id="prevDays" checked> Show earlier days (faded)</label>
         <label><input type="checkbox" id="boundariesOn" checked> Boundaries &amp; labels</label>
         <label><input type="checkbox" id="sitesOn" checked> Major sites</label>
-        <span class="flrow"><label><input type="checkbox" id="frontOn" checked> Front line (GeoKnight, pilot)</label><button type="button" id="frontInfo" class="flinfo" aria-label="How the front line is made" aria-expanded="false" aria-controls="frontPop">i</button></span>
+        <span class="flrow"><label><input type="checkbox" id="frontOn" checked> Front line (GeoKnight)</label><button type="button" id="frontInfo" class="flinfo" aria-label="How the front line is made" aria-expanded="false" aria-controls="frontPop">i</button></span>
         <details class="satgrp locgrp" id="locGrp"><summary>Lines of communication</summary>
           <label><input type="checkbox" id="locRail" checked> <i class="lsw rail" aria-hidden="true"></i>Railways <span class="kicker">main &middot; branch</span></label>
           <label><input type="checkbox" id="locRoads"> <i class="lsw road" aria-hidden="true"></i>Major roads <span class="kicker">motorway/trunk &middot; primary</span></label>
@@ -85,19 +85,21 @@ image: /geospatial/war-update/og/war-globe-og.png
       </div>
       <div id="satSwipe" class="satswipe" hidden aria-label="Drag to compare Sentinel-2 before and after" role="slider" aria-valuemin="0" aria-valuemax="100"><div id="satSwipeLab" class="satswipelab"></div></div>
       <div id="flLegend" class="fllegend" aria-label="Front line legend">
-        <span><i class="sw solid"></i>Line: A/B evidence</span><span><i class="sw dash"></i>Line: C/D evidence</span><span><i class="sw gray"></i>Gray zone</span>
-        <span><i class="dot" style="background:#3f8cff"></i>UA-held</span><span><i class="dot" style="background:#e5383b"></i>RU-held</span><span><i class="dot" style="background:#ff9f1c"></i>Contested</span><span><i class="dot" style="background:#b07cff"></i>Infiltrated</span><span><i class="dot small"></i>Not researched / inferred</span><span><i class="tri"></i>Status changed, last 7 days</span>
+        <span id="flAsOf" class="flasof">As of &hellip;</span><span><i class="sw solid"></i>Line: A/B evidence</span><span><i class="sw dash"></i>Line: C evidence</span><span><i class="sw faint"></i>Line: D / interpolated</span><span><i class="sw gray"></i>Gray zone</span>
+        <span><i class="dot" style="background:#3f8cff"></i>UA-held</span><span><i class="dot" style="background:#e5383b"></i>RU-held</span><span><i class="dot" style="background:#ff9f1c"></i>Contested</span><span><i class="dot" style="background:#b07cff"></i>Infiltrated</span><span><i class="dot small"></i>Small dot: official list only</span><span><i class="tri"></i>Status changed, last 7 days</span>
         <span class="satleg"><i class="dot" style="background:#22d3ee"></i>Radar up (S1)</span><span class="satleg"><i class="dot" style="background:#f472b6"></i>Radar down (S1)</span><span class="satleg"><i class="dot" style="background:#ff5a1f"></i>Burn signal (S2)</span><span class="satleg"><i class="dot" style="background:#ffe14d"></i>FIRMS fire</span><span class="satleg"><b>&middot;&nbsp;S</b>&nbsp;= satellite note</span>
       </div>
       <div id="frontPop" class="flpop" role="dialog" aria-label="Front line methodology" hidden>
         <button type="button" class="x" aria-label="Close">&times;</button>
-        <h3>Front line &mdash; GeoKnight GIS pilot</h3>
-        <p><b>Our own line, not a copy.</b> We log dated, sourced claims of who controls each settlement in a 35&nbsp;km circle around Pokrovsk&ndash;Myrnohrad, then compute the line from those points. No geometry is taken from DeepState, ISW/CTP maps, Military Summary or ACLED; their <i>text</i> reports may be cited as sources.</p>
+        <h3>Front line &mdash; GeoKnight GIS</h3>
+        <p><b>Our own line, not a copy.</b> We log dated, sourced claims of who controls each settlement along the whole front, from the Kinburn spit and the Dnipro to the Sumy border, then compute the line from those points. No geometry is taken from DeepState, ISW/CTP maps, Military Summary or ACLED; their <i>text</i> reports may be cited as sources.</p>
+        <p><b>Points.</b> The base is the Ukrainian government&rsquo;s official List of territories (Order 2291, 24 Oct 2026): places listed as temporarily occupied count as Russian-held (the defending side concedes them, grade B), others as Ukrainian-held (grade C). Newer dated claims (General Staff, ISW text, named officials, news) override it and replace list points within 4&nbsp;km. In Kherson the Dnipro river is the line.</p>
         <p><b>Evidence ladder.</b> A: geolocated footage verified by a named geolocator. B: both sides agree, an independent outlet confirms, or the opposing side concedes. C: a single official claim. D: a single unverified report. Infiltration never counts as control. A lone capture claim makes a place contested, not captured.</p>
-        <p><b>Line.</b> An inverse-distance score (UA +1, RU &minus;1, contested 0) is smoothed and contoured at zero, only where both sides have sourced points within 8&nbsp;km. Solid where the driving evidence is A/B, dashed for C/D. Click any dot or segment for its sources.</p>
-        <p><b>Satellite evidence.</b> Sentinel-1 radar change (both polarisations, &ge;3&nbsp;dB local change), a Sentinel-2 burn signal (dNBR) and NASA FIRMS fires. An &ldquo;S&rdquo; means one lies within 1.5&nbsp;km. Context only: 10&ndash;20&nbsp;m pixels show no troops, and weather and farm work also change the signal. Contains modified Copernicus Sentinel data 2026; NASA FIRMS.</p>
-        <p class="kicker">Pilot, as of 4 Dec 2026. Not for operational use. &copy; GeoKnight GIS 2026. Settlement points &copy; OpenStreetMap contributors (ODbL).</p>
-        <button type="button" class="srcbtn flfly">Fly to the sector</button>
+        <p><b>Line.</b> An inverse-distance score (UA +1, RU &minus;1, contested 0) is smoothed and contoured at zero. Solid where the driving evidence is A/B, dashed for C, faded where it is D or one side has no sourced point within 10&nbsp;km (interpolated). Click any dot or stretch of line for its sources.</p>
+        <p><b>Coarse vs detailed.</b> Most of the front is coarse: key settlements every 5&ndash;15&nbsp;km. Detailed (village-level, fresh Oct&ndash;Dec claims): Pokrovsk&ndash;Myrnohrad, Kostiantynivka&ndash;Toretsk, Huliaipole&ndash;Velyka Novosilka, Lyman&ndash;Siversk and Kupiansk&ndash;Oskil&ndash;Borova.</p>
+        <p><b>Satellite evidence</b> (Pokrovsk sector only). Sentinel-1 radar change, a Sentinel-2 burn signal (dNBR) and NASA FIRMS fires. An &ldquo;S&rdquo; means one lies within 1.5&nbsp;km. Context only. Contains modified Copernicus Sentinel data 2026; NASA FIRMS.</p>
+        <p class="kicker">Not for operational use. &copy; GeoKnight GIS 2026. Settlement points and the Dnipro &copy; OpenStreetMap contributors (ODbL). Border: geoBoundaries (CC BY 4.0).</p>
+        <button type="button" class="srcbtn flfly">Show the whole front</button>
       </div>
       <div id="legend"><span class="evlegend"><span class="evk solid"></span>Reported / assessed <span class="evk claim"></span>Claim by a party (unverified) <span class="evk fade"></span>Faded = 1&ndash;3 days old &middot; Strike chip: <b>missile/air</b> and <b>drone</b> icons</span><br>Solid line: international boundary &middot; Dashed gold: disputed / breakaway / indefinite (Natural Earth de facto &mdash; not a front line)</div>
       <a class="gk-home" href="https://geoknightgis.com/" title="Home" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h4.5v-5.5h4V20h4.5V10" fill="none" stroke="#c9a227" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></a>
@@ -122,8 +124,11 @@ image: /geospatial/war-update/og/war-globe-og.png
   <div class="bm-body"></div></div>
 </div>
 <script src="vendor/cesium-1.147.0/Cesium.js"></script>
+<script src="js/sourcegroups.js"></script>
+<script src="js/linetiles.js"></script>
 <script src="js/layers.js"></script>
 <script src="js/frontline.js"></script>
+<script src="js/sectors.js"></script>
 <script src="js/satellite.js"></script>
 <script src="js/loc.js"></script>
 <script src="js/app.js"></script>

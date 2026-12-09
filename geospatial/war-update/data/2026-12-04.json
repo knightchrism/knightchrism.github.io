@@ -5,7 +5,7 @@
   "ukraine": {
    "headline": "Evening ballistic strike on Kyiv kills at least 2; drone hits Kremenchuk road; 178 clashes; EU unlocks €1.8bn for air defence",
    "text": [
-    "Overnight into Dec 4, Ukraine's Air Force reported 71 attack drones, with 44 shot down or suppressed by 08:00 (Ukrainian claim, preliminary). Five people were injured in Odesa district, a school was hit in Zolochiv (Kharkiv Oblast) and a man was killed in Bilenke (Zaporizhzhia Oblast) on Dec 3 evening. Kyiv held a day of mourning for the Dec 3 victims.",
+    "Overnight into Dec 4, Ukraine's Air Force reported 71 attack drones, with 44 shot down or suppressed by 08:00 (Ukrainian claim, preliminary). Ukrainian regional officials reported five people injured in Odesa district and a school hit in Zolochiv (Kharkiv Oblast), and said a man was killed in Bilenke (Zaporizhzhia Oblast) on Dec 3 evening. Kyiv held a day of mourning for the Dec 3 victims.",
     "Zelensky said Ukrainian forces struck one of Russia's largest explosives producers in Nizhny Novgorod Oblast (identified by Astra as the Sverdlov plant in Dzerzhinsk) plus an ammunition arsenal and a Crimea-logistics port (claim). Separately, Russian authorities said a fire at a non-nuclear site of the Sarov nuclear research centre in the same oblast killed five employees on Dec 3; they gave no cause, and no link to the Ukrainian strikes has been stated.",
     "On the ground, ISW's Dec 3 assessment (out after yesterday's 6 PM update) assessed a Russian advance east of Sloviansk (Rai-Oleksandrivka), Ukrainian advances near Borova and in the Kostiantynivka–Druzhkivka area, and no Russian advances in Sumy, northern Kharkiv or western Zaporizhzhia. The General Staff's final Dec 3 count was 119 engagements, most on the Kostiantynivka (13) and Pokrovsk (12) axes (Ukrainian claim). ISW's Dec 4 assessment was not yet published.",
     "Evening update: Russian ballistic missiles and drones hit residential buildings in Kyiv's Dniprovskyi district late on Dec 4, killing at least two and injuring 12 (preliminary), and a drone strike on a Kremenchuk road killed two and injured 12 including four children. Ukraine's General Staff reported 178 engagements, most on the Kostiantynivka (19) and Pokrovsk (10) directions (Ukrainian claim). The EU unlocked €1.79bn in defence loans for Ukraine, including SAMP/T NG. ISW's Dec 4 assessment was not yet out at this run."
@@ -157,7 +157,10 @@
      "url": "https://newsukraine.rbc.ua/news/russia-strikes-ukraine-with-71-drones-overnight-1796368157.html"
     }
    ],
-   "elev_m": 224
+   "elev_m": 224,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-04-ukr-02",
@@ -177,7 +180,10 @@
    "source_url": "https://www.kyivpost.com/post/92052",
    "confidence": "medium",
    "terrain_note": "Odesa is Ukraine's main Black Sea port hub; warehouses and logistics sites around it are frequent targets.",
-   "elev_m": 56
+   "elev_m": 56,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-04-ukr-03",
@@ -197,7 +203,10 @@
    "source_url": "https://www.kyivpost.com/post/92052",
    "confidence": "medium",
    "terrain_note": "Zolochiv lies about 20 km from the Russian border north-west of Kharkiv, within range of short-range drones.",
-   "elev_m": 140
+   "elev_m": 140,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-04-ukr-04",
@@ -216,7 +225,10 @@
    "source_name": "Kyiv Post – Russia launches 71 drones, hits school and food depots",
    "source_url": "https://www.kyivpost.com/post/92052",
    "confidence": "medium",
-   "elev_m": 16
+   "elev_m": 16,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-04-ukr-05",
@@ -242,6 +254,9 @@
      "name": "Interfax-Ukraine – Zelenskyy reports strikes on explosives, ammunition plants",
      "url": "https://en.interfax.com.ua/news/general/1247164.html"
     }
+   ],
+   "source_groups": [
+    "ukraine_official"
    ]
   },
   {
@@ -262,7 +277,10 @@
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-3-2026/",
    "confidence": "medium",
    "terrain_note": "Rai-Oleksandrivka sits on the eastern approach to Sloviansk–Kramatorsk, the northern anchor of Ukraine's Donetsk 'fortress belt'.",
-   "elev_m": 141
+   "elev_m": 141,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-04-ukr-07",
@@ -283,7 +301,11 @@
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-3-2026/",
    "confidence": "medium",
    "terrain_note": "The Oskil River valley is the main water line on the Kupiansk–Borova front; holding its east bank gives a foothold across it.",
-   "elev_m": 85
+   "elev_m": 85,
+   "source_groups": [
+    "ukraine_milblogger",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-04-ukr-08",
@@ -304,7 +326,11 @@
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-3-2026/",
    "confidence": "medium",
    "terrain_note": "Velyka Rybytsia lies close to the Russian border north-east of Sumy city.",
-   "elev_m": 192
+   "elev_m": 192,
+   "source_groups": [
+    "russia_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-04-mea-01",
@@ -331,7 +357,10 @@
      "url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz"
     }
    ],
-   "elev_m": 0
+   "elev_m": 0,
+   "source_groups": [
+    "iran_official"
+   ]
   },
   {
    "id": "2026-12-04-mea-02",
@@ -350,7 +379,10 @@
    "source_name": "Al Jazeera – Iran war live, Dec 4 2026",
    "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/4/iran-war-live-tehran-claims-more-tankers-hitting-sea-mines-in-hormuz",
    "confidence": "medium",
-   "elev_m": 1141
+   "elev_m": 1141,
+   "source_groups": [
+    "iran_official"
+   ]
   },
   {
    "id": "2026-12-04-mea-03",
@@ -376,7 +408,11 @@
      "url": "https://www.criticalthreats.org/analysis/iran-update-december-03-2026"
     }
    ],
-   "elev_m": 44
+   "elev_m": 44,
+   "source_groups": [
+    "armed_group",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-04-mea-04",
@@ -398,7 +434,12 @@
    "source_url": "https://www.criticalthreats.org/analysis/iran-update-december-03-2026",
    "confidence": "medium",
    "terrain_note": "Riyadh is about 1,000 km from Houthi-held Yemen; strikes there show continued long-range reach.",
-   "elev_m": 616
+   "elev_m": 616,
+   "source_groups": [
+    "houthi_official",
+    "other_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-04-eur-01",
@@ -417,7 +458,10 @@
    "source_name": "Euronews – France and Britain rally the EU and allies on Russia's shadow fleet",
    "source_url": "https://www.euronews.com/2026/12/04/russias-shadow-fleet-france-and-britain-rally-the-eu-and-allies-to-step-up-pressure-on-mos",
    "confidence": "high",
-   "elev_m": 45
+   "elev_m": 45,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-04-eur-02",
@@ -437,7 +481,11 @@
    "source_name": "Hromadske – NATO denies US is blocking Patriot deliveries",
    "source_url": "https://hromadske.ua/en/war/275490-nato-denies-us-is-blocking-patriot-deliveries-as-ukraine-awaits-pentagon-approval",
    "confidence": "medium",
-   "elev_m": 48
+   "elev_m": 48,
+   "source_groups": [
+    "ukraine_official",
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-04-eur-03",
@@ -456,7 +504,10 @@
    "source_name": "Defense News – NATO to launch counter-drone eastern flank deterrence initiative",
    "source_url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
    "confidence": "medium",
-   "elev_m": 142
+   "elev_m": 142,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "date": "2026-12-04",
@@ -476,7 +527,10 @@
    "source_url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/",
    "confidence": "medium",
    "terrain_note": "Dniprovskyi district is on Kyiv's left (east) bank of the Dnipro, a dense residential area.",
-   "elev_m": 105
+   "elev_m": 105,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "date": "2026-12-04",
@@ -496,7 +550,10 @@
    "source_url": "https://newsukraine.rbc.ua/news/russian-drone-strikes-road-in-ukraine-s-kremenchuk-1796400975.html",
    "confidence": "medium",
    "terrain_note": "Kremenchuk on the Dnipro hosts Ukraine's largest oil refinery and a hydroelectric dam, and has been a repeated strike target.",
-   "elev_m": 65
+   "elev_m": 65,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "date": "2026-12-04",
@@ -516,7 +573,10 @@
    "source_url": "https://www.ukr.net/ru/news/details/russianaggression/120837181.html",
    "confidence": "medium",
    "terrain_note": "Kostiantynivka is the southern gateway to the Druzhkivka–Kramatorsk–Sloviansk urban belt.",
-   "elev_m": 94
+   "elev_m": 94,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "date": "2026-12-04",
@@ -536,7 +596,10 @@
    "source_url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
    "confidence": "medium",
    "terrain_note": "The strait is about 39 km wide at its narrowest, and its shipping lanes are the main route for Gulf oil exports.",
-   "elev_m": 0
+   "elev_m": 0,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "date": "2026-12-04",
@@ -556,7 +619,10 @@
    "source_url": "https://www.aljazeera.com/news/2026/12/4/grenade-attack-injures-lebanese-soldiers-amid-hezbollah-protests",
    "confidence": "medium",
    "terrain_note": "The airport road runs through Beirut's southern suburbs, Hezbollah's main base, and is the only road link to Lebanon's sole international airport.",
-   "elev_m": 47
+   "elev_m": 47,
+   "source_groups": [
+    "other_official"
+   ]
   },
   {
    "date": "2026-12-04",
@@ -581,7 +647,10 @@
      "url": "https://www.ukrinform.net/rubric-polytics/4191791-paris-conference-adopts-statement-on-tougher-sanctions-against-russia-inspections-of-shadow-fleet-vessels.html"
     }
    ],
-   "elev_m": 45
+   "elev_m": 45,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "date": "2026-12-04",
@@ -600,7 +669,10 @@
    "source_name": "Kyiv Independent – EU announces 1.8 billion euros for SAMP/T",
    "source_url": "https://kyivindependent.com/eu-announces-1-8-billion-euros-to-shield-ukraines-skies-with-samp-t-missiles/",
    "confidence": "high",
-   "elev_m": 73
+   "elev_m": 73,
+   "source_groups": [
+    "western_official"
+   ]
   }
  ]
 }

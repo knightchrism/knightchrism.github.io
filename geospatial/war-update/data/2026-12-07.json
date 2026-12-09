@@ -140,7 +140,10 @@
      "url": "https://www.ukrinform.net/rubric-ato/4192430-air-defenses-down-88-drones-used-by-russian-to-attack-ukraine-overnight.html"
     }
    ],
-   "elev_m": 145
+   "elev_m": 145,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-07-ukr-02",
@@ -160,7 +163,10 @@
    "source_url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/",
    "confidence": "medium",
    "terrain_note": "Izium sits on the Siverskyi Donets river crossing on the main road between Kharkiv and the Sloviansk–Kramatorsk area.",
-   "elev_m": 71
+   "elev_m": 71,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-07-ukr-03",
@@ -185,7 +191,10 @@
      "url": "https://hromadske.ua/en/war/275632-russian-drones-hit-apartment-building-in-kryvyi-rih-injure-civilians-in-kharkiv"
     }
    ],
-   "elev_m": 81
+   "elev_m": 81,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-07-ukr-04",
@@ -211,7 +220,10 @@
      "url": "https://en.interfax.com.ua/news/general/1248142.html"
     }
    ],
-   "elev_m": 141
+   "elev_m": 141,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-07-ukr-05",
@@ -230,7 +242,10 @@
    "source_name": "Interfax-Ukraine, Dec 7 2026",
    "source_url": "https://en.interfax.com.ua/news/general/1248142.html",
    "confidence": "medium",
-   "elev_m": 136
+   "elev_m": 136,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-07-ukr-06",
@@ -250,7 +265,10 @@
    "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-6-2026/",
    "confidence": "medium",
    "terrain_note": "Velykyi Burluk lies in the upper Velykyi Burluk river valley close to the Russian border, on the approaches to the Oskil river line.",
-   "elev_m": 157
+   "elev_m": 157,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-07-ukr-07",
@@ -275,7 +293,10 @@
      "url": "https://www.zsu.gov.ua/en/news/situation-update-as-of-8-am-december-7-2026"
     }
    ],
-   "elev_m": 94
+   "elev_m": 94,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-07-mea-01",
@@ -295,7 +316,10 @@
    "source_url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
    "confidence": "medium",
    "terrain_note": "Farasan is an island group in the southern Red Sea off Jazan, about 40 km from the Saudi coast and within range of Houthi-held northern Yemen.",
-   "elev_m": 15
+   "elev_m": 15,
+   "source_groups": [
+    "other_official"
+   ]
   },
   {
    "id": "2026-12-07-mea-02",
@@ -321,7 +345,10 @@
      "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike"
     }
    ],
-   "elev_m": 49
+   "elev_m": 49,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-07-mea-03",
@@ -342,7 +369,12 @@
    "source_name": "Al-Monitor/Reuters, Dec 7 2026",
    "source_url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike",
    "confidence": "high",
-   "elev_m": 34
+   "elev_m": 34,
+   "source_groups": [
+    "israel_official",
+    "armed_group",
+    "other_official"
+   ]
   },
   {
    "id": "2026-12-07-mea-04",
@@ -361,7 +393,11 @@
    "source_name": "ISW-CTP Iran Update, Dec 6 2026",
    "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-6-2026/",
    "confidence": "medium",
-   "elev_m": 0
+   "elev_m": 0,
+   "source_groups": [
+    "western_official",
+    "independent"
+   ]
   },
   {
    "id": "2026-12-07-mea-05",
@@ -381,7 +417,10 @@
    "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-6-2026/",
    "confidence": "medium",
    "terrain_note": "Per ISW, government forces sought the mountain as a shaping position before crossing open desert west to al Hazm, the Houthi-held governorate capital.",
-   "elev_m": 1107
+   "elev_m": 1107,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-07-eur-01",
@@ -400,7 +439,10 @@
    "source_name": "Anadolu Agency, Dec 7 2026",
    "source_url": "https://www.aa.com.tr/en/europe/poland-says-intercepting-russian-missiles-over-ukraine-requires-nato-decision/4150334",
    "confidence": "medium",
-   "elev_m": 107
+   "elev_m": 107,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-07-eur-02",
@@ -425,7 +467,10 @@
      "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/"
     }
    ],
-   "elev_m": 73
+   "elev_m": 73,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-07-ukr-08",
@@ -454,7 +499,10 @@
      "url": "https://www.bbc.com/news/articles/cwm2m90e470zo"
     }
    ],
-   "elev_m": 20
+   "elev_m": 20,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-07-ukr-09",
@@ -474,7 +522,10 @@
    "source_url": "https://censor.net/en/news/4037539/since-start-of-december-7-91-combat-clashes-have-taken-place-on-front-line-general-staff",
    "confidence": "medium",
    "terrain_note": "Lyman sits on the rail line north of the Siverskyi Donets river and the forested Serebrianka area, guarding the northern approach to the Sloviansk–Kramatorsk agglomeration.",
-   "elev_m": 109
+   "elev_m": 109,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-07-ukr-10",
@@ -493,7 +544,10 @@
    "source_name": "Interfax-Ukraine, Dec 7 2026",
    "source_url": "https://interfax.com.ua/news/general/1247904.html",
    "confidence": "medium",
-   "elev_m": 72
+   "elev_m": 72,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-07-mea-06",
@@ -512,7 +566,10 @@
    "source_name": "Iran International, Dec 7 2026",
    "source_url": "https://www.iranintl.com/en/202612076131",
    "confidence": "medium",
-   "elev_m": 616
+   "elev_m": 616,
+   "source_groups": [
+    "other_official"
+   ]
   },
   {
    "id": "2026-12-07-mea-07",
@@ -538,7 +595,10 @@
      "url": "https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_237_26.pdf?rev=64e84d0b62fe4b3e91f70813a1b9e9f1"
     }
    ],
-   "elev_m": 318
+   "elev_m": 318,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-07-mea-08",
@@ -557,7 +617,10 @@
    "source_name": "Anadolu Agency (Arabic), Dec 7 2026",
    "source_url": "https://aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%88%D8%AA%D9%82%D8%B5%D9%81-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%B1%D8%BA%D9%85-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%86%D8%A7%D8%B1/4151056",
    "confidence": "medium",
-   "elev_m": 440
+   "elev_m": 440,
+   "source_groups": [
+    "other_official"
+   ]
   },
   {
    "id": "2026-12-07-mea-09",
@@ -576,7 +639,10 @@
    "source_name": "CNN Arabic, Dec 7 2026",
    "source_url": "https://arabic.cnn.com/middle-east/article/2026/12/07/iran-expresses-readiness-mediate-saudi-arabia-houthis",
    "confidence": "medium",
-   "elev_m": 1141
+   "elev_m": 1141,
+   "source_groups": [
+    "iran_official"
+   ]
   },
   {
    "id": "2026-12-07-eur-03",
@@ -595,7 +661,10 @@
    "source_name": "Kyiv Independent, Dec 7 2026",
    "source_url": "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/",
    "confidence": "medium",
-   "elev_m": 41
+   "elev_m": 41,
+   "source_groups": [
+    "independent"
+   ]
   }
  ]
 }
