@@ -71,3 +71,4 @@
 .obpage .ob-gaps li{margin:.2rem 0}
 .obpage .ob-guardbox{border-left:4px solid #c9a227;background:#fffaf0;padding:.7rem 1rem;margin:0 0 18px;font-size:.92rem}
 @media (max-width:600px){.obpage .ob-search input{min-width:0;width:100%}.obpage .ob-search{width:100%}.ob-kids{margin-left:.4rem;padding-left:.5rem}}
+@media (max-width:389px){.trust .ob-hl{display:none}}
