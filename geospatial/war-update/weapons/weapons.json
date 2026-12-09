@@ -3975,6 +3975,76 @@
    "aliases_case_sensitive": [
     "THAAD"
    ]
+  },
+  {
+   "id": "mirage-2000",
+   "name": "Mirage 2000 (incl. Mirage 2000-5F)",
+   "aliases": [
+    "Mirage 2000",
+    "Mirage 2000-5",
+    "Mirage 2000-5F",
+    "Mirage 2000s"
+   ],
+   "family": "Combat aircraft",
+   "category": "aircraft",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    },
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    }
+   ],
+   "origin": "France (Dassault Aviation)",
+   "first_combat_use": "",
+   "theaters": [
+    "ukraine",
+    "europe"
+   ],
+   "specs": {
+    "speed": [
+     {
+      "value": "Mach 2.2+ (maximum Mach number)",
+      "unit": "",
+      "claimant_group": "western_official",
+      "claimant": "Dassault Aviation (manufacturer)",
+      "source_name": "Dassault Aviation: Mirage 2000 customer-support data sheet",
+      "url": "https://www.dassault-aviation.com/en/defense/customer-support/operational-aircraft/mirage-2000/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ],
+    "range": [
+     {
+      "value": "830 (combat radius at Mach 0.8 / 15,000 ft, 6 MICA, tanks dropped before combat)",
+      "unit": "nautical miles",
+      "claimant_group": "western_official",
+      "claimant": "Dassault Aviation (manufacturer)",
+      "source_name": "Dassault Aviation: Mirage 2000 customer-support data sheet",
+      "url": "https://www.dassault-aviation.com/en/defense/customer-support/operational-aircraft/mirage-2000/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A French single-engine multi-role fighter. France has supplied Mirage 2000-5F jets to Ukraine; on Dec 9 2026 Ukraine's Defence Ministry said additional Mirage jets had recently arrived and called them useful against jet-powered drones.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-09-ukr-27",
+     "note": "Ukraine's Defence Ministry reports delivery of additional French Mirage jets"
+    }
+   ],
+   "last_updated": "2026-12-09",
+   "images": [],
+   "aliases_case_sensitive": [
+    "Mirage"
+   ]
   }
  ]
 }

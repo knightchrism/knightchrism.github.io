@@ -1,13 +1,15 @@
 {
  "date": "2026-12-09",
- "generated_at": "2026-12-09T06:30:00-05:00",
+ "generated_at": "2026-12-09T18:45:00-05:00",
  "briefs": {
   "ukraine": {
-   "headline": "76 jet drones and ballistic missiles overnight; Chernivtsi near Romanian border hit; missile strike in Zaporizhzhia kills 1; ISW sees no advances",
+   "headline": "Russia claims Orikhiv, Odarivka and Blakytne, Ukraine denies; governor says Ukrainian strike on Taganrog kills 8; drone hits Chernihiv mall",
    "text": [
     "Ukraine's Air Force said Russia attacked overnight into Dec 9 with Iskander-M/S-400/Zircon ballistic missiles and 76 Shahed-type drones, all jet-powered, claiming 50 drones downed or suppressed by 07:30, with hits at 24 locations. Chernivtsi Oblast on the Romanian and Moldovan borders was targeted, with fires at six locations. Zaporizhzhia's governor said a ballistic missile strike killed one and injured 11. Over the past day, Kyiv Independent tallied 4 killed and 41 injured nationwide, including the earlier strike near Vinnytsia (already on the Dec 8 map).",
     "Front: the General Staff reported 149 engagements on Dec 8, heaviest on the Kostiantynivka (15) and Pokrovsk (11) directions, followed by Lyman (8) and Hulyaipole (6). ISW assessed that neither side advanced on Dec 8. These are belligerent and analyst figures, not independently verified.",
-    "Russian side: the Russian MoD claimed overnight hits on a powder-metallurgy plant and a drone maker in Brovary, the Zaporizhstal mill and Chernivtsi logistics and power sites, and 322 drones downed. Russia's General Staff chief Gerasimov told Putin Orikhiv was taken and troops were under 2 km from Zaporizhzhia; Ukrainian officials and DeepState deny it, and several Russian milbloggers (Rybar, Military Informant, Two Majors) openly doubted the report. Use the 'Claimed by' filter to compare sides."
+    "Russian side: the Russian MoD claimed overnight hits on a powder-metallurgy plant and a drone maker in Brovary, the Zaporizhstal mill and Chernivtsi logistics and power sites, and 322 drones downed. Russia's General Staff chief Gerasimov told Putin Orikhiv was taken and troops were under 2 km from Zaporizhzhia; Ukrainian officials and DeepState deny it, and several Russian milbloggers (Rybar, Military Informant, Two Majors) openly doubted the report. Use the 'Claimed by' filter to compare sides.",
+    "Evening update: Ukraine's General Staff reported 151 engagements on Dec 9, busiest on the Pokrovsk (18) and Kostiantynivka (16) axes, and said there were no Russian assaults on the Orikhiv axis. Rostov Governor Yuri Slyusar said a Ukrainian missile and drone attack on Taganrog killed eight and sent 78 for medical help; a Ukrainian monitoring channel said the Atlant-Aero drone plant was hit, and Ukraine's military did not comment. Ukrainian officials said a Russian drone hit a Chernihiv shopping mall in the evening, injuring at least 25 including seven children. Ukraine's Defence Ministry said France delivered more Mirage jets and will speed up Aster interceptor deliveries. DeepState said Ukrainian forces restored control near Filiia.",
+    "Russian side: the Defence Ministry's evening summary said its troops took Blakytne and Odarivka and 'completed the liberation' of Orikhiv; the Russian milblogger channel Two Majors posted video it said showed a Geran drone hitting a Zaporizhzhia bridge."
    ],
    "sources": [
     {
@@ -41,15 +43,44 @@
     {
      "name": "Rybar (Telegram), Dec 9 2026",
      "url": "https://t.me/rybar/85240"
+    },
+    {
+     "name": "Ukrainian General Staff 22:00 report, Dec 9 2026",
+     "url": "https://t.me/GeneralStaffZSU/43124"
+    },
+    {
+     "name": "The Moscow Times: Taganrog, Dec 9 2026",
+     "url": "https://www.themoscowtimes.com/2026/12/09/8-people-killed-in-major-ukrainian-strike-on-taganrog-officials-say-a812486"
+    },
+    {
+     "name": "Kyiv Independent: Chernihiv mall strike, Dec 9 2026",
+     "url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/"
+    },
+    {
+     "name": "Kyiv Independent: war latest, Dec 9 2026",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/"
+    },
+    {
+     "name": "Russian MoD (Telegram): evening summary, Dec 9 2026",
+     "url": "https://t.me/mod_russia_en/31023"
+    },
+    {
+     "name": "Two Majors (Telegram), Dec 9 2026",
+     "url": "https://t.me/dva_majors/103209"
+    },
+    {
+     "name": "DeepState (Telegram): Filiia, Dec 9 2026",
+     "url": "https://t.me/DeepStateUA/24177"
     }
    ]
   },
   "middle_east": {
-   "headline": "Houthi attack damages Riyadh's Kingdom Tower, 13 injured; Israeli strikes in south Lebanon; report of US aid freeze to Israel",
+   "headline": "Houthi attack damages Riyadh's Kingdom Tower; Iran says another tanker hit a mine in Hormuz; Hezbollah supporters block Beirut roads",
    "text": [
     "Saudi authorities said a Houthi attack on the night of Dec 8 damaged Riyadh's Kingdom Tower and injured 13, a day after the Houthis issued an evacuation warning; the coalition said it intercepted two ballistic missiles. It is the latest in a string of Houthi strikes on Riyadh landmarks.",
     "Lebanese sources reported Israeli airstrikes and shelling in the Nabatieh and Tyre districts on Dec 9. The Jerusalem Post reported, citing Israeli officers, that the US has suspended military aid transfers to Israel; there is no US confirmation. Iran's foreign minister visited Baghdad, calling for Iraq's help reducing tensions. No new direct Israel-Iran strikes were reported in this window.",
-    "Other voices: Houthi spokesman Yahya Saree claimed five operations in Saudi Arabia (Kingdom Tower, Jeddah port, Jizan, Khamis Mushait, Farasan); only the Riyadh hit is confirmed. The IDF said troops raided and demolished a late Hezbollah commander's home in Haddatha. IRGC spokesman Hossein Mohebbi said Hormuz will stay under Iranian control and missile output has increased."
+    "Other voices: Houthi spokesman Yahya Saree claimed five operations in Saudi Arabia (Kingdom Tower, Jeddah port, Jizan, Khamis Mushait, Farasan); only the Riyadh hit is confirmed. The IDF said troops raided and demolished a late Hezbollah commander's home in Haddatha. IRGC spokesman Hossein Mohebbi said Hormuz will stay under Iranian control and missile output has increased.",
+    "Evening update: Iran's Army Navy said another tanker struck a naval mine and caught fire east of the Strait of Hormuz and repeated that the strait stays closed until Iran's demands are met; the vessel was not named. Hezbollah supporters blocked major Beirut roads, including the airport road, in the largest of nine days of protests; President Joseph Aoun said the protests were 'threatening civil peace'. Other voices: Iranian MP Ebrahim Azizi warned Israel's likely next prime minister Gadi Eisenkot to 'learn from the failures of Netanyahu and Trump'. No new Israeli strikes or Houthi launches were logged in this window."
    ],
    "sources": [
     {
@@ -75,13 +106,26 @@
     {
      "name": "Mehr: IRGC spokesman, Dec 9 2026",
      "url": "https://en.mehrnews.com/news/250014/Hormuz-to-remain-under-Iranian-control-forever-IRGC-spox"
+    },
+    {
+     "name": "IRNA: tanker mine claim, Dec 9 2026",
+     "url": "https://irna.com/en/news/86345161/"
+    },
+    {
+     "name": "Al Jazeera: Beirut protests, Dec 9 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests"
+    },
+    {
+     "name": "Al Jazeera live blog, Dec 9 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh"
     }
    ]
   },
   "europe": {
-   "headline": "Swedish Patriots take over defense of Rzeszów aid hub; Kremlin says Rutte's stance complicates peace",
+   "headline": "Swedish Patriots guard Rzeszów hub; Latvia plans unified counter-drone centre; Greece reported to halt PURL contributions",
    "text": [
-    "Sweden's first Patriot mission abroad has taken over air defense of NATO's Rzeszów logistics hub in Poland from Dutch units. The Kremlin said NATO's refusal to pull forces back from Central and Eastern Europe 'significantly complicates' a peace deal, which ISW reads as Moscow repeating its demand to roll back NATO. No airspace incidents involving NATO members were reported in this window."
+    "Sweden's first Patriot mission abroad has taken over air defense of NATO's Rzeszów logistics hub in Poland from Dutch units. The Kremlin said NATO's refusal to pull forces back from Central and Eastern Europe 'significantly complicates' a peace deal, which ISW reads as Moscow repeating its demand to roll back NATO. No airspace incidents involving NATO members were reported in this window.",
+    "Evening update: Latvia's defence minister said the country will set up a unified counter-drone centre under the Air Force, with Ukrainian help, after several drone incidents this year. Kathimerini reported that Greece told NATO it will make no further contribution to the PURL arms-purchase scheme for Ukraine. No new airspace incidents involving NATO members were logged."
    ],
    "sources": [
     {
@@ -91,6 +135,14 @@
     {
      "name": "ISW, Dec 8 2026",
      "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-8-2026/"
+    },
+    {
+     "name": "BNN (LETA): Latvia counter-drone centre, Dec 9 2026",
+     "url": "https://bnn-news.com/social/latvia-plans-to-establish-unified-counter-drone-centre-following-several-drone-incidents-ke67qdu"
+    },
+    {
+     "name": "Kyiv Independent: Greece and PURL, Dec 9 2026",
+     "url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/"
     }
    ]
   }
@@ -502,7 +554,8 @@
    "related": [
     "2026-12-09-ukr-06",
     "2026-12-09-ukr-07"
-   ]
+   ],
+   "elev_m": 169
   },
   {
    "id": "2026-12-09-ukr-09",
@@ -534,7 +587,8 @@
     "2026-12-09-ukr-10",
     "2026-12-09-ukr-01",
     "2026-12-09-ukr-11"
-   ]
+   ],
+   "elev_m": 133
   },
   {
    "id": "2026-12-09-ukr-10",
@@ -558,7 +612,8 @@
    ],
    "related": [
     "2026-12-09-ukr-09"
-   ]
+   ],
+   "elev_m": 129
   },
   {
    "id": "2026-12-09-ukr-11",
@@ -589,7 +644,8 @@
    "related": [
     "2026-12-09-ukr-03",
     "2026-12-09-ukr-09"
-   ]
+   ],
+   "elev_m": 49
   },
   {
    "id": "2026-12-09-ukr-12",
@@ -621,7 +677,8 @@
    ],
    "related": [
     "2026-12-09-ukr-02"
-   ]
+   ],
+   "elev_m": 200
   },
   {
    "id": "2026-12-09-ukr-13",
@@ -657,8 +714,10 @@
     "2026-12-09-ukr-14",
     "2026-12-09-ukr-15",
     "2026-12-09-ukr-16",
-    "2026-12-09-ukr-17"
-   ]
+    "2026-12-09-ukr-17",
+    "2026-12-09-ukr-25"
+   ],
+   "elev_m": 48
   },
   {
    "id": "2026-12-09-ukr-14",
@@ -694,8 +753,10 @@
    "related": [
     "2026-12-09-ukr-13",
     "2026-12-09-ukr-16",
-    "2026-12-09-ukr-17"
-   ]
+    "2026-12-09-ukr-17",
+    "2026-12-09-ukr-25"
+   ],
+   "elev_m": 52
   },
   {
    "id": "2026-12-09-ukr-15",
@@ -726,8 +787,10 @@
     }
    ],
    "related": [
-    "2026-12-09-ukr-13"
-   ]
+    "2026-12-09-ukr-13",
+    "2026-12-09-ukr-25"
+   ],
+   "elev_m": 32
   },
   {
    "id": "2026-12-09-ukr-16",
@@ -769,7 +832,8 @@
    "related": [
     "2026-12-09-ukr-13",
     "2026-12-09-ukr-14"
-   ]
+   ],
+   "elev_m": 48
   },
   {
    "id": "2026-12-09-ukr-17",
@@ -800,7 +864,8 @@
    "related": [
     "2026-12-09-ukr-13",
     "2026-12-09-ukr-14"
-   ]
+   ],
+   "elev_m": 68
   },
   {
    "id": "2026-12-09-ukr-18",
@@ -832,7 +897,8 @@
    ],
    "related": [
     "2026-12-09-ukr-06"
-   ]
+   ],
+   "elev_m": 127
   },
   {
    "id": "2026-12-09-ukr-19",
@@ -853,7 +919,8 @@
    "confidence": "low",
    "source_groups": [
     "russia_milblogger"
-   ]
+   ],
+   "elev_m": 164
   },
   {
    "id": "2026-12-09-ukr-20",
@@ -876,7 +943,8 @@
    "source_groups": [
     "ukraine_official",
     "ukraine_milblogger"
-   ]
+   ],
+   "elev_m": 99
   },
   {
    "id": "2026-12-09-mea-05",
@@ -910,7 +978,8 @@
    ],
    "related": [
     "2026-12-09-mea-01"
-   ]
+   ],
+   "elev_m": 616
   },
   {
    "id": "2026-12-09-mea-06",
@@ -937,7 +1006,8 @@
      "name": "Israel National News, Dec 9 2026",
      "url": "https://www.israelnationalnews.com/flashes/699915"
     }
-   ]
+   ],
+   "elev_m": 791
   },
   {
    "id": "2026-12-09-mea-07",
@@ -964,7 +1034,355 @@
      "name": "Tasnim (Persian), Dec 9 2026",
      "url": "https://www.tasnimnews.ir/fa/news/1405/09/18/3768691/"
     }
-   ]
+   ],
+   "elev_m": 1120
+  },
+  {
+   "id": "2026-12-09-ukr-21",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.2086,
+   "lon": 38.9369,
+   "location_precision": "city",
+   "place": "Taganrog, Rostov Oblast, Russia (marker at city; Russian governor's account)",
+   "summary": "Rostov Oblast Governor Yuri Slyusar said a daytime Ukrainian 'massive' missile and drone attack on Taganrog on Dec 9 killed eight people and that 78 sought medical help. He said four apartment buildings, a Taganrog Mechanical College classroom building, workshops of a commercial-equipment factory and more than 50 cars were damaged, and a local state of emergency was declared. Figures are Russian official claims; Ukraine's military had not commented by the time of the reports. A Ukrainian monitoring channel said a drone plant was hit (see the related report).",
+   "claimed_by": [
+    "Rostov Oblast Governor Yuri Slyusar (claim, as reported by The Moscow Times)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "The Moscow Times, Dec 9 2026",
+   "source_url": "https://www.themoscowtimes.com/2026/12/09/8-people-killed-in-major-ukrainian-strike-on-taganrog-officials-say-a812486",
+   "confidence": "medium",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Interfax, Dec 9 2026",
+     "url": "https://www.interfax.ru/russia/1134512"
+    },
+    {
+     "name": "Anadolu Agency, Dec 9 2026",
+     "url": "https://www.aa.com.tr/en/russia-ukraine-war/at-least-8-killed-78-injured-in-ukrainian-missile-attack-on-russias-taganrog-governor/4153384"
+    },
+    {
+     "name": "Two Majors (Telegram), Dec 9 2026",
+     "url": "https://t.me/dva_majors/103212"
+    }
+   ],
+   "related": [
+    "2026-12-09-ukr-22"
+   ],
+   "elev_m": 8
+  },
+  {
+   "id": "2026-12-09-ukr-22",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.2126,
+   "lon": 38.942,
+   "location_precision": "city",
+   "place": "Taganrog, Rostov Oblast, Russia (marker offset; Atlant-Aero plant claim, exact site not given)",
+   "summary": "The Ukrainian monitoring channel Exilenova+ said a Ukrainian strike on Dec 9 hit workshops of the Atlant-Aero drone manufacturing plant in Taganrog, as reported by the Kyiv Independent, which could not verify it. Ukraine's military had not commented. Russian officials described a missile and drone attack on the city with civilian casualties (see the related report).",
+   "claimed_by": [
+    "Exilenova+ (Ukrainian monitoring channel, claim, as reported by Kyiv Independent)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kyiv Independent, Dec 9 2026",
+   "source_url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "related": [
+    "2026-12-09-ukr-21"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-09-ukr-23",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 51.4939,
+   "lon": 31.2947,
+   "location_precision": "city",
+   "place": "Chernihiv (marker at city centre; shopping mall)",
+   "summary": "Ukrainian authorities said a Russian drone strike on the evening of Dec 9 hit a shopping mall in central Chernihiv, causing a fire and trapping people under rubble; the National Police said at least 25 people were injured, including seven children. Governor Dmytro Bryzhynskyi said further drones hit a residential area and the city was still under a large drone attack after 10 PM local time. President Volodymyr Zelensky called it a 'vile Russian war crime'. Ukrainian official figures; developing story.",
+   "claimed_by": [
+    "Chernihiv Oblast Governor Dmytro Bryzhynskyi (claim)",
+    "Ukraine's National Police (claim)",
+    "President Volodymyr Zelensky (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kyiv Independent, Dec 9 2026",
+   "source_url": "https://kyivindependent.com/russia-attacks-central-chernihiv-injurs-17-including-4-year-old-child/",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 116
+  },
+  {
+   "id": "2026-12-09-ukr-24",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.4686,
+   "lon": 37.0837,
+   "location_precision": "region",
+   "place": "Pokrovsk direction, Donetsk Oblast (marker at Dobropillia; General Staff 22:00 report)",
+   "summary": "Ukraine's General Staff said in its 22:00 Dec 9 report that there had been 151 combat engagements that day. It listed 18 Russian attacks on the Pokrovsk axis (near Novyi Donbas, Krasnopodillia, Dobropillia, Myrne, Novopidhorodne and toward Serhiivka and Novopavlivka), 16 on the Kostiantynivka axis (near Kostiantynivka and Vilne, toward Mykolaipillia, Kucheriv Yar and Zolotyi Kolodiaz), 12 on the Sloviansk axis and nine on the Huliaipole axis, and said Russian forces made no assaults on the Oleksandrivka, Orikhiv and Prydniprovske axes. It claimed Russia used 145 glide bombs and 3,530 kamikaze drones. Ukrainian claims.",
+   "claimed_by": [
+    "Ukraine's General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), Dec 9 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43124",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-09-ukr-25"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43124",
+     "kind": "photo",
+     "label": "Ukraine's General Staff (GeneralStaffZSU): 22:00 Dec 9 operational update graphic (claim)"
+    }
+   ],
+   "elev_m": 184
+  },
+  {
+   "id": "2026-12-09-ukr-25",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.7221,
+   "lon": 35.6602,
+   "location_precision": "town",
+   "place": "Blakytne (Russian: Blakitnoye), Zaporizhzhia Oblast (Russian MoD claim)",
+   "summary": "Russia's Defence Ministry said in its Dec 9 evening news summary that Russian troops took control of Blakytne and Odarivka and 'completed the liberation' of Orikhiv in Zaporizhzhia Oblast, and that Defence Minister Andrei Belousov congratulated the units. Russian claim; Ukraine's General Staff said there were no Russian assaults on the Orikhiv axis on Dec 9 and Ukrainian officials deny the Orikhiv claim (see related reports).",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 9 2026",
+   "source_url": "https://t.me/mod_russia_en/31023",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-09-ukr-24",
+    "2026-12-09-ukr-13",
+    "2026-12-09-ukr-14",
+    "2026-12-09-ukr-15"
+   ],
+   "elev_m": 61
+  },
+  {
+   "id": "2026-12-09-ukr-26",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.0841,
+   "lon": 36.75,
+   "location_precision": "town",
+   "place": "Filiia, Dnipropetrovsk Oblast (DeepState text update)",
+   "summary": "The Ukrainian monitoring project DeepState said in a Dec 9 text update that Ukrainian Defence Forces restored control near Filiia, on the Dnipropetrovsk-Donetsk oblast border. Text claim from a monitoring channel, not independently confirmed; no Russian comment found.",
+   "claimed_by": [
+    "DeepState (Ukrainian monitoring project; text statement, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "DeepState (Telegram), Dec 9 2026",
+   "source_url": "https://t.me/DeepStateUA/24177",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "elev_m": 102
+  },
+  {
+   "id": "2026-12-09-ukr-27",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "location_precision": "city",
+   "place": "Kyiv (marker at city; Ukrainian Defence Ministry statement)",
+   "summary": "Ukraine's Defence Ministry said France recently delivered additional Mirage fighter jets and ammunition and decided to speed up deliveries of Aster interceptors for SAMP/T air defence, after a call between Defence Minister Yevhen Khmara and French Defence Minister Catherine Vautrin on Dec 9. Khmara gave no number or delivery date. Ukrainian official statement.",
+   "claimed_by": [
+    "Ukraine's Defence Ministry (Defence Minister Yevhen Khmara)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kyiv Independent, Dec 9 2026",
+   "source_url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-09-ukr-28",
+   "date": "2026-12-09",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.843,
+   "lon": 35.145,
+   "location_precision": "city",
+   "place": "Zaporizhzhia (marker offset at city; bridge not named)",
+   "summary": "The Russian milblogger channel Two Majors posted video it said showed a Russian 'Geran' drone striking a bridge in Zaporizhzhia and Ukrainian small-arms air-defence fire. It did not name the bridge or give a date. Russian milblogger claim, not confirmed by Ukrainian officials.",
+   "claimed_by": [
+    "Two Majors (Russian milblogger channel, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), Dec 9 2026",
+   "source_url": "https://t.me/dva_majors/103209",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/dva_majors/103209",
+     "kind": "video",
+     "label": "Two Majors (Russian milblogger channel): video it says shows a Geran drone hitting a Zaporizhzhia bridge (claim)"
+    }
+   ],
+   "elev_m": 62
+  },
+  {
+   "id": "2026-12-09-mea-08",
+   "date": "2026-12-09",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.35,
+   "lon": 56.85,
+   "location_precision": "sea_area",
+   "place": "Eastern Strait of Hormuz (placeholder marker; position not given)",
+   "summary": "Iran's Army Navy said another oil tanker that it said entered a restricted area east of the Strait of Hormuz without authorisation, with its communications and positioning systems switched off, struck a naval mine, caught fire and was brought to a halt. It did not name the vessel or report casualties, and repeated that the strait will remain closed until Iran's demands are met. Iranian official claim; no independent confirmation of the vessel's identity.",
+   "claimed_by": [
+    "Iranian Army Navy (claim, via IRNA)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "IRNA, Dec 9 2026",
+   "source_url": "https://irna.com/en/news/86345161/",
+   "confidence": "low",
+   "source_groups": [
+    "iran_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Anadolu Agency, Dec 9 2026",
+     "url": "https://www.aa.com.tr/en/middle-east/iran-says-oil-tanker-caught-fire-after-hitting-mine-in-strait-of-hormuz/4153226"
+    }
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-09-mea-09",
+   "date": "2026-12-09",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "location_precision": "city",
+   "place": "Beirut, Lebanon (marker at city; Hezbollah supporters' road blockades)",
+   "summary": "Hezbollah supporters blocked major roads in and around Beirut on Dec 9, including the airport road, with burning tyres and earth barricades, the ninth and largest day of protests against the government's referral of an explosives-smuggling case to the Judicial Council, Al Jazeera and AFP reported. The army reopened most roads. President Joseph Aoun said the protests had departed from their 'peaceful nature', were 'threatening civil peace' and that attacks on security forces are attacks on the state.",
+   "claimed_by": [
+    "Lebanese Presidency (statement)",
+    "Al Jazeera and AFP reporting"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al Jazeera, Dec 9 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/9/beirut-roads-reopen-after-ninth-and-largest-day-of-hezbollah-protests",
+   "confidence": "medium",
+   "source_groups": [
+    "other_official",
+    "independent"
+   ],
+   "extra_sources": [
+    {
+     "name": "Al-Monitor (AFP), Dec 9 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/hezbollah-supporters-block-roads-hours-show-force-against-govt"
+    }
+   ],
+   "elev_m": 44
+  },
+  {
+   "id": "2026-12-09-mea-10",
+   "date": "2026-12-09",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "location_precision": "city",
+   "place": "Tehran, Iran (marker at city; Iranian parliament statement)",
+   "summary": "Ebrahim Azizi, head of the Iranian parliament's national security commission, warned Gadi Eisenkot, who faces a Knesset confidence vote as Israel's potential next prime minister, to 'learn from the failures of Netanyahu and Trump, before you make another move you'll regret'. Iranian official statement, as reported by Al Jazeera.",
+   "claimed_by": [
+    "Ebrahim Azizi, Iranian parliament national security commission (statement)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Al Jazeera live blog, Dec 9 2026",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh",
+   "confidence": "medium",
+   "source_groups": [
+    "iran_official"
+   ],
+   "elev_m": 1141
+  },
+  {
+   "id": "2026-12-09-eur-03",
+   "date": "2026-12-09",
+   "theater": "europe",
+   "category": "air_defense",
+   "lat": 56.9496,
+   "lon": 24.1052,
+   "location_precision": "city",
+   "place": "Riga, Latvia (marker at city)",
+   "summary": "Latvian Defence Minister Raivis Melnis told a Saeima committee on Dec 9 that Latvia plans a unified counter-drone centre under the Air Force commander to monitor all of Latvia's airspace, with Riga Airport, the State Police, industry and Ukraine involved, LETA reported. It follows several drone incidents this year that the armed forces link to Russia's war against Ukraine.",
+   "claimed_by": [
+    "Latvian Defence Minister Raivis Melnis (as reported by LETA/BNN)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "BNN (LETA), Dec 9 2026",
+   "source_url": "https://bnn-news.com/social/latvia-plans-to-establish-unified-counter-drone-centre-following-several-drone-incidents-ke67qdu",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official"
+   ],
+   "elev_m": 9
+  },
+  {
+   "id": "2026-12-09-eur-04",
+   "date": "2026-12-09",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 37.9838,
+   "lon": 23.7275,
+   "location_precision": "city",
+   "place": "Athens, Greece (marker at city)",
+   "summary": "Greece has told NATO it will not make a further contribution to PURL, the scheme under which allies buy US-made weapons for Ukraine, Greek outlet Kathimerini reported on Dec 9, saying Foreign Minister Giorgos Gerapetritis confirmed the decision at a Dec 2 ministers' meeting. Greece had contributed $23.5 million earlier. Media report; no official Greek statement found in this window.",
+   "claimed_by": [
+    "Kathimerini (report, as relayed by Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent, Dec 9 2026",
+   "source_url": "https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/",
+   "confidence": "medium",
+   "source_groups": [
+    "independent"
+   ],
+   "elev_m": 108
   }
  ]
 }
