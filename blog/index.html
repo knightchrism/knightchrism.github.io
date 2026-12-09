@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Blog | GeoKnight GIS</title>
+<meta name="description" content="Write-ups we have published: methods, analysis, and the Daily War Update weapons library.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Blog | GeoKnight GIS">
+<meta property="og:description" content="Write-ups we have published: methods, analysis, and the Daily War Update weapons library.">
+<meta property="og:url" content="https://geoknightgis.com/blog/">
+<meta property="og:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Blog | GeoKnight GIS">
+<meta name="twitter:description" content="Write-ups we have published: methods, analysis, and the Daily War Update weapons library.">
+<link rel="canonical" href="https://geoknightgis.com/blog/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261208cat">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/ai-agents.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1M9.5 12a2.5 2.5 0 1 0 5 0 2.5 2.5 0 0 0-5 0z"/></svg><span class="navdd-txt"><b>AI Agents &amp; Automation</b><span>Custom agents that use your data, tools and maps.</span></span></a><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/integrations.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M10 7H7a4 4 0 1 0 0 8h3M14 7h3a4 4 0 1 1 0 8h-3M8 12h8"/></svg><span class="navdd-txt"><b>Full-Stack Integration</b><span>Connect maps and data to the systems you already use.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/" aria-current="page"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap">
+<p class="eyebrow gold">Resources</p>
+<h1>Blog</h1>
+<p class="lead">There is no separate post archive yet. These cards are the write-ups already on the site, newest first.</p>
+</div></section>
+<section class="band" aria-labelledby="blog-list-h"><div class="wrap">
+<h2 id="blog-list-h" class="sr-only">Write-ups</h2>
+<form class="blog-tools" role="search" action="/blog/" method="get">
+<label for="blog-q">Search write-ups</label>
+<input id="blog-q" name="q" type="search" placeholder="Search title, tag, or excerpt" autocomplete="off">
+<div class="blog-chips" role="group" aria-label="Filter by category">
+<button type="button" class="blog-chip" data-cat="All" aria-pressed="true">All</button><button type="button" class="blog-chip" data-cat="Methods" aria-pressed="false">Methods</button><button type="button" class="blog-chip" data-cat="Analysis" aria-pressed="false">Analysis</button><button type="button" class="blog-chip" data-cat="Weapons" aria-pressed="false">Weapons</button>
+</div>
+<p class="blog-count" id="blog-count" aria-live="polite">48 write-ups</p>
+</form>
+<div class="blog-list" id="blog-list">
+<article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="3m22 zircon (tsirkon) a ship- and ground-launched missile russia calls hypersonic. ukraine's air force has listed it among ballistic and cruise missiles fired in combined… weapons weapons cruise missile">
+<h2><a href="/geospatial/war-update/weapons/zircon/">3M22 Zircon (Tsirkon)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Cruise missile</li></ul>
+<p>A ship- and ground-launched missile Russia calls hypersonic. Ukraine's Air Force has listed it among ballistic and cruise missiles fired in combined…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="an-196 liutyi a ukrainian long-range one-way attack drone used against refineries and military sites in russia. published range figures vary widely. weapons weapons drone">
+<h2><a href="/geospatial/war-update/weapons/liutyi/">An-196 Liutyi</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Drone</li></ul>
+<p>A Ukrainian long-range one-way attack drone used against refineries and military sites in Russia. Published range figures vary widely.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="arrow 2 / arrow 3 israel's upper-tier ballistic-missile defence. arrow 3 intercepts outside the atmosphere and has been used against houthi and iranian ballistic missiles. weapons weapons air defence">
+<h2><a href="/geospatial/war-update/weapons/arrow/">Arrow 2 / Arrow 3</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Air defence</li></ul>
+<p>Israel's upper-tier ballistic-missile defence. Arrow 3 intercepts outside the atmosphere and has been used against Houthi and Iranian ballistic missiles.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="atacms a us short-range ballistic missile fired from himars and m270 launchers. russia named atacms strikes in november 2024 as the reason for its first… weapons weapons ballistic missile">
+<h2><a href="/geospatial/war-update/weapons/atacms/">ATACMS</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Ballistic missile</li></ul>
+<p>A US short-range ballistic missile fired from HIMARS and M270 launchers. Russia named ATACMS strikes in November 2024 as the reason for its first…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="bm-21 grad a soviet-era 122 mm truck-mounted multiple rocket launcher used by both sides, mentioned in reports of shelling of front-line towns. ukraine's sbu… weapons weapons artillery / rocket">
+<h2><a href="/geospatial/war-update/weapons/grad/">BM-21 Grad</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Artillery / rocket</li></ul>
+<p>A Soviet-era 122 mm truck-mounted multiple rocket launcher used by both sides, mentioned in reports of shelling of front-line towns. Ukraine's SBU…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="david&amp;#x27;s sling israel's middle-tier system against heavy rockets, cruise missiles and some ballistic missiles, between iron dome and arrow. weapons weapons air defence">
+<h2><a href="/geospatial/war-update/weapons/davids-sling/">David&amp;#x27;s Sling</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Air defence</li></ul>
+<p>Israel's middle-tier system against heavy rockets, cruise missiles and some ballistic missiles, between Iron Dome and Arrow.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="emad an iranian liquid-fuel medium-range ballistic missile developed from the shahab-3 / ghadr line, with a manoeuvrable re-entry vehicle. weapons weapons ballistic missile">
+<h2><a href="/geospatial/war-update/weapons/emad/">Emad</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Ballistic missile</li></ul>
+<p>An Iranian liquid-fuel medium-range ballistic missile developed from the Shahab-3 / Ghadr line, with a manoeuvrable re-entry vehicle.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="f-16 fighting falcon a us-designed multi-role fighter donated to ukraine by european countries. ukraine uses it mainly to shoot down cruise missiles and drones; president… weapons weapons aircraft">
+<h2><a href="/geospatial/war-update/weapons/f-16/">F-16 Fighting Falcon</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Aircraft</li></ul>
+<p>A US-designed multi-role fighter donated to Ukraine by European countries. Ukraine uses it mainly to shoot down cruise missiles and drones; President…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="fattah-1 an iranian medium-range ballistic missile that the irgc calls hypersonic. analysts say it appears to be a manoeuvring re-entry vehicle rather than a… weapons weapons ballistic missile">
+<h2><a href="/geospatial/war-update/weapons/fattah/">Fattah-1</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Ballistic missile</li></ul>
+<p>An Iranian medium-range ballistic missile that the IRGC calls hypersonic. Analysts say it appears to be a manoeuvring re-entry vehicle rather than a…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="fp-5 flamingo a large ukrainian ground-launched cruise missile with a very heavy warhead, used for strikes deep inside russia. the maker's own public figures have… weapons weapons cruise missile">
+<h2><a href="/geospatial/war-update/weapons/flamingo/">FP-5 Flamingo</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Cruise missile</li></ul>
+<p>A large Ukrainian ground-launched cruise missile with a very heavy warhead, used for strikes deep inside Russia. The maker's own public figures have…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="fpv drones (incl. fibre-optic) cheap first-person-view attack drones flown by an operator watching a live video feed. they cause a large share of front-line casualties on both… weapons weapons drone">
+<h2><a href="/geospatial/war-update/weapons/fpv-drones/">FPV drones (incl. fibre-optic)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Drone</li></ul>
+<p>Cheap first-person-view attack drones flown by an operator watching a live video feed. They cause a large share of front-line casualties on both…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="geran-4 a russian jet-powered strike drone that ukraine's military intelligence documented in october 2026. hur lists a heavier 90 kg warhead option and a… weapons weapons drone">
+<h2><a href="/geospatial/war-update/weapons/geran-4/">Geran-4</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Drone</li></ul>
+<p>A Russian jet-powered strike drone that Ukraine's military intelligence documented in October 2026. HUR lists a heavier 90 kg warhead option and a…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="geran-5 (k5-k) a jet-powered russian strike weapon that ukraine's military intelligence classes as a small cruise missile. ukrainian prosecutors and russian… weapons weapons cruise missile">
+<h2><a href="/geospatial/war-update/weapons/geran-5/">Geran-5 (K5-K)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Cruise missile</li></ul>
+<p>A jet-powered Russian strike weapon that Ukraine's military intelligence classes as a small cruise missile. Ukrainian prosecutors and Russian…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="gerbera (decoy drone) a cheap foam-and-plywood drone shaped like a shahed. russia launches it mainly as a decoy to saturate ukrainian air defences and reveal their… weapons weapons drone">
+<h2><a href="/geospatial/war-update/weapons/gerbera/">Gerbera (decoy drone)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Drone</li></ul>
+<p>A cheap foam-and-plywood drone shaped like a Shahed. Russia launches it mainly as a decoy to saturate Ukrainian air defences and reveal their…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="himars (m142) a us wheeled rocket launcher that fires six gmlrs guided rockets or one atacms missile. weapons weapons artillery / rocket">
+<h2><a href="/geospatial/war-update/weapons/himars/">HIMARS (M142)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Artillery / rocket</li></ul>
+<p>A US wheeled rocket launcher that fires six GMLRS guided rockets or one ATACMS missile.</p>
+</article><article class="blog-card" data-cat="Methods" data-date="2026-12-09" data-search="how we source how we run a source-transparent analysis on the daily war update globe: claim labels, evidence grades, satellite limits, and a public corrections log. methods methods daily war update">
+<h2><a href="/geospatial/war-update/methodology.html">How we source</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Methods</li> <li>Daily War Update</li></ul>
+<p>How we run a source-transparent analysis on the Daily War Update globe: claim labels, evidence grades, satellite limits, and a public corrections log.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="iris-t slm a german medium-range air-defence system that ukraine uses against cruise missiles and drones. germany said in december 2026 it would rush more… weapons weapons air defence">
+<h2><a href="/geospatial/war-update/weapons/iris-t-slm/">IRIS-T SLM</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Air defence</li></ul>
+<p>A German medium-range air-defence system that Ukraine uses against cruise missiles and drones. Germany said in December 2026 it would rush more…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="iron dome israel's short-range system against rockets, mortars and drones, the lowest layer of its missile defence. weapons weapons air defence">
+<h2><a href="/geospatial/war-update/weapons/iron-dome/">Iron Dome</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Air defence</li></ul>
+<p>Israel's short-range system against rockets, mortars and drones, the lowest layer of its missile defence.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="iskander-k (9m727 / 9m728 cruise missile) the cruise-missile option for the iskander launcher. it flies low and slow compared with the ballistic iskander-m. the related, longer 9m729 caused… weapons weapons cruise missile">
+<h2><a href="/geospatial/war-update/weapons/iskander-k/">Iskander-K (9M727 / 9M728 cruise missile)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Cruise missile</li></ul>
+<p>The cruise-missile option for the Iskander launcher. It flies low and slow compared with the ballistic Iskander-M. The related, longer 9M729 caused…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="iskander-m (9m723) a road-mobile short-range ballistic missile with a manoeuvring flight path. russia fires it at ukrainian cities, airfields and air-defence sites;… weapons weapons ballistic missile">
+<h2><a href="/geospatial/war-update/weapons/iskander-m/">Iskander-M (9M723)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Ballistic missile</li></ul>
+<p>A road-mobile short-range ballistic missile with a manoeuvring flight path. Russia fires it at Ukrainian cities, airfields and air-defence sites;…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="kab / umpk glide bombs unguided soviet-era fab bombs fitted with a umpk kit of pop-out wings and satellite guidance, released from su-34 and su-35 jets outside the range of… weapons weapons glide bomb">
+<h2><a href="/geospatial/war-update/weapons/kab-umpk/">KAB / UMPK glide bombs</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Glide bomb</li></ul>
+<p>Unguided Soviet-era FAB bombs fitted with a UMPK kit of pop-out wings and satellite guidance, released from Su-34 and Su-35 jets outside the range of…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="kalibr (3m-14) a sea-launched land-attack cruise missile fired from black sea fleet ships and submarines and from the caspian sea. weapons weapons cruise missile">
+<h2><a href="/geospatial/war-update/weapons/kalibr/">Kalibr (3M-14)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Cruise missile</li></ul>
+<p>A sea-launched land-attack cruise missile fired from Black Sea Fleet ships and submarines and from the Caspian Sea.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="kh-101 russia's main long-range air-launched cruise missile, fired from tu-95ms and tu-160 strategic bombers. in late november 2026 three kh-101s came down… weapons weapons cruise missile">
+<h2><a href="/geospatial/war-update/weapons/kh-101/">Kh-101</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Cruise missile</li></ul>
+<p>Russia's main long-range air-launched cruise missile, fired from Tu-95MS and Tu-160 strategic bombers. In late November 2026 three Kh-101s came down…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="kh-22 / kh-32 a heavy, fast soviet-era anti-ship missile launched from tu-22m3 bombers and now used against ground targets; the kh-32 is the modernised version.… weapons weapons cruise missile">
+<h2><a href="/geospatial/war-update/weapons/kh-22-kh-32/">Kh-22 / Kh-32</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Cruise missile</li></ul>
+<p>A heavy, fast Soviet-era anti-ship missile launched from Tu-22M3 bombers and now used against ground targets; the Kh-32 is the modernised version.…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="kh-47m2 kinzhal an air-launched ballistic missile carried by modified mig-31k jets and described by russia as hypersonic. russia says it can't be intercepted;… weapons weapons ballistic missile">
+<h2><a href="/geospatial/war-update/weapons/kinzhal/">Kh-47M2 Kinzhal</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Ballistic missile</li></ul>
+<p>An air-launched ballistic missile carried by modified MiG-31K jets and described by Russia as hypersonic. Russia says it can't be intercepted;…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="kh-59 / kh-69 tactical air-launched cruise missiles fired by su-34 and su-35 jets. the newer kh-69 has a longer range than its predecessor. weapons weapons cruise missile">
+<h2><a href="/geospatial/war-update/weapons/kh-59-kh-69/">Kh-59 / Kh-69</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Cruise missile</li></ul>
+<p>Tactical air-launched cruise missiles fired by Su-34 and Su-35 jets. The newer Kh-69 has a longer range than its predecessor.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="kheibar shekan an iranian solid-fuel medium-range ballistic missile unveiled in 2022. israeli analysts say the houthi 'palestine-2' appears to be a version of it. weapons weapons ballistic missile">
+<h2><a href="/geospatial/war-update/weapons/kheibar-shekan/">Kheibar Shekan</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Ballistic missile</li></ul>
+<p>An Iranian solid-fuel medium-range ballistic missile unveiled in 2022. Israeli analysts say the Houthi 'Palestine-2' appears to be a version of it.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="lancet (zala lancet / izdeliye-51) a small electric loitering munition used by russian forces to hunt artillery, air-defence systems and vehicles close behind the front line. the maker… weapons weapons drone">
+<h2><a href="/geospatial/war-update/weapons/lancet/">Lancet (ZALA Lancet / Izdeliye-51)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Drone</li></ul>
+<p>A small electric loitering munition used by Russian forces to hunt artillery, air-defence systems and vehicles close behind the front line. The maker…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="magura v5 / v7 ukrainian uncrewed attack boats used by military intelligence against russian ships in the black sea; the v7 version has carried missiles to shoot at… weapons weapons naval drone">
+<h2><a href="/geospatial/war-update/weapons/magura/">Magura V5 / V7</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Naval drone</li></ul>
+<p>Ukrainian uncrewed attack boats used by military intelligence against Russian ships in the Black Sea; the V7 version has carried missiles to shoot at…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="mig-31k (kinzhal carrier) a modified mig-31 interceptor that carries the kinzhal missile. its take-offs from russian or belarusian airfields trigger nationwide air-raid alerts… weapons weapons aircraft">
+<h2><a href="/geospatial/war-update/weapons/mig-31k/">MiG-31K (Kinzhal carrier)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Aircraft</li></ul>
+<p>A modified MiG-31 interceptor that carries the Kinzhal missile. Its take-offs from Russian or Belarusian airfields trigger nationwide air-raid alerts…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="molniya a cheap, fixed-wing russian strike drone flown like an fpv, used to hit targets tens of kilometres behind the front. ukraine's military intelligence… weapons weapons drone">
+<h2><a href="/geospatial/war-update/weapons/molniya/">Molniya</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Drone</li></ul>
+<p>A cheap, fixed-wing Russian strike drone flown like an FPV, used to hit targets tens of kilometres behind the front. Ukraine's military intelligence…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="nasams a norwegian-american medium-range system that fires aim-120 amraam missiles from ground launchers. it protects kyiv and other cities against cruise… weapons weapons air defence">
+<h2><a href="/geospatial/war-update/weapons/nasams/">NASAMS</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Air defence</li></ul>
+<p>A Norwegian-American medium-range system that fires AIM-120 AMRAAM missiles from ground launchers. It protects Kyiv and other cities against cruise…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="oreshnik an intermediate-range ballistic missile with multiple warheads that russia first fired at dnipro in november 2024. analysts link it to the rs-26… weapons weapons ballistic missile">
+<h2><a href="/geospatial/war-update/weapons/oreshnik/">Oreshnik</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Ballistic missile</li></ul>
+<p>An intermediate-range ballistic missile with multiple warheads that Russia first fired at Dnipro in November 2024. Analysts link it to the RS-26…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="palestine-2 (houthi missile) a ballistic missile the houthis call hypersonic and have fired at israel. the idf disputed the hypersonic claim, and israeli analysts say it appears… weapons weapons ballistic missile">
+<h2><a href="/geospatial/war-update/weapons/palestine-2/">Palestine-2 (Houthi missile)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Ballistic missile</li></ul>
+<p>A ballistic missile the Houthis call hypersonic and have fired at Israel. The IDF disputed the hypersonic claim, and Israeli analysts say it appears…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="patriot (pac-2 / pac-3 mse) the us-made long-range air- and missile-defence system that is ukraine's main defence against ballistic missiles. supplies of pac-3 interceptors are… weapons weapons air defence">
+<h2><a href="/geospatial/war-update/weapons/patriot/">Patriot (PAC-2 / PAC-3 MSE)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Air defence</li></ul>
+<p>The US-made long-range air- and missile-defence system that is Ukraine's main defence against ballistic missiles. Supplies of PAC-3 interceptors are…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="piorun a polish shoulder-fired anti-aircraft missile (manpads) used by ukraine against helicopters, drones and cruise missiles. weapons weapons air defence">
+<h2><a href="/geospatial/war-update/weapons/piorun/">Piorun</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Air defence</li></ul>
+<p>A Polish shoulder-fired anti-aircraft missile (MANPADS) used by Ukraine against helicopters, drones and cruise missiles.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="r-360 neptune / long neptune a ukrainian cruise missile developed from the soviet kh-35, credited with sinking the cruiser moskva in 2022. the extended-range 'long neptune' is… weapons weapons cruise missile">
+<h2><a href="/geospatial/war-update/weapons/neptune/">R-360 Neptune / Long Neptune</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Cruise missile</li></ul>
+<p>A Ukrainian cruise missile developed from the Soviet Kh-35, credited with sinking the cruiser Moskva in 2022. The extended-range 'Long Neptune' is…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="s-400 triumf russia's main long-range air-defence system. its missiles are also fired at ground targets in ukraine, which ukraine's air force lists with iskander… weapons weapons air defence">
+<h2><a href="/geospatial/war-update/weapons/s-400/">S-400 Triumf</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Air defence</li></ul>
+<p>Russia's main long-range air-defence system. Its missiles are also fired at ground targets in Ukraine, which Ukraine's Air Force lists with Iskander…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="samad drones a family of houthi long-range one-way attack drones used against saudi arabia, the uae and israel. weapons weapons drone">
+<h2><a href="/geospatial/war-update/weapons/samad/">Samad drones</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Drone</li></ul>
+<p>A family of Houthi long-range one-way attack drones used against Saudi Arabia, the UAE and Israel.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="samp/t (incl. samp/t ng) a franco-italian long-range air-defence system firing aster 30 missiles, used by ukraine against ballistic and cruise missiles. an eu loan in… weapons weapons air defence">
+<h2><a href="/geospatial/war-update/weapons/samp-t/">SAMP/T (incl. SAMP/T NG)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Air defence</li></ul>
+<p>A Franco-Italian long-range air-defence system firing Aster 30 missiles, used by Ukraine against ballistic and cruise missiles. An EU loan in…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="sea baby the sbu's uncrewed surface vessel, used against russian warships and the crimean bridge. russia has accused ukraine of launching naval drones far… weapons weapons naval drone">
+<h2><a href="/geospatial/war-update/weapons/sea-baby/">Sea Baby</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Naval drone</li></ul>
+<p>The SBU's uncrewed surface vessel, used against Russian warships and the Crimean Bridge. Russia has accused Ukraine of launching naval drones far…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="shahed-136 / geran-2 a delta-wing, piston-engined one-way attack drone designed in iran and mass-produced in russia as the geran-2. russia launches dozens to hundreds a… weapons weapons drone">
+<h2><a href="/geospatial/war-update/weapons/shahed-136/">Shahed-136 / Geran-2</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Drone</li></ul>
+<p>A delta-wing, piston-engined one-way attack drone designed in Iran and mass-produced in Russia as the Geran-2. Russia launches dozens to hundreds a…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="shahed-238 / geran-3 (jet) a jet-powered development of the shahed-136 with a turbojet in place of the piston engine, which makes it much faster and harder for mobile fire… weapons weapons drone">
+<h2><a href="/geospatial/war-update/weapons/shahed-238/">Shahed-238 / Geran-3 (jet)</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Drone</li></ul>
+<p>A jet-powered development of the Shahed-136 with a turbojet in place of the piston engine, which makes it much faster and harder for mobile fire…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="sting interceptor drone a cheap ukrainian fpv-style interceptor drone built to ram shahed and gerbera drones. interceptor drones are now a major part of ukraine's defence… weapons weapons drone">
+<h2><a href="/geospatial/war-update/weapons/sting/">Sting interceptor drone</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Drone</li></ul>
+<p>A cheap Ukrainian FPV-style interceptor drone built to ram Shahed and Gerbera drones. Interceptor drones are now a major part of Ukraine's defence…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="storm shadow / scalp-eg an anglo-french air-launched stealthy cruise missile, carried by ukraine's su-24 bombers, used against headquarters, ships and depots in occupied… weapons weapons cruise missile">
+<h2><a href="/geospatial/war-update/weapons/storm-shadow/">Storm Shadow / SCALP-EG</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Cruise missile</li></ul>
+<p>An Anglo-French air-launched stealthy cruise missile, carried by Ukraine's Su-24 bombers, used against headquarters, ships and depots in occupied…</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="thaad a us system that intercepts ballistic missiles in their final phase, inside or just outside the atmosphere. the us has deployed thaad batteries to israel. weapons weapons air defence">
+<h2><a href="/geospatial/war-update/weapons/thaad/">THAAD</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Air defence</li></ul>
+<p>A US system that intercepts ballistic missiles in their final phase, inside or just outside the atmosphere. The US has deployed THAAD batteries to Israel.</p>
+</article><article class="blog-card" data-cat="Weapons" data-date="2026-12-09" data-search="weapons and capabilities library a source-transparent library of the weapons in our daily war update reports, with every reported spec attributed to its source. weapons weapons daily war update">
+<h2><a href="/geospatial/war-update/weapons/">Weapons and capabilities library</a></h2>
+<p class="blog-meta"><time datetime="2026-12-09">9 December 2026</time></p>
+<ul class="blog-tags"><li>Weapons</li> <li>Daily War Update</li></ul>
+<p>A source-transparent library of the weapons in our Daily War Update reports, with every reported spec attributed to its source.</p>
+</article><article class="blog-card" data-cat="Analysis" data-date="2026-12-08" data-search="florida coast green space change, 2017–2026 about 15,200 acres of green space became built or bare ground across 19 cities from jacksonville to ponce inlet, 2017-2026. a sentinel-2 satellite comparison by geoknight gis. analysis analysis satellite">
+<h2><a href="/geospatial/florida-change/">Florida coast green space change, 2017–2026</a></h2>
+<p class="blog-meta"><time datetime="2026-12-08">8 December 2026</time></p>
+<ul class="blog-tags"><li>Analysis</li> <li>Satellite</li></ul>
+<p>About 15,200 acres of green space became built or bare ground across 19 cities from Jacksonville to Ponce Inlet, 2017-2026. A Sentinel-2 satellite comparison by GeoKnight GIS.</p>
+</article>
+</div>
+<p class="blog-empty" id="blog-empty" hidden>No write-ups match that search.</p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/ai-agents.html">AI Agents</a>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/integrations.html">Full-Stack Integration</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+<script src="/assets/js/blog.js" defer></script>
+</body>
+</html>
