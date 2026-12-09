@@ -70,8 +70,8 @@ print('official list points', len(pts))
 # ---------- pilot (Pokrovsk) researched points replace the list inside the pilot circle ----------
 PILOT = json.load(open(OUT / 'settlements_pokrovsk.geojson'))
 pa = PILOT['metadata']['aoi']; pcx, pcy = xy(*pa['center'])
-# inside the pilot circle the pilot's research replaces the list's 'active/possible' rows; 'occupied' rows (a concession) stay
-for k in [k for k, v in pts.items() if v['status'] != 'RU-held' and math.hypot(*(np.subtract(xy(v['lon'], v['lat']), (pcx, pcy)))) < pa['radius_km']]: del pts[k]
+# (phase 3) the pilot circle no longer drops the list's rows wholesale: a list row is only replaced by the same village in the pilot,
+# superseded by a nearby newer claim (SUP rule) or removed by the list-lag rule below.
 SOURCES = dict(CF.SOURCES)
 for k, v in PILOT['sources'].items(): SOURCES['P' + k[1:]] = v
 for f in PILOT['features']:
@@ -80,6 +80,12 @@ for f in PILOT['features']:
     lon, lat = f['geometry']['coordinates']
     add(p['id'], name=p['name_en'], uk=p['name_uk'], lon=lon, lat=lat, status=p['status'], conf=p['confidence'], basis='pilot',
         date=max(s['date'] for s in p['sources']), src=['P' + s['id'][1:] for s in p['sources']], note=p['note'], obl='Donetska', chg=p.get('last_change'), sat=p.get('satellite'))
+    # same village in the official list: merge (list agrees -> add it as a source, the evidence is then as new as the list) or drop the list row
+    for k in [k for k, v in pts.items() if v['basis'] == 'official_list' and math.hypot(*(np.subtract(xy(v['lon'], v['lat']), xy(lon, lat)))) < 2.5
+              and difflib.SequenceMatcher(None, norm(v['name']), norm(p['name_en'])).ratio() > 0.8]:
+        o = pts.pop(k)
+        if o['status'] == p['status']:
+            q = pts[p['id']]; q['src'] = q['src'] + ['L1']; q['date'] = max(q['date'], LISTDATE); q['note'] += ' The official list of 24 Oct agrees.'
 
 # ---------- text claims ----------
 gaz = json.load(open(C / 'gaz.json'))
@@ -113,9 +119,14 @@ for (name, obl, hint, status, conf, src, date, note) in CF.CLAIMS:
     for k in [k for k, v in pts.items() if v['basis'] == 'official_list' and math.hypot(*(np.subtract(xy(v['lon'], v['lat']), (gx, gy)))) < 2.0
               and difflib.SequenceMatcher(None, norm(v['name']), want).ratio() > 0.8]:
         o = pts.pop(k); src = src + ['L1']; note += f" (The official list has it as: {o['note'].split(': ', 1)[1]})"
+    pilot_chg = None
+    for k in [k for k, v in pts.items() if v['basis'] == 'pilot' and difflib.SequenceMatcher(None, norm(v['name']), want).ratio() > 0.8
+              and math.hypot(*(np.subtract(xy(v['lon'], v['lat']), (gx, gy)))) < 3.0 and date >= v['date']]:
+        o = pts.pop(k); note += f" (The pilot of 4 Dec had it as {o['status']}.)"
+        pilot_chg = o.get('chg')
     pid = 'c:' + re.sub(r'[^a-z]+', '-', want) + '-' + obl[:4].lower()
     if pid in pts: pid += '-%d' % round(g['lat'] * 100)
-    chg = '2026-12-04' if name in WHALE else '2026-12-03' if name == 'Rai-Oleksandrivka' else None
+    chg = '2026-12-04' if name in WHALE else '2026-12-03' if name == 'Rai-Oleksandrivka' else pilot_chg
     add(pid, name=name, uk=g.get('uk') or '', lon=g['lon'], lat=g['lat'], status=status, conf=conf, basis='claim', date=date, src=list(dict.fromkeys(src)), note=note, obl=obl, chg=chg)
 # newer dated claims supersede the (6-week-old) official designation nearby: list points within SUP km of a claim or
 # pilot point with a different status are not used (the list says "active hostilities" for many places that are now contested).
@@ -131,15 +142,17 @@ print('list points superseded by newer claims', sup)
 # Russian-held place (or whose four nearest neighbours are all Russian-held) are not used there; the sector's fresh (Nov-Dec 2026) claims carry the UA side instead.
 LAG_KM = 6.0; lag = 0
 _rh = cKDTree([xy(v['lon'], v['lat']) for v in pts.values() if v['status'] == 'RU-held'])
-for D in getattr(CF, 'DETAIL', [])[1:]:
+for D in [D for D in getattr(CF, 'DETAIL', []) if D.get('lag', True)]:  # lag=True: near-Russian or enclosed rows are dropped; lag='enclosed': only rows whose 4 nearest neighbours are all Russian-held
     cx, cy = xy(*D['center'])
     for k in [k for k, v in pts.items() if v['basis'] == 'official_list' and v['status'] == 'UA-held']:
         q = xy(pts[k]['lon'], pts[k]['lat'])
         if math.hypot(q[0] - cx, q[1] - cy) >= D['radius_km']: continue
         others = sorted(((math.hypot(*(np.subtract(xy(v['lon'], v['lat']), q))), v['status']) for kk, v in pts.items() if kk != k))[:4]
-        if _rh.query(q)[0] < LAG_KM or all(st == 'RU-held' for _, st in others):   # near a Russian-held place, or enclosed by them
+        if (D.get('lag', True) is True and _rh.query(q)[0] < D.get('lag_km', LAG_KM)) or all(st == 'RU-held' for _, st in others):   # near a Russian-held place, or enclosed by them
             print('  lag drop', pts[k]['name']); del pts[k]; lag += 1
 print('list active/possible rows dropped in detailed sectors (lag rule)', lag)
+_cited = {k for v in pts.values() for k in v['src']}
+assert _cited <= set(SOURCES), ('claims cite sources missing from SOURCES', _cited - set(SOURCES))
 print('claims placed', len(CF.CLAIMS) - len(miss), 'missing', miss)
 
 # ---------- Russia-side anchors along the Sumy/Kharkiv border ----------
