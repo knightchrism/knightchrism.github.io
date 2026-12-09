@@ -54,7 +54,7 @@ def check_input(err):
             p = SG.UNITS.get(p, {}).get("parent")
         if u.get("parent") and SG.UNITS.get(u["parent"], {}).get("side") != u.get("side"):
             err.append("unit %s: parent on the other side" % uid)
-        if u.get("parent") and B.ECHELONS.index(SG.UNITS[u["parent"]]["echelon"]) <= B.ECHELONS.index(u["echelon"]) and not (u["echelon"] == "regiment" and SG.UNITS[u["parent"]]["echelon"] == "brigade"):
+        if u.get("parent") and u.get("echelon") in ECH and SG.UNITS.get(u["parent"], {}).get("echelon") in ECH and B.ECHELONS.index(SG.UNITS[u["parent"]]["echelon"]) <= B.ECHELONS.index(u["echelon"]) and not (u["echelon"] == "regiment" and SG.UNITS[u["parent"]]["echelon"] == "brigade"):
             err.append("unit %s: parent echelon not higher" % uid)
     ids = set()
     geo = B.Geo()
