@@ -1,0 +1,40 @@
+/* Analytics section for the Florida Coast Green Space Change tracker */
+#analytics{--gold:#c9a227;--navy:#0b1f3a}
+.an-head{max-width:860px;margin:0 0 18px;padding:0}
+.an-head p{margin:0 0 10px}
+.an-kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:18px 0 8px}
+.an-kpi{background:#fff;border:1px solid var(--line);border-top:3px solid var(--gold);padding:14px 14px 12px}
+.an-kpi b{display:block;font:700 30px/1.1 "Space Grotesk",Arial,sans-serif;color:var(--navy);letter-spacing:-.01em}
+.an-kpi span{display:block;font:500 12.5px/1.4 Inter,Arial,sans-serif;color:var(--muted);margin-top:6px}
+.an-legend{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;font:500 13px Inter,Arial,sans-serif;color:var(--ink);margin:14px 0 4px}
+.an-legend .t{font:700 12px "Space Grotesk",Arial,sans-serif;letter-spacing:1.6px;text-transform:uppercase;color:var(--navy)}
+.an-legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border:1px solid rgba(0,0,0,.25)}
+.an-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:10px}
+.an-panel{background:#fff;border:1px solid var(--line);border-top:3px solid var(--navy);padding:18px 18px 14px;min-width:0}
+.an-panel.full{grid-column:1/-1}
+.an-kick{font:600 12px "Space Grotesk",Arial,sans-serif;letter-spacing:1.8px;text-transform:uppercase;color:var(--muted)}
+.an-panel h3{font:700 19px/1.3 "Libre Baskerville",Georgia,serif;color:var(--navy);margin:4px 0 10px}
+.an-sub{font:400 14px/1.5 Inter,Arial,sans-serif;color:var(--muted);margin:-4px 0 8px}
+.an-seg{display:inline-flex;border:1.5px solid var(--navy);margin:0 0 6px}
+.an-seg button{font:600 12px "Space Grotesk",Arial,sans-serif;letter-spacing:.8px;text-transform:uppercase;background:#fff;color:var(--navy);border:0;padding:7px 11px;cursor:pointer}
+.an-seg button+button{border-left:1.5px solid var(--navy)}
+.an-seg button.on{background:var(--navy);color:#fff}
+.an-seg button:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+.an-chart{width:100%;height:440px}
+.an-chart.tall{height:600px}
+.an-chart.short{height:360px}
+.an-take{font:500 14.5px/1.55 Inter,Arial,sans-serif;color:var(--ink);border-left:3px solid var(--gold);padding:2px 0 2px 12px;margin:10px 0 0}
+.an-note{font:400 12.5px/1.5 Inter,Arial,sans-serif;color:var(--muted);margin:8px 0 0}
+.an-limits{background:var(--alt);border-left:3px solid var(--navy);padding:16px 20px;margin-top:18px;font-size:15px;line-height:1.6}
+.an-limits h3{font:700 17px "Space Grotesk",Arial,sans-serif;margin:0 0 8px}
+.an-limits ul{margin:0;padding-left:20px}.an-limits li{margin:0 0 6px}
+#anTable th{cursor:pointer;white-space:nowrap}
+#anTable th button{all:unset;cursor:pointer;display:block;width:100%}
+#anTable th .ar{display:inline-block;width:12px;color:var(--gold)}
+#anTable td.n,#anTable th.n{text-align:right}
+#anTable td{white-space:nowrap}
+.an-tbl .tscroll{max-height:560px;overflow:auto}
+.an-tbl .tscroll table{min-width:980px}
+#anTable thead th{position:sticky;top:0;z-index:1}
+@media (max-width:1000px){.an-kpis{grid-template-columns:repeat(2,1fr)}.an-kpi:last-child{grid-column:1/-1}.an-grid{grid-template-columns:1fr}}
+@media (max-width:700px){.an-kpi b{font-size:26px}.an-panel{padding:14px 12px 12px}.an-panel h3{font-size:17px}.an-chart{height:400px}.an-chart.tall{height:560px}.an-chart.short{height:340px}.an-seg button{padding:7px 8px;font-size:11px}}
