@@ -13,9 +13,10 @@ Our own contact line and gray zone for the whole active front, from the Kinburn 
 ## Coverage (build of 9 Dec 2026)
 
 * **1,548 km** of line: 413 km grade B (solid), 1,057 km grade C (dashed), 79 km grade D or interpolated (faded). About 378 km of the B is the Dnipro river and estuary.
-* **999 settlements** published (those within 12 km of the line plus every researched place): 665 Ukrainian-held, 269 Russian-held, 49 contested, 16 infiltrated. 840 come from the official list, 113 from dated text claims, 46 from the Pokrovsk pilot.
-* **Coarse vs detailed.** Coarse: key settlements every ~5–15 km, mostly from the official list plus the latest text claims. Detailed: the Pokrovsk–Myrnohrad sector (pilot research of 4 Dec 2026). Kostiantynivka–Toretsk, Huliaipole, Lyman–Siversk and Kupiansk are next; detailed sectors replace the coarse points where they overlap and use the same field, so the line has no gaps at the joins.
-* **Oldest source used:** the pilot's ISW text of 25 Feb 2026 (Pokrovsk fell in January). The oldest whole-front claim is the DeepState text on Huliaipole (29 Jun 2026). The official list is the order of 24 Oct 2026 (in force 13 Nov 2026).
+* **1,513 km of line:** grade B 465 km, C 985 km, D (faded/interpolated) 62 km.
+* **1,002 settlements** published (those within 12 km of the line plus every researched place): 658 Ukrainian-held, 261 Russian-held, 64 contested, 19 infiltrated. 791 come from the official list, 165 from dated text claims, 46 from the Pokrovsk pilot.
+* **Coarse vs detailed.** Coarse: key settlements every ~5–15 km, mostly from the official list plus the latest text claims. Detailed (village-level research, see *Detailed sectors* below): Pokrovsk–Myrnohrad (pilot, 4 Dec 2026), **Kostiantynivka–Toretsk** and **Huliaipole–Velyka Novosilka** (9 Dec 2026). Lyman–Siversk, Kupiansk/Oskil and a Pokrovsk refresh are next. Detailed sectors use the same field as the coarse front, so the line has no gaps at the joins.
+* **Oldest source used:** the pilot's ISW text of 25 Feb 2026 (Pokrovsk fell in January). In the two new detailed sectors the text claims are dated 30 Oct–9 Dec 2026, almost all 11 Nov or later (Toretsk and Stupochky, long Russian-held, rest on the list's 24 Oct concession); older texts (DeepState on Huliaipole, 29 Jun; Real-Vin on Pleshchiivka/Ivanopillia, 17 Jul) are kept only as supporting history next to fresh confirmation. The official list is the order of 24 Oct 2026 (in force 13 Nov 2026).
 
 ## Points
 
@@ -23,7 +24,8 @@ Our own contact line and gray zone for the whole active front, from the Kinburn 
    * *Temporarily occupied* → **Russian-held, grade B** (the defending side concedes it).
    * *Territory of active / possible hostilities* → **Ukrainian-held, grade C** (a single official claim that it is not occupied).
 2. **Text claims override the list** (`scripts/frontline/claims_front.py`): Ukrainian General Staff reports of 4–8 Dec, ISW daily text (20 Nov–8 Dec), the Commander-in-Chief, the Joint Forces spokesperson, named mappers (AMK Mapping) and Ukrainian outlets. List points within **4 km** of a newer claim with a different status are dropped, because the list lags: many places it calls "active hostilities" are now contested.
-3. **Pokrovsk pilot points** replace the list inside the pilot circle (35 km around 37.15 E, 48.29 N).
+3. **Pokrovsk pilot points** replace the list's active/possible rows inside the pilot circle (35 km around 37.15 E, 48.29 N); the list's *occupied* rows there are kept (a concession by the defending side).
+3a. **Detailed sectors: the list-lag rule.** Inside the Kostiantynivka–Toretsk and Huliaipole–Velyka Novosilka circles, a list row that says *active/possible hostilities* (shown Ukrainian-held) is not used if it lies within **6 km** of a Russian-held place, or if its four nearest neighbours are all Russian-held. The list (24 Oct) still calls many villages "active" that Russia has since taken (Chasiv Yar, Pleshchiivka, Ivanopillia, Pryluky, Tsvitkove, Staroukrainka, Zaliznychne, Bahatyr); fresh Nov–Dec claims carry the Ukrainian side there instead.
 4. **Russia-side anchors:** points 3 km inside Russia along the Sumy and Kharkiv sections of the international border (geoBoundaries), every 2.5 km, value Russian-held, grade B. So the line follows the border except where claims show an incursion.
 5. **Kherson: the Dnipro is the line.** From the Kinburn spit through the Dnipro–Bug estuary and up the Dnipro (OSM `waterway=river`, name Дніпро) and the former Kakhovka reservoir to the point where the land front leaves it near Kamianske–Stepnohirsk. The right bank is listed Ukrainian and the left bank occupied (grade B); ISW reports no ground activity in the Kherson direction. Islands in the delta are not modelled. The ~22 km join across the former reservoir bed is drawn faded (interpolated).
 
@@ -32,7 +34,7 @@ Rules (as in the pilot): infiltration is never control; a lone capture claim mak
 ## Line and gray zone
 
 1. Values: Ukrainian-held +1, infiltrated (holder Ukraine) +0.6, contested 0, Russian-held −1.
-2. A **500 m** grid (Lambert azimuthal equal-area, centre 35.5 E 48.5 N) is scored by inverse-distance weighting (power 2) of the 6 nearest points, then Gaussian-smoothed (σ = 1.5 km). Cells more than 15 km from any point are dropped.
+2. A **250 m** grid (Lambert azimuthal equal-area, centre 35.5 E 48.5 N) is scored by inverse-distance weighting (power 2) of the 6 nearest points, then Gaussian-smoothed (σ = 1.5 km on the coarse front, **0.75 km inside detailed sectors**, blended over ~3 km so there is no kink at the seam). Cells more than 15 km from any point are dropped.
 3. The grid is used where both a Ukrainian-held and a Russian-held point lie within **25 km**. Stretches where either side's nearest point is more than **10 km** away are **interpolated**: grade D, drawn faded.
 4. The **contact line** is the zero contour, Chaikin-smoothed (2 passes) and split into ~4 km pieces; consecutive pieces with the same grade are merged (up to ~20 km). Each stretch lists the nearest Ukrainian-held and Russian-held settlements that drive it and their sources. Grade = the **weaker** of the two drivers. **Solid = A/B, dashed = C, faded dotted = D / interpolated.**
 5. The **gray zone** is the band where |score| < 0.25, only where both sides have a point within 10 km and within 4 km of the line, plus 1.5 km around contested and 1 km around infiltrated settlements.
@@ -43,18 +45,35 @@ On the globe the line and gray zone are drawn into canvas imagery tiles (`js/lin
 ## Files
 
 * `front_latest.json` — points to the current line and settlement files.
-* `front_2026-12-09.geojson` — contact-line stretches (`kind=contact_line`: `confidence`, `style`, `basis` = settlement_field / interpolated / river, `sector`, `driving_names`, `sources`, `nearest_evidence_km`, `length_km`) and the gray zone (`kind=gray_zone`); `metadata` has coverage stats.
+* `front_2026-12-09.geojson` — contact-line stretches (`kind=contact_line`: `detail` = detailed-sector name or null, `confidence`, `style`, `basis` = settlement_field / interpolated / river, `sector`, `driving_names`, `sources`, `nearest_evidence_km`, `length_km`) and the gray zone (`kind=gray_zone`); `metadata` has coverage stats and `detailed_sectors` (name, centre, radius, as-of).
 * `settlements_front.geojson` — published settlements (`status`, `confidence`, `basis` = official_list / claim / pilot, `date`, `last_change`, `sources`, `note`, `distance_to_line_km`) and the top-level `sources` table.
 * Build scripts: `../../scripts/frontline/` (`parse_tot.py`, `geocode_tot.py`, `claims_front.py`, `build_front.py`, README).
 
 ## Known limits (whole front)
 
-* The official list is six weeks old. Where no newer claim exists, the coarse line follows it, so recent small advances by either side are missed. This matters most between Huliaipole and Velyka Novosilka (after Operation Whale), around Kostiantynivka–Druzhkivka and on the Siversk–Sloviansk axis.
+* The official list is six weeks old. Where no newer claim exists, the coarse line follows it, so recent small advances by either side are missed. This matters most on the Siversk–Sloviansk axis and around Kupiansk (the Huliaipole and Kostiantynivka sectors are now detailed).
 * Much of the Ukrainian side is grade C (official wording), so most of the coarse line is dashed.
 * **Thin claims:** the Sumy and Kharkiv border (the line is the border, plus single-source Kordon.Media reports of Russian troops in border villages, grade D), Velykyi Burluk (one Ukrainian regiment's claims), and the Kupiansk east bank (AMK Mapping text only).
 * One pocket is drawn as a closed loop where a Russian-held claim sits among Ukrainian-listed places (Rai-Oleksandrivka, east of Sloviansk). It may in fact connect to the main Russian-held area.
-* Four claim villages were not found in OSM (Ivashkyne, Anyskyne, Bezimenne, Pershotravneve in Dnipropetrovsk) and are not drawn.
+* Three claim villages were not found in OSM (Ivashkyne, Anyskyne, Pershotravneve in Dnipropetrovsk) and are not drawn. (Bezimenne is OSM's "Bezimiane", north of Kostiantynivka.)
 * Settlement points are centroids; the line can cut through a village.
+
+## Detailed sectors (phase 2, 9 Dec 2026)
+
+Each detailed sector is a circle (`claims_front.py: DETAIL`). Inside it: every front-line village we could find a fresh (Nov–Dec 2026) claim for is placed individually, the list-lag rule above applies, the grid smoothing is halved, and line stretches carry `detail=<sector>` (shown on the click card).
+
+| Sector | Centre, radius | As of | Settlements by status (claims + list) | Oldest place evidence |
+|---|---|---|---|---|
+| Kostiantynivka – Toretsk | 37.70 E 48.52 N, 22 km | 9 Dec 2026 | claims: 11 Russian-held, 12 contested, 1 infiltrated, 4 Ukrainian-held; list: 9 occupied, 12 active | 24 Oct (Stupochky and Toretsk: Russian-held, conceded by the official list; no fresher text needed); other claims 11 Nov–9 Dec |
+| Huliaipole – Velyka Novosilka | 36.45 E 47.85 N, 45 km | 9 Dec 2026 | claims: 13 Russian-held, 16 contested, 4 infiltrated, 21 Ukrainian-held; list: 26 occupied, 33 active | list rows 24 Oct; oldest claim 30 Oct (Sviatopetrivka, Mashovets), the rest 11 Nov–9 Dec |
+
+Sources added in phase 2 (text only; no map geometry is used): Ukrainian General Staff 08:00 9 Dec; Southern Defence Forces 8 Dec; ISW daily text 29 Nov, 2 Dec, 5–8 Dec; Mashovets via Politcom (1 Dec); AMK Mapping text post (7 Dec, Velyka Novosilka–Bahatyr–Novopavlivka); Apostrophe (11 Nov), Ukrainskyi Pohliad (13 Nov), Antikor (21 Nov), 1dnews (30 Nov), zi.ua (3 Dec), my.ua (8 Dec); Real-Vin (17 Jul, history only).
+
+* **Kostiantynivka – Toretsk:** Kostiantynivka contested (geolocated fighting in the town, A). Russian-held: Toretsk, Chasiv Yar, Mykolaivka, Stupochky, Predtechyne, Oleksandro-Shultyne, Ivanopillia, Pleshchiivka, Berestok. Contested: Stinky, Podilske, Popasne, Osykove, Rusyn Yar, Illinivka, Bezimiane and others. Ukrainian-held: Druzhkivka, Kurivka, Hruzke.
+* **Huliaipole – Velyka Novosilka:** Huliaipole and the villages west and north of it (Pryluky, Tsvitkove, Staroukrainka, Zaliznychne, Sviatopetrivka, Myrne, Luhivske) are Russian-held; Verkhnia Tersa, Hirke, Vozdvyzhivka and Kopani contested; Rizdvianka, Huliaipilske and Charivne infiltrated. East of it, after Operation Whale, Ukrainian-held Komar, Perebudova, Novopavlivka, Voskresenka, Berezove; contested Novohryhorivka, Zaporizke, Novomykolaivka, Komyshuvakha, Dachne, Zaporizhzhia, Zelenyi Kut, Horikhove; Russian-held Skudne, Velyka Novosilka, Bahatyr, Novoukrainka, Oleksiivka, Troitske, Kotliarivka.
+* **Velyka Novosilka–Oleksandrivka stretch:** previously faded (nearest evidence 15 km) because the pilot circle had removed all list rows there. Now driven by the 7 Dec claims; the false Ukrainian pocket at Bahatyr (a stale "active" list row) is gone. A short D stretch remains between Novopavlivka and Molodetske (nearest evidence 7 km), where only "toward" claims exist.
+* Contested places with no Ukrainian-held neighbour on the far side (Horikhove, Zelenyi Kut, Novohryhorivka) show as gray-zone islands rather than bending the line.
+* **Unchanged by design:** the Kakhovka-reservoir join stays faded/interpolated; the Rai-Oleksandrivka pocket stays a closed loop (no claim connects it).
 
 ## Pokrovsk–Myrnohrad pilot (detailed sector, as of 4 Dec 2026)
 
