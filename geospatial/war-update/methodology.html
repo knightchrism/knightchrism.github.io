@@ -82,6 +82,16 @@ image: /geospatial/war-update/og/war-globe-og.png
 <li>The burn signal also drops with harvest and seasonal change. Clouds and haze hide optical scenes and fires.</li>
 <li>The public radar archive runs about 10 days behind, so satellite layers are older than the daily events.</li>
 </ul>
+<h2 id="weapons">Weapons &amp; Capabilities library</h2>
+<p>The <a href="/geospatial/war-update/weapons/">Weapons &amp; Capabilities library</a> has a brief for each drone, missile, bomb, air-defence system and aircraft that appears in the reports. It follows the same source-transparent rules as the globe.</p>
+<ul>
+<li><b>Every spec is a reported claim.</b> Each value (range, payload, speed, guidance, size, launch platform, cost) carries the claimant group (the same 11 groups as the &ldquo;Claimed by&rdquo; filter), the claimant, the source name and link, the source date and our confidence grade. Manufacturer figures are labelled &ldquo;(manufacturer)&rdquo; and grouped with their country&rsquo;s side.</li>
+<li><b>Disagreements are shown side by side.</b> When sources give different values, for example a Russian or Iranian official speed claim and an independent estimate, both appear in the same row, marked &ldquo;sources differ&rdquo;. We don&rsquo;t pick a winner.</li>
+<li><b>Confidence</b> grades the claim, not the weapon: <b>high</b> for basic, checkable facts in official or manufacturer fact sheets; <b>medium</b> for analyst estimates and plausible but unverified official figures; <b>low</b> for performance claims by a party with an interest in them that independent sources dispute or cannot check.</li>
+<li><b>Photos</b> are only openly licensed: public domain (including US government works), CC0, CC BY or CC BY-SA files from Wikimedia Commons, with the exact licence, author and file page credited on each brief. We self-host resized copies. We don&rsquo;t use press-agency photos, Telegram or X images, or fair-use images. When no free photo exists, the brief shows a category icon we drew and says so.</li>
+<li><b>Auto-links.</b> On the globe, the first mention of each weapon in a brief or event card links to its brief. Matching uses a list of names and transliterations (for example Geran-2, &#1043;&#1077;&#1088;&#1072;&#1085;&#1100;-2, Shahed-type), so a link means the name appears in the text, not that we have confirmed which weapon was used. &ldquo;Seen in reports&rdquo; counts events and daily briefs that mention the name.</li>
+<li><b>Sources used</b> include the CSIS Missile Defense Project, Defence Intelligence of Ukraine&rsquo;s War&amp;Sanctions catalogue, Kremlin transcripts, IRGC and Houthi statements, Israeli and Western manufacturers, US government fact sheets, and independent analysts. Each brief lists its own sources.</li>
+</ul>
 <h2 id="loc">Lines of communication</h2>
 <p>The optional <b>Lines of communication</b> layers show the main railways, major roads, bridges, airfields and seaports in Ukraine, Moldova, southern Belarus, Crimea and western Russia to about 41&deg;E (Bryansk, Kursk, Belgorod, Voronezh and Rostov regions, plus the Kerch Strait and Novorossiysk). They are built by GeoKnight GIS from <b>OpenStreetMap</b> (Geofabrik extracts), with open-source tools only (osmium, Python, Shapely). Build date is in <code>layers/loc/meta.json</code>.</p>
 <ul>
