@@ -107,10 +107,11 @@ h2{font:700 26px/1.3 "Space Grotesk";color:var(--navy);margin:48px 0 14px;letter
 h3{font:700 21px/1.35 "Libre Baskerville",Georgia,serif;color:var(--navy);margin:0 0 4px}
 @media (max-width:700px){body{font-size:16px}h1{font-size:30px}h2{font-size:22px}}
 </style>
+<link rel="stylesheet" href="css/analytics.css">
 </head>
 <body>
 <div class="bar"><a href="https://geoknightgis.com"><img src="/assets/img/logo-horizontal-light.png" alt="GeoKnight GIS"></a><span class="sp"></span>
-<nav><a href="#overview">Map</a><a href="#table">Rankings</a><a class="x" href="#cities">Cities</a><a href="#methods">Methods</a></nav></div>
+<nav><a href="#overview">Map</a><a class="x" href="#table">Rankings</a><a href="#analytics">Analytics</a><a class="x" href="#cities">Cities</a><a href="#methods">Methods</a></nav></div>
 
 <div class="wrap">
 <div class="kicker">Special Report <span>&middot; Florida Cities Change Tracker</span></div>
@@ -150,6 +151,27 @@ h3{font:700 21px/1.35 "Libre Baskerville",Georgia,serif;color:var(--navy);margin
 <p>Cities are ranked by the share of analysed land that changed from green space to built or bare ground. Figures are approximate.</p>
 <div class="tscroll"><table><thead><tr><th>#</th><th>City</th><th>County</th><th class="n">Green &rarr; built/bare</th><th class="n">Acres</th><th class="n">All vegetation loss</th><th class="n">Median NDBI change</th><th class="n">Flagged pixels WorldCover calls built (2021)</th></tr></thead><tbody id="tb"></tbody></table></div>
 <p class="cap">Shares are of land clear in both periods. NDBI is a built-up index; a rise means brighter, harder surfaces.</p>
+</div>
+
+<div class="wide" id="analytics">
+<div class="an-head"><div class="an-kick" style="font:600 12px 'Space Grotesk';letter-spacing:1.8px;text-transform:uppercase;color:var(--muted)">Analytics</div>
+<h2 style="margin-top:6px">What the numbers say</h2>
+<p>The map shows where. These charts show how much, how fast and how sure we are. Every figure is computed from the same satellite run, and each chart carries its own caveat.</p></div>
+<div id="anStatus" class="an-note" role="status" aria-live="polite">Charts load as you scroll here.</div>
+<div class="an-kpis" id="anKpis"></div>
+<div class="an-legend"><span class="t">County</span><span><i style="background:#0b1f3a"></i>Duval</span><span><i style="background:#c9a227"></i>St. Johns</span><span><i style="background:#1e5aa8"></i>Flagler</span><span><i style="background:#8a94a6"></i>Volusia</span></div>
+<div class="an-grid">
+<div class="an-panel"><div class="an-kick">Ranking</div><h3>Who changed the most</h3><div class="an-seg" id="sRank" role="group" aria-label="Metric"></div><div class="an-chart tall" id="cRank" role="img" aria-label="Ranked bar chart of green-to-built change by place"></div><p class="an-take" id="tkRank"></p></div>
+<div class="an-panel"><div class="an-kick">Share of the total</div><h3>One place carries most of the change</h3><div class="an-chart tall" id="cTree" role="img" aria-label="Treemap of each place's share of all green-to-built acres"></div><p class="an-take" id="tkTree"></p></div>
+<div class="an-panel full"><div class="an-kick">Change types</div><h3>Built, bare, other vegetation loss, and regrowth</h3><div class="an-seg" id="sTypes" role="group" aria-label="Unit"></div><div class="an-chart tall" id="cTypes" role="img" aria-label="Diverging stacked bars of change types by place"></div><p class="an-take" id="tkTypes"></p></div>
+<div class="an-panel"><div class="an-kick">Before and after</div><h3>Vegetated share of the land, 2017-18 vs 2025-26</h3><div class="an-chart" id="cDumb" role="img" aria-label="Dumbbell chart of vegetated share before and after"></div><p class="an-take" id="tkDumb"></p><p class="an-note" id="nDumb"></p></div>
+<div class="an-panel"><div class="an-kick">Cross-check</div><h3>What an independent map says about the flagged pixels</h3><div class="an-chart" id="cWC" role="img" aria-label="Stacked bars of WorldCover classes under flagged pixels"></div><p class="an-take" id="tkWC"></p><p class="an-note" id="nWC"></p></div>
+<div class="an-panel"><div class="an-kick">Size vs speed</div><h3>Is change faster in bigger places?</h3><div class="an-chart" id="cScat" role="img" aria-label="Scatter of place size against percent converted"></div><p class="an-take" id="tkScat"></p></div>
+<div class="an-panel"><div class="an-kick">Year by year</div><h3>Greenness through the scenes</h3><div class="an-seg" id="sTrend" role="group" aria-label="Index"></div><div class="an-chart" id="cTrend" role="img" aria-label="Line chart of median NDVI or NDBI by year"></div><p class="an-take" id="tkTrend"></p><p class="an-note" id="nTrend"></p></div>
+<div class="an-panel full"><div class="an-kick">How sure are we</div><h3>The answer depends on which end years you pick</h3><div class="an-chart short" id="cSens" role="img" aria-label="Grouped bars of change under three end-period choices"></div><p class="an-take" id="tkSens"></p><p class="an-note" id="nSens"></p></div>
+</div>
+<div class="an-panel an-tbl" style="margin-top:18px;border-top-color:var(--gold)"><div class="an-kick">All the numbers</div><h3>Sortable table</h3><p class="an-sub">Click a column heading to sort. Values are computed from the same run as the charts.</p><div class="tscroll"><table id="anTable"></table></div></div>
+<div class="an-limits" id="anLimits"></div>
 </div>
 
 <div class="wrap" id="cities">
@@ -240,5 +262,6 @@ function show(c){if(map.getLayer('ov')){map.removeLayer('ov');map.removeSource('
  map.addLayer({id:'ov',type:'raster',source:'ov',paint:{'raster-opacity':.95,'raster-resampling':'nearest'}},'inc-l');
  map.setPaintProperty('inc','fill-opacity',['case',['==',['get','slug'],c.slug],0.05,0.78]);}
 </script>
+<script src="js/analytics.js" defer></script>
 </body>
 </html>
