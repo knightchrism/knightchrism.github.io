@@ -72,7 +72,7 @@
     }
     function addPoint(f) {
       const p = f.properties, c = f.geometry.coordinates;
-      st.pts[p.id] = p;
+      st.pts[p.id] = p; p._c = c;
       const researched = p.basis !== 'official_list';
       const col = (STATUS[p.status] || STATUS.unknown).color;
       const strong = p.confidence === 'A' || p.confidence === 'B';
@@ -148,6 +148,7 @@
     function close() { $('card').hidden = true; st.selected = null; }
     const head = () => '<div class="kicker">GeoKnight front line &middot; as of ' + esc(st.meta ? fmtDate(st.meta.as_of) : '') + '</div>';
 
+    const secLine = (c) => (c && hooks && hooks.sectorHtml ? hooks.sectorHtml(c[0], c[1]) : '');
     function satBlock(sat) {
       if (!sat || !sat.notes || !sat.notes.length) return '';
       return '<h3><span class="pill sbadge">S</span> Satellite-supported context <span class="kicker">(within 1.5 km, as of ' + esc(sat.as_of) + ')</span></h3>' +
@@ -166,6 +167,7 @@
       h += '</div>';
       if (p.confidence) h += '<p class="kicker">' + esc(CONF[p.confidence]) + '</p>';
       h += sgBlock(p.source_groups);
+      h += secLine(p._c);
       h += '<p>' + esc(p.note) + '</p>';
       h += '<p class="kicker">Basis: ' + esc(BASIS[p.basis] || p.basis) + (p.distance_to_line_km != null ? ' &middot; ' + esc(p.distance_to_line_km) + ' km from the line' : '') + '</p>';
       h += satBlock(p.satellite);
@@ -185,7 +187,7 @@
         '<p class="kicker">' + esc(CONF[p.confidence]) + '. A segment takes the weaker grade of the nearest Ukrainian-held and Russian-held settlements that drive it.</p>' +
         '<p>' + esc(SEGBASIS[p.basis] || '') + '</p>' +
         (p.detail ? '<p><b>Detailed sector:</b> ' + esc(p.detail) + ' (researched at village level from fresh claims; finer grid)</p>' : '') +
-        (names ? '<p><b>Driven by:</b> ' + names + '</p>' : '') + sgBlock(p.source_groups) +
+        (names ? '<p><b>Driven by:</b> ' + names + '</p>' : '') + sgBlock(p.source_groups) + secLine(p._mid) +
         '<h3>Sources</h3>' + srcList(p.sources || []) + '<button type="button" class="copylink" data-ev="fl:' + esc(p.id) + '">Copy link</button>';
       showCard(h);
     }
@@ -243,7 +245,7 @@
       const [L, P] = await Promise.all([fetch(BASE + idx.line).then((r) => r.json()), fetch(BASE + idx.points).then((r) => r.json())]);
       st.sources = Object.assign({}, L.sources || {}, P.sources || {}); st.meta = L.metadata;
       const lines = L.features.filter((f) => f.properties.kind === 'contact_line');
-      lines.forEach((f) => { st.segs[f.properties.id] = f.properties; });
+      lines.forEach((f) => { const cs = f.geometry.coordinates; f.properties._mid = cs[Math.floor(cs.length / 2)]; st.segs[f.properties.id] = f.properties; });
       buildLayer(lines, L.features.find((f) => f.properties.kind === 'gray_zone'));
       P.features.forEach(addPoint);
       addSectorLabels(lines);
@@ -261,7 +263,7 @@
       return 'Front line';
     }
     function isBackground(h) { return h.kind === 'gray'; }
-    return { pick: pick, pickAt: pickAt, open: open, hitKey: hitKey, hitLabel: hitLabel, isBackground: isBackground, close: close, setOn: setOn, flyTo: flyTo, ready: ready,
+    return { layer: () => st.layer, pick: pick, pickAt: pickAt, open: open, hitKey: hitKey, hitLabel: hitLabel, isBackground: isBackground, close: close, setOn: setOn, flyTo: flyTo, ready: ready,
       debug: () => ({ ready: st.ready, on: st.on, segs: Object.keys(st.segs).length, pts: Object.keys(st.pts).length, shownDots: dots.filter((d) => d.show).length,
         drawn: st.prov ? st.prov.drawn : 0, failed: st.prov ? st.prov.failed : 0, meta: st.meta }),
       openById: (id) => { if (st.pts[id]) openPoint(st.pts[id]); else if (st.segs[id]) openSeg(st.segs[id]); } };
