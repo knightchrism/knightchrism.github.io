@@ -13,7 +13,7 @@
   // A set of polylines with one style function. parts: [{c: [[lon,lat],...], t: tier}]
   function makeSet(o) {
     const s = { id: o.id, minLevel: o.minLevel || 0, maxLevel: o.maxLevel == null ? 99 : o.maxLevel, style: o.style, clip: o.clip || null, dash: o.dash || null,
-      chunk: o.dash ? false : true, url: o.url || null, parse: o.parse || null, visible: o.visible !== false, chunks: null, loading: null, rect: o.rect || null };
+      chunk: (o.dash || o.fill) ? false : true, fill: !!o.fill, url: o.url || null, parse: o.parse || null, visible: o.visible !== false, chunks: null, loading: null, rect: o.rect || null };
     s.setParts = function (parts) {
       const out = [];
       parts.forEach((p) => {
@@ -30,6 +30,21 @@
         }
       });
       s.chunks = out;
+    };
+    // even-odd point-in-polygon over a fill set's rings: returns the part id or null
+    s.inside = function (X, Y) {
+      if (!s.chunks) return null;
+      const hit = {};
+      for (let i = 0, n = s.chunks.length; i < n; i++) {
+        const ch = s.chunks[i], b = ch.b, xy = ch.xy;
+        if (X < b[0] || X > b[2] || Y < b[1] || Y > b[3]) continue;
+        let c = false;
+        for (let k = 0, m = xy.length - 2; k < xy.length; m = k, k += 2) {
+          if ((xy[k + 1] > Y) !== (xy[m + 1] > Y) && X < (xy[m] - xy[k]) * (Y - xy[k + 1]) / (xy[m + 1] - xy[k + 1]) + xy[k]) c = !c;
+        }
+        if (c) hit[ch.id] = !hit[ch.id];
+      }
+      const k = Object.keys(hit).find((id) => hit[id]); return k == null ? null : k;
     };
     // nearest chunk (mercator meters) within tol of (X,Y): returns {id, d} or null. Used for click picking, since imagery is not pickable.
     s.pickNear = function (X, Y, tol) {
@@ -125,7 +140,12 @@
           if (b[2] < wx0 || b[0] > wx1 || b[3] < wy0 || b[1] > wy1) continue;
           vis.push(s.chunks[i]);
         }
-        if (vis.length) {
+        if (vis.length && s.fill) {                              // polygon set: each part is a closed ring; even-odd keeps holes open
+          g.beginPath();
+          for (let i = 0; i < vis.length; i++) { const xy = vis[i].xy; g.moveTo(tx(xy[0]), ty(xy[1])); for (let k = 2; k < xy.length; k += 2) g.lineTo(tx(xy[k]), ty(xy[k + 1])); g.closePath(); }
+          if (st.fill) { g.fillStyle = st.fill; g.fill('evenodd'); }
+          if (st.width && st.color) g.stroke();
+        } else if (vis.length) {
           if (st.casing) { g.save(); g.lineWidth = st.width + (st.casing.extra || 0); g.strokeStyle = st.casing.color; g.setLineDash([]); strokeChunks(g, vis, tx, ty); g.restore(); }
           strokeChunks(g, vis, tx, ty);
         }

@@ -137,6 +137,8 @@ table.cmp th{background:var(--navy2)}
 .fllegend span{display:inline-flex;align-items:center;gap:.3rem;white-space:nowrap}
 .fllegend .sw{display:inline-block;width:18px;height:0;border-top:3px solid #ffd23f}
 .fllegend .sw.dash{border-top-style:dashed}
+.fllegend .sw.faint{border-top:3px dotted rgba(255,210,63,.55)}
+.fllegend .flasof{flex-basis:100%;color:var(--gold);font-weight:700}
 .fllegend .sw.gray{height:9px;border:0;background:rgba(201,206,214,.5)}
 .fllegend .dot{display:inline-block;width:9px;height:9px;border-radius:50%;border:1px solid #07152a}
 .fllegend .dot.small{width:5px;height:5px;background:#9aa4b2;opacity:.7}

@@ -1,29 +1,79 @@
-# GeoKnight GIS front line — Pokrovsk–Myrnohrad sector (PILOT)
+# GeoKnight GIS front line — whole front (coarse) + detailed sectors
 
-**As of:** 4 December 2026 · **Status:** pilot, not reviewed for publication · **Not for operational use.**
+**As of:** 9 December 2026 · **Not for operational use.**
 
-© GeoKnight GIS 2026. Settlement points © OpenStreetMap contributors (ODbL).
+© GeoKnight GIS 2026. Settlement points and the Dnipro river © OpenStreetMap contributors (ODbL). International border: geoBoundaries (CC BY 4.0).
 
 ## What this is
 
-Our own contact line and gray zone for one sector, built from dated, sourced claims about individual settlements. Each settlement and each line segment carries its sources and a confidence grade. The line is computed from those points; it is not traced from anyone else's map.
+Our own contact line and gray zone for the whole active front, from the Kinburn spit and the Dnipro river (Kherson) through Zaporizhzhia, the Dnipropetrovsk border area, Pokrovsk, Kostiantynivka–Toretsk–Chasiv Yar, Siversk, Lyman, Kupiansk/Oskil and Vovchansk to the Kharkiv and Sumy border areas. It is computed from dated, sourced claims about individual settlements. Each settlement and each stretch of line carries its sources and a confidence grade. It is not traced from anyone else's map.
 
-**Not used, for geometry or otherwise:** DeepState map/feed geometry, ISW/CTP maps or shapefiles, Military Summary, ACLED, or any other non-commercial or unlicensed map. Text reports (ISW daily assessment text, Ukrainian General Staff, Russian MoD, news outlets, named OSINT geolocators, Kostyantyn Mashovets) are cited as sources for *claims*. Where a news article quotes a DeepState *text* statement ("Russia captured X"), that statement is cited as a claim by DeepState; no DeepState geometry is used.
+**Not used, for geometry or otherwise:** DeepState map/feed geometry, ISW/CTP maps or shapefiles, Military Summary, ACLED, or any other non-commercial or unlicensed map. Text reports (ISW daily assessment text, Ukrainian General Staff, Russian MoD, news outlets, named OSINT geolocators and mappers, Kostyantyn Mashovets) are cited as sources for *claims*. Where a news article quotes a DeepState *text* statement ("Russia captured X"), that statement is cited as a claim by DeepState; no DeepState geometry is used. No API keys and no Cesium ion.
 
-## Area of interest
+## Coverage (build of 9 Dec 2026)
+
+* **1,548 km** of line: 413 km grade B (solid), 1,057 km grade C (dashed), 79 km grade D or interpolated (faded). About 378 km of the B is the Dnipro river and estuary.
+* **999 settlements** published (those within 12 km of the line plus every researched place): 665 Ukrainian-held, 269 Russian-held, 49 contested, 16 infiltrated. 840 come from the official list, 113 from dated text claims, 46 from the Pokrovsk pilot.
+* **Coarse vs detailed.** Coarse: key settlements every ~5–15 km, mostly from the official list plus the latest text claims. Detailed: the Pokrovsk–Myrnohrad sector (pilot research of 4 Dec 2026). Kostiantynivka–Toretsk, Huliaipole, Lyman–Siversk and Kupiansk are next; detailed sectors replace the coarse points where they overlap and use the same field, so the line has no gaps at the joins.
+* **Oldest source used:** the pilot's ISW text of 25 Feb 2026 (Pokrovsk fell in January). The oldest whole-front claim is the DeepState text on Huliaipole (29 Jun 2026). The official list is the order of 24 Oct 2026 (in force 13 Nov 2026).
+
+## Points
+
+1. **Base layer: the official Ukrainian List of territories** ("List of territories where hostilities are (were) conducted or temporarily occupied by the Russian Federation", Order No. 376 as amended, latest Order No. 2291 of 24 Oct 2026, in force 13 Nov 2026; English PDF from the Ministry for Development of Communities and Territories). It is an official text table with one row per settlement (KATOTTG code, status, start/end date). We read the current rows (no end date) and geocode them to OSM place nodes by oblast and transliterated name, using the hromada centroid to resolve duplicate names. 6,044 of 7,149 rows in the front oblasts were matched.
+   * *Temporarily occupied* → **Russian-held, grade B** (the defending side concedes it).
+   * *Territory of active / possible hostilities* → **Ukrainian-held, grade C** (a single official claim that it is not occupied).
+2. **Text claims override the list** (`scripts/frontline/claims_front.py`): Ukrainian General Staff reports of 4–8 Dec, ISW daily text (20 Nov–8 Dec), the Commander-in-Chief, the Joint Forces spokesperson, named mappers (AMK Mapping) and Ukrainian outlets. List points within **4 km** of a newer claim with a different status are dropped, because the list lags: many places it calls "active hostilities" are now contested.
+3. **Pokrovsk pilot points** replace the list inside the pilot circle (35 km around 37.15 E, 48.29 N).
+4. **Russia-side anchors:** points 3 km inside Russia along the Sumy and Kharkiv sections of the international border (geoBoundaries), every 2.5 km, value Russian-held, grade B. So the line follows the border except where claims show an incursion.
+5. **Kherson: the Dnipro is the line.** From the Kinburn spit through the Dnipro–Bug estuary and up the Dnipro (OSM `waterway=river`, name Дніпро) and the former Kakhovka reservoir to the point where the land front leaves it near Kamianske–Stepnohirsk. The right bank is listed Ukrainian and the left bank occupied (grade B); ISW reports no ground activity in the Kherson direction. Islands in the delta are not modelled. The ~22 km join across the former reservoir bed is drawn faded (interpolated).
+
+Rules (as in the pilot): infiltration is never control; a lone capture claim makes a place contested; General Staff "toward X" means X is not held by the attacker and "near X" means fighting at X; conflicting sources make a place contested and the note says why.
+
+## Line and gray zone
+
+1. Values: Ukrainian-held +1, infiltrated (holder Ukraine) +0.6, contested 0, Russian-held −1.
+2. A **500 m** grid (Lambert azimuthal equal-area, centre 35.5 E 48.5 N) is scored by inverse-distance weighting (power 2) of the 6 nearest points, then Gaussian-smoothed (σ = 1.5 km). Cells more than 15 km from any point are dropped.
+3. The grid is used where both a Ukrainian-held and a Russian-held point lie within **25 km**. Stretches where either side's nearest point is more than **10 km** away are **interpolated**: grade D, drawn faded.
+4. The **contact line** is the zero contour, Chaikin-smoothed (2 passes) and split into ~4 km pieces; consecutive pieces with the same grade are merged (up to ~20 km). Each stretch lists the nearest Ukrainian-held and Russian-held settlements that drive it and their sources. Grade = the **weaker** of the two drivers. **Solid = A/B, dashed = C, faded dotted = D / interpolated.**
+5. The **gray zone** is the band where |score| < 0.25, only where both sides have a point within 10 km and within 4 km of the line, plus 1.5 km around contested and 1 km around infiltrated settlements.
+6. Sector labels: each stretch is assigned to the nearest of 18 named sectors; the label sits on that sector's longest stretch. A gold triangle marks settlements whose status changed in the 7 days before the as-of date (e.g. the Operation Whale liberations announced 4 Dec).
+
+On the globe the line and gray zone are drawn into canvas imagery tiles (`js/linetiles.js`), so they stay continuous on exaggerated terrain and the globe hides them on the far side. Clicks are matched by position.
+
+## Files
+
+* `front_latest.json` — points to the current line and settlement files.
+* `front_2026-12-09.geojson` — contact-line stretches (`kind=contact_line`: `confidence`, `style`, `basis` = settlement_field / interpolated / river, `sector`, `driving_names`, `sources`, `nearest_evidence_km`, `length_km`) and the gray zone (`kind=gray_zone`); `metadata` has coverage stats.
+* `settlements_front.geojson` — published settlements (`status`, `confidence`, `basis` = official_list / claim / pilot, `date`, `last_change`, `sources`, `note`, `distance_to_line_km`) and the top-level `sources` table.
+* Build scripts: `../../scripts/frontline/` (`parse_tot.py`, `geocode_tot.py`, `claims_front.py`, `build_front.py`, README).
+
+## Known limits (whole front)
+
+* The official list is six weeks old. Where no newer claim exists, the coarse line follows it, so recent small advances by either side are missed. This matters most between Huliaipole and Velyka Novosilka (after Operation Whale), around Kostiantynivka–Druzhkivka and on the Siversk–Sloviansk axis.
+* Much of the Ukrainian side is grade C (official wording), so most of the coarse line is dashed.
+* **Thin claims:** the Sumy and Kharkiv border (the line is the border, plus single-source Kordon.Media reports of Russian troops in border villages, grade D), Velykyi Burluk (one Ukrainian regiment's claims), and the Kupiansk east bank (AMK Mapping text only).
+* One pocket is drawn as a closed loop where a Russian-held claim sits among Ukrainian-listed places (Rai-Oleksandrivka, east of Sloviansk). It may in fact connect to the main Russian-held area.
+* Four claim villages were not found in OSM (Ivashkyne, Anyskyne, Bezimenne, Pershotravneve in Dnipropetrovsk) and are not drawn.
+* Settlement points are centroids; the line can cut through a village.
+
+## Pokrovsk–Myrnohrad pilot (detailed sector, as of 4 Dec 2026)
+
+The pilot points are used inside the whole-front build (they replace the official list within the pilot circle). The pilot line file below is kept for reference; the globe now draws the whole-front line.
+
+### Area of interest
 
 * Centre 37.15° E, 48.29° N (between Pokrovsk and Myrnohrad), radius 35 km.
 * Bounding box (lon/lat): 36.6761, 47.9747 → 37.6239, 48.6053 (Overpass query used 36.6748–37.6252 E, 47.9747–48.6053 N, then clipped to the circle).
 * Covers Dobropillia and the Kostiantynivka–Pokrovsk road approaches to the north and east, Selydove/Kurakhove side to the south, and the M30 / Dnipropetrovsk-border flank to the west.
 * Note: since Pokrovsk (Jan 2026) and Myrnohrad (Dec 2025) fell, the active contact zone in this circle is 10–25 km north and west of the two towns (Dobropillia, Bilytske, Novyi Donbas, Shakhove–Toretske, and the Serhiivka–Molodetske flank). The southern half of the circle is deep Russian-held rear.
 
-## Settlements
+### Settlements
 
 * 255 OSM `place=city|town|village|hamlet|suburb` nodes inside the circle (Overpass API, 4 Dec 2026), with Ukrainian (`name:uk`) and English (`name:en`) names.
 * No `highway=motorway_junction` nodes are tagged in the AOI, so no junction points are included in this pilot.
 * 46 settlements nearest the contact zone were researched individually.
 
-## Status and evidence ladder
+### Status and evidence ladder
 
 Status: `UA-held`, `RU-held`, `contested`, `infiltrated` (the holder keeps control while small enemy groups are present), `unknown`.
 
@@ -42,7 +92,7 @@ Rules:
 4. When sources conflict, the settlement is contested and the note says why (e.g. Vodianske).
 5. Unresearched settlements more than 5 km behind our line, where the evidence score is clearly one-sided (|score| > 0.5), are drawn as faded **inferred rear-area** points; everything else is `unknown`. Inferred points are not used to draw the line.
 
-## Line and gray zone
+### Line and gray zone
 
 1. Each researched settlement gets a value: UA-held +1, UA-held but infiltrated +0.6, contested 0, RU-held −1.
 2. A 250 m grid is scored by inverse-distance weighting (power 2) of the 5 nearest researched points, then Gaussian-smoothed (σ ≈ 0.75 km).
@@ -53,7 +103,7 @@ Rules:
 
 Pilot output: 33 segments (~65 km): 7 B (solid), 19 C and 7 D (dashed); gray zone ≈ 180 km².
 
-## Satellite evidence (supporting context only)
+### Satellite evidence (supporting context only)
 
 Satellite layers are **context, never proof of control**. They cannot show troops, vehicles, or who holds a building. A settlement or segment gets an **"S"** (satellite-supported) note when a Sentinel-1 change cluster, a Sentinel-2 burn signal or a FIRMS hotspot lies within 1.5 km of it. The note lists what was seen, the dates and the distance. It never changes a status or a confidence grade.
 
@@ -80,14 +130,14 @@ Satellite layers are **context, never proof of control**. They cannot show troop
 
 **Attribution.** Contains modified Copernicus Sentinel data 2026, processed by GeoKnight GIS. Sentinel-1 RTC accessed through Microsoft Planetary Computer; Sentinel-2 L2A through Element84 Earth Search on AWS Open Data. We acknowledge the use of data and imagery from NASA's Fire Information for Resource Management System (FIRMS), part of NASA's Earth Science Data and Information System (ESDIS).
 
-## Files
+### Files
 
 * `pokrovsk_2026-12-04.geojson` — contact-line segments (`kind=contact_line`), gray zone (`kind=gray_zone`), AOI; top-level `sources` table.
 * `settlements_pokrovsk.geojson` — all 255 settlements with status, confidence, last change date, note and full source records.
 * `../satellite/pokrovsk/` — `s1_change.geojson`, `s2_dnbr.geojson`, `firms.geojson`, `s2_before.jpg`, `s2_after.jpg`, `meta.json`, made by `scripts/satellite_update.py <sector>`. Run it after `build_frontline.py`, because that script rewrites the settlement and line files and wipes the S notes. Safe to run weekly.
 * Build inputs and scripts (not published): `frontline_work/claims.py`, `frontline_work/build_frontline.py`, `frontline_work/osm_places.json`.
 
-## Known limits
+### Known limits
 
 * Evidence on the Ukrainian side is often General Staff wording (grade C), so much of the line is dashed.
 * Ukrainian-side analysts (Mashovets, DeepState text) dominate the sourcing for Russian gains; Russian milbloggers were not systematically logged.
