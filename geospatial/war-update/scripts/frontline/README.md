@@ -18,3 +18,13 @@ Twice-daily data run (not changed here): it could append new dated claims to `cl
 ISW text and re-run step 3 (~75 s); the official list only changes when a new order is published.
 
 Python: numpy, scipy, shapely 2, pyproj, matplotlib. No API keys. No third-party map geometry is read.
+
+## "Claimed by" source groups
+
+`tag_groups.py` (called automatically at the end of `build_front.py`; can also be run alone:
+`python3 tag_groups.py ../../layers/frontline`) adds `groups` to every source and `source_groups` to every settlement
+and contact-line segment, using the same vocabulary as the event data (`../source_groups.py`). The base official
+list (L1) is left out of a place's groups when a newer claim overrides it. A grade-D place whose only basis is a
+Russian milblogger claim relayed by ISW is tagged `russia_milblogger` only. When adding a claim to `claims_front.py`,
+write who claims it in the note ("A Russian milblogger claims...", "DeepState says...") and give the source a clear
+`claimant`; the tagger reads both. No geometry is changed.

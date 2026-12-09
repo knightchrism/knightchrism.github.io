@@ -136,9 +136,10 @@
         const s = typeof id === 'string' ? Object.assign({ id: id }, st.sources[id] || {}) : id;
         return '<li><a href="' + esc(safeUrl(s.url)) + '" target="_blank" rel="noopener noreferrer">' + esc(s.publisher || s.id) + '</a>' +
           ' <span class="kicker">' + esc(s.date || '') + ' &middot; ' + esc(s.title || '') + '</span>' +
-          (s.claimant ? '<div class="kicker">Claimant: ' + esc(s.claimant) + '</div>' : '') + '</li>';
+          (s.claimant ? '<div class="kicker">Claimant: ' + esc(s.claimant) + '</div>' : '') + (s.groups && global.WarSG ? '<div class="sgrow">' + global.WarSG.tags(s.groups) + '</div>' : '') + '</li>';
       }).join('') + '</ol>';
     }
+    function sgBlock(g) { return g && g.length && global.WarSG ? '<div class="sgrow sgcard"><span class="kicker">Claimed by:&nbsp;</span>' + global.WarSG.tags(g, true) + '</div>' : ''; }
     function showCard(html) {
       const card = $('card'); card.innerHTML = '<button class="x" aria-label="Close card" type="button">&times;</button>' + html;
       card.hidden = false; card.scrollTop = 0; card.querySelector('.x').onclick = close;
@@ -164,6 +165,7 @@
       if (p.last_change) h += '<span>Last change ' + esc(p.last_change) + (p._recent ? ' <b class="flchg">&#9650; last 7 days</b>' : '') + '</span>';
       h += '</div>';
       if (p.confidence) h += '<p class="kicker">' + esc(CONF[p.confidence]) + '</p>';
+      h += sgBlock(p.source_groups);
       h += '<p>' + esc(p.note) + '</p>';
       h += '<p class="kicker">Basis: ' + esc(BASIS[p.basis] || p.basis) + (p.distance_to_line_km != null ? ' &middot; ' + esc(p.distance_to_line_km) + ' km from the line' : '') + '</p>';
       h += satBlock(p.satellite);
@@ -183,7 +185,7 @@
         '<p class="kicker">' + esc(CONF[p.confidence]) + '. A segment takes the weaker grade of the nearest Ukrainian-held and Russian-held settlements that drive it.</p>' +
         '<p>' + esc(SEGBASIS[p.basis] || '') + '</p>' +
         (p.detail ? '<p><b>Detailed sector:</b> ' + esc(p.detail) + ' (researched at village level from fresh claims; finer grid)</p>' : '') +
-        (names ? '<p><b>Driven by:</b> ' + names + '</p>' : '') +
+        (names ? '<p><b>Driven by:</b> ' + names + '</p>' : '') + sgBlock(p.source_groups) +
         '<h3>Sources</h3>' + srcList(p.sources || []) + '<button type="button" class="copylink" data-ev="fl:' + esc(p.id) + '">Copy link</button>';
       showCard(h);
     }
