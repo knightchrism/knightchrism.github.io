@@ -38,7 +38,7 @@ Rules (as in the pilot): infiltration is never control; a lone capture claim mak
 3. The grid is used where both a Ukrainian-held and a Russian-held point lie within **25 km**. Stretches where either side's nearest point is more than **10 km** away are **interpolated**: grade D, drawn faded.
 4. The **contact line** is the zero contour, Chaikin-smoothed (2 passes) and split into ~4 km pieces; consecutive pieces with the same grade are merged (up to ~20 km). Each stretch lists the nearest Ukrainian-held and Russian-held settlements that drive it and their sources. Grade = the **weaker** of the two drivers. **Solid = A/B, dashed = C, faded dotted = D / interpolated.**
 5. The **gray zone** is the band where |score| < 0.25, only where both sides have a point within 10 km and within 4 km of the line, plus 1.5 km around contested and 1 km around infiltrated settlements.
-6. Sector labels: each stretch is assigned to the nearest of 18 named sectors; the label sits on that sector's longest stretch. A gold triangle marks settlements whose status changed in the 7 days before the as-of date (e.g. the Operation Whale liberations announced 4 Dec).
+6. Sector labels: each stretch is assigned to the nearest of 18 named sectors; the label sits on that sector's longest stretch. A gold triangle marks settlements whose status changed in the 7 days before the as-of date (e.g. the Operation Whale results announced by Ukraine on 4 Dec).
 
 On the globe the line and gray zone are drawn into canvas imagery tiles (`js/linetiles.js`), so they stay continuous on exaggerated terrain and the globe hides them on the far side. Clicks are matched by position.
 
