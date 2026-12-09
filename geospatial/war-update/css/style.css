@@ -434,3 +434,7 @@ ul.locev li{margin:.15rem 0}
 #card a.srcref{font-size:.7rem;color:var(--gold);text-decoration:none;border:1px solid rgba(201,162,39,.5);border-radius:3px;padding:0 .2rem;margin-left:.1rem}
 #card li.flash{background:rgba(201,162,39,.25)}
 @media (max-width:700px){ .secmodes label{min-height:44px} #card a.srcref{padding:.1rem .35rem} }
+
+/* Weapons & Capabilities auto-links (js/weapons-link.js) */
+.wlink{color:inherit;text-decoration:underline dotted #c9a227;text-decoration-thickness:2px;text-underline-offset:2px}
+.wlink:hover,.wlink:focus-visible{color:#c9a227;text-decoration-style:solid}
