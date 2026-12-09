@@ -1,0 +1,43 @@
+/* Open-Source GIS feed. Uses the site palette and type from styles.css. */
+.oss-page .pagehead .lead{max-width:68ch}
+.oss-page .oss-feed{padding-top:28px}
+.oss-tools{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;justify-content:space-between;margin:0 0 16px}
+.oss-search{flex:1 1 260px;min-width:0;max-width:520px}
+.oss-search label{display:block;font-size:.75rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);margin:0 0 6px}
+.oss-search input{width:100%;font:inherit;font-size:16px;line-height:1.3;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:12px 16px;min-height:44px}
+.oss-search input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.oss-count{margin:0;font-size:.9375rem;color:var(--mu);padding-bottom:8px}
+.oss-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}
+.oss-chip{font:inherit;font-size:.875rem;font-weight:700;line-height:1.2;color:var(--navy);background:#fff;border:1px solid var(--line);border-radius:999px;padding:10px 14px;min-height:44px;cursor:pointer}
+.oss-chip:hover{border-color:var(--gold)}
+.oss-chip[aria-pressed="true"]{background:var(--navy);color:#fff;border-color:var(--navy)}
+.oss-chip:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.oss-chip b{font-weight:700;color:var(--navy)}
+.oss-chip[aria-pressed="true"] b{color:var(--gold2)}
+.oss-catblurb{margin:0 0 20px;max-width:70ch;color:var(--mu)}
+.oss-group{margin:0 0 28px}
+.oss-group h2{font-size:1.25rem;margin:0 0 12px}
+.oss-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.oss-card{background:#fff;border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:var(--r);padding:20px;display:flex;flex-direction:column;gap:10px;min-width:0;box-shadow:0 1px 2px rgba(11,31,58,.05)}
+.oss-card h3{margin:0;font-size:1.2rem}
+.oss-kicker{align-self:flex-start;margin:0;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--navy);background:#fff7e0;border-radius:999px;padding:4px 10px}
+.oss-card p{margin:0}
+.oss-desc{color:var(--ink)}
+.oss-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto;padding-top:4px}
+.oss-links a{font-size:.875rem;font-weight:700;text-decoration:none;color:var(--navy);background:var(--alt);border-radius:999px;padding:8px 12px;min-height:44px;display:inline-flex;align-items:center}
+.oss-links a:hover{background:#fff7e0;color:var(--navy)}
+.oss-links a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.oss-meta{font-size:.8125rem;color:var(--mu);border-top:1px solid var(--line);padding-top:8px}
+.oss-meta b{color:var(--navy);font-weight:700}
+.oss-tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.oss-tags li{font-size:.75rem;font-weight:600;color:var(--navy2);background:#eef1f6;border-radius:999px;padding:3px 8px}
+.oss-empty,.oss-error{background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:12px;padding:16px 18px}
+.oss-noscript{margin-top:16px}
+@media (max-width:1000px){.oss-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:700px){
+  .oss-grid{grid-template-columns:1fr}
+  .oss-tools{align-items:stretch}
+  .oss-search{max-width:none}
+  .oss-count{padding-bottom:0}
+}
+@media (prefers-reduced-motion:reduce){.oss-chip,.oss-links a{transition:none}}
