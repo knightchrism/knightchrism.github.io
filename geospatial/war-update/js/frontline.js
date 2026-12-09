@@ -182,6 +182,7 @@
         '<span>' + esc(p.length_km) + ' km</span></div>' +
         '<p class="kicker">' + esc(CONF[p.confidence]) + '. A segment takes the weaker grade of the nearest Ukrainian-held and Russian-held settlements that drive it.</p>' +
         '<p>' + esc(SEGBASIS[p.basis] || '') + '</p>' +
+        (p.detail ? '<p><b>Detailed sector:</b> ' + esc(p.detail) + ' (researched at village level from fresh claims; finer grid)</p>' : '') +
         (names ? '<p><b>Driven by:</b> ' + names + '</p>' : '') +
         '<h3>Sources</h3>' + srcList(p.sources || []) + '<button type="button" class="copylink" data-ev="fl:' + esc(p.id) + '">Copy link</button>';
       showCard(h);

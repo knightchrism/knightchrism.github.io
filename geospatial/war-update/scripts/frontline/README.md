@@ -11,4 +11,10 @@ Rebuilds `layers/frontline/front_<date>.geojson`, `settlements_front.geojson` an
 3. Build: `python3 build_front.py ../../layers/frontline 2026-12-09` (needs `tot_geo.json`, `gaz.json`, `dnipro.json`
    in `$FRONT_CACHE`; `gb_UKR.geojson` and `gb_RUS.geojson` in `$BOUNDARY_CACHE`).
 
+Detailed sectors: `DETAIL` in `claims_front.py` (centre, radius, as-of). Inside a circle the grid smoothing is halved and the
+list-lag rule drops stale "active" list rows next to Russian-held places. The build prints per-sector counts (`SECTOR ...`).
+
+Twice-daily data run (not changed here): it could append new dated claims to `claims_front.py` from that run's General Staff /
+ISW text and re-run step 3 (~75 s); the official list only changes when a new order is published.
+
 Python: numpy, scipy, shapely 2, pyproj, matplotlib. No API keys. No third-party map geometry is read.

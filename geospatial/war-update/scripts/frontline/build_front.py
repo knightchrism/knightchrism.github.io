@@ -25,7 +25,7 @@ OUT = Path(sys.argv[1]); AS_OF = sys.argv[2] if len(sys.argv) > 2 else datetime.
 BORD = Path(os.environ.get('BOUNDARY_CACHE', '/workspace/war_update_globe/borders2_work/cache'))
 sys.path.insert(0, str(HERE)); sys.path.insert(0, str(Path(__file__).resolve().parent)); import claims_front as CF
 
-STEP = 0.5; K = 6; P = 2.0; SIG = 1.5      # km grid, IDW neighbours, power, smoothing sigma (km)
+STEP = 0.25; K = 6; P = 2.0; SIG = 1.5; SIG_D = 0.75   # coarse / detailed-sector smoothing      # km grid, IDW neighbours, power, smoothing sigma (km)
 MAXD = 15.0; TWO = 10.0; RELAX = 25.0       # nearest-evidence cut, two-sided mask, relaxed (interpolated) mask
 BAND = 0.25; SEG_KM = 4.0
 VAL = {'UA-held': 1.0, 'infiltrated': 0.6, 'contested': 0.0, 'RU-held': -1.0}
@@ -70,7 +70,8 @@ print('official list points', len(pts))
 # ---------- pilot (Pokrovsk) researched points replace the list inside the pilot circle ----------
 PILOT = json.load(open(OUT / 'settlements_pokrovsk.geojson'))
 pa = PILOT['metadata']['aoi']; pcx, pcy = xy(*pa['center'])
-for k in [k for k, v in pts.items() if math.hypot(*(np.subtract(xy(v['lon'], v['lat']), (pcx, pcy)))) < pa['radius_km']]: del pts[k]
+# inside the pilot circle the pilot's research replaces the list's 'active/possible' rows; 'occupied' rows (a concession) stay
+for k in [k for k, v in pts.items() if v['status'] != 'RU-held' and math.hypot(*(np.subtract(xy(v['lon'], v['lat']), (pcx, pcy)))) < pa['radius_km']]: del pts[k]
 SOURCES = dict(CF.SOURCES)
 for k, v in PILOT['sources'].items(): SOURCES['P' + k[1:]] = v
 for f in PILOT['features']:
@@ -113,6 +114,7 @@ for (name, obl, hint, status, conf, src, date, note) in CF.CLAIMS:
               and difflib.SequenceMatcher(None, norm(v['name']), want).ratio() > 0.8]:
         o = pts.pop(k); src = src + ['L1']; note += f" (The official list has it as: {o['note'].split(': ', 1)[1]})"
     pid = 'c:' + re.sub(r'[^a-z]+', '-', want) + '-' + obl[:4].lower()
+    if pid in pts: pid += '-%d' % round(g['lat'] * 100)
     chg = '2026-12-04' if name in WHALE else '2026-12-03' if name == 'Rai-Oleksandrivka' else None
     add(pid, name=name, uk=g.get('uk') or '', lon=g['lon'], lat=g['lat'], status=status, conf=conf, basis='claim', date=date, src=list(dict.fromkeys(src)), note=note, obl=obl, chg=chg)
 # newer dated claims supersede the (6-week-old) official designation nearby: list points within SUP km of a claim or
@@ -125,6 +127,19 @@ for k in [k for k, v in pts.items() if v['basis'] == 'official_list']:
     for j in ct.query_ball_point(q, SUP):
         if cl[j][1] != v['status']: del pts[k]; sup += 1; break
 print('list points superseded by newer claims', sup)
+# detailed sectors: the list lags the fighting by weeks, so its 'active/possible' rows that sit within LAG_KM of a
+# Russian-held place (or whose four nearest neighbours are all Russian-held) are not used there; the sector's fresh (Nov-Dec 2026) claims carry the UA side instead.
+LAG_KM = 6.0; lag = 0
+_rh = cKDTree([xy(v['lon'], v['lat']) for v in pts.values() if v['status'] == 'RU-held'])
+for D in getattr(CF, 'DETAIL', [])[1:]:
+    cx, cy = xy(*D['center'])
+    for k in [k for k, v in pts.items() if v['basis'] == 'official_list' and v['status'] == 'UA-held']:
+        q = xy(pts[k]['lon'], pts[k]['lat'])
+        if math.hypot(q[0] - cx, q[1] - cy) >= D['radius_km']: continue
+        others = sorted(((math.hypot(*(np.subtract(xy(v['lon'], v['lat']), q))), v['status']) for kk, v in pts.items() if kk != k))[:4]
+        if _rh.query(q)[0] < LAG_KM or all(st == 'RU-held' for _, st in others):   # near a Russian-held place, or enclosed by them
+            print('  lag drop', pts[k]['name']); del pts[k]; lag += 1
+print('list active/possible rows dropped in detailed sectors (lag rule)', lag)
 print('claims placed', len(CF.CLAIMS) - len(miss), 'missing', miss)
 
 # ---------- Russia-side anchors along the Sumy/Kharkiv border ----------
@@ -156,7 +171,12 @@ gx = np.arange(x0, x1, STEP); gy = np.arange(y0, y1, STEP); GX, GY = np.meshgrid
 Q = np.c_[GX.ravel(), GY.ravel()]
 d, i = tree.query(Q, k=K); w = 1 / np.maximum(d, 0.3) ** P
 Z = (w * allV[i]).sum(1) / w.sum(1); Z = Z.reshape(GX.shape)
-Zs = gaussian_filter(Z, SIG / STEP)
+DET = getattr(CF, 'DETAIL', [])
+dmask = np.zeros(GX.shape)
+for D in DET:
+    cx, cy = xy(*D['center']); dmask = np.maximum(dmask, (np.hypot(GX - cx, GY - cy) < D['radius_km']).astype(float))
+wdet = np.clip(gaussian_filter(dmask, 3.0 / STEP), 0, 1)          # ~3 km soft seam: no gap or kink where coarse meets detailed
+Zs = (1 - wdet) * gaussian_filter(Z, SIG / STEP) + wdet * gaussian_filter(Z, SIG_D / STEP)
 dmin = d[:, 0].reshape(GX.shape)
 dua = uaT.query(Q)[0].reshape(GX.shape); dru = ruT.query(Q)[0].reshape(GX.shape)
 # river zone: west of the Kakhovka reservoir's east bank and all of Kherson/Mykolaiv south - the Dnipro is the line there
@@ -230,6 +250,11 @@ SECTORS = [('Kinburn spit - Dnipro-Bug estuary', 'Ochakiv'), ('Kherson - Dnipro 
 SXY = [(n, hint_xy(h)) for n, h in SECTORS]
 def sector(x, y): return min(SXY, key=lambda s: math.hypot(s[1][0]-x, s[1][1]-y))[0]
 feats = []; segs = []
+def detail_of(x, y):
+    for D in DET:
+        cx, cy = xy(*D['center'])
+        if math.hypot(x - cx, y - cy) < D['radius_km']: return D['name']
+    return None
 def mk_seg(L, kind):
     mid = L.interpolate(0.5, normalized=True); mx, my = mid.x, mid.y
     if kind == 'join':
@@ -272,7 +297,7 @@ for n, (k, s, m) in enumerate(merged):
     mid = s.interpolate(0.5, normalized=True)
     tot_km += s.length; km_by[m['conf']] += s.length
     feats.append(dict(type='Feature', geometry=dict(type='LineString', coordinates=lonlat), properties=dict(
-        id=f'f{n:03d}', kind='contact_line', confidence=m['conf'], style=m['style'], basis=m['basis'], sector=sector(mid.x, mid.y),
+        detail=detail_of(mid.x, mid.y), id=f'f{n:03d}', kind='contact_line', confidence=m['conf'], style=m['style'], basis=m['basis'], sector=sector(mid.x, mid.y),
         driving_names=m['drivers'], sources=m['src'], nearest_evidence_km=m['ev'], length_km=round(s.length, 1), chain=k, as_of=AS_OF)))
 print('front km', round(tot_km), {k: round(v) for k, v in km_by.items()})
 
@@ -310,11 +335,20 @@ oldest = min(s['date'] for s in srcs.values() if s['date'][:2] == '20' and s['ki
 meta = dict(name='GeoKnight GIS front line - whole front (coarse)', as_of=AS_OF, oldest_source=oldest,
     license='© GeoKnight GIS 2026. Settlement points and the Dnipro river © OpenStreetMap contributors (ODbL). Border: geoBoundaries (CC BY 4.0).',
     method='See layers/frontline/METHODOLOGY.md', front_km=round(tot_km), km_by_confidence={k: round(v) for k, v in sorted(km_by.items())},
-    settlements_by_status=dict(cnt), detailed_sectors=['Pokrovsk - Myrnohrad (pilot points, 2026-12-04)'])
+    settlements_by_status=dict(cnt), detailed_sectors=[dict(name=D['name'], center=D['center'], radius_km=D['radius_km'], as_of=D['as_of']) for D in DET])
 json.dump(dict(type='FeatureCollection', name='front_' + AS_OF, metadata=meta, features=feats), open(OUT / f'front_{AS_OF}.geojson', 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(dict(type='FeatureCollection', name='settlements_front', metadata=meta, sources=srcs, features=pubs), open(OUT / 'settlements_front.geojson', 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(dict(line=f'front_{AS_OF}.geojson', points='settlements_front.geojson', as_of=AS_OF), open(OUT / 'front_latest.json', 'w'))
 print(json.dumps(meta, ensure_ascii=False, indent=1))
+for D in DET:
+    cx, cy = xy(*D['center']); c2 = collections.Counter(); old_ = []
+    for f in pubs:
+        q = xy(*f['geometry']['coordinates'])
+        if math.hypot(q[0] - cx, q[1] - cy) < D['radius_km']:
+            c2[(f['properties']['basis'], f['properties']['status'])] += 1
+            old_ += [srcs[k]['date'] for k in f['properties']['sources'] if k in srcs]
+    pd = [f['properties']['date'] for f in pubs if math.hypot(*(np.subtract(xy(*f['geometry']['coordinates']), (cx, cy)))) < D['radius_km']]
+    print('SECTOR', D['name'], dict(c2), 'oldest cited source', min(old_) if old_ else None, 'oldest place evidence', min(pd) if pd else None)
 # quick-look plot
 fig, ax = plt.subplots(figsize=(13, 13))
 for f in pubs:
