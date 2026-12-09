@@ -9,11 +9,12 @@ description: "Frequency trends, heavy-tail size analysis and causes of U.S. powe
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.geoknightgis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; connect-src 'self' https://stats.geoknightgis.com">
   <meta name="theme-color" content="#0b1f3a">
 {% include head-meta.html %}
   <link rel="stylesheet" href="css/dashboards.css">
   <link rel="stylesheet" href="/assets/css/brief-analytics.css?v=20261204brief">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 </head>
 <body class="brief" data-meta="data/meta.json" data-sources="oe417">
   <a class="skip" href="#main">Skip to content</a>
@@ -30,7 +31,7 @@ description: "Frequency trends, heavy-tail size analysis and causes of U.S. powe
       <p class="brief-eyebrow">Utilities &amp; Infrastructure · Analysis</p>
       <h1 id="page-title">Major power outages: how often, how big, why</h1>
       <p class="brief-date" id="brief-date"></p>
-      <p class="brief-by">GeoKnight GIS · Geographer, U.S. Army Corps of Engineers (former)</p>
+      <p class="brief-by">GeoKnight GIS</p>
       <p class="lead">Every DOE emergency report of an outage hitting 50,000 or more customers, 2002 to 2025. Count models, tail fits and cause trends.</p>
     </div></section>
     <nav class="brief-jump" id="brief-jump" aria-label="Jump to section" hidden><div class="wrap"></div></nav>

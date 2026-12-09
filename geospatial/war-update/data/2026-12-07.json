@@ -1,0 +1,670 @@
+{
+ "date": "2026-12-07",
+ "generated_at": "2026-12-07T18:30:00-05:00",
+ "briefs": {
+  "ukraine": {
+   "headline": "114 drones overnight; glide bomb kills 2 in Izium; 7 killed nationwide; 203 clashes on Dec 6; energy and gas sites hit; evening: UK pledges Storm Shadows from January; 91 clashes on Dec 7, Lyman sector busiest",
+   "text": [
+    "Ukraine's Air Force said Russia launched 114 drones overnight into Dec 7 (78 jet-powered Shaheds) and that 88 were downed or suppressed, with hits at 19 locations. Regional officials reported seven killed and 47 injured over the past day, including two killed in a glide-bomb strike on Izium and one in a drone strike on a Kryvyi Rih apartment block. Prime Minister Koretsky said energy sites in Kyiv, Kyiv Oblast and Kharkiv Oblast and gas production facilities in Poltava and Kharkiv oblasts were hit.",
+    "On the ground, the General Staff counted 203 engagements on Dec 6, heaviest on the Kostiantynivka and Pokrovsk axes. ISW's Dec 6 assessment reported a Ukrainian advance near Ozerne (Velykyi Burluk direction) and Russian advances in northern Kharkiv Oblast and the Oleksandrivka direction. It also cited CIA Director Ratcliffe's view that Putin is unlikely to negotiate seriously before spring 2027. ISW's Dec 7 assessment was not yet out at the time of this update.",
+    "Evening update (Dec 7): UK Prime Minister Andy Burnham announced a new package of Storm Shadow cruise missiles for delivery from January 2027 during Zelensky's visit to London. Ukraine's General Staff reported 91 combat engagements on Dec 7 as of 22:00 Kyiv time, with the Lyman sector the most active, and Zaporizhzhia officials reported 11 injured and 853 strikes on 55 settlements in the oblast over the past day (claims). ISW's Dec 7 assessment was not yet published at the time of this update."
+   ],
+   "sources": [
+    {
+     "name": "Interfax-Ukraine – Air Force, Dec 7 2026",
+     "url": "https://en.interfax.com.ua/news/general/1247991.html"
+    },
+    {
+     "name": "Kyiv Independent – casualties, Dec 7 2026",
+     "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/"
+    },
+    {
+     "name": "Interfax-Ukraine – Koretsky, Dec 7 2026",
+     "url": "https://en.interfax.com.ua/news/general/1248142.html"
+    },
+    {
+     "name": "Ukrinform – General Staff, Dec 7 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4192447-war-update-203-clashes-over-past-day-heaviest-fighting-in-kostiantynivka-pokrovsk-sectors.html"
+    },
+    {
+     "name": "ISW, Dec 6 2026",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-6-2026/"
+    },
+    {
+     "name": "Kyiv Independent – UK Storm Shadow, Dec 7 2026",
+     "url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/"
+    },
+    {
+     "name": "Censor.NET – General Staff 22:00, Dec 7 2026",
+     "url": "https://censor.net/en/news/4037539/since-start-of-december-7-91-combat-clashes-have-taken-place-on-front-line-general-staff"
+    },
+    {
+     "name": "Interfax-Ukraine – Zaporizhzhia, Dec 7 2026",
+     "url": "https://interfax.com.ua/news/general/1247904.html"
+    }
+   ]
+  },
+  "middle_east": {
+   "headline": "Houthis hit Farasan power plant; Israel kills Hamas military chief in Gaza City, new strike in Sheikh Radwan; sanctioned tanker attacked off UAE; evening: coalition says Riyadh-bound missile intercepted; LNG tanker hit off Khasab",
+   "text": [
+    "After the Dec 6 drone strike on Riyadh's Al Faisaliah Tower, the Saudi-led coalition said the Houthis also hit a power plant on Farasan Island, with no injuries. ISW-CTP reported Houthi gains around Jabal Dahida in Yemen's Jawf Governorate and a UKMTO-reported attack on the sanctioned tanker Alexandra off the UAE.",
+    "In Gaza, Israel said it killed Hamas armed-wing chief Nafez Sbeih in an overnight strike into Dec 6 (six killed, per health officials), and another strike in Sheikh Radwan early on Dec 7 killed at least two. ISW-CTP reported nothing significant on Lebanon, Iraq, or the Iranian strike campaign for Dec 6.",
+    "Evening update (Dec 7): The Saudi-led coalition said it intercepted a Houthi ballistic missile aimed at the Riyadh region (claim). UKMTO reported an LNG tanker struck by an unidentified projectile and on fire about 9 nm northeast of Khasab, Oman, at the Strait of Hormuz; crew safe, attacker not identified. Lebanon's state news agency reported Israeli drone strikes and a detonation in several southern Lebanese villages, and Iran's foreign minister offered to mediate between Saudi Arabia and the Houthis."
+   ],
+   "sources": [
+    {
+     "name": "The Guardian, Dec 7 2026",
+     "url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia"
+    },
+    {
+     "name": "ISW-CTP Iran Update, Dec 6 2026",
+     "url": "https://understandingwar.org/research/middle-east/iran-update-december-6-2026/"
+    },
+    {
+     "name": "Al-Monitor/Reuters, Dec 7 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike"
+    },
+    {
+     "name": "Al Jazeera, Dec 7 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians"
+    },
+    {
+     "name": "Iran International, Dec 7 2026",
+     "url": "https://www.iranintl.com/en/202612076131"
+    },
+    {
+     "name": "Anadolu – Hormuz LNG tanker, Dec 7 2026",
+     "url": "https://aa.com.tr/en/middle-east/lng-tanker-catches-fire-after-projectile-strike-in-strait-of-hormuz-off-oman/4151162"
+    },
+    {
+     "name": "Anadolu (Arabic) – southern Lebanon, Dec 7 2026",
+     "url": "https://aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%88%D8%AA%D9%82%D8%B5%D9%81-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%B1%D8%BA%D9%85-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%86%D8%A7%D8%B1/4151056"
+    }
+   ]
+  },
+  "europe": {
+   "headline": "Poland says intercepting missiles over Ukraine needs a NATO decision; Politico reports European peace-talks framework with sanctions snapback; evening: ARD says German BND to give Ukraine targeting data for sites in Russia",
+   "text": [
+    "Poland's National Security Bureau head said intercepting Russian missiles over Ukraine would need a collective NATO decision and urged stronger eastern-flank air defense. Politico reported that European allies agreed a peace-talks framework with gradual sanctions relief and a snapback mechanism; Russia has not agreed to talks. No new airspace violations were found in this window. The Crimea Platform parliamentary summit is set for London on Dec 7.",
+    "Evening update (Dec 7): ARD reported that Germany's BND is preparing to supply Ukraine with targeting data for sites inside Russia from January 2027 under a new intelligence law. No new NATO airspace incidents were found in this window's reporting."
+   ],
+   "sources": [
+    {
+     "name": "Anadolu Agency, Dec 7 2026",
+     "url": "https://www.aa.com.tr/en/europe/poland-says-intercepting-russian-missiles-over-ukraine-requires-nato-decision/4150334"
+    },
+    {
+     "name": "Kyiv Independent (Politico), Dec 7 2026",
+     "url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/"
+    },
+    {
+     "name": "Kyiv Independent – BND, Dec 7 2026",
+     "url": "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/"
+    }
+   ]
+  }
+ },
+ "external_links": {
+  "ukraine": [
+   {
+    "name": "ISW control-of-terrain map, Dec 4 2026",
+    "url": "https://understandingwar.org/map/assessed-control-of-terrain-in-the-russo-ukrainian-war-december-4-2026-at-130-pm-et/"
+   },
+   {
+    "name": "DeepState map (external, not embedded)",
+    "url": "https://deepstatemap.live"
+   }
+  ]
+ },
+ "events": [
+  {
+   "id": "2026-12-07-ukr-01",
+   "date": "2026-12-07",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 49,
+   "lon": 31.3,
+   "location_precision": "country",
+   "place": "Ukraine (nationwide; placeholder marker)",
+   "summary": "The Ukrainian Air Force said that from 18:00 Kyiv time on Dec 6 Russia launched 114 Shahed-type (78 jet-powered), Gerbera, S8000 Banderol/Dan-T and Parodiya decoy drones from Oryol, Primorsko-Akhtarsk, Hvardiiske (occupied Crimea) and occupied Donetsk. It said 88 were shot down or suppressed by 08:00, with hits at 19 locations and debris at six; the attack was still ongoing at that time.",
+   "claimed_by": [
+    "Ukrainian Air Force (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Interfax-Ukraine, Dec 7 2026",
+   "source_url": "https://en.interfax.com.ua/news/general/1247991.html",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Ukrinform, Dec 7 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4192430-air-defenses-down-88-drones-used-by-russian-to-attack-ukraine-overnight.html"
+    }
+   ],
+   "elev_m": 145,
+   "source_groups": [
+    "ukraine_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-ukr-02",
+   "date": "2026-12-07",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.2128,
+   "lon": 37.2569,
+   "location_precision": "town",
+   "place": "Izium, Kharkiv Oblast",
+   "summary": "Kharkiv Oblast Governor Oleh Syniehubov said a Russian glide bomb hit a residential area of Izium on the morning of Dec 7, killing two people and injuring 11, including five children.",
+   "claimed_by": [
+    "Kharkiv Oblast Governor Oleh Syniehubov (as reported by Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent, Dec 7 2026",
+   "source_url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/",
+   "confidence": "medium",
+   "terrain_note": "Izium sits on the Siverskyi Donets river crossing on the main road between Kharkiv and the Sloviansk–Kramatorsk area.",
+   "elev_m": 71,
+   "source_groups": [
+    "ukraine_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-ukr-03",
+   "date": "2026-12-07",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.9105,
+   "lon": 33.3918,
+   "location_precision": "city",
+   "place": "Kryvyi Rih, Dnipropetrovsk Oblast (marker at city centre)",
+   "summary": "Dnipropetrovsk Oblast Governor Oleksandr Hanzha said a Russian drone hit a five-storey residential building in Kryvyi Rih overnight into Dec 7, killing one person and injuring six; the strike caused a fire and damaged a nearby gas station, market and vehicles.",
+   "claimed_by": [
+    "Dnipropetrovsk Oblast Governor Oleksandr Hanzha (as reported by Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent, Dec 7 2026",
+   "source_url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Hromadske, Dec 7 2026",
+     "url": "https://hromadske.ua/en/war/275632-russian-drones-hit-apartment-building-in-kryvyi-rih-injure-civilians-in-kharkiv"
+    }
+   ],
+   "elev_m": 81,
+   "source_groups": [
+    "ukraine_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-ukr-04",
+   "date": "2026-12-07",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.9935,
+   "lon": 36.2304,
+   "location_precision": "city",
+   "place": "Kharkiv – Osnovianskyi district (marker at city centre)",
+   "summary": "Governor Oleh Syniehubov said a Russian attack injured seven people in Kharkiv's Osnovianskyi district on Dec 7, and that attacks on Kharkiv and 10 other settlements in the oblast over the past day killed three people; he put the oblast's wounded at 29. Prime Minister Serhiy Koretsky said a railway facility in Kharkiv was also struck.",
+   "claimed_by": [
+    "Kharkiv Oblast Governor Oleh Syniehubov (as reported by Kyiv Independent)",
+    "Prime Minister Serhiy Koretsky (as reported by Interfax-Ukraine)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent, Dec 7 2026",
+   "source_url": "https://kyivindependent.com/russian-attacks-kill-7-injure-47-across-ukraine-over-past-day-as-glide-bomb-injures-5-children-in-izium/",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Interfax-Ukraine – Koretsky, Dec 7 2026",
+     "url": "https://en.interfax.com.ua/news/general/1248142.html"
+    }
+   ],
+   "elev_m": 141,
+   "source_groups": [
+    "ukraine_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-ukr-05",
+   "date": "2026-12-07",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.5883,
+   "lon": 34.5514,
+   "location_precision": "region",
+   "place": "Poltava Oblast gas production facility (marker at Poltava; facility not named)",
+   "summary": "Prime Minister Serhiy Koretsky said Russian overnight attacks into Dec 7 hit power-generation and high-voltage facilities in Kyiv, Kyiv Oblast and Kharkiv Oblast, and gas production facilities in Poltava and Kharkiv oblasts, where one gas worker was killed and three injured at one site. He also said a freight train was attacked in Dnipropetrovsk Oblast.",
+   "claimed_by": [
+    "Ukrainian Prime Minister Serhiy Koretsky (as reported by Interfax-Ukraine)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Interfax-Ukraine, Dec 7 2026",
+   "source_url": "https://en.interfax.com.ua/news/general/1248142.html",
+   "confidence": "medium",
+   "elev_m": 136,
+   "source_groups": [
+    "ukraine_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-ukr-06",
+   "date": "2026-12-07",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 50.0606,
+   "lon": 37.3897,
+   "location_precision": "region",
+   "place": "Ozerne, northeast of Velykyi Burluk, Kharkiv Oblast (marker at Velykyi Burluk)",
+   "summary": "ISW assessed in its Dec 6 report that Ukrainian forces recently advanced in Ozerne (northeast of Velykyi Burluk), citing Ukrainian observer Kostyantyn Mashovets' reports of Ukrainian clearing operations in the area. ISW also assessed Russian advances in northern Kharkiv Oblast and the Oleksandrivka direction, without precise positions in this summary.",
+   "claimed_by": [
+    "ISW"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW, Dec 6 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-6-2026/",
+   "confidence": "medium",
+   "terrain_note": "Velykyi Burluk lies in the upper Velykyi Burluk river valley close to the Russian border, on the approaches to the Oskil river line.",
+   "elev_m": 157,
+   "source_groups": [
+    "independent"
+   ]
+  },
+  {
+   "id": "2026-12-07-ukr-07",
+   "date": "2026-12-07",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.5277,
+   "lon": 37.7069,
+   "location_precision": "region",
+   "place": "Kostiantynivka and Pokrovsk axes, Donetsk Oblast (marker at Kostiantynivka)",
+   "summary": "Ukraine's General Staff said 203 combat engagements took place on Dec 6, with 12 Russian attacks in the Kostiantynivka sector (near Kostiantynivka, Druzhkivka, Mykolaipillia and Novopavlivka), nine in the Pokrovsk sector, and six each in the Lyman and Huliaipole sectors. It reported 78 Russian air strikes with 242 glide bombs.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform – General Staff, Dec 7 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4192447-war-update-203-clashes-over-past-day-heaviest-fighting-in-kostiantynivka-pokrovsk-sectors.html",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Ukrainian Armed Forces, Dec 7 2026",
+     "url": "https://www.zsu.gov.ua/en/news/situation-update-as-of-8-am-december-7-2026"
+    }
+   ],
+   "elev_m": 94,
+   "source_groups": [
+    "ukraine_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-mea-01",
+   "date": "2026-12-07",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 16.7022,
+   "lon": 42.1183,
+   "location_precision": "town",
+   "place": "Farasan Island, Jazan, Saudi Arabia (marker at Farasan town; plant location not given)",
+   "summary": "The Saudi-led coalition said on Dec 6 that the Houthis struck a power plant on Saudi Arabia's Farasan Island in the Red Sea; no injuries were reported. It came hours after the Houthi drone strike on Riyadh's Al Faisaliah Tower, which the Houthis called retaliation for a Saudi strike on Sanaa.",
+   "claimed_by": [
+    "Saudi-led coalition (as reported by The Guardian)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "The Guardian, Dec 7 2026",
+   "source_url": "https://www.theguardian.com/world/2026/dec/07/houthis-drone-strike-al-faisaliah-tower-riyadh-farasan-island-power-plant-saudi-arabia",
+   "confidence": "medium",
+   "terrain_note": "Farasan is an island group in the southern Red Sea off Jazan, about 40 km from the Saudi coast and within range of Houthi-held northern Yemen.",
+   "elev_m": 15,
+   "source_groups": [
+    "other_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-mea-02",
+   "date": "2026-12-07",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 31.53,
+   "lon": 34.465,
+   "location_precision": "neighborhood",
+   "place": "Sheikh Radwan, Gaza City",
+   "summary": "An Israeli strike on an apartment in Gaza City's Sheikh Radwan neighbourhood early on Dec 7 killed at least two people and wounded several, according to Al-Shifa Hospital and Gaza Civil Defence. Israel's public broadcaster Kan reported the target was the deputy commander of Hamas's Jabalia Battalion.",
+   "claimed_by": [
+    "Al-Shifa Hospital medics (as reported by Al Jazeera/Reuters)",
+    "Kan (report on target)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al Jazeera, Dec 7 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/7/israeli-air-strike-in-gaza-kills-at-least-two-palestinians",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Al-Monitor/Reuters, Dec 7 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike"
+    }
+   ],
+   "elev_m": 49,
+   "source_groups": [
+    "independent"
+   ]
+  },
+  {
+   "id": "2026-12-07-mea-03",
+   "date": "2026-12-07",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 31.5017,
+   "lon": 34.4668,
+   "location_precision": "city",
+   "place": "Gaza City (marker at city centre; apartment building not geocoded)",
+   "summary": "The Israeli military said on Dec 6 that it killed Nafez Sbeih, head of Hamas's armed wing, in an overnight strike on an apartment building in Gaza City; Hamas confirmed his death and said three of its commanders were also killed. Palestinian health officials said six people were killed, including two children, and 12 injured (reported by Reuters on Dec 7; the strike was overnight into Dec 6).",
+   "claimed_by": [
+    "Israeli military (claim)",
+    "Hamas (claim)",
+    "Palestinian health officials (as reported by Reuters)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al-Monitor/Reuters, Dec 7 2026",
+   "source_url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike",
+   "confidence": "high",
+   "elev_m": 34,
+   "source_groups": [
+    "israel_official",
+    "armed_group",
+    "other_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-mea-04",
+   "date": "2026-12-07",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 25.3,
+   "lon": 56.6,
+   "location_precision": "sea_area",
+   "place": "Off the coast of the UAE (placeholder; position not given)",
+   "summary": "ISW-CTP's Dec 6 Iran Update said UKMTO reported an attack on a vessel anchored off the UAE on Dec 6, reportedly the US-sanctioned tanker Alexandra, sanctioned in 2025 for facilitating Iranian oil exports. ISW said it was the second US-sanctioned vessel linked to Iranian sanctions evasion struck in two days. No attacker was named.",
+   "claimed_by": [
+    "UKMTO (as reported by ISW-CTP)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW-CTP Iran Update, Dec 6 2026",
+   "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-6-2026/",
+   "confidence": "medium",
+   "elev_m": 0,
+   "source_groups": [
+    "western_official",
+    "independent"
+   ]
+  },
+  {
+   "id": "2026-12-07-mea-05",
+   "date": "2026-12-07",
+   "theater": "middle_east",
+   "category": "ground",
+   "lat": 16.1647,
+   "lon": 44.7769,
+   "location_precision": "region",
+   "place": "Jabal Dahida, Jawf Governorate, Yemen (marker at al Hazm)",
+   "summary": "ISW-CTP assessed, from geolocated footage posted on Dec 5, that Houthi forces advanced and established control over several positions north and east of Jabal Dahida, while Yemeni government-aligned forces likely still hold positions on its southern and western sides. ISW said this suggests government forces are struggling to keep the initiative needed to retake al Hazm.",
+   "claimed_by": [
+    "ISW-CTP"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW-CTP Iran Update, Dec 6 2026",
+   "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-6-2026/",
+   "confidence": "medium",
+   "terrain_note": "Per ISW, government forces sought the mountain as a shaping position before crossing open desert west to al Hazm, the Houthi-held governorate capital.",
+   "elev_m": 1107,
+   "source_groups": [
+    "independent"
+   ]
+  },
+  {
+   "id": "2026-12-07-eur-01",
+   "date": "2026-12-07",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "location_precision": "city",
+   "place": "Warsaw, Poland (marker at city)",
+   "summary": "Bartosz Grodecki, head of Poland's National Security Bureau, told Radio ZET on Dec 7 that intercepting Russian missiles over Ukrainian territory would require a collective NATO decision, not unilateral Polish action, and urged allies to strengthen eastern-flank air defense. President Karol Nawrocki was due to meet the chief of the General Staff and defense minister on security that afternoon.",
+   "claimed_by": [
+    "Polish National Security Bureau head Bartosz Grodecki (as reported by Anadolu)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Anadolu Agency, Dec 7 2026",
+   "source_url": "https://www.aa.com.tr/en/europe/poland-says-intercepting-russian-missiles-over-ukraine-requires-nato-decision/4150334",
+   "confidence": "medium",
+   "elev_m": 107,
+   "source_groups": [
+    "western_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-eur-02",
+   "date": "2026-12-07",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "location_precision": "city",
+   "place": "Brussels (marker at city; framework agreed by European national security advisers)",
+   "summary": "Politico reported on Dec 6, citing four European officials, that Ukraine's European allies agreed a framework for peace talks with Russia that would ease sanctions gradually in return for compliance, with an EU 'snapback' mechanism to reinstate them. Proposed working groups cover territory, ceasefire monitoring, security guarantees and European security. Russia has not agreed to a format or date.",
+   "claimed_by": [
+    "European officials (as reported by Politico)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent (Politico report), Dec 7 2026",
+   "source_url": "https://kyivindependent.com/europe-outlines-framework-for-russia-peace-talks-develops-sanctions-snapback-mechanism-politico-reports/",
+   "confidence": "medium",
+   "extra_sources": [
+    {
+     "name": "Politico Europe",
+     "url": "https://www.politico.eu/article/europe-ukraine-peace-talks-russia-sanctions-framework/"
+    }
+   ],
+   "elev_m": 73,
+   "source_groups": [
+    "western_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-ukr-08",
+   "date": "2026-12-07",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 51.5074,
+   "lon": -0.1278,
+   "location_precision": "city",
+   "place": "London, United Kingdom (marker at city)",
+   "summary": "UK Prime Minister Andy Burnham announced on Dec 7, during President Zelensky's unannounced visit to London, that the UK will deliver \"a significant package\" of Storm Shadow long-range cruise missiles to Ukraine from January 2027; the number was not disclosed. The announcement came ahead of the fifth parliamentary summit of the Crimea Platform in London.",
+   "claimed_by": [
+    "UK Prime Minister Andy Burnham (as reported by Kyiv Independent)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Kyiv Independent, Dec 7 2026",
+   "source_url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
+   "confidence": "high",
+   "extra_sources": [
+    {
+     "name": "GOV.UK – PM meeting with President Zelenskyy, 7 Dec 2026",
+     "url": "https://www.gov.uk/government/news/pm-meeting-with-president-zelenskyy-of-ukraine-7-december-2026"
+    },
+    {
+     "name": "BBC News",
+     "url": "https://www.bbc.com/news/articles/cwm2m90e470zo"
+    }
+   ],
+   "elev_m": 20,
+   "source_groups": [
+    "western_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-ukr-09",
+   "date": "2026-12-07",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.9801,
+   "lon": 37.8168,
+   "location_precision": "region",
+   "place": "Lyman sector, Donetsk Oblast (marker at Lyman)",
+   "summary": "Ukraine's General Staff said 91 combat engagements took place on Dec 7 as of 22:00 Kyiv time. It listed the Lyman sector as the most active (10 clashes toward Borova and Lyman and near Kolodiazi and Zarichne), followed by Kostiantynivka (8), Sloviansk (7), Pokrovsk (5, toward Bilytske, Molodetske, Kucheriv Yar, Sviatohorivka and Dobropillia) and Huliaipole (2). It also claimed Russia carried out 53 airstrikes with 168 guided bombs. Figures are unverified claims.",
+   "claimed_by": [
+    "General Staff of the Armed Forces of Ukraine (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Censor.NET (General Staff 22:00 update), Dec 7 2026",
+   "source_url": "https://censor.net/en/news/4037539/since-start-of-december-7-91-combat-clashes-have-taken-place-on-front-line-general-staff",
+   "confidence": "medium",
+   "terrain_note": "Lyman sits on the rail line north of the Siverskyi Donets river and the forested Serebrianka area, guarding the northern approach to the Sloviansk–Kramatorsk agglomeration.",
+   "elev_m": 109,
+   "source_groups": [
+    "ukraine_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-ukr-10",
+   "date": "2026-12-07",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8508,
+   "lon": 35.1183,
+   "location_precision": "region",
+   "place": "Zaporizhzhia Oblast (marker at Zaporizhzhia city)",
+   "summary": "Ivan Fedorov, head of the Zaporizhzhia Oblast defence council, said on Dec 7 that Russian attacks over the past day injured 11 people in Zaporizhzhia and Zaporizhzhia district, and that Russian forces made 853 strikes on 55 settlements in the oblast, including 17 airstrikes, 705 drones (mostly FPV) and 131 artillery strikes.",
+   "claimed_by": [
+    "Zaporizhzhia Oblast authorities – Ivan Fedorov (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Interfax-Ukraine, Dec 7 2026",
+   "source_url": "https://interfax.com.ua/news/general/1247904.html",
+   "confidence": "medium",
+   "elev_m": 72,
+   "source_groups": [
+    "ukraine_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-mea-06",
+   "date": "2026-12-07",
+   "theater": "middle_east",
+   "category": "air_defense",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "location_precision": "region",
+   "place": "Riyadh region, Saudi Arabia (marker at Riyadh)",
+   "summary": "Saudi-led coalition spokesman Turki al-Maliki said on Dec 7 that Saudi air defences intercepted and destroyed a ballistic missile launched by the Houthis toward the Riyadh region. This came a day after Saudi authorities confirmed a Houthi drone hit an office tower in Riyadh.",
+   "claimed_by": [
+    "Saudi-led coalition (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Iran International, Dec 7 2026",
+   "source_url": "https://www.iranintl.com/en/202612076131",
+   "confidence": "medium",
+   "elev_m": 616,
+   "source_groups": [
+    "other_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-mea-07",
+   "date": "2026-12-07",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.28,
+   "lon": 56.36,
+   "location_precision": "sea_area",
+   "place": "Strait of Hormuz, ~9 nm NE of Khasab, Oman (approximate position)",
+   "summary": "UKMTO said, citing local authorities, that an LNG tanker leaving the Strait of Hormuz was struck by an unidentified projectile at 16:32 GMT on Dec 7 about 9 nautical miles northeast of Khasab, Oman, and suffered a fire that was not yet fully contained. All crew were reported safe. The vessel and the origin of the projectile were not identified.",
+   "claimed_by": [
+    "UKMTO (as reported by Anadolu)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Anadolu Agency, Dec 7 2026",
+   "source_url": "https://aa.com.tr/en/middle-east/lng-tanker-catches-fire-after-projectile-strike-in-strait-of-hormuz-off-oman/4151162",
+   "confidence": "high",
+   "terrain_note": "Khasab is on Oman's Musandam peninsula at the narrowest part of the Strait of Hormuz, the chokepoint for Gulf oil and LNG exports.",
+   "extra_sources": [
+    {
+     "name": "UKMTO Warning 237/26",
+     "url": "https://www.ukmto.org/-/media/ukmto/products/20261207-ukmto_warning_237_26.pdf?rev=64e84d0b62fe4b3e91f70813a1b9e9f1"
+    }
+   ],
+   "elev_m": 318,
+   "source_groups": [
+    "western_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-mea-08",
+   "date": "2026-12-07",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 33.3451,
+   "lon": 35.4741,
+   "location_precision": "town",
+   "place": "Mayfadoun, Nabatieh, southern Lebanon",
+   "summary": "Lebanon's National News Agency reported that on Dec 7 an Israeli drone dropped a bomb on a house in Mayfadoun twice within three hours, a drone exploded on a house roof in Majdal Selm without casualties, Israeli forces carried out a large detonation in Qantara (Marjayoun) and shelled Wadi Zibqin. No casualties were reported for most incidents.",
+   "claimed_by": [
+    "Lebanon's National News Agency (as reported by Anadolu)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Anadolu Agency (Arabic), Dec 7 2026",
+   "source_url": "https://aa.com.tr/ar/%D8%A7%D9%84%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9/%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D9%85%D9%86%D8%A7%D8%B2%D9%84-%D9%88%D8%AA%D9%82%D8%B5%D9%81-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%AC%D9%86%D9%88%D8%A8-%D9%84%D8%A8%D9%86%D8%A7%D9%86-%D8%B1%D8%BA%D9%85-%D9%88%D9%82%D9%81-%D8%A7%D9%84%D9%86%D8%A7%D8%B1/4151056",
+   "confidence": "medium",
+   "elev_m": 440,
+   "source_groups": [
+    "other_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-mea-09",
+   "date": "2026-12-07",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "location_precision": "city",
+   "place": "Tehran, Iran (marker at city)",
+   "summary": "Iranian Foreign Minister Abbas Araghchi said Iran is ready to help end the clashes between Saudi Arabia and the Houthis if both sides agree to Iran playing that role, according to Iran's Foreign Ministry on X as reported by CNN Arabic on Dec 7.",
+   "claimed_by": [
+    "Iranian Foreign Minister Abbas Araghchi (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "CNN Arabic, Dec 7 2026",
+   "source_url": "https://arabic.cnn.com/middle-east/article/2026/12/07/iran-expresses-readiness-mediate-saudi-arabia-houthis",
+   "confidence": "medium",
+   "elev_m": 1141,
+   "source_groups": [
+    "iran_official"
+   ]
+  },
+  {
+   "id": "2026-12-07-eur-03",
+   "date": "2026-12-07",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 52.52,
+   "lon": 13.405,
+   "location_precision": "city",
+   "place": "Berlin, Germany (marker at city)",
+   "summary": "German public broadcaster ARD (Tagesschau) reported on Dec 7 that Germany's foreign intelligence service, the BND, is preparing to supply Ukraine with targeting data for military sites inside Russia and to send personnel to work alongside Ukrainian drone and cyber units, under an intelligence reform law due to take effect on Jan 1, 2027.",
+   "claimed_by": [
+    "ARD Tagesschau (as reported by Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent, Dec 7 2026",
+   "source_url": "https://kyivindependent.com/german-intelligence-to-help-ukraine-target-sites-in-russia-public-broadcaster-says/",
+   "confidence": "medium",
+   "elev_m": 41,
+   "source_groups": [
+    "independent"
+   ]
+  }
+ ]
+}

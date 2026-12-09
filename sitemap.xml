@@ -3,9 +3,8 @@
   <url><loc>https://geoknightgis.com/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://geoknightgis.com/services.html</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://geoknightgis.com/work.html</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://geoknightgis.com/about.html</loc><lastmod>2026-10-30</lastmod></url>
+  <url><loc>https://geoknightgis.com/about.html</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://geoknightgis.com/contact.html</loc><lastmod>2026-10-30</lastmod></url>
-  <url><loc>https://geoknightgis.com/resume.html</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://geoknightgis.com/projects/jax-property/</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://geoknightgis.com/projects/sjrwmd-geodata-qc/</loc><lastmod>2026-10-30</lastmod></url>
   <url><loc>https://geoknightgis.com/projects/census-pipeline/</loc><lastmod>2026-10-30</lastmod></url>
@@ -15,14 +14,17 @@
   <url><loc>https://geoknightgis.com/request.html</loc></url>
 <url><loc>https://geoknightgis.com/map-sheets/</loc></url>
   <url><loc>https://geoknightgis.com/fantasy-maps/</loc></url>
-  <url><loc>https://geoknightgis.com/partner.html</loc></url>
+  <url><loc>https://geoknightgis.com/partner.html</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://geoknightgis.com/solutions/ai-agents.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://geoknightgis.com/solutions/data-analytics.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://geoknightgis.com/solutions/geospatial.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://geoknightgis.com/geospatial/st-johns-flood/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://geoknightgis.com/geospatial/cape-canaveral-3d/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://geoknightgis.com/geospatial/florida-change/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://geoknightgis.com/map-catalog.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://geoknightgis.com/solutions/unique-maps.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://geoknightgis.com/solutions/integrations.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://geoknightgis.com/solutions/photogrammetry.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://geoknightgis.com/solutions/deployable-gis.html</loc><lastmod>2026-12-06</lastmod></url>
+  <url><loc>https://geoknightgis.com/open-source-gis/</loc><lastmod>2026-12-08</lastmod></url>
 </urlset>

@@ -1,0 +1,4 @@
+.corrlog{margin:.6rem 0 1rem}
+.corrlog table{width:100%;border-collapse:collapse;font-size:.92rem}
+.corrlog th,.corrlog td{border-bottom:1px solid rgba(127,140,160,.35);padding:.45rem .5rem;text-align:left;vertical-align:top}
+.corrlog .corr-note{border-left:3px solid #c9a227;padding:.4rem .7rem;margin:.4rem 0 .8rem}

@@ -1,0 +1,41 @@
+{
+ "built": "2026-12-08T14:20-05:00",
+ "bbox": [
+  22.0,
+  44.2,
+  41.0,
+  53.5
+ ],
+ "source": "Geofabrik OSM extracts: ukraine, moldova, belarus, russia/central-fed-district, russia/south-fed-district",
+ "license": "ODbL-1.0",
+ "attribution": "(c) OpenStreetMap contributors",
+ "counts": {
+  "rail": {
+   "total": 2180,
+   "tier1": 1787
+  },
+  "roads": {
+   "total": 4632,
+   "tier1": 1489
+  },
+  "bridges": {
+   "total": 3714,
+   "tier1": 201
+  },
+  "airports": {
+   "total": 189,
+   "tier1": 100
+  },
+  "ports": {
+   "total": 28,
+   "tier1": 23
+  }
+ },
+ "bytes": {
+  "rail": 948307,
+  "roads": 1643947,
+  "bridges": 1179364,
+  "airports": 58940,
+  "ports": 9692
+ }
+}

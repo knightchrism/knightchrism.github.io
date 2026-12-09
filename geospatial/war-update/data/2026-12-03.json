@@ -119,7 +119,10 @@
      "url": "https://newsukraine.rbc.ua/news/russia-strikes-ukraine-with-88-drones-overnight-1796280565.html"
     }
    ],
-   "elev_m": 224
+   "elev_m": 224,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-03-ukr-02",
@@ -146,7 +149,10 @@
      "url": "https://www.ukrinform.net/rubric-ato/4191172-russian-nighttime-attack-injures-nine-in-kharkivs-industrial-district.html"
     }
    ],
-   "elev_m": 141
+   "elev_m": 141,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-03-eur-01",
@@ -165,7 +171,10 @@
    "source_name": "POLITICO – Russia threatens Poland over proposal to shoot down missiles over Ukraine",
    "source_url": "https://www.politico.eu/article/russia-threatens-poland-over-proposal-to-shoot-down-missiles-over-ukraine/",
    "confidence": "medium",
-   "elev_m": 116
+   "elev_m": 116,
+   "source_groups": [
+    "russia_official"
+   ]
   },
   {
    "id": "2026-12-03-mea-01",
@@ -191,7 +200,10 @@
      "url": "https://apnews.com/article/mideast-israel-iran-saudi-yemen-december-3-2026-be41149543a64bbe6f48dde616505b0d"
     }
    ],
-   "elev_m": 61
+   "elev_m": 61,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-03-mea-02",
@@ -221,7 +233,10 @@
      "url": "https://www.mtv.com.lb/en/news/1764658"
     }
    ],
-   "elev_m": 44
+   "elev_m": 44,
+   "source_groups": [
+    "independent"
+   ]
   },
   {
    "id": "2026-12-03-ukr-03",
@@ -251,7 +266,10 @@
      "url": "https://en.interfax.com.ua/news/general/1246554.html"
     }
    ],
-   "elev_m": 102
+   "elev_m": 102,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-03-ukr-04",
@@ -269,7 +287,10 @@
    "claim_type": "belligerent_claim",
    "source_name": "Kyiv Independent – Ukraine war latest, Dec 3",
    "source_url": "https://kyivindependent.com/ukraine-war-latest-russia-bombards-kyiv-oblast-with-drones-on-third-day-of-terror-kills-6-people-and-injures-over-50/",
-   "confidence": "medium"
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-03-ukr-05",
@@ -288,7 +309,10 @@
    "source_name": "UNN – 110 combat engagements in 24 hours",
    "source_url": "https://unn.ua/en/news/110-combat-engagements-in-24-hours-where-the-russians-are-attacking-ukrainian-armed-forces-positions-most-actively",
    "confidence": "medium",
-   "elev_m": 196
+   "elev_m": 196,
+   "source_groups": [
+    "ukraine_official"
+   ]
   },
   {
    "id": "2026-12-03-mea-03",
@@ -309,7 +333,10 @@
    "source_url": "https://www.reuters.com/5f374b32b07b/world/middle-east/irans-revolutionary-guards-say-tanker-hit-sea-mine-strait-hormuz-2026-12-03/",
    "confidence": "medium",
    "terrain_note": "The Strait of Hormuz is the narrow chokepoint between the Persian Gulf and the Gulf of Oman.",
-   "elev_m": 0
+   "elev_m": 0,
+   "source_groups": [
+    "iran_official"
+   ]
   },
   {
    "id": "2026-12-03-mea-04",
@@ -329,7 +356,11 @@
    "source_name": "Iran International – live blog, Dec 3",
    "source_url": "https://www.iranintl.com/en/liveblog/202612032147",
    "confidence": "medium",
-   "elev_m": 1141
+   "elev_m": 1141,
+   "source_groups": [
+    "iran_official",
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-03-eur-02",
@@ -348,7 +379,10 @@
    "source_name": "Kyiv Independent – Germany to expedite missile deliveries to Ukraine",
    "source_url": "https://kyivindependent.com/germany-to-expedite-missile-deliveries-to-ukraine-after-russian-drones-damage-embassy/",
    "confidence": "high",
-   "elev_m": 41
+   "elev_m": 41,
+   "source_groups": [
+    "western_official"
+   ]
   },
   {
    "id": "2026-12-03-eur-03",
@@ -373,6 +407,10 @@
      "name": "Euronews Albania – Albania denies role",
      "url": "https://euronews.al/en/albania-denies-role-in-naval-drone-attack-after-russia-summons-its-ambassador/"
     }
+   ],
+   "source_groups": [
+    "russia_official",
+    "western_official"
    ]
   }
  ]

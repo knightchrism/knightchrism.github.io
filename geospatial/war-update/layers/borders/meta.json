@@ -1,0 +1,88 @@
+{
+ "built": "2026-12-08T16:29-05:00",
+ "sources": {
+  "adm0": "geoBoundaries CGAZ ADM0 (releaseData, file dated 2024-04-20)",
+  "adm1": {
+   "UKR": {
+    "boundaryLicense": "Open Data Commons Open Database License 1.0",
+    "boundarySource": "OpenStreetMap, Wambacher",
+    "boundaryYear": "2017",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/UKR/ADM1/geoBoundaries-UKR-ADM1.geojson"
+   },
+   "RUS": {
+    "boundaryLicense": "Open Data Commons Open Database License 1.0",
+    "boundarySource": "OpenStreetMap, Wambacher",
+    "boundaryYear": "2017",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/RUS/ADM1/geoBoundaries-RUS-ADM1.geojson"
+   },
+   "ISR": {
+    "boundaryLicense": "Public Domain",
+    "boundarySource": "geoBoundaries, Wikimedia",
+    "boundaryYear": "2006",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/ISR/ADM1/geoBoundaries-ISR-ADM1.geojson"
+   },
+   "PSE": {
+    "boundaryLicense": "Creative Commons Attribution 4.0 (CC BY 4.0)",
+    "boundarySource": "geoBoundaries, Open Data Watch",
+    "boundaryYear": "2021",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PSE/ADM1/geoBoundaries-PSE-ADM1.geojson"
+   },
+   "LBN": {
+    "boundaryLicense": "Public Domain",
+    "boundarySource": "geoBoundaries, Wikimedia Commons",
+    "boundaryYear": "2017",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LBN/ADM1/geoBoundaries-LBN-ADM1.geojson"
+   },
+   "SYR": {
+    "boundaryLicense": "Creative Commons Attribution 3.0 Intergovernmental Organisations (CC BY 3.0 IGO)",
+    "boundarySource": "United Nations Cartographic Section (UNCS) and United Nations Office for the Coordination of Humanitarian Affairs (UNOCHA), OCHA ROSC",
+    "boundaryYear": "2017",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/SYR/ADM1/geoBoundaries-SYR-ADM1.geojson"
+   },
+   "IRN": {
+    "boundaryLicense": "Open Data Commons Open Database License 1.0",
+    "boundarySource": "OpenStreetMap, Wambacher",
+    "boundaryYear": "2017",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IRN/ADM1/geoBoundaries-IRN-ADM1.geojson"
+   },
+   "EST": {
+    "boundaryLicense": "Open Data Commons Open Database License 1.0",
+    "boundarySource": "OpenStreetMap, Wambacher",
+    "boundaryYear": "2016",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/EST/ADM1/geoBoundaries-EST-ADM1.geojson"
+   },
+   "LTU": {
+    "boundaryLicense": "Open Data Commons Open Database License 1.0",
+    "boundarySource": "OpenStreetMap, Wambacher",
+    "boundaryYear": "2017",
+    "gjDownloadURL": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/LTU/ADM1/geoBoundaries-LTU-ADM1.geojson"
+   }
+  }
+ },
+ "regions": {
+  "ukraine": [
+   20.0,
+   41.0,
+   48.0,
+   57.0
+  ],
+  "mideast": [
+   33.0,
+   24.0,
+   63.0,
+   41.0
+  ]
+ },
+ "tolerances_deg": {
+  "coarse": 0.01,
+  "detail": 0.0004
+ },
+ "bytes": {
+  "countries_coarse": 597370,
+  "countries_ukraine": 752207,
+  "countries_mideast": 409519,
+  "admin1_coarse": 159929,
+  "admin1_ukraine": 783363,
+  "admin1_mideast": 292362
+ }
+}

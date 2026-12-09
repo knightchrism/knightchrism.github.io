@@ -1,0 +1,967 @@
+{
+  "title": "Open-Source GIS Feed",
+  "updated": "2026-12-08",
+  "categories": [
+    {
+      "key": "desktop",
+      "label": "Desktop GIS",
+      "description": "Applications for viewing, editing, and analyzing maps on a desktop or in the field."
+    },
+    {
+      "key": "web-mapping",
+      "label": "Web Mapping & Visualization",
+      "description": "Libraries for interactive maps and spatial analysis in the browser or from Python."
+    },
+    {
+      "key": "globes-3d",
+      "label": "3D & Globes",
+      "description": "Globes and 3D scenes for terrain, imagery, and catalogs of layers."
+    },
+    {
+      "key": "spatial-db",
+      "label": "Spatial Databases",
+      "description": "Databases and indexes that store geometry and answer spatial queries."
+    },
+    {
+      "key": "servers",
+      "label": "Servers & Services",
+      "description": "Servers that publish maps, features, tiles, and OGC APIs."
+    },
+    {
+      "key": "processing",
+      "label": "Data Processing & Libraries",
+      "description": "Core libraries for formats, projections, geometry, and command-line processing."
+    },
+    {
+      "key": "python-r",
+      "label": "Python/R Geospatial",
+      "description": "Python and R packages for vector, raster, and street-network analysis."
+    },
+    {
+      "key": "remote-sensing",
+      "label": "Remote Sensing & Imagery",
+      "description": "Tools and specifications for finding and processing satellite and aerial imagery."
+    },
+    {
+      "key": "photogrammetry",
+      "label": "Photogrammetry & Point Clouds",
+      "description": "Software for drone photos, point clouds, and 3D models from imagery."
+    },
+    {
+      "key": "routing",
+      "label": "Routing & Networks",
+      "description": "Engines that compute paths on street networks and transit schedules."
+    },
+    {
+      "key": "vector-tiles",
+      "label": "Vector Tiles & Basemaps",
+      "description": "Tools that build, store, and render vector tiles and basemaps."
+    },
+    {
+      "key": "data-sources",
+      "label": "Data Sources & Open Data",
+      "description": "Open map databases and cartographic datasets, with the license of the data itself."
+    },
+    {
+      "key": "geo-ai",
+      "label": "AI/ML for Geospatial",
+      "description": "Libraries for training and running machine-learning models on geospatial imagery."
+    }
+  ],
+  "items": [
+    {
+      "id": "qgis",
+      "title": "QGIS",
+      "category": "desktop",
+      "tags": ["desktop", "vector", "raster", "cartography"],
+      "description": "A desktop GIS for viewing, editing, and analyzing vector and raster data, including print layouts and plugins. It is the usual full desktop GIS when a project does not use a proprietary license.",
+      "links": [
+        {"label": "Homepage", "url": "https://qgis.org"},
+        {"label": "Source", "url": "https://github.com/qgis/QGIS"},
+        {"label": "Docs", "url": "https://docs.qgis.org"},
+        {"label": "Training manual", "url": "https://docs.qgis.org/latest/en/docs/training_manual/index.html"}
+      ],
+      "credit": {"maintainer": "QGIS Development Team", "license": "GPL-2.0-or-later"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "grass-gis",
+      "title": "GRASS GIS",
+      "category": "desktop",
+      "tags": ["desktop", "raster", "analysis"],
+      "description": "A GIS for raster, vector, and imagery analysis, used from its own interface, the command line, and from QGIS. The project license is GPL-2.0-or-later; the COPYING file notes that some parts follow terms set by their original authors.",
+      "links": [
+        {"label": "Homepage", "url": "https://grass.osgeo.org"},
+        {"label": "Source", "url": "https://github.com/OSGeo/grass"},
+        {"label": "Manuals", "url": "https://grass.osgeo.org/grass-stable/manuals/"}
+      ],
+      "credit": {"maintainer": "GRASS Development Team", "license": "GPL-2.0-or-later (some parts use other terms; see COPYING)"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "geolibre",
+      "title": "GeoLibre",
+      "category": "desktop",
+      "tags": ["web", "desktop", "mobile", "jupyter", "cloud-native"],
+      "description": "A lightweight, cloud-native GIS for visualizing, exploring, and analyzing geospatial data. It runs in the web browser, on the desktop, on mobile, and inside Jupyter notebooks.",
+      "links": [
+        {"label": "Homepage", "url": "https://geolibre.app"},
+        {"label": "Source", "url": "https://github.com/opengeos/GeoLibre"},
+        {"label": "Web app", "url": "https://web.geolibre.app"},
+        {"label": "Plugins", "url": "https://plugins.geolibre.app"},
+        {"label": "R interface", "url": "https://r.geolibre.app"}
+      ],
+      "credit": {"maintainer": "Qiusheng Wu (opengeos)", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "qfield",
+      "title": "QField",
+      "category": "desktop",
+      "tags": ["field", "mobile", "qgis"],
+      "description": "A touch-oriented app for viewing and editing QGIS projects in the field, with or without a network connection. It uses the same QGIS project the office prepares.",
+      "links": [
+        {"label": "Homepage", "url": "https://qfield.org"},
+        {"label": "Source", "url": "https://github.com/opengisch/QField"},
+        {"label": "Docs", "url": "https://docs.qfield.org"}
+      ],
+      "credit": {"maintainer": "OPENGIS.ch", "license": "GPL-2.0-or-later"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "rustgis",
+      "title": "RustGIS",
+      "category": "desktop",
+      "tags": ["rust", "webassembly", "desktop", "web"],
+      "description": "A GIS written in Rust for mapping, analyzing, and sharing geospatial data. The same app runs on Windows, macOS, and Linux and in the browser through WebAssembly, draws on the GPU, and includes a plugin registry and a Python package.",
+      "links": [
+        {"label": "Docs", "url": "https://rustgis.app"},
+        {"label": "Web app", "url": "https://web.rustgis.app"},
+        {"label": "Source", "url": "https://github.com/opengeos/RustGIS"},
+        {"label": "Plugins", "url": "https://plugins.rustgis.app"},
+        {"label": "Python package", "url": "https://pypi.org/project/rustgis/"}
+      ],
+      "credit": {"maintainer": "opengeos", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "saga-gis",
+      "title": "SAGA GIS",
+      "category": "desktop",
+      "tags": ["desktop", "terrain", "analysis"],
+      "description": "A desktop GIS for scientific spatial analysis, with tool libraries for terrain, imagery, and vector data. The repository readme licenses the API as LGPL and the GUI, command line, and tools as GPL, without numbering the GPL or LGPL version.",
+      "links": [
+        {"label": "Homepage", "url": "https://saga-gis.sourceforge.io/en/index.html"},
+        {"label": "Source", "url": "https://github.com/saga-gis/saga-gis"}
+      ],
+      "credit": {"maintainer": "O. Conrad, V. Wichmann, and the SAGA team", "license": "LGPL for the API; GPL for the GUI, command line, and tools (see repository readme)"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "leaflet",
+      "title": "Leaflet",
+      "category": "web-mapping",
+      "tags": ["javascript", "slippy-map", "tiles"],
+      "description": "A small JavaScript library for interactive maps in the browser. It is a common base for maps that need tiles, markers, and simple vector overlays.",
+      "links": [
+        {"label": "Homepage", "url": "https://leafletjs.com"},
+        {"label": "Source", "url": "https://github.com/Leaflet/Leaflet"},
+        {"label": "Docs", "url": "https://leafletjs.com/reference.html"},
+        {"label": "Examples", "url": "https://leafletjs.com/examples.html"}
+      ],
+      "credit": {"maintainer": "Volodymyr Agafonkin and Leaflet contributors", "license": "BSD-2-Clause"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "openlayers",
+      "title": "OpenLayers",
+      "category": "web-mapping",
+      "tags": ["javascript", "ogc", "vector"],
+      "description": "A JavaScript library for web maps that can use many tile services, projections, and vector formats. It is aimed at applications that need more than a simple tiled map.",
+      "links": [
+        {"label": "Homepage", "url": "https://openlayers.org"},
+        {"label": "Source", "url": "https://github.com/openlayers/openlayers"},
+        {"label": "Docs", "url": "https://openlayers.org/doc/"},
+        {"label": "Examples", "url": "https://openlayers.org/en/latest/examples/"}
+      ],
+      "credit": {"maintainer": "OpenLayers Contributors", "license": "BSD-2-Clause"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "maplibre-gl-js",
+      "title": "MapLibre GL JS",
+      "category": "web-mapping",
+      "tags": ["javascript", "webgl", "vector-tiles"],
+      "description": "A JavaScript library that renders styled vector and raster maps with WebGL. It began as a community fork of Mapbox GL JS.",
+      "links": [
+        {"label": "Homepage", "url": "https://maplibre.org"},
+        {"label": "Source", "url": "https://github.com/maplibre/maplibre-gl-js"},
+        {"label": "Docs", "url": "https://maplibre.org/maplibre-gl-js/docs/"},
+        {"label": "Examples", "url": "https://maplibre.org/maplibre-gl-js/docs/examples/"}
+      ],
+      "credit": {"maintainer": "MapLibre contributors", "license": "BSD-3-Clause"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "deck-gl",
+      "title": "deck.gl",
+      "category": "web-mapping",
+      "tags": ["javascript", "webgl", "visualization"],
+      "description": "A WebGL library for drawing large geospatial layers, including points, paths, polygons, and 3D tiles, on a map. It is used when a web map has to show a large feature set.",
+      "links": [
+        {"label": "Homepage", "url": "https://deck.gl"},
+        {"label": "Source", "url": "https://github.com/visgl/deck.gl"},
+        {"label": "Docs", "url": "https://deck.gl/docs"},
+        {"label": "Examples", "url": "https://deck.gl/examples"}
+      ],
+      "credit": {"maintainer": "vis.gl contributors", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "kepler-gl",
+      "title": "Kepler.gl",
+      "category": "web-mapping",
+      "tags": ["javascript", "exploration", "visualization"],
+      "description": "A web application for exploring large geospatial tables: load data, filter it, and see it on a map. It is built for analysis in the browser rather than as a basemap component.",
+      "links": [
+        {"label": "Homepage", "url": "https://kepler.gl"},
+        {"label": "Source", "url": "https://github.com/keplergl/kepler.gl"},
+        {"label": "Docs", "url": "https://docs.kepler.gl"},
+        {"label": "Demo", "url": "https://kepler.gl/demo"}
+      ],
+      "credit": {"maintainer": "kepler.gl contributors", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "turf",
+      "title": "Turf.js",
+      "category": "web-mapping",
+      "tags": ["javascript", "analysis", "geospatial"],
+      "description": "A JavaScript library of spatial operations, such as buffer, intersect, and distance, that run in the browser or in Node. It is used when a web map needs analysis without a separate GIS server.",
+      "links": [
+        {"label": "Homepage", "url": "https://turfjs.org"},
+        {"label": "Source", "url": "https://github.com/Turfjs/turf"}
+      ],
+      "credit": {"maintainer": "Morgan Herlocker and TurfJS contributors", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "folium",
+      "title": "Folium",
+      "category": "web-mapping",
+      "tags": ["python", "leaflet", "notebook"],
+      "description": "A Python library that builds Leaflet maps. It is a direct way to put an interactive map in a notebook or a simple web page.",
+      "links": [
+        {"label": "Homepage", "url": "https://python-visualization.github.io/folium/"},
+        {"label": "Source", "url": "https://github.com/python-visualization/folium"},
+        {"label": "Docs", "url": "https://python-visualization.github.io/folium/latest/"}
+      ],
+      "credit": {"maintainer": "Folium developers", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "cesiumjs",
+      "title": "CesiumJS",
+      "category": "globes-3d",
+      "tags": ["javascript", "globe", "3d-tiles"],
+      "description": "A JavaScript library for 3D globes and maps in the browser, including terrain, imagery, and 3D Tiles. It is used when the view has to be a globe or a 3D scene rather than a flat map.",
+      "links": [
+        {"label": "Homepage", "url": "https://cesium.com/platform/cesiumjs/"},
+        {"label": "Source", "url": "https://github.com/CesiumGS/cesium"},
+        {"label": "Docs", "url": "https://cesium.com/learn/cesiumjs-learn/"},
+        {"label": "Sandcastle examples", "url": "https://sandcastle.cesium.com/"}
+      ],
+      "credit": {"maintainer": "CesiumJS contributors", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "terriajs",
+      "title": "TerriaJS",
+      "category": "globes-3d",
+      "tags": ["javascript", "catalog", "globe"],
+      "description": "A web platform for a catalog of geospatial data on a 2D map and a 3D globe. It is used to publish many layers that a visitor can turn on and explore.",
+      "links": [
+        {"label": "Homepage", "url": "https://terria.io"},
+        {"label": "Source", "url": "https://github.com/TerriaJS/terriajs"},
+        {"label": "Docs", "url": "https://docs.terria.io"}
+      ],
+      "credit": {"maintainer": "TerriaJS contributors", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "postgis",
+      "title": "PostGIS",
+      "category": "spatial-db",
+      "tags": ["postgresql", "sql", "vector", "raster"],
+      "description": "Spatial types, indexes, and functions for PostgreSQL, so geometry and raster data can be queried in SQL. It is the database behind many GIS servers and web maps.",
+      "links": [
+        {"label": "Homepage", "url": "https://postgis.net"},
+        {"label": "Source", "url": "https://github.com/postgis/postgis"},
+        {"label": "Docs", "url": "https://postgis.net/documentation/"},
+        {"label": "Workshop", "url": "https://postgis.net/workshops/postgis-intro/"}
+      ],
+      "credit": {"maintainer": "PostGIS developers", "license": "GPL-2.0-or-later"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "duckdb-spatial",
+      "title": "DuckDB Spatial",
+      "category": "spatial-db",
+      "tags": ["duckdb", "sql", "geometry"],
+      "description": "A DuckDB extension that adds a GEOMETRY type and spatial functions for querying spatial data in process. The repository still describes the extension as early-stage.",
+      "links": [
+        {"label": "Source", "url": "https://github.com/duckdb/duckdb-spatial"},
+        {"label": "Docs", "url": "https://duckdb.org/docs/stable/core_extensions/spatial/overview.html"}
+      ],
+      "credit": {"maintainer": "DuckDB contributors", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "apache-sedona",
+      "title": "Apache Sedona",
+      "category": "spatial-db",
+      "tags": ["spark", "sql", "cluster"],
+      "description": "A cluster computing library for spatial SQL and large-scale spatial analysis, including on Apache Spark. It is used when a spatial workload has to run across a cluster.",
+      "links": [
+        {"label": "Homepage", "url": "https://sedona.apache.org/"},
+        {"label": "Source", "url": "https://github.com/apache/sedona"},
+        {"label": "Docs", "url": "https://sedona.apache.org/latest/"}
+      ],
+      "credit": {"maintainer": "Apache Software Foundation", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "h3",
+      "title": "H3",
+      "category": "spatial-db",
+      "tags": ["index", "hexagon", "grid"],
+      "description": "A hexagonal hierarchical spatial index, with bindings for several languages. It gives a stable cell id for binning and joining location data.",
+      "links": [
+        {"label": "Homepage", "url": "https://h3geo.org"},
+        {"label": "Source", "url": "https://github.com/uber/h3"},
+        {"label": "Docs", "url": "https://h3geo.org/docs"}
+      ],
+      "credit": {"maintainer": "Uber Technologies", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "geoserver",
+      "title": "GeoServer",
+      "category": "servers",
+      "tags": ["ogc", "wms", "wfs", "server"],
+      "description": "A server that publishes geospatial data with OGC services such as WMS, WFS, and WMTS. It is a common way to serve a database or file store to desktop and web clients.",
+      "links": [
+        {"label": "Homepage", "url": "https://geoserver.org"},
+        {"label": "Source", "url": "https://github.com/geoserver/geoserver"},
+        {"label": "Docs", "url": "https://docs.geoserver.org"}
+      ],
+      "credit": {"maintainer": "Open Source Geospatial Foundation", "license": "GPL-2.0-or-later, with an exception for combining with the EMF, XSD, and OSHI libraries"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "mapserver",
+      "title": "MapServer",
+      "category": "servers",
+      "tags": ["ogc", "wms", "rendering"],
+      "description": "A server that draws maps and publishes OGC web services from GIS files and databases. It is often used as a map-rendering engine for a web site.",
+      "links": [
+        {"label": "Homepage", "url": "https://mapserver.org"},
+        {"label": "Source", "url": "https://github.com/MapServer/MapServer"},
+        {"label": "Docs", "url": "https://mapserver.org/documentation.html"}
+      ],
+      "credit": {"maintainer": "Open Source Geospatial Foundation", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "pg-tileserv",
+      "title": "pg_tileserv",
+      "category": "servers",
+      "tags": ["postgis", "vector-tiles", "server"],
+      "description": "A tile server that reads PostGIS tables and returns them as vector tiles. It is meant to sit next to PostGIS without a separate tile cache.",
+      "links": [
+        {"label": "Source", "url": "https://github.com/CrunchyData/pg_tileserv"},
+        {"label": "Docs", "url": "https://access.crunchydata.com/documentation/pg_tileserv/latest/"}
+      ],
+      "credit": {"maintainer": "Crunchy Data", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "martin",
+      "title": "Martin",
+      "category": "servers",
+      "tags": ["vector-tiles", "postgis", "pmtiles"],
+      "description": "A vector tile server for PostGIS tables, PMTiles, and MBTiles. It is a small server for putting vector tiles in front of a web map.",
+      "links": [
+        {"label": "Docs", "url": "https://maplibre.org/martin/"},
+        {"label": "Source", "url": "https://github.com/maplibre/martin"}
+      ],
+      "credit": {"maintainer": "MapLibre contributors", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "titiler",
+      "title": "TiTiler",
+      "category": "servers",
+      "tags": ["raster", "cog", "stac", "tiles"],
+      "description": "A Python application that serves map tiles and metadata from Cloud Optimized GeoTIFFs and STAC items. It is used to publish raster data on demand instead of pre-rendering every tile.",
+      "links": [
+        {"label": "Homepage", "url": "https://developmentseed.org/titiler/"},
+        {"label": "Source", "url": "https://github.com/developmentseed/titiler"}
+      ],
+      "credit": {"maintainer": "Development Seed", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "pygeoapi",
+      "title": "pygeoapi",
+      "category": "servers",
+      "tags": ["ogc-api", "python", "features"],
+      "description": "A Python server for OGC API standards, including features, coverages, and processes. It publishes geospatial data and processes with those APIs.",
+      "links": [
+        {"label": "Homepage", "url": "https://pygeoapi.io"},
+        {"label": "Source", "url": "https://github.com/geopython/pygeoapi"},
+        {"label": "Docs", "url": "https://docs.pygeoapi.io"}
+      ],
+      "credit": {"maintainer": "pygeoapi development team", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "gdal",
+      "title": "GDAL/OGR",
+      "category": "processing",
+      "tags": ["formats", "raster", "vector", "command-line"],
+      "description": "A translator library for raster and vector geospatial formats, with command-line tools such as ogr2ogr and gdalwarp. Desktop GIS, databases, and Python libraries use it to read and write data.",
+      "links": [
+        {"label": "Homepage", "url": "https://gdal.org"},
+        {"label": "Source", "url": "https://github.com/OSGeo/gdal"},
+        {"label": "Docs", "url": "https://gdal.org/en/stable/"}
+      ],
+      "credit": {"maintainer": "GDAL/OGR project", "license": "MIT-style (some components in the tree use other licenses; see LICENSE.TXT)"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "proj",
+      "title": "PROJ",
+      "category": "processing",
+      "tags": ["projection", "crs", "coordinates"],
+      "description": "A library for transforming coordinates between map projections and reference systems. GDAL, PostGIS, QGIS, and many other projects call it for those transforms.",
+      "links": [
+        {"label": "Homepage", "url": "https://proj.org"},
+        {"label": "Source", "url": "https://github.com/OSGeo/PROJ"},
+        {"label": "Docs", "url": "https://proj.org/en/stable/"}
+      ],
+      "credit": {"maintainer": "PROJ contributors", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "geos",
+      "title": "GEOS",
+      "category": "processing",
+      "tags": ["geometry", "topology", "c++"],
+      "description": "A C++ library of planar geometry operations such as intersect, buffer, and union. It is a port of the JTS Topology Suite, and PostGIS, Shapely, and sf use it.",
+      "links": [
+        {"label": "Homepage", "url": "https://libgeos.org"},
+        {"label": "Source", "url": "https://github.com/libgeos/geos"},
+        {"label": "Docs", "url": "https://libgeos.org/doxygen/"}
+      ],
+      "credit": {"maintainer": "GEOS contributors", "license": "LGPL-2.1"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "whiteboxtools",
+      "title": "WhiteboxTools",
+      "category": "processing",
+      "tags": ["command-line", "terrain", "hydrology"],
+      "description": "A command-line program with a large set of geospatial tools, including terrain and hydrology analysis. Other software can call the same executable.",
+      "links": [
+        {"label": "Homepage", "url": "https://www.whiteboxgeo.com"},
+        {"label": "Source", "url": "https://github.com/jblindsay/whitebox-tools"},
+        {"label": "Manual", "url": "https://jblindsay.github.io/wbt_book/intro.html"}
+      ],
+      "credit": {"maintainer": "John Lindsay", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "jts",
+      "title": "JTS Topology Suite",
+      "category": "processing",
+      "tags": ["java", "geometry", "topology"],
+      "description": "A Java library of spatial predicates and geometry functions, such as intersection, buffer, and overlay. GEOS and several Java GIS projects follow its geometry model.",
+      "links": [
+        {"label": "Homepage", "url": "https://locationtech.github.io/jts/"},
+        {"label": "Source", "url": "https://github.com/locationtech/jts"},
+        {"label": "Docs", "url": "https://locationtech.github.io/jts/jts-faq.html"}
+      ],
+      "credit": {"maintainer": "LocationTech / Eclipse Foundation", "license": "Dual-licensed: Eclipse Public License 2.0 and Eclipse Distribution License 1.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "geopandas",
+      "title": "GeoPandas",
+      "category": "python-r",
+      "tags": ["python", "vector", "pandas"],
+      "description": "A Python library that adds a geometry column and spatial operations to pandas. It is the usual way to do vector analysis in Python scripts and notebooks.",
+      "links": [
+        {"label": "Homepage", "url": "https://geopandas.org"},
+        {"label": "Source", "url": "https://github.com/geopandas/geopandas"},
+        {"label": "Docs", "url": "https://geopandas.org/en/stable/"}
+      ],
+      "credit": {"maintainer": "GeoPandas developers", "license": "BSD-3-Clause"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "shapely",
+      "title": "Shapely",
+      "category": "python-r",
+      "tags": ["python", "geometry", "geos"],
+      "description": "A Python library for creating and analyzing planar geometries, using GEOS for the operations. GeoPandas and many other Python tools call it.",
+      "links": [
+        {"label": "Homepage", "url": "https://shapely.readthedocs.io"},
+        {"label": "Source", "url": "https://github.com/shapely/shapely"},
+        {"label": "Docs", "url": "https://shapely.readthedocs.io/en/stable/"}
+      ],
+      "credit": {"maintainer": "Sean C. Gillies, Casper van der Wel, and Shapely contributors", "license": "BSD-3-Clause"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "rasterio",
+      "title": "Rasterio",
+      "category": "python-r",
+      "tags": ["python", "raster", "gdal"],
+      "description": "A Python library for reading and writing rasters through GDAL, using NumPy arrays. It is the usual way to open GeoTIFFs and other rasters in Python.",
+      "links": [
+        {"label": "Homepage", "url": "https://rasterio.readthedocs.io"},
+        {"label": "Source", "url": "https://github.com/rasterio/rasterio"},
+        {"label": "Docs", "url": "https://rasterio.readthedocs.io/en/stable/"}
+      ],
+      "credit": {"maintainer": "Rasterio contributors", "license": "BSD-3-Clause"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "xarray-rioxarray",
+      "title": "xarray and rioxarray",
+      "category": "python-r",
+      "tags": ["python", "raster", "multidimensional"],
+      "description": "xarray labels multi-dimensional arrays, and rioxarray adds coordinate reference systems and raster operations to those arrays. Together they are used for raster cubes such as climate grids and satellite time series.",
+      "links": [
+        {"label": "xarray homepage", "url": "https://xarray.dev"},
+        {"label": "xarray source", "url": "https://github.com/pydata/xarray"},
+        {"label": "xarray docs", "url": "https://docs.xarray.dev"},
+        {"label": "rioxarray source", "url": "https://github.com/vylor/rioxarray"},
+        {"label": "rioxarray docs", "url": "https://vylor.github.io/rioxarray"}
+      ],
+      "credit": {"maintainer": "xarray developers; rioxarray by Vylor", "license": "Apache-2.0 (both projects)"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "sf",
+      "title": "sf",
+      "category": "python-r",
+      "tags": ["r", "vector", "simple-features"],
+      "description": "An R package for vector data that follows the Simple Features standard, including reading, writing, and geometry operations. It is the main vector package in current R spatial work.",
+      "links": [
+        {"label": "Homepage", "url": "https://r-spatial.github.io/sf/"},
+        {"label": "Source", "url": "https://github.com/r-spatial/sf"},
+        {"label": "Docs", "url": "https://r-spatial.github.io/sf/reference/index.html"}
+      ],
+      "credit": {"maintainer": "Edzer Pebesma", "license": "GPL-2.0 or MIT (dual license, as stated in the package DESCRIPTION)"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "terra",
+      "title": "terra",
+      "category": "python-r",
+      "tags": ["r", "raster", "vector"],
+      "description": "An R package for raster and vector data, including rasters that are larger than memory. It is widely used for raster analysis in R.",
+      "links": [
+        {"label": "Homepage", "url": "https://rspatial.github.io/terra/"},
+        {"label": "Source", "url": "https://github.com/rspatial/terra"},
+        {"label": "Docs", "url": "https://rspatial.github.io/terra/reference/terra-package.html"}
+      ],
+      "credit": {"maintainer": "Robert J. Hijmans", "license": "GPL-3.0-or-later"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "osmnx",
+      "title": "OSMnx",
+      "category": "python-r",
+      "tags": ["python", "openstreetmap", "networks"],
+      "description": "A Python package that downloads OpenStreetMap streets, buildings, and other features and builds graphs for analysis. It is used to study street networks from OSM data.",
+      "links": [
+        {"label": "Homepage", "url": "https://osmnx.readthedocs.io"},
+        {"label": "Source", "url": "https://github.com/gboeing/osmnx"},
+        {"label": "Docs", "url": "https://osmnx.readthedocs.io/en/stable/"}
+      ],
+      "credit": {"maintainer": "Geoff Boeing", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "orfeo-toolbox",
+      "title": "Orfeo ToolBox",
+      "category": "remote-sensing",
+      "tags": ["imagery", "satellite", "processing"],
+      "description": "A library and applications for processing remote-sensing imagery, including calibration, segmentation, and classification. It is aimed at satellite and aerial images rather than general desktop mapping.",
+      "links": [
+        {"label": "Homepage", "url": "https://www.orfeo-toolbox.org"},
+        {"label": "Source", "url": "https://github.com/orfeotoolbox/OTB"},
+        {"label": "Cookbook", "url": "https://www.orfeo-toolbox.org/CookBook/"}
+      ],
+      "credit": {"maintainer": "Orfeo ToolBox project", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "snap",
+      "title": "SNAP",
+      "category": "remote-sensing",
+      "tags": ["esa", "sentinel", "sar"],
+      "description": "The Sentinel Application Platform engine for processing optical and radar satellite imagery from Sentinel and other missions. The snap-engine source is the processing core behind the SNAP desktop tools.",
+      "links": [
+        {"label": "Homepage", "url": "https://step.esa.int/main/download/snap-download/"},
+        {"label": "Source", "url": "https://github.com/senbox-org/snap-engine"},
+        {"label": "Docs", "url": "https://step.esa.int/main/doc/"}
+      ],
+      "credit": {"maintainer": "European Space Agency SNAP developers", "license": "GPL-3.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "open-data-cube",
+      "title": "Open Data Cube",
+      "category": "remote-sensing",
+      "tags": ["python", "satellite", "time-series"],
+      "description": "Python libraries for indexing and analyzing satellite imagery as an analysis-ready data cube. They are used to query many scenes by place and time instead of opening files one by one.",
+      "links": [
+        {"label": "Homepage", "url": "https://www.opendatacube.org"},
+        {"label": "Source", "url": "https://github.com/opendatacube/datacube-core"},
+        {"label": "Docs", "url": "https://opendatacube.readthedocs.io"}
+      ],
+      "credit": {"maintainer": "Open Data Cube contributors", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "stac-pystac",
+      "title": "STAC and pystac",
+      "category": "remote-sensing",
+      "tags": ["stac", "catalog", "python", "imagery"],
+      "description": "STAC is a specification for describing geospatial assets such as satellite scenes, and pystac is a Python library for reading and writing STAC catalogs. They give tools a shared way to find imagery.",
+      "links": [
+        {"label": "STAC homepage", "url": "https://stacspec.org"},
+        {"label": "STAC spec source", "url": "https://github.com/radiantearth/stac-spec"},
+        {"label": "pystac source", "url": "https://github.com/stac-utils/pystac"},
+        {"label": "pystac docs", "url": "https://pystac.readthedocs.io"}
+      ],
+      "credit": {"maintainer": "STAC community; pystac authors", "license": "Apache-2.0 (STAC specification and pystac)"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "opendronemap",
+      "title": "OpenDroneMap and WebODM",
+      "category": "photogrammetry",
+      "tags": ["drone", "orthophoto", "photogrammetry"],
+      "description": "OpenDroneMap turns overlapping aerial photos into orthophotos, point clouds, and 3D models. WebODM is the web application for running those jobs. Both repositories use AGPL-3.0.",
+      "links": [
+        {"label": "Homepage", "url": "https://www.opendronemap.org"},
+        {"label": "ODM source", "url": "https://github.com/OpenDroneMap/ODM"},
+        {"label": "WebODM source", "url": "https://github.com/WebODM/WebODM"},
+        {"label": "Docs", "url": "https://docs.opendronemap.org"}
+      ],
+      "credit": {"maintainer": "OpenDroneMap", "license": "AGPL-3.0 (ODM and WebODM)"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "pdal",
+      "title": "PDAL",
+      "category": "photogrammetry",
+      "tags": ["point-cloud", "lidar", "command-line"],
+      "description": "A library and command-line tools for translating and filtering point clouds. It is the point-cloud counterpart to GDAL for rasters and vectors.",
+      "links": [
+        {"label": "Homepage", "url": "https://pdal.io"},
+        {"label": "Source", "url": "https://github.com/PDAL/PDAL"},
+        {"label": "Docs", "url": "https://pdal.io/en/latest/"}
+      ],
+      "credit": {"maintainer": "Hobu, Inc.", "license": "BSD-3-Clause"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "cloudcompare",
+      "title": "CloudCompare",
+      "category": "photogrammetry",
+      "tags": ["point-cloud", "desktop", "lidar"],
+      "description": "A desktop program for viewing and comparing 3D point clouds and triangular meshes. It is used to inspect lidar surveys and measure differences between them.",
+      "links": [
+        {"label": "Homepage", "url": "https://www.cloudcompare.org"},
+        {"label": "Source", "url": "https://github.com/CloudCompare/CloudCompare"},
+        {"label": "Docs", "url": "https://github.com/CloudCompare/CloudCompare/blob/master/README.md"}
+      ],
+      "credit": {"maintainer": "CloudCompare contributors", "license": "GPL-2.0-or-later"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "alicevision",
+      "title": "AliceVision and Meshroom",
+      "category": "photogrammetry",
+      "tags": ["photogrammetry", "3d", "photos"],
+      "description": "AliceVision is a photogrammetry library, and Meshroom is the graphical application for building a 3D model from photographs. Both projects state MPL-2.0, and their COPYING files list third-party components under other terms.",
+      "links": [
+        {"label": "Homepage", "url": "https://alicevision.org"},
+        {"label": "AliceVision source", "url": "https://github.com/alicevision/AliceVision"},
+        {"label": "Meshroom source", "url": "https://github.com/alicevision/Meshroom"},
+        {"label": "Meshroom manual", "url": "https://meshroom-manual.readthedocs.io"}
+      ],
+      "credit": {"maintainer": "AliceVision contributors", "license": "MPL-2.0 (third-party components listed in COPYING use other terms)"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "potree",
+      "title": "Potree",
+      "category": "photogrammetry",
+      "tags": ["point-cloud", "web", "lidar"],
+      "description": "A web viewer for large point clouds. It streams an octree so the browser loads the points in view rather than the whole survey.",
+      "links": [
+        {"label": "Homepage", "url": "https://potree.org"},
+        {"label": "Source", "url": "https://github.com/potree/potree"},
+        {"label": "Example viewer", "url": "https://potree.github.io/potree/examples/viewer.html"}
+      ],
+      "credit": {"maintainer": "Markus Schütz", "license": "BSD-2-Clause"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "osrm",
+      "title": "OSRM",
+      "category": "routing",
+      "tags": ["routing", "openstreetmap", "driving"],
+      "description": "A routing engine for OpenStreetMap road data that computes shortest paths. It is built to answer driving directions quickly from a prepared street graph.",
+      "links": [
+        {"label": "Homepage", "url": "https://project-osrm.org"},
+        {"label": "Source", "url": "https://github.com/Project-OSRM/osrm-backend"},
+        {"label": "API docs", "url": "https://project-osrm.org/docs/v5.24.0/api/"},
+        {"label": "Demo map", "url": "https://map.project-osrm.org"}
+      ],
+      "credit": {"maintainer": "Project OSRM contributors", "license": "BSD-2-Clause"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "valhalla",
+      "title": "Valhalla",
+      "category": "routing",
+      "tags": ["routing", "openstreetmap", "isochrone"],
+      "description": "A routing engine for OpenStreetMap and other network data, with turn-by-turn directions, isochrones, and map matching. One data build can serve more than one travel mode.",
+      "links": [
+        {"label": "Homepage", "url": "https://valhalla.github.io/valhalla/"},
+        {"label": "Source", "url": "https://github.com/valhalla/valhalla"},
+        {"label": "Docs", "url": "https://valhalla.github.io/valhalla/api/"}
+      ],
+      "credit": {"maintainer": "Valhalla contributors", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "graphhopper",
+      "title": "GraphHopper",
+      "category": "routing",
+      "tags": ["routing", "java", "openstreetmap"],
+      "description": "A routing engine for OpenStreetMap and custom road networks, with a Java library and an HTTP API. It is used to compute routes on those networks.",
+      "links": [
+        {"label": "Homepage", "url": "https://www.graphhopper.com/open-source/"},
+        {"label": "Source", "url": "https://github.com/graphhopper/graphhopper"},
+        {"label": "Docs", "url": "https://docs.graphhopper.com/"},
+        {"label": "Maps demo", "url": "https://graphhopper.com/maps/"}
+      ],
+      "credit": {"maintainer": "GraphHopper GmbH", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "pgrouting",
+      "title": "pgRouting",
+      "category": "routing",
+      "tags": ["postgis", "sql", "routing"],
+      "description": "Routing functions inside PostgreSQL and PostGIS, so shortest paths and related network analysis stay in the database. It is used when the network is already stored in PostGIS.",
+      "links": [
+        {"label": "Homepage", "url": "https://pgrouting.org"},
+        {"label": "Source", "url": "https://github.com/pgRouting/pgrouting"},
+        {"label": "Docs", "url": "https://docs.pgrouting.org"}
+      ],
+      "credit": {"maintainer": "pgRouting developers", "license": "GPL-2.0-or-later"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "opentripplanner",
+      "title": "OpenTripPlanner",
+      "category": "routing",
+      "tags": ["transit", "gtfs", "routing"],
+      "description": "A multi-modal trip planner that combines street networks with public-transport schedules in GTFS. It is used for transit directions rather than driving-only routing.",
+      "links": [
+        {"label": "Homepage", "url": "https://www.opentripplanner.org"},
+        {"label": "Source", "url": "https://github.com/opentripplanner/OpenTripPlanner"},
+        {"label": "Docs", "url": "https://docs.opentripplanner.org"}
+      ],
+      "credit": {"maintainer": "OpenTripPlanner contributors", "license": "LGPL-3.0-or-later"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "tippecanoe",
+      "title": "tippecanoe",
+      "category": "vector-tiles",
+      "tags": ["vector-tiles", "geojson", "command-line"],
+      "description": "A command-line tool that builds vector tiles from large GeoJSON, FlatGeobuf, or CSV collections. It turns a big vector dataset into tiles a web map can draw at many zooms.",
+      "links": [
+        {"label": "Source", "url": "https://github.com/felt/tippecanoe"},
+        {"label": "Docs", "url": "https://github.com/felt/tippecanoe/blob/main/README.md"}
+      ],
+      "credit": {"maintainer": "Erica Fischer at Felt", "license": "BSD-2-Clause"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "pmtiles",
+      "title": "PMTiles",
+      "category": "vector-tiles",
+      "tags": ["pmtiles", "archive", "tiles"],
+      "description": "A single-file archive for a pyramid of map tiles, so a map can be hosted on static storage without a tile server. go-pmtiles is the reference reader and writer.",
+      "links": [
+        {"label": "Homepage", "url": "https://docs.protomaps.com/pmtiles/"},
+        {"label": "Source", "url": "https://github.com/protomaps/go-pmtiles"},
+        {"label": "Docs", "url": "https://docs.protomaps.com/pmtiles/"},
+        {"label": "Example map", "url": "https://maps.protomaps.com"}
+      ],
+      "credit": {"maintainer": "Protomaps", "license": "BSD-3-Clause"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "planetiler",
+      "title": "Planetiler",
+      "category": "vector-tiles",
+      "tags": ["vector-tiles", "openstreetmap", "planet"],
+      "description": "A program that builds a vector-tile map of the world from OpenStreetMap and other sources on one machine. It writes MBTiles or PMTiles that a tile server or a static host can serve.",
+      "links": [
+        {"label": "Source", "url": "https://github.com/onthegomap/planetiler"},
+        {"label": "Docs", "url": "https://github.com/onthegomap/planetiler/blob/main/README.md"}
+      ],
+      "credit": {"maintainer": "onthegomap", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "openmaptiles",
+      "title": "OpenMapTiles",
+      "category": "vector-tiles",
+      "tags": ["basemap", "schema", "openstreetmap"],
+      "description": "An open schema and toolchain for a worldwide vector basemap built mainly from OpenStreetMap. The code in the repository is BSD-3-Clause; tiles produced from OpenStreetMap also follow the ODbL.",
+      "links": [
+        {"label": "Homepage", "url": "https://openmaptiles.org"},
+        {"label": "Source", "url": "https://github.com/openmaptiles/openmaptiles"},
+        {"label": "Docs", "url": "https://openmaptiles.org/docs/"}
+      ],
+      "credit": {"maintainer": "MapTiler and OpenMapTiles contributors", "license": "BSD-3-Clause for the repository code; output tiles follow source-data licenses, including ODbL for OpenStreetMap"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "mapnik",
+      "title": "Mapnik",
+      "category": "vector-tiles",
+      "tags": ["rendering", "tiles", "cartography"],
+      "description": "A C++ toolkit that renders maps from spatial data and stylesheets, including raster tiles. Tile pipelines call it to turn data into map images.",
+      "links": [
+        {"label": "Homepage", "url": "https://mapnik.org"},
+        {"label": "Source", "url": "https://github.com/mapnik/mapnik"},
+        {"label": "Docs", "url": "https://github.com/mapnik/mapnik/wiki"}
+      ],
+      "credit": {"maintainer": "Mapnik contributors", "license": "LGPL-2.1"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "openstreetmap",
+      "title": "OpenStreetMap",
+      "category": "data-sources",
+      "tags": ["open-data", "streets", "crowdsourced"],
+      "description": "A global map database that volunteers edit and that the project publishes as open data. The map data is the resource; the website is one way to view and edit it.",
+      "links": [
+        {"label": "Homepage", "url": "https://www.openstreetmap.org"},
+        {"label": "Website source", "url": "https://github.com/openstreetmap/openstreetmap-website"},
+        {"label": "Copyright and license", "url": "https://www.openstreetmap.org/copyright"}
+      ],
+      "credit": {"maintainer": "OpenStreetMap contributors, with the database published by the OpenStreetMap Foundation", "license": "Map data: Open Database License (ODbL) 1.0. Website code: GPL-2.0. Documentation: CC BY-SA 2.0."},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "overture-maps",
+      "title": "Overture Maps",
+      "category": "data-sources",
+      "tags": ["open-data", "buildings", "transportation"],
+      "description": "Combined open map datasets published by the Overture Maps Foundation, including buildings, transportation, places, and divisions. The license is not one license for every theme.",
+      "links": [
+        {"label": "Homepage", "url": "https://overturemaps.org"},
+        {"label": "Schema source", "url": "https://github.com/OvertureMaps/schema"},
+        {"label": "Docs", "url": "https://docs.overturemaps.org"},
+        {"label": "Explorer", "url": "https://explore.overturemaps.org"}
+      ],
+      "credit": {"maintainer": "Overture Maps Foundation", "license": "Mixed by theme. Several themes derived from OpenStreetMap are ODbL 1.0. Other sources include CDLA-Permissive-2.0. The attribution page lists each theme."},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "natural-earth",
+      "title": "Natural Earth",
+      "category": "data-sources",
+      "tags": ["public-domain", "cartography", "basemap"],
+      "description": "Vector and raster map data at world and regional scales, made for small-scale and medium-scale cartography. The natural-earth-vector repository states that the data is in the public domain.",
+      "links": [
+        {"label": "Homepage", "url": "https://www.naturalearthdata.com"},
+        {"label": "Vector source", "url": "https://github.com/nvkelso/natural-earth-vector"},
+        {"label": "Downloads", "url": "https://www.naturalearthdata.com/downloads/"}
+      ],
+      "credit": {"maintainer": "Natural Earth contributors", "license": "Public domain (as stated in the vector repository LICENSE.md)"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "torchgeo",
+      "title": "TorchGeo",
+      "category": "geo-ai",
+      "tags": ["pytorch", "imagery", "deep-learning"],
+      "description": "A PyTorch library of datasets, samplers, transforms, and pretrained models for geospatial imagery. It connects remote-sensing data with ordinary PyTorch training loops.",
+      "links": [
+        {"label": "Homepage", "url": "https://torchgeo.org"},
+        {"label": "Source", "url": "https://github.com/torchgeo/torchgeo"},
+        {"label": "Docs", "url": "https://docs.torchgeo.org/en/stable/"}
+      ],
+      "credit": {"maintainer": "TorchGeo contributors", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "samgeo",
+      "title": "SamGeo",
+      "category": "geo-ai",
+      "tags": ["sam", "segmentation", "python"],
+      "description": "A Python package that runs Segment Anything models on geospatial imagery and can write the result as vectors. The package README credits the earlier segment-anything-eo work it was adapted from.",
+      "links": [
+        {"label": "Homepage", "url": "https://samgeo.gishub.org"},
+        {"label": "Source", "url": "https://github.com/opengeos/segment-geospatial"},
+        {"label": "Docs", "url": "https://samgeo.gishub.org"}
+      ],
+      "credit": {"maintainer": "Qiusheng Wu and Lucas Osco (opengeos); original approach from Aliaksandr Hancharenka", "license": "MIT"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "terratorch",
+      "title": "TerraTorch",
+      "category": "geo-ai",
+      "tags": ["pytorch", "fine-tuning", "foundation-models"],
+      "description": "A PyTorch library, built with PyTorch Lightning and TorchGeo, for fine-tuning and running pretrained geospatial models. The repository says TerraTorch does not host the models, and that users must check each model's own license.",
+      "links": [
+        {"label": "Source", "url": "https://github.com/torchgeo/terratorch"},
+        {"label": "Docs", "url": "https://torchgeo.github.io/terratorch/"}
+      ],
+      "credit": {"maintainer": "TerraTorch contributors", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    },
+    {
+      "id": "raster-vision",
+      "title": "Raster Vision",
+      "category": "geo-ai",
+      "tags": ["pytorch", "detection", "segmentation"],
+      "description": "A Python library for training computer-vision models on satellite, aerial, and other large images. The repository documents chip classification, object detection, and semantic segmentation with PyTorch.",
+      "links": [
+        {"label": "Homepage", "url": "https://docs.rastervision.io"},
+        {"label": "Source", "url": "https://github.com/azavea/raster-vision"},
+        {"label": "Docs", "url": "https://docs.rastervision.io/en/stable/"}
+      ],
+      "credit": {"maintainer": "Azavea", "license": "Apache-2.0"},
+      "added": "2026-12-08"
+    }
+  ]
+}
