@@ -1,0 +1,1238 @@
+{
+ "id": "huliaipole",
+ "name": "Huliaipole direction",
+ "as_of": "2026-12-09",
+ "newest_allowed": "2026-12-06",
+ "newest_shown": "2026-12-06",
+ "ua_direction": "ua-huliaipole",
+ "sector_ids": [
+  "ru-vostok",
+  "ua-huliaipole"
+ ],
+ "roots": {
+  "ru": [
+   "ru-vostok"
+  ],
+  "ua": [
+   "ua-south-grp"
+  ]
+ },
+ "units": {
+  "ru-104aar": {
+   "id": "ru-104aar",
+   "name": "104th Guards Air Assault Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "airassault",
+   "aliases": [
+    "104th AAR"
+   ],
+   "parent": "ru-76aad",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-104aar",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-76aad",
+     "note": "Reinforcement: the 76th Air Assault Division \"likely\" operates with 1-2 consolidated tactical groups, \"likely\" its 104th and/or 234th regiments."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-114mrr": {
+   "id": "ru-114mrr",
+   "name": "114th Guards Motorized Rifle Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "114th MRR"
+   ],
+   "parent": "ru-127mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-114mrr",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-127mrd",
+     "note": "Mashovets lists the 127th MRD (114th, 143rd, 394th MRR, 218th TR, 872nd SPAR) with the 5th CAA's main forces in the Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-120nid": {
+   "id": "ru-120nid",
+   "name": "120th Naval Infantry Division",
+   "side": "ru",
+   "echelon": "division",
+   "type": "naval",
+   "aliases": [
+    "120th Marine Division"
+   ],
+   "parent": "ru-vostok",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-120nid",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-vostok",
+     "note": "Mashovets: parts and units of the 120th Naval Infantry Division were introduced into battle (wording does not fix the direction; listed in the Huliaipole review)."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-127mrd": {
+   "id": "ru-127mrd",
+   "name": "127th Motorized Rifle Division",
+   "side": "ru",
+   "echelon": "division",
+   "type": "mot",
+   "aliases": [
+    "127th MRD"
+   ],
+   "parent": "ru-5caa",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-114mrr",
+    "ru-143mrr",
+    "ru-218tr",
+    "ru-394mrr",
+    "ru-872spar"
+   ],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-143mrr": {
+   "id": "ru-143mrr",
+   "name": "143rd Motorized Rifle Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "143rd MRR"
+   ],
+   "parent": "ru-127mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-143mrr",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-127mrd",
+     "note": "Listed with the 127th MRD, 5th CAA, Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-14sof": {
+   "id": "ru-14sof",
+   "name": "14th Separate Special Purpose (Spetsnaz) Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "sof",
+   "aliases": [
+    "14th SSPB"
+   ],
+   "parent": "ru-vostok",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-14sof",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-vostok",
+     "note": "Eastern Military District asset; \"likely\" operating in the 5th and 35th CAA sectors with most of its forces."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-165ab": {
+   "id": "ru-165ab",
+   "name": "165th Artillery Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "art",
+   "aliases": [
+    "165th AB"
+   ],
+   "parent": "ru-35caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-165ab",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-35caa",
+     "note": "Listed with the 35th CAA, Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-218tr": {
+   "id": "ru-218tr",
+   "name": "218th Tank Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "armor",
+   "aliases": [
+    "218th TR"
+   ],
+   "parent": "ru-127mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-218tr",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-127mrd",
+     "note": "Listed with the 127th MRD, 5th CAA, Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-234aar": {
+   "id": "ru-234aar",
+   "name": "234th Guards Air Assault Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "airassault",
+   "aliases": [
+    "234th AAR"
+   ],
+   "parent": "ru-76aad",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-234aar",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-76aad",
+     "note": "Reinforcement: \"likely\" the 104th and/or 234th regiment of the 76th Air Assault Division."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-29caa": {
+   "id": "ru-29caa",
+   "name": "29th Combined Arms Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "29th CAA"
+   ],
+   "parent": "ru-vostok",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-36smrb"
+   ],
+   "last_reported": "2026-11-17",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-305ab": {
+   "id": "ru-305ab",
+   "name": "305th Artillery Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "art",
+   "aliases": [
+    "305th AB"
+   ],
+   "parent": "ru-5caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-305ab",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-5caa",
+     "note": "Listed with the 5th CAA, Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-338rab": {
+   "id": "ru-338rab",
+   "name": "338th Guards Rocket Artillery Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "rocket",
+   "aliases": [
+    "338th RAB"
+   ],
+   "parent": "ru-vostok",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-338rab",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-vostok",
+     "note": "Eastern Military District asset; \"likely\" operating in favour of the 5th and 35th CAAs."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-35caa": {
+   "id": "ru-35caa",
+   "name": "35th Combined Arms Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "35th CAA"
+   ],
+   "parent": "ru-vostok",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-165ab",
+    "ru-38smrb",
+    "ru-64smrb",
+    "ru-69scb"
+   ],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-36smrb": {
+   "id": "ru-36smrb",
+   "name": "36th Guards Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "36th SMRB"
+   ],
+   "parent": "ru-29caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "vd1117-36",
+     "date": "2026-11-17",
+     "group": "russia_official",
+     "source": "VD1117",
+     "grade": "C",
+     "claimed_parent": "ru-29caa",
+     "note": "Russian MoD claim: Zalivnoye (Zaporizhzhia region, right bank of the Verkhnia Tersa) taken by the 36th SMRB of the 29th Army, Vostok group. Unconfirmed by Ukraine."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-17",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-38smrb": {
+   "id": "ru-38smrb",
+   "name": "38th Guards Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "38th SMRB"
+   ],
+   "parent": "ru-35caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-38smrb",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-35caa",
+     "note": "Listed with the 35th CAA's main forces; Mashovets adds that part of the 38th brigade was \"possibly\" returned from the Oleksandrivka direction in November."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-394mrr": {
+   "id": "ru-394mrr",
+   "name": "394th Guards Motorized Rifle Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "394th MRR"
+   ],
+   "parent": "ru-127mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-394mrr",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-127mrd",
+     "note": "Listed with the 127th MRD, 5th CAA, Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-40nib": {
+   "id": "ru-40nib",
+   "name": "40th Separate Naval Infantry Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "naval",
+   "aliases": [
+    "40th SMB"
+   ],
+   "parent": "ru-vostok",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-40nib",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Reinforcement with main forces, \"likely\" in the 35th CAA sector; Mashovets lists a naval infantry battalion, an air assault battalion, a reconnaissance battalion and a self-propelled artillery battalion."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-50usb": {
+   "id": "ru-50usb",
+   "name": "50th Separate Unmanned Systems Brigade \"Varyag\"",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "uav",
+   "aliases": [
+    "50th USB"
+   ],
+   "parent": "ru-vostok",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-50usb",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-vostok",
+     "note": "Reinforcement from the Supreme Command reserve: \"likely\" operating in the 5th and 35th CAA sectors with part of its forces."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-57smrb": {
+   "id": "ru-57smrb",
+   "name": "57th Guards Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "57th SMRB"
+   ],
+   "parent": "ru-5caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-57smrb",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-5caa",
+     "note": "Listed with the 5th CAA's main forces, Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-5caa": {
+   "id": "ru-5caa",
+   "name": "5th Combined Arms Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "5th CAA"
+   ],
+   "parent": "ru-vostok",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-127mrd",
+    "ru-305ab",
+    "ru-57smrb",
+    "ru-60smrb"
+   ],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-60smrb": {
+   "id": "ru-60smrb",
+   "name": "60th Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "60th SMRB"
+   ],
+   "parent": "ru-5caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-60smrb",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-5caa",
+     "note": "Listed with the 5th CAA's main forces, Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-64smrb": {
+   "id": "ru-64smrb",
+   "name": "64th Guards Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "64th SMRB"
+   ],
+   "parent": "ru-35caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-64smrb",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-35caa",
+     "note": "Listed with the 35th CAA's main forces, Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-69scb": {
+   "id": "ru-69scb",
+   "name": "69th Separate Covering Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "69th SCB"
+   ],
+   "parent": "ru-35caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-69scb",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-35caa",
+     "note": "Listed with the 35th CAA; Mashovets says it was returned from the Oleksandrivka direction in November."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-76aad": {
+   "id": "ru-76aad",
+   "name": "76th Guards Air Assault Division (VDV)",
+   "side": "ru",
+   "echelon": "division",
+   "type": "airassault",
+   "aliases": [
+    "76th AAD"
+   ],
+   "parent": "ru-vostok",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-104aar",
+    "ru-234aar"
+   ],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-872spar": {
+   "id": "ru-872spar",
+   "name": "872nd Self-Propelled Artillery Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "sp_art",
+   "aliases": [
+    "872nd SPAR"
+   ],
+   "parent": "ru-127mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz30-ru-872spar",
+     "date": "2026-11-29",
+     "group": "ukraine_milblogger",
+     "source": "MZ1130",
+     "grade": "D",
+     "claimed_parent": "ru-127mrd",
+     "note": "Listed with the 127th MRD, 5th CAA, Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-vostok": {
+   "id": "ru-vostok",
+   "name": "Vostok (East) Group of Forces",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "GoF East",
+    "Восток"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-29caa",
+    "ru-35caa",
+    "ru-5caa",
+    "ru-120nid",
+    "ru-76aad",
+    "ru-14sof",
+    "ru-338rab",
+    "ru-40nib",
+    "ru-50usb"
+   ],
+   "last_reported": "2026-11-29",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ua-102obrtro": {
+   "id": "ua-102obrtro",
+   "name": "102nd Separate Territorial Defence Brigade",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "inf",
+   "aliases": [
+    "102nd TDF"
+   ],
+   "parent": "ua-south-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "nv0923-102",
+     "date": "2026-09-23",
+     "group": "ukraine_milblogger",
+     "source": "NV0923",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "DeepState's Pohorilyi describes problems in the sectors of the 102nd and 108th territorial defence brigades near Huliaipole."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-09-23",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ua-108obrtro": {
+   "id": "ua-108obrtro",
+   "name": "108th Separate Territorial Defence Brigade",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "inf",
+   "aliases": [
+    "108th TDF"
+   ],
+   "parent": "ua-south-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "nv0923-108",
+     "date": "2026-09-23",
+     "group": "ukraine_milblogger",
+     "source": "NV0923",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "DeepState's Pohorilyi: the 108th TDF brigade's sector near Huliaipole (problems reported)."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-09-23",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ua-225osp": {
+   "id": "ua-225osp",
+   "name": "225th Separate Assault Regiment",
+   "side": "ua",
+   "echelon": "regiment",
+   "type": "inf",
+   "aliases": [
+    "225th OShP"
+   ],
+   "parent": "ua-7rrc",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "up1110-225",
+     "date": "2026-11-10",
+     "group": "ukraine_official",
+     "source": "UP1110",
+     "grade": "C",
+     "claimed_parent": "ua-7rrc",
+     "note": "Lasiichuk names the 225th regiment (the interviewer calls it the 225th assault battalion before the corps arrived; now a regiment)."
+    },
+    {
+     "id": "mil0926-225",
+     "date": "2026-09-26",
+     "group": "ukraine_official",
+     "source": "MIL0926",
+     "grade": "C",
+     "claimed_parent": "ua-7rrc",
+     "note": "Named among units under the 7th Corps' operational control on the Huliaipole direction."
+    },
+    {
+     "id": "nv0923-225",
+     "date": "2026-09-23",
+     "group": "ukraine_milblogger",
+     "source": "NV0923",
+     "grade": "D",
+     "claimed_parent": "ua-7rrc",
+     "note": "DeepState's Pohorilyi: units of the 225th are stabilising the situation near Huliaipole under the 7th Corps."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-10",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_milblogger",
+    "ukraine_official"
+   ]
+  },
+  "ua-31ombr": {
+   "id": "ua-31ombr",
+   "name": "31st Separate Mechanized Brigade",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [
+    "31st Mech"
+   ],
+   "parent": "ua-south-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "vd1117-31",
+     "date": "2026-11-17",
+     "group": "russia_official",
+     "source": "VD1117",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim: the Ukrainian 31st Mechanized Brigade defended Zalivnoye and lost more than a platoon (Russian loss claims, unverified)."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-17",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ua-33ombr": {
+   "id": "ua-33ombr",
+   "name": "33rd Separate Mechanized Brigade",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [
+    "33rd Brigade"
+   ],
+   "parent": "ua-south-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "nv0923-33",
+     "date": "2026-09-23",
+     "group": "ukraine_milblogger",
+     "source": "NV0923",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "DeepState's Pohorilyi mentions the 33rd brigade near Huliaipole."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-09-23",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ua-5oshbr": {
+   "id": "ua-5oshbr",
+   "name": "5th Separate Assault Kyiv Brigade",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "inf",
+   "aliases": [
+    "5th Assault Brigade"
+   ],
+   "parent": "ua-7rrc",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "up1110-5",
+     "date": "2026-11-10",
+     "group": "ukraine_official",
+     "source": "UP1110",
+     "grade": "C",
+     "claimed_parent": "ua-7rrc",
+     "note": "Lasiichuk: \"my assault component is the 5th and 92nd assault brigades and the 225th regiment\"."
+    },
+    {
+     "id": "mil0926-5",
+     "date": "2026-09-26",
+     "group": "ukraine_official",
+     "source": "MIL0926",
+     "grade": "C",
+     "claimed_parent": "ua-7rrc",
+     "note": "Named among units under the 7th Corps' operational control on the Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-10",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-7rrc": {
+   "id": "ua-7rrc",
+   "name": "7th Rapid Reaction Corps (Air Assault Forces)",
+   "side": "ua",
+   "echelon": "corps",
+   "type": "airassault",
+   "aliases": [
+    "7th Corps DShV",
+    "7 корпус ДШВ"
+   ],
+   "parent": "ua-south-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "riam1206-7",
+     "date": "2026-12-06",
+     "group": "ukraine_official",
+     "source": "RIAM1206",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Zaporizhzhia city awards troops of ten brigades and regiments that hold the Huliaipole direction under the command of the 7th Air Assault Corps (units not named)."
+    },
+    {
+     "id": "isw1203-7",
+     "date": "2026-12-03",
+     "group": "ukraine_official",
+     "source": "ISW1203",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "ISW: 7th Rapid Reaction Corps spokesperson Col. Volodymyr Polevyi on Russian losses in a recent mechanized assault in the Hulyaipole direction."
+    },
+    {
+     "id": "isw1112-7",
+     "date": "2026-11-12",
+     "group": "ukraine_official",
+     "source": "ISW1112",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "ISW: the Ukrainian 7th Corps reported striking a Russian drone launch site in occupied Huliaipole."
+    },
+    {
+     "id": "up1110-7",
+     "date": "2026-11-10",
+     "group": "ukraine_official",
+     "source": "UP1110",
+     "grade": "C",
+     "claimed_parent": "ua-south-grp",
+     "note": "Corps commander Lasiichuk: the corps HQ has been on the Huliaipole direction for several months, commanding brigades that are not its own."
+    },
+    {
+     "id": "mil0926-7",
+     "date": "2026-09-26",
+     "group": "ukraine_official",
+     "source": "MIL0926",
+     "grade": "C",
+     "claimed_parent": "ua-south-grp",
+     "note": "The 7th Rapid Reaction Corps of the Air Assault Forces began operating on the Huliaipole direction."
+    }
+   ],
+   "children": [
+    "ua-5oshbr",
+    "ua-92oshbr",
+    "ua-225osp"
+   ],
+   "last_reported": "2026-12-06",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-82odshbr": {
+   "id": "ua-82odshbr",
+   "name": "82nd Separate Air Assault Brigade",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "airassault",
+   "aliases": [
+    "82nd ODShBr"
+   ],
+   "parent": "ua-south-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "vd1117-82",
+     "date": "2026-11-17",
+     "group": "russia_milblogger",
+     "source": "VD1117",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "War correspondent Aleksandr Kots (cited by Voennoe Delo): the Ukrainian 82nd Air Assault Brigade faced Russian forces near Tersianka."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-17",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "russia_milblogger"
+   ]
+  },
+  "ua-92oshbr": {
+   "id": "ua-92oshbr",
+   "name": "92nd Separate Assault Brigade (named after Ivan Sirko)",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "inf",
+   "aliases": [
+    "92nd Assault Brigade"
+   ],
+   "parent": "ua-7rrc",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "up1110-92",
+     "date": "2026-11-10",
+     "group": "ukraine_official",
+     "source": "UP1110",
+     "grade": "C",
+     "claimed_parent": "ua-7rrc",
+     "note": "Lasiichuk names the 92nd assault brigade in the corps' assault component."
+    },
+    {
+     "id": "mil0926-92",
+     "date": "2026-09-26",
+     "group": "ukraine_official",
+     "source": "MIL0926",
+     "grade": "C",
+     "claimed_parent": "ua-7rrc",
+     "note": "Named among units under the 7th Corps' operational control on the Huliaipole direction."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-10",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-south-grp": {
+   "id": "ua-south-grp",
+   "name": "\"South\" Group of Forces",
+   "side": "ua",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "ОСУВ Південь"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ua-7rrc",
+    "ua-102obrtro",
+    "ua-108obrtro",
+    "ua-31ombr",
+    "ua-33ombr",
+    "ua-82odshbr"
+   ],
+   "last_reported": "2026-12-06",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  }
+ },
+ "disagreements": [
+  {
+   "kind": "hedged",
+   "unit": "ru-76aad",
+   "sightings": [
+    "mz30-ru-104aar",
+    "mz30-ru-234aar"
+   ],
+   "text": "76th Air Assault Division: Mashovets says it \"likely\" operates with 1-2 tactical groups from the 104th \"and/or\" 234th regiments - not confirmed which."
+  },
+  {
+   "kind": "placement",
+   "unit": "ru-120nid",
+   "sightings": [
+    "mz30-ru-120nid"
+   ],
+   "text": "120th Naval Infantry Division: introduced into battle per Mashovets, but his wording does not fix whether in the Huliaipole or the Oleksandrivka direction."
+  },
+  {
+   "kind": "echelon",
+   "unit": "ua-225osp",
+   "sightings": [
+    "up1110-225"
+   ],
+   "text": "225th: called an assault battalion before the 7th Corps arrived (Ukrainska Pravda interviewer) and a regiment by the corps commander and Militarnyi; shown as a regiment."
+  }
+ ],
+ "counts_by_group": {
+  "russia_milblogger": 1,
+  "russia_official": 2,
+  "ukraine_milblogger": 23,
+  "ukraine_official": 11
+ },
+ "counts_by_side": {
+  "ru": 20,
+  "ua": 17
+ },
+ "held": {
+  "ua": 2
+ },
+ "gaps": [
+  "Only six Ukrainian formations are named; the Zaporizhzhia city award (6 Dec) speaks of ten brigades and regiments under the 7th Corps without naming them.",
+  "Russian MoD capture claims for the Vostok group name units only for some villages; Russian milblogger reporting was limited to one war correspondent remark.",
+  "No geolocated footage (grade A) write-ups by named geolocators were found for this pilot."
+ ],
+ "sources": {
+  "ISW1112": {
+   "publisher": "Institute for the Study of War (text)",
+   "title": "Russian Offensive Campaign Assessment, November 12, 2026",
+   "date": "2026-11-12",
+   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-12-2026/",
+   "claimant": "ISW relaying the Ukrainian 7th Corps"
+  },
+  "ISW1203": {
+   "publisher": "Institute for the Study of War (text)",
+   "title": "Russian Offensive Campaign Assessment, December 3, 2026",
+   "date": "2026-12-03",
+   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-3-2026/",
+   "claimant": "ISW relaying the Ukrainian 7th Corps spokesperson"
+  },
+  "MIL0926": {
+   "publisher": "Militarnyi",
+   "title": "The 7th Corps of the Air Assault Forces has entered the Huliaipole direction",
+   "date": "2026-09-26",
+   "url": "https://militarnyi.com/uk/news/7-j-korpus-dshv-zajshov-na-gulyajpilskyj-napryamok/",
+   "claimant": "Ukrainian 7th Rapid Reaction Corps (Air Assault Forces)"
+  },
+  "MZ1130": {
+   "publisher": "Tverezo (Kostiantyn Mashovets)",
+   "title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+   "date": "2026-12-01",
+   "url": "https://tverezo.net/news-from-the-fronts-30-11-2026/",
+   "claimant": "Kostiantyn Mashovets (Ukrainian military observer)"
+  },
+  "NV0923": {
+   "publisher": "NV (quoting DeepState's Roman Pohorilyi)",
+   "title": "Fighting near Huliaipole, Orikhiv and Dobropillia - DeepState on the situation",
+   "date": "2026-09-23",
+   "url": "https://nv.ua/ukr/ukraine/events/boji-v-rayoni-gulyaypolya-orihova-ta-dobropillya-u-deepstate-rozpovili-pro-situaciyu-50643653.html",
+   "claimant": "DeepState (Ukrainian monitoring project) - text statement"
+  },
+  "RIAM1206": {
+   "publisher": "RIA-Pivden",
+   "title": "Zaporizhzhia honours troops of ten brigades and regiments holding the Huliaipole direction",
+   "date": "2026-12-06",
+   "url": "https://ria-m.tv/ua/news/419973/u-zaporijji-nagorodili-viyskovih-desyati-brigad-i-polkiv-yaki-trimayut-oboronu-na-gulyaypilskomu-napryamku.html",
+   "claimant": "Zaporizhzhia City Council (awards)"
+  },
+  "UP1110": {
+   "publisher": "Ukrainska Pravda",
+   "title": "Interview: 7th Air Assault Corps commander Yevhen Lasiichuk",
+   "date": "2026-11-10",
+   "url": "https://www.pravda.com.ua/articles/2026/11/10/8061990/",
+   "claimant": "Yevhen Lasiichuk, commander of the Ukrainian 7th Corps"
+  },
+  "VD1117": {
+   "publisher": "Voennoe Delo",
+   "title": "Important line taken: what changed after the capture of Zalivnoye",
+   "date": "2026-11-17",
+   "url": "https://voennoedelo.com/posts/id91940-vazhnyj-rubezh-vzjat-chto-izmenilos-posle-osvobozhdenija-zalivnogo",
+   "claimant": "Russian MoD (via Voennoe Delo); war correspondent Aleksandr Kots"
+  }
+ }
+}

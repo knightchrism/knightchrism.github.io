@@ -1,0 +1,51 @@
+{
+ "as_of": "2026-12-09",
+ "newest_allowed": "2026-12-06",
+ "hold_hours": 72,
+ "buffer_km": 30,
+ "sectors": [
+  {
+   "id": "pokrovsk",
+   "name": "Pokrovsk direction (incl. Dobropillia)",
+   "file": "orbat_pokrovsk.json",
+   "sector_ids": [
+    "ru-tsentr",
+    "ua-pokrovsk"
+   ],
+   "ua_direction": "ua-pokrovsk",
+   "units": {
+    "ru": 29,
+    "ua": 6
+   },
+   "sightings": 30,
+   "held": {
+    "ru": 1,
+    "ua": 2
+   },
+   "newest_shown": "2026-12-04"
+  },
+  {
+   "id": "huliaipole",
+   "name": "Huliaipole direction",
+   "file": "orbat_huliaipole.json",
+   "sector_ids": [
+    "ru-vostok",
+    "ua-huliaipole"
+   ],
+   "ua_direction": "ua-huliaipole",
+   "units": {
+    "ru": 26,
+    "ua": 10
+   },
+   "sightings": 37,
+   "held": {
+    "ua": 2
+   },
+   "newest_shown": "2026-12-06"
+  }
+ ],
+ "coming": "More sectors coming: the pilot covers two Ukrainian General Staff directions.",
+ "method": "methodology.html#orbat",
+ "sources_total": 12,
+ "outside_pilot": 2
+}

@@ -1,0 +1,299 @@
+{
+"_about": "Gazetteer subset for scripts/orbat/build_orbat.py: OpenStreetMap place nodes (ODbL, (c) OpenStreetMap contributors) for the settlement names used in sightings.py. Used only to assign a sighting to a SECTOR; coordinates are never written to layers/orbat/.",
+"places": {
+"Bilytske": [
+{
+"lon": 37.1765,
+"lat": 48.4078,
+"kind": "town",
+"uk": "Білицьке"
+}
+],
+"Blakytne": [
+{
+"lon": 35.6602,
+"lat": 47.7221,
+"kind": "village",
+"uk": "Блакитне"
+},
+{
+"lon": 33.4359,
+"lat": 47.4081,
+"kind": "village",
+"uk": "Блакитне"
+}
+],
+"Dobropillia": [
+{
+"lon": 37.0485,
+"lat": 48.4213,
+"kind": "village",
+"uk": "Добропілля"
+},
+{
+"lon": 36.1921,
+"lat": 47.7857,
+"kind": "village",
+"uk": "Добропілля"
+},
+{
+"lon": 37.0903,
+"lat": 48.4683,
+"kind": "town",
+"uk": "Добропілля"
+}
+],
+"Huliaipole": [
+{
+"lon": 33.4552,
+"lat": 49.2829,
+"kind": "village",
+"uk": "Гуляйполе"
+},
+{
+"lon": 34.1486,
+"lat": 48.1233,
+"kind": "village",
+"uk": "Гуляйполе"
+},
+{
+"lon": 36.2657,
+"lat": 47.6655,
+"kind": "town",
+"uk": "Гуляйполе"
+}
+],
+"Myrne": [
+{
+"lon": 36.7065,
+"lat": 47.9856,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 37.0084,
+"lat": 48.3656,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 37.9286,
+"lat": 49.0686,
+"kind": "hamlet",
+"uk": "Мирне"
+},
+{
+"lon": 37.3789,
+"lat": 48.3373,
+"kind": "hamlet",
+"uk": "Мирне"
+},
+{
+"lon": 37.7344,
+"lat": 47.4242,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 37.5425,
+"lat": 48.8613,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 35.4563,
+"lat": 49.5326,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 34.1342,
+"lat": 49.4813,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 37.4632,
+"lat": 49.3555,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 34.2253,
+"lat": 49.2678,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 36.2109,
+"lat": 48.9856,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 35.1807,
+"lat": 48.6801,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 33.6089,
+"lat": 48.3848,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 34.2746,
+"lat": 48.323,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 35.6809,
+"lat": 48.1871,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 34.5109,
+"lat": 48.0637,
+"kind": "hamlet",
+"uk": "Мирне"
+},
+{
+"lon": 33.0099,
+"lat": 47.7008,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 36.116,
+"lat": 47.5774,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 35.5992,
+"lat": 47.4727,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 37.1238,
+"lat": 47.4271,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 35.7101,
+"lat": 47.35,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 35.4405,
+"lat": 46.9465,
+"kind": "town",
+"uk": "Мирне"
+},
+{
+"lon": 35.2623,
+"lat": 46.7146,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 33.1794,
+"lat": 46.3894,
+"kind": "village",
+"uk": "Мирне"
+},
+{
+"lon": 36.3879,
+"lat": 48.8645,
+"kind": "hamlet",
+"uk": "Мирне"
+},
+{
+"lon": 33.3783,
+"lat": 49.2267,
+"kind": "village",
+"uk": "Мирне"
+}
+],
+"Odarivka": [
+{
+"lon": 34.4092,
+"lat": 48.3265,
+"kind": "village",
+"uk": "Одарівка"
+},
+{
+"lon": 35.6222,
+"lat": 47.7092,
+"kind": "village",
+"uk": "Одарівка"
+}
+],
+"Petrivske": [
+{
+"lon": 36.8648,
+"lat": 48.3836,
+"kind": "hamlet",
+"uk": "Петрівське"
+},
+{
+"lon": 38.6688,
+"lat": 47.943,
+"kind": "village",
+"uk": "Петрівське"
+},
+{
+"lon": 37.9615,
+"lat": 47.384,
+"kind": "village",
+"uk": "Петрівське"
+},
+{
+"lon": 36.8955,
+"lat": 49.1745,
+"kind": "village",
+"uk": "Петрівське"
+},
+{
+"lon": 34.7052,
+"lat": 48.2376,
+"kind": "village",
+"uk": "Петрівське"
+},
+{
+"lon": 35.3934,
+"lat": 47.9921,
+"kind": "village",
+"uk": "Петрівське"
+}
+],
+"Tersianka": [
+{
+"lon": 35.5891,
+"lat": 48.085,
+"kind": "village",
+"uk": "Терсянка"
+},
+{
+"lon": 35.8933,
+"lat": 47.8857,
+"kind": "village",
+"uk": "Терсянка"
+}
+],
+"Zalyvne": [
+{
+"lon": 35.8919,
+"lat": 47.8686,
+"kind": "village",
+"uk": "Заливне"
+}
+]
+}
+}
