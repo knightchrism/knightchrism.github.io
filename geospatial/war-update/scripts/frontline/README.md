@@ -12,7 +12,7 @@ Rebuilds `layers/frontline/front_<date>.geojson`, `settlements_front.geojson` an
    in `$FRONT_CACHE`; `gb_UKR.geojson` and `gb_RUS.geojson` in `$BOUNDARY_CACHE`).
 
 Detailed sectors: `DETAIL` in `claims_front.py` (centre, radius, as-of). Inside a circle the grid smoothing is halved and the
-list-lag rule drops stale "active" list rows next to Russian-held places. The build prints per-sector counts (`SECTOR ...`).
+list-lag rule drops stale "active" list rows next to Russian-held places (`lag=True`, optional `lag_km`) or only those enclosed by Russian-held places (`lag="enclosed"`, used where Ukraine has been gaining). The build prints per-sector counts (`SECTOR ...`).
 
 Twice-daily data run (not changed here): it could append new dated claims to `claims_front.py` from that run's General Staff /
 ISW text and re-run step 3 (~75 s); the official list only changes when a new order is published.
