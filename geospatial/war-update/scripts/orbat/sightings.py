@@ -735,5 +735,9 @@ S += [
   ("isw1207-104ab", "ru-104artb", None, None, "s-sloboz", "2026-12-05", "ukraine_milblogger", "ISW1207", "D", None, "ISW cites Mashovets (Dec 5): the 104th Artillery Brigade (14th Army Corps) is operating in northern Kharkiv region."),
   ("isw1202-84mrd", "ru-84mrd", None, None, "kostiantynivka", "2026-12-02", "russia_official", "ISW1202", "C", None, "ISW: the Russian MoD says the 84th MRD (reformed from the 4th MRB of the 3rd CAA) operates on the Kostiantynivka direction."),
 ]
+SOURCES.update({
+  "MOD1210-38": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="We broke into the defence: details of assaulting Blakitnoye", date="2026-12-10", url="https://t.me/mod_russia_en/31044", claimant="Russian MoD (claim)"),
+})
+S.append(("mod1210-38", "ru-38smrb", "Blakytne", "Odarivka", None, "2026-12-10", "russia_official", "MOD1210-38", "C", "ru-35caa", "Russian MoD claim (video post): assault detachments of the 38th SMRB (35th CAA, Vostok) took control of Blakitnoye (Blakytne). No Ukrainian confirmation."))
 SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
 # <<< FRONT-WIDE <<<

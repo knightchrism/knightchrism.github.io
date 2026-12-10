@@ -752,11 +752,11 @@
 "basis": "mz30-ru-60smrb",
 "date": "2026-11-29",
 "pos": [
-36.52,
+36.51,
 47.6
 ],
 "depth_km": 6.0,
-"shift_km": 27.9
+"shift_km": 27.3
 },
 "sightings": [
 {
@@ -1668,11 +1668,11 @@
 "basis": "mz21-153tr",
 "date": "2026-11-21",
 "pos": [
-37.95,
+37.96,
 49.69
 ],
-"depth_km": 12.0,
-"shift_km": 22.2
+"depth_km": 13.5,
+"shift_km": 22.9
 },
 "sightings": [
 {
@@ -1764,11 +1764,11 @@
 "basis": "mz21-26tr",
 "date": "2026-11-21",
 "pos": [
-37.84,
-49.63
+37.83,
+49.66
 ],
 "depth_km": 3.0,
-"shift_km": 19.2
+"shift_km": 16.3
 },
 "sightings": [
 {
@@ -1812,11 +1812,11 @@
 "basis": "mz21-272mrr",
 "date": "2026-11-21",
 "pos": [
-37.98,
-49.63
+37.84,
+49.61
 ],
-"depth_km": 13.5,
-"shift_km": 27.2
+"depth_km": 3.0,
+"shift_km": 20.9
 },
 "sightings": [
 {
@@ -1908,11 +1908,11 @@
 "basis": "mz21-347mrr",
 "date": "2026-11-21",
 "pos": [
-37.85,
-49.57
+37.98,
+49.63
 ],
-"depth_km": 3.0,
-"shift_km": 24.9
+"depth_km": 13.5,
+"shift_km": 27.2
 },
 "sightings": [
 {
@@ -1956,11 +1956,11 @@
 "basis": "mz21-380mrr",
 "date": "2026-11-21",
 "pos": [
-37.99,
+37.97,
 49.58
 ],
-"depth_km": 13.5,
-"shift_km": 31.1
+"depth_km": 12.0,
+"shift_km": 29.9
 },
 "sightings": [
 {
@@ -2100,11 +2100,11 @@
 "basis": "mz21-68mrd",
 "date": "2026-11-21",
 "pos": [
-37.86,
+37.87,
 49.83
 ],
 "depth_km": 21.5,
-"shift_km": 9.9
+"shift_km": 10.7
 },
 "sightings": [
 {
@@ -3164,11 +3164,11 @@
 "basis": "mz22-ru-114smrb",
 "date": "2026-11-22",
 "pos": [
-37.18,
-48.31
+37.2,
+48.3
 ],
-"depth_km": 13.5,
-"shift_km": 10.6
+"depth_km": 15.0,
+"shift_km": 12.5
 },
 "sightings": [
 {
@@ -3212,11 +3212,11 @@
 "basis": "mz22-ru-132smrb",
 "date": "2026-11-22",
 "pos": [
-37.04,
-48.3
+37.06,
+48.29
 ],
-"depth_km": 4.5,
-"shift_km": 5.6
+"depth_km": 6.0,
+"shift_km": 6.7
 },
 "sightings": [
 {
@@ -3260,11 +3260,11 @@
 "basis": "tg-mod_ru-68145-ru-137asb",
 "date": "2026-10-12",
 "pos": [
-37.06,
-48.14
+37.38,
+48.39
 ],
-"depth_km": 13.5,
-"shift_km": 23.2
+"depth_km": 12.0,
+"shift_km": 25.0
 },
 "sightings": [
 {
@@ -3308,11 +3308,11 @@
 "basis": "mz22-ru-14ab",
 "date": "2026-11-22",
 "pos": [
-37.15,
-48.26
+37.08,
+48.39
 ],
-"depth_km": 13.5,
-"shift_km": 12.4
+"depth_km": 3.0,
+"shift_km": 5.0
 },
 "sightings": [
 {
@@ -3356,11 +3356,11 @@
 "basis": "mz22-ru-15smrb",
 "date": "2026-11-22",
 "pos": [
-37.08,
-48.39
+37.21,
+48.35
 ],
-"depth_km": 3.0,
-"shift_km": 5.0
+"depth_km": 13.5,
+"shift_km": 11.9
 },
 "sightings": [
 {
@@ -3404,11 +3404,11 @@
 "basis": "mz22-ru-177nir",
 "date": "2026-11-22",
 "pos": [
-37.3,
-48.39
+37.07,
+48.09
 ],
-"depth_km": 9.0,
-"shift_km": 14.2
+"depth_km": 35.5,
+"shift_km": 33.3
 },
 "sightings": [
 {
@@ -3452,11 +3452,11 @@
 "basis": "mz22-ru-1smrb",
 "date": "2026-11-22",
 "pos": [
-37.19,
-48.35
+37.13,
+48.24
 ],
-"depth_km": 12.0,
-"shift_km": 10.4
+"depth_km": 13.5,
+"shift_km": 13.5
 },
 "sightings": [
 {
@@ -3500,11 +3500,11 @@
 "basis": "mz22-ru-228mrr",
 "date": "2026-11-22",
 "pos": [
-36.92,
-48.14
+37.26,
+48.25
 ],
-"depth_km": 4.5,
-"shift_km": 25.2
+"depth_km": 22.0,
+"shift_km": 19.2
 },
 "sightings": [
 {
@@ -3548,11 +3548,11 @@
 "basis": "mz22-ru-239tr",
 "date": "2026-11-22",
 "pos": [
-37.29,
-48.45
+37.4,
+48.28
 ],
-"depth_km": 3.0,
-"shift_km": 21.0
+"depth_km": 29.5,
+"shift_km": 27.2
 },
 "sightings": [
 {
@@ -3596,11 +3596,11 @@
 "basis": "mz22-ru-268spar",
 "date": "2026-11-22",
 "pos": [
-37.04,
-48.1
+37.27,
+48.2
 ],
-"depth_km": 13.5,
-"shift_km": 27.7
+"depth_km": 25.0,
+"shift_km": 23.3
 },
 "sightings": [
 {
@@ -3644,11 +3644,11 @@
 "basis": "mz22-ru-30smrb",
 "date": "2026-11-22",
 "pos": [
-37.01,
-48.26
+36.99,
+48.24
 ],
 "depth_km": 4.5,
-"shift_km": 10.4
+"shift_km": 13.0
 },
 "sightings": [
 {
@@ -3705,11 +3705,11 @@
 "basis": "mz22-ru-35smrb",
 "date": "2026-11-22",
 "pos": [
-37.12,
-48.22
+37.07,
+48.19
 ],
-"depth_km": 13.5,
-"shift_km": 15.3
+"depth_km": 12.0,
+"shift_km": 17.8
 },
 "sightings": [
 {
@@ -3753,11 +3753,11 @@
 "basis": "mz22-ru-385ab",
 "date": "2026-11-22",
 "pos": [
-36.98,
-48.22
+37.22,
+48.4
 ],
 "depth_km": 4.5,
-"shift_km": 15.3
+"shift_km": 13.8
 },
 "sightings": [
 {
@@ -3801,11 +3801,11 @@
 "basis": "mz22-ru-433mrr",
 "date": "2026-11-22",
 "pos": [
-37.4,
-48.38
+37.28,
+48.15
 ],
-"depth_km": 13.5,
-"shift_km": 26.3
+"depth_km": 34.0,
+"shift_km": 28.0
 },
 "sightings": [
 {
@@ -3849,11 +3849,11 @@
 "basis": "mz22-ru-506mrr",
 "date": "2026-11-22",
 "pos": [
-37.28,
-48.27
+37.4,
+48.1
 ],
-"depth_km": 22.0,
-"shift_km": 19.3
+"depth_km": 38.5,
+"shift_km": 38.0
 },
 "sightings": [
 {
@@ -3897,11 +3897,11 @@
 "basis": "tg-mod_ru-68188-ru-51caa",
 "date": "2026-10-14",
 "pos": [
-37.39,
-48.26
+37.44,
+48.17
 ],
-"depth_km": 30.0,
-"shift_km": 2.3
+"depth_km": 37.5,
+"shift_km": 8.9
 },
 "sightings": [
 {
@@ -3945,11 +3945,11 @@
 "basis": "mz22-ru-55smrb",
 "date": "2026-11-22",
 "pos": [
-37.09,
-48.18
+37.06,
+48.14
 ],
 "depth_km": 13.5,
-"shift_km": 19.0
+"shift_km": 23.2
 },
 "sightings": [
 {
@@ -3993,11 +3993,11 @@
 "basis": "mz22-ru-589mrr",
 "date": "2026-11-22",
 "pos": [
-37.25,
-48.23
+37.27,
+48.1
 ],
-"depth_km": 22.0,
-"shift_km": 19.9
+"depth_km": 29.5,
+"shift_km": 32.1
 },
 "sightings": [
 {
@@ -4041,11 +4041,11 @@
 "basis": "isw1110-5cmdt",
 "date": "2026-11-10",
 "pos": [
-37.43,
-48.17
+36.93,
+48.11
 ],
-"depth_km": 34.0,
-"shift_km": 32.0
+"depth_km": 6.0,
+"shift_km": 38.4
 },
 "sightings": [
 {
@@ -4089,11 +4089,11 @@
 "basis": "mz22-ru-5smrb",
 "date": "2026-11-22",
 "pos": [
-37.2,
-48.41
+36.92,
+48.16
 ],
 "depth_km": 3.0,
-"shift_km": 13.0
+"shift_km": 23.1
 },
 "sightings": [
 {
@@ -4137,11 +4137,11 @@
 "basis": "mz22-ru-61nib",
 "date": "2026-11-22",
 "pos": [
-37.29,
-48.32
+37.35,
+48.34
 ],
 "depth_km": 15.0,
-"shift_km": 15.5
+"shift_km": 18.7
 },
 "sightings": [
 {
@@ -4185,11 +4185,11 @@
 "basis": "tg-mod_ru-68753-ru-6tr",
 "date": "2026-11-04",
 "pos": [
-37.29,
-48.19
+37.34,
+48.05
 ],
-"depth_km": 26.5,
-"shift_km": 25.2
+"depth_km": 37.0,
+"shift_km": 39.6
 },
 "sightings": [
 {
@@ -4233,11 +4233,11 @@
 "basis": "mz22-ru-9smrb",
 "date": "2026-11-22",
 "pos": [
-36.95,
-48.18
+37.29,
+48.45
 ],
-"depth_km": 4.5,
-"shift_km": 20.2
+"depth_km": 3.0,
+"shift_km": 21.0
 },
 "sightings": [
 {
@@ -5675,11 +5675,11 @@
 "basis": "gs43036-77aab",
 "date": "2026-11-30",
 "pos": [
-37.6,
+37.59,
 49.65
 ],
 "depth_km": 10.5,
-"shift_km": 7.3
+"shift_km": 7.6
 },
 "sightings": [
 {
@@ -6809,11 +6809,11 @@
 "basis": "sus1204-25",
 "date": "2026-12-04",
 "pos": [
-37.13,
+37.14,
 48.55
 ],
 "depth_km": 15.0,
-"shift_km": 12.2
+"shift_km": 12.3
 },
 "sightings": [
 {

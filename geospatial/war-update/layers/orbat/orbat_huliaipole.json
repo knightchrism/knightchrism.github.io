@@ -916,11 +916,11 @@
     "basis": "mz30-ru-60smrb",
     "date": "2026-11-29",
     "pos": [
-     36.52,
+     36.51,
      47.6
     ],
     "depth_km": 6.0,
-    "shift_km": 27.9
+    "shift_km": 27.3
    },
    "last_reported": "2026-11-29",
    "status": "current",

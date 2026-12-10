@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-09",
+ "as_of": "2026-12-10",
  "title": "Daily War Update - Weapons & Capabilities library",
  "note": "Every spec is a reported claim, attributed to its claimant and source. Values from different claimants are kept side by side.",
  "entries": [
@@ -4045,6 +4045,58 @@
    "aliases_case_sensitive": [
     "Mirage"
    ]
+  },
+  {
+   "id": "tu-22m3",
+   "name": "Tu-22M3 (Kh-22/Kh-32 carrier)",
+   "aliases": [
+    "Tu-22M3",
+    "Tu-22",
+    "Ту-22М3",
+    "Ту-22"
+   ],
+   "family": "Combat aircraft",
+   "category": "aircraft",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Soviet Union / Russia (Tupolev)",
+   "first_combat_use": "2022 (Ukraine, as Kh-22/Kh-32 carrier)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "launch_platform": [
+     {
+      "value": "Carries Kh-22/Kh-32 missiles; Ukraine's Air Force warns of launch threat when Tu-22s take off (e.g. from Olenya airfield)",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Ukrainian Air Force",
+      "source_name": "Ukrainian Air Force (Telegram): Tu-22 take-off warning, Dec 10 2026",
+      "url": "https://t.me/kpszsu/103905",
+      "date": "2026-12-10",
+      "accessed": "2026-12-10",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Strikes on airfields"
+   ],
+   "summary": "A Soviet-designed long-range bomber that Russia uses to launch Kh-22 and Kh-32 missiles at Ukraine. Ukraine's Air Force reports its take-offs as a launch threat.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-10-ukr-23",
+     "note": "Russian milbloggers claim Tu-22M3-launched Kh-22s hit a Kyiv Oblast substation."
+    }
+   ],
+   "last_updated": "2026-12-10",
+   "images": [],
+   "aliases_case_sensitive": []
   }
  ]
 }

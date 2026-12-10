@@ -146,11 +146,11 @@
     "basis": "mz21-153tr",
     "date": "2026-11-21",
     "pos": [
-     37.95,
+     37.96,
      49.69
     ],
-    "depth_km": 12.0,
-    "shift_km": 22.2
+    "depth_km": 13.5,
+    "shift_km": 22.9
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -267,11 +267,11 @@
     "basis": "mz21-26tr",
     "date": "2026-11-21",
     "pos": [
-     37.84,
-     49.63
+     37.83,
+     49.66
     ],
     "depth_km": 3.0,
-    "shift_km": 19.2
+    "shift_km": 16.3
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -313,11 +313,11 @@
     "basis": "mz21-272mrr",
     "date": "2026-11-21",
     "pos": [
-     37.98,
-     49.63
+     37.84,
+     49.61
     ],
-    "depth_km": 13.5,
-    "shift_km": 27.2
+    "depth_km": 3.0,
+    "shift_km": 20.9
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -405,11 +405,11 @@
     "basis": "mz21-347mrr",
     "date": "2026-11-21",
     "pos": [
-     37.85,
-     49.57
+     37.98,
+     49.63
     ],
-    "depth_km": 3.0,
-    "shift_km": 24.9
+    "depth_km": 13.5,
+    "shift_km": 27.2
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -451,11 +451,11 @@
     "basis": "mz21-380mrr",
     "date": "2026-11-21",
     "pos": [
-     37.99,
+     37.97,
      49.58
     ],
-    "depth_km": 13.5,
-    "shift_km": 31.1
+    "depth_km": 12.0,
+    "shift_km": 29.9
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -599,11 +599,11 @@
     "basis": "mz21-68mrd",
     "date": "2026-11-21",
     "pos": [
-     37.86,
+     37.87,
      49.83
     ],
     "depth_km": 21.5,
-    "shift_km": 9.9
+    "shift_km": 10.7
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -824,11 +824,11 @@
     "basis": "gs43036-77aab",
     "date": "2026-11-30",
     "pos": [
-     37.6,
+     37.59,
      49.65
     ],
     "depth_km": 10.5,
-    "shift_km": 7.3
+    "shift_km": 7.6
    },
    "last_reported": "2026-11-30",
    "status": "current",

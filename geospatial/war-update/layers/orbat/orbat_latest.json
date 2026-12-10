@@ -334,7 +334,7 @@
    },
    "sightings": 5,
    "held": {
-    "ru": 2
+    "ru": 3
    },
    "sightings_by_side": {
     "ru": 2,
@@ -423,11 +423,9 @@
   ],
   "units": 141,
   "displaced": 108,
-  "max_shift_km": 37.8,
+  "max_shift_km": 39.6,
   "crowded": [],
-  "tight": [
-   "pokrovsk/ru (footprint x0.80)"
-  ]
+  "tight": []
  },
  "outside_sectors": 0,
  "unlocated_rows": 85,

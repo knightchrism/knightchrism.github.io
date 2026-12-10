@@ -1,4 +1,4 @@
-"""Whole-front claim overrides (text claims only, newest first), as of 2026-12-09.
+"""Whole-front claim overrides (text claims only, newest first), as of 2026-12-10.
 Base layer: the Ukrainian government's official List of territories (Order No. 376 as amended by Order No. 2291 of 24.10.2026,
 in force 13.11.2026): 'temporarily occupied' = Russian-held (the defending side concedes, grade B); 'territory of active hostilities'
 = not conceded, treated as Ukrainian-held, grade C. Claims below override it. No map geometry from anyone is used."""
@@ -6,6 +6,9 @@ ISW = lambda d, m='december': f"https://understandingwar.org/research/russia-ukr
 SOURCES = {
  "G6": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Оперативна інформація станом на 22:00 09.12.2026 щодо російського вторгнення", date="2026-12-09", url="https://t.me/GeneralStaffZSU/43124", claimant="General Staff of the Armed Forces of Ukraine", kind="official_statement"),
  "R2": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="Report by Chief of General Staff Valery Gerasimov", date="2026-12-09", url="https://t.me/mod_russia_en/31009", claimant="Russian MoD (claim)", kind="official_statement"),
+ "R4": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="The Vostok Group's units have established control over Zelenaya Dolina (Dnepropetrovsk region)", date="2026-12-10", url="https://t.me/mod_russia_en/31029", claimant="Russian MoD (claim)", kind="official_statement"),
+ "D3": dict(publisher="DeepState (Telegram, DeepStateUA)", title="Мапу оновлено: Ворог окупував Білицьке та просунувся поблизу Світлого", date="2026-12-10", url="https://t.me/DeepStateUA/24190", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="media_report"),
+ "W1": dict(publisher="WarGonzo (Telegram, wargonzo)", title="Фронтовая сводка на утро 10.12.26", date="2026-12-10", url="https://t.me/wargonzo/38912", claimant="A Russian milblogger (WarGonzo)", kind="media_report"),
  "R3": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="Top News Today (Orekhov, Odarovka, Blakitnoye)", date="2026-12-09", url="https://t.me/mod_russia_en/31023", claimant="Russian MoD (claim)", kind="official_statement"),
  "D2": dict(publisher="DeepState (Telegram, DeepStateUA)", title="Мапу оновлено: Сили Оборони України відновили контроль поблизу Філії", date="2026-12-09", url="https://t.me/DeepStateUA/24177", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="media_report"),
  "K4": dict(publisher="Kyiv Independent", title="Ukraine war latest: Russian military claims capture of Orikhiv, gets mocked by Ukraine's General Staff", date="2026-12-09", url="https://kyivindependent.com/ukraine-war-latest-russian-military-claims-capture-of-orikhiv-gets-mocked-by-ukraines-general-staff/", claimant="Zaporizhzhia regional administration (acting head Semikin) and Ukraine's General Staff, as reported by Kyiv Independent", kind="media_report"),
@@ -118,7 +121,7 @@ CLAIMS = [
  ("Petropavlivka", "Kharkivska", "Kupiansk", CT, "D", ["A1"], "2026-12-08", "AMK Mapping: Russian assault groups took positions south of and in the southern part of Petropavlivka."),
  ("Kupiansk-Vuzlovyi", "Kharkivska", "Kupiansk", INF, "D", ["A1"], "2026-12-08", "AMK Mapping: periodic Russian infiltration into the town from the east and north."),
  ("Tyshchenkivka", "Kharkivska", "Kupiansk", UA, "C", ["G3"], "2026-12-04", "General Staff: attack 'toward' Tyshchenkivka."),
- ("Kivsharivka", "Kharkivska", "Kupiansk", UA, "C", ["G4"], "2026-12-03", "General Staff: attack 'toward' Kivsharivka."),
+ ("Kivsharivka", "Kharkivska", "Kupiansk", CT, "D", ["W1", "G4"], "2026-12-10", "A Russian milblogger (WarGonzo) claims (Dec 10) Russian forces are expanding their zone of control in Kivsharivka; single unverified report, so contested. Was UA-held (grade C) on Dec 3: General Staff reported an attack 'toward' Kivsharivka."),
  ("Borova", "Kharkivska", "Izium", UA, "C", ["G2", "I8"], "2026-12-07", "General Staff: attacks 'toward' Borova; ISW: no Russian advance."),
  # --- phase 3: Lyman / Siversk (Operation Vivaldi area) ---
  ("Lyman", "Donetska", "Lyman", UA, "B", ["AL3", "LB", "I7", "I9"], "2026-12-08", "Ukrainian control re-established in Sept (Operation Vivaldi); AMK Mapping (Nov 26): nearest Russian-held ground is over 7 km east. General Staff (Dec 8): attacks repelled 'towards' Lyman; ISW (Dec 7): Ukrainian counterattacks north-east of Lyman."),
@@ -159,6 +162,7 @@ CLAIMS = [
  ("Dovha Balka", "Donetska", "Kostiantynivka", CT, "C", ["G4", "I3"], "2026-12-03", "General Staff: fighting 'near' Dovha Balka; a Russian milblogger claims it was cleared."),
  ("Rozkishne", "Donetska", "Kostiantynivka", CT, "D", ["I3"], "2026-12-03", "A Russian milblogger claims Rozkishne was cleared (single claim = contested)."),
  # --- Dobropillia (outside the pilot circle) ---
+ ("Bilytske", "Donetska", "Dobropillia", RU, "B", ["D3"], "2026-12-10", "DeepState says (Dec 10) Russian forces occupied Bilytske (a concession by a Ukrainian source); the General Staff did not mention Bilytske in its Dec 10 22:00 report."),
  ("Hannivka", "Donetska", "Dobropillia", UA, "C", ["D1", "G1"], "2026-12-07", "C-in-C: Russians cleared out of Hannivka; General Staff: fighting near it (Dec 8)."),
  # --- Oleksandrivka direction (Operation Whale) ---
  ("Vilne Pole", "Donetska", "Velyka Novosilka", INF, "B", ["I4", "I8", "I7"], "2026-12-08", "Reported retaken in Operation Whale (ISW assesses Ukraine holds it); a Ukrainian military source says Russian troops are infiltrating; the Russian MoD claims control."),
@@ -180,6 +184,7 @@ CLAIMS = [
  ("Solodke", "Zaporizka", "Velyka Novosilka", CT, "C", ["I4", "I8"], "2026-12-08", "Reported retaken in Operation Whale; Russian geolocated footage (Dec 8) shows Russian troops operating there."),
  ("Velyka Novosilka", "Donetska", "Velyka Novosilka", RU, "B", ["I4"], "2026-12-04", "Ukrainian advance stopped about 6 km short of Velyka Novosilka (ISW): Russian-held."),
  # --- Huliaipole ---
+ ("Zelena Dolyna", "Dnipropetrovska", (36.1016, 47.951), CT, "D", ["R4"], "2026-12-10", "The Russian MoD claims (Dec 10) Vostok Group units established control over Zelena Dolyna. Single unverified capture claim, so contested; no Ukrainian confirmation."),
  ("Huliaipole", "Zaporizka", "Huliaipole", RU, "B", ["N1", "I8"], "2026-12-08", "DeepState text: Russia fully took Huliaipole; fighting is now north-west and south of the town (ISW)."),
  ("Vozdvyzhivka", "Zaporizka", "Huliaipole", CT, "B", ["M2", "G1", "G2", "S9"], "2026-12-08", "Mashovets (as of Nov 29): Russia has failed to take it for three weeks and holds only a farm on the south-eastern edge; General Staff and Southern Forces: attacks repelled near it (Dec 7-8)."),
  ("Bilohiria", "Zaporizka", "Huliaipole", RU, "B", ["R1", "M2", "G1", "S9"], "2026-12-08", "Two Ukrainian sources concede it: Kovalenko (Nov 24) says Russia took Bilohiria and Mashovets (as of Nov 29) has Russian assaults launched from it toward Chervona Krynytsia. General Staff and Southern Forces still report attacks repelled near it (Dec 7-8), i.e. fighting on its edge."),
