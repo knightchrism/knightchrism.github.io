@@ -46,13 +46,25 @@ sources, and curated hedges ("and/or", "likely", either/or identities), are list
 sightings involved so the page can show them side by side. `gaps` lists known holes in coverage.
 
 ## Globe symbols (`orbat_map.json`)
-One symbol per unit that has a placed sighting (not `any`), in the direction of its newest sighting. Point: among its
-sightings within 14 days of its newest one, the newest with a settlement ("locality"; solid frame); otherwise the middle
-(by length) of that direction's front stretch ("axis"; dashed frame). Snapped to the grid above. Each symbol carries
-the unit, parent, side, echelon, status, grade, last-reported date, area name, its sightings and their sources (URLs).
+One symbol per unit that has a placed sighting (not `any`), in the direction of its newest sighting.
+1. **Anchor** (`map.anchor`): among its sightings within 14 days of its newest one, the newest with a settlement ("locality";
+   solid frame); otherwise the middle (by length) of that direction's front stretch ("axis"; dashed frame). Snapped to the
+   0.05 deg (lat) x 0.075 deg (lon) grid (~5.5 km). This is the only claim about where the unit was reported.
+2. **Rear areas** (`load_areas`): for each direction stretch (layers/sectors, which follows layers/frontline/front_latest.json)
+   and each side, a band `BAND_KM`=40 km deep behind the line on that side (shapely single-sided buffer, flat ends at the
+   direction limits), minus the gray zone and the contact line buffered `GAP_KM`=2.5 km. UA units use the Ukrainian side,
+   RU units the opposite side.
+3. **Depth by echelon** (`DEPTH`, preferred -> deepest, km behind the line): regiment/brigade 3 -> 16, division 14 -> 26,
+   corps 22 -> 33, army 30 -> 38, group 36 -> 39.5. Lateral position = the anchor projected onto the line.
+4. **De-confliction** (`place_group`): per (direction, side), highest echelon first then newest report; a symbol that would
+   overlap a placed one (box 9 x 5 km north-up, shrunk to 0.8 / 0.65 only when a group does not fit) moves deeper in steps
+   of 1.5 km up to its deepest depth, then sideways in 2.5 km steps (re-scanning depth), then deeper still. Positions are
+   rounded to 0.01 deg. `orbat_latest.json` -> `placement` reports units displaced, max shift, crowded/tight groups.
+5. `map.pos` is therefore SCHEMATIC (displaced on purpose); the card and legend say so. The validator checks: anchor on grid,
+   pos at 0.01 deg, pos inside its own side's rear area for its direction (so never across the line or in the gray zone),
+   pos within 60 km of its anchor, the 72 h hold, the echelon floor and source URLs.
 APP-6 / MIL-STD-2525 via milsymbol with the NEUTRAL frame for both sides; fill colour = side identity (UA blue, RU red),
-never friend/hostile. The validator checks the hold, the echelon floor, the grid, source URLs and that every symbol
-matches its sector file.
+never friend/hostile.
 
 ## Daily refresh
 `scripts/publish_layers.sh --orbat` (routine workspace) runs: `validate_orbat.py --input-only`, `build_orbat.py --as-of

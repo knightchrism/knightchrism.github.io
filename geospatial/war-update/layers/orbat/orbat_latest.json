@@ -388,6 +388,47 @@
  },
  "method": "methodology.html#orbat",
  "sources_total": 131,
+ "placement": {
+  "band_km": 40.0,
+  "gap_km": 2.5,
+  "depth_km": {
+   "regiment": [
+    3.0,
+    16.0
+   ],
+   "brigade": [
+    3.0,
+    16.0
+   ],
+   "division": [
+    14.0,
+    26.0
+   ],
+   "corps": [
+    22.0,
+    33.0
+   ],
+   "army": [
+    30.0,
+    38.0
+   ],
+   "group": [
+    36.0,
+    39.5
+   ]
+  },
+  "box_km": [
+   9.0,
+   5.0
+  ],
+  "units": 141,
+  "displaced": 108,
+  "max_shift_km": 37.8,
+  "crowded": [],
+  "tight": [
+   "pokrovsk/ru (footprint x0.80)"
+  ]
+ },
  "outside_sectors": 0,
  "unlocated_rows": 85,
  "map": {

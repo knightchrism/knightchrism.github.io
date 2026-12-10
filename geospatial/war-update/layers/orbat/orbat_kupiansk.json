@@ -45,14 +45,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-121mrr",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.8,
+     49.78
+    ],
+    "depth_km": 9.0,
+    "shift_km": 9.9
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -85,14 +91,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-122mrr",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.82,
+     49.72
+    ],
+    "depth_km": 4.5,
+    "shift_km": 12.0
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -125,14 +137,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-153tr",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.95,
+     49.69
+    ],
+    "depth_km": 12.0,
+    "shift_km": 22.2
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -194,14 +212,20 @@
     }
    ],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-1ta",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.82,
+     49.98
+    ],
+    "depth_km": 30.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -234,14 +258,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-26tr",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.84,
+     49.63
+    ],
+    "depth_km": 3.0,
+    "shift_km": 19.2
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -274,14 +304,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-272mrr",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.98,
+     49.63
+    ],
+    "depth_km": 13.5,
+    "shift_km": 27.2
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -314,14 +350,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-288ab",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.67,
+     49.76
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -354,14 +396,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-347mrr",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.85,
+     49.57
+    ],
+    "depth_km": 3.0,
+    "shift_km": 24.9
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -394,14 +442,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-380mrr",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.99,
+     49.58
+    ],
+    "depth_km": 13.5,
+    "shift_km": 31.1
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -441,14 +495,20 @@
    ],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-47td",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.73,
+     49.85
+    ],
+    "depth_km": 14.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -481,14 +541,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-4td",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.81,
+     49.9
+    ],
+    "depth_km": 21.5,
+    "shift_km": 8.1
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -524,14 +590,20 @@
    ],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-68mrd",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     37.86,
+     49.83
+    ],
+    "depth_km": 21.5,
+    "shift_km": 9.9
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -583,14 +655,20 @@
     }
    ],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.7
     ],
     "precision": "locality",
     "area": "Kupiansk",
     "basis": "tg-mod_ru-68272-ru-6a",
-    "date": "2026-10-16"
+    "date": "2026-10-16",
+    "pos": [
+     37.88,
+     50.04
+    ],
+    "depth_km": 37.5,
+    "shift_km": 8.3
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -623,14 +701,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "mz21-744spar",
-    "date": "2026-11-21"
+    "date": "2026-11-21",
+    "pos": [
+     38.0,
+     49.87
+    ],
+    "depth_km": 32.5,
+    "shift_km": 27.4
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -685,14 +769,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "gs43111-429uasb",
-    "date": "2026-12-07"
+    "date": "2026-12-07",
+    "pos": [
+     37.63,
+     49.7
+    ],
+    "depth_km": 4.5,
+    "shift_km": 1.3
    },
    "last_reported": "2026-12-07",
    "status": "current",
@@ -725,14 +815,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "gs43036-77aab",
-    "date": "2026-11-30"
+    "date": "2026-11-30",
+    "pos": [
+     37.6,
+     49.65
+    ],
+    "depth_km": 10.5,
+    "shift_km": 7.3
    },
    "last_reported": "2026-11-30",
    "status": "current",
@@ -765,14 +861,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.65,
      49.75
     ],
     "precision": "axis",
     "area": "Kupiansk direction (Oskil, Borova)",
     "basis": "gs43036-9uasb",
-    "date": "2026-11-30"
+    "date": "2026-11-30",
+    "pos": [
+     37.6,
+     49.6
+    ],
+    "depth_km": 15.0,
+    "shift_km": 12.5
    },
    "last_reported": "2026-11-30",
    "status": "current",

@@ -53,14 +53,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      35.025,
      51.0
     ],
     "precision": "locality",
     "area": "Barylivka",
     "basis": "tg-mod_ru-68713-ru-41mrr",
-    "date": "2026-11-02"
+    "date": "2026-11-02",
+    "pos": [
+     35.19,
+     51.09
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-02",
    "status": "likely",
@@ -136,14 +142,20 @@
     }
    ],
    "map": {
-    "pos": [
+    "anchor": [
      35.025,
      51.0
     ],
     "precision": "locality",
     "area": "Barylivka",
     "basis": "tg-mod_ru-68713-ru-44c",
-    "date": "2026-11-02"
+    "date": "2026-11-02",
+    "pos": [
+     35.33,
+     51.23
+    ],
+    "depth_km": 22.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-02",
    "status": "likely",
@@ -189,14 +201,20 @@
    ],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      35.025,
      51.0
     ],
     "precision": "locality",
     "area": "Mykilske",
     "basis": "tg-modrus-68902-ru-sever",
-    "date": "2026-11-10"
+    "date": "2026-11-10",
+    "pos": [
+     35.44,
+     51.33
+    ],
+    "depth_km": 36.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-10",
    "status": "current",
@@ -229,14 +247,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      34.275,
      51.45
     ],
     "precision": "axis",
     "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
     "basis": "gs42982-106asb",
-    "date": "2026-11-23"
+    "date": "2026-11-23",
+    "pos": [
+     34.09,
+     51.52
+    ],
+    "depth_km": 13.5,
+    "shift_km": 11.3
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -269,14 +293,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      34.275,
      51.45
     ],
     "precision": "axis",
     "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
     "basis": "gs43111-17mb",
-    "date": "2026-12-07"
+    "date": "2026-12-07",
+    "pos": [
+     34.23,
+     51.48
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-12-07",
    "status": "current",
@@ -309,14 +339,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      34.275,
      51.45
     ],
     "precision": "axis",
     "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
     "basis": "gs42982-47mb",
-    "date": "2026-11-23"
+    "date": "2026-11-23",
+    "pos": [
+     34.2,
+     51.42
+    ],
+    "depth_km": 3.0,
+    "shift_km": 7.0
    },
    "last_reported": "2026-11-23",
    "status": "current",

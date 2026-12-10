@@ -44,14 +44,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-104aar",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.25,
+     47.52
+    ],
+    "depth_km": 15.0,
+    "shift_km": 22.6
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -86,14 +92,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-114mrr",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.54,
+     47.71
+    ],
+    "depth_km": 3.0,
+    "shift_km": 26.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -128,14 +140,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-120nid",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.05,
+     47.62
+    ],
+    "depth_km": 18.5,
+    "shift_km": 4.5
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -195,14 +213,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-143mrr",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.06,
+     47.54
+    ],
+    "depth_km": 3.0,
+    "shift_km": 22.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -237,14 +261,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-14sof",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.19,
+     47.72
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -279,14 +309,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-165ab",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.12,
+     47.67
+    ],
+    "depth_km": 10.5,
+    "shift_km": 7.6
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -321,14 +357,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-218tr",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.09,
+     47.49
+    ],
+    "depth_km": 9.0,
+    "shift_km": 26.5
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -363,14 +405,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-234aar",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.12,
+     47.44
+    ],
+    "depth_km": 15.0,
+    "shift_km": 31.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -443,14 +491,20 @@
     }
    ],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-305ab",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.27,
+     47.67
+    ],
+    "depth_km": 3.0,
+    "shift_km": 8.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -485,14 +539,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-338rab",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.2,
+     47.62
+    ],
+    "depth_km": 10.5,
+    "shift_km": 11.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -583,14 +643,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-38smrb",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.19,
+     47.57
+    ],
+    "depth_km": 15.0,
+    "shift_km": 16.6
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -625,14 +691,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-394mrr",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.67,
+     47.71
+    ],
+    "depth_km": 12.0,
+    "shift_km": 35.8
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -667,14 +739,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-40nib",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.37,
+     47.62
+    ],
+    "depth_km": 4.5,
+    "shift_km": 17.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -709,14 +787,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-50usb",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.35,
+     47.57
+    ],
+    "depth_km": 10.5,
+    "shift_km": 20.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -751,14 +835,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-57smrb",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.38,
+     47.52
+    ],
+    "depth_km": 15.0,
+    "shift_km": 26.3
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -817,14 +907,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-60smrb",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.52,
+     47.6
+    ],
+    "depth_km": 6.0,
+    "shift_km": 27.9
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -859,14 +955,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-64smrb",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.55,
+     47.55
+    ],
+    "depth_km": 12.0,
+    "shift_km": 32.7
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -901,14 +1003,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-69scb",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.69,
+     47.66
+    ],
+    "depth_km": 15.0,
+    "shift_km": 37.8
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -965,14 +1073,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "mz30-ru-872spar",
-    "date": "2026-11-29"
+    "date": "2026-11-29",
+    "pos": [
+     36.56,
+     47.77
+    ],
+    "depth_km": 3.0,
+    "shift_km": 28.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1045,14 +1159,20 @@
    ],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      35.925,
      47.7
     ],
     "precision": "locality",
     "area": "Chervonyi Yar",
     "basis": "tg-modrus-68392-ru-vostok",
-    "date": "2026-10-21"
+    "date": "2026-10-21",
+    "pos": [
+     36.56,
+     47.65
+    ],
+    "depth_km": 36.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1087,14 +1207,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.3,
      47.65
     ],
     "precision": "locality",
     "area": "Huliaipole",
     "basis": "nv0923-102",
-    "date": "2026-09-23"
+    "date": "2026-09-23",
+    "pos": [
+     36.35,
+     47.69
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-09-23",
    "status": "likely",
@@ -1129,14 +1255,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.3,
      47.65
     ],
     "precision": "locality",
     "area": "Huliaipole",
     "basis": "nv0923-108",
-    "date": "2026-09-23"
+    "date": "2026-09-23",
+    "pos": [
+     36.39,
+     47.74
+    ],
+    "depth_km": 9.0,
+    "shift_km": 6.3
    },
    "last_reported": "2026-09-23",
    "status": "likely",
@@ -1189,14 +1321,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "up1110-225",
-    "date": "2026-11-10"
+    "date": "2026-11-10",
+    "pos": [
+     36.19,
+     47.82
+    ],
+    "depth_km": 6.0,
+    "shift_km": 8.0
    },
    "last_reported": "2026-11-10",
    "status": "current",
@@ -1264,14 +1402,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.3,
      47.65
     ],
     "precision": "locality",
     "area": "Huliaipole",
     "basis": "nv0923-33",
-    "date": "2026-09-23"
+    "date": "2026-09-23",
+    "pos": [
+     36.46,
+     47.79
+    ],
+    "depth_km": 15.0,
+    "shift_km": 13.8
    },
    "last_reported": "2026-09-23",
    "status": "likely",
@@ -1315,14 +1459,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "up1110-5",
-    "date": "2026-11-10"
+    "date": "2026-11-10",
+    "pos": [
+     36.26,
+     47.77
+    ],
+    "depth_km": 4.5,
+    "shift_km": 1.3
    },
    "last_reported": "2026-11-10",
    "status": "current",
@@ -1398,14 +1548,20 @@
    ],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "riam1206-7",
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "pos": [
+     36.42,
+     47.88
+    ],
+    "depth_km": 22.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-12-06",
    "status": "current",
@@ -1440,14 +1596,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      35.925,
      47.9
     ],
     "precision": "locality",
     "area": "Tersianka",
     "basis": "vd1117-82",
-    "date": "2026-11-17"
+    "date": "2026-11-17",
+    "pos": [
+     36.06,
+     47.76
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-17",
    "status": "current",
@@ -1491,14 +1653,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      36.225,
      47.75
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
     "basis": "up1110-92",
-    "date": "2026-11-10"
+    "date": "2026-11-10",
+    "pos": [
+     36.33,
+     47.82
+    ],
+    "depth_km": 12.0,
+    "shift_km": 8.9
    },
    "last_reported": "2026-11-10",
    "status": "current",

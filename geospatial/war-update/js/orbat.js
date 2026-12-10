@@ -117,7 +117,7 @@
     const h = d.held || {}; const n = side ? (h[side] || 0) : (h.ru || 0) + (h.ua || 0);
     return n ? '<p class="kicker ob-held">' + n + ' newer report' + (n > 1 ? 's are' : ' is') + ' held back until 72 hours have passed (no real-time positions).</p>' : '';
   }
-  const GUARD = 'Units are listed for the whole direction. On the globe each unit sits on a ~5 km grid cell at its most recent reported locality or, failing that, the middle of its reported direction: approximate and delayed, never exact. Minimum echelon is brigade/regiment. Nothing newer than 72 hours is shown. Symbol colour shows which side a unit belongs to, not a judgment.';
+  const GUARD = 'Units are listed for the whole direction. On the globe each unit is drawn at a schematic spot on its own side of the front within its direction, deeper for higher echelons; its last reported area is only generalized to ~5 km: approximate and delayed, never exact. Minimum echelon is brigade/regiment. Nothing newer than 72 hours is shown. Symbol colour shows which side a unit belongs to, not a judgment.';
 
   // ---- sector card tab (globe) ----
   async function decorate(card, sectorId, side) {

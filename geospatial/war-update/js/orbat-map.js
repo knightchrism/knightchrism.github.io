@@ -1,18 +1,15 @@
 /* GeoKnight GIS - Daily War Update: unit symbols on the globe (task organization layer).
-   Data: layers/orbat/orbat_map.json (scripts/orbat/build_orbat.py). Each unit is drawn once, at the grid cell (~5 km,
-   0.05 x 0.075 deg) of its most recent reported locality, or the middle of its reported direction ("axis" level, dashed
-   frame). Only reports at least 72 hours old; brigade/regiment and above. Symbols: APP-6 / MIL-STD-2525 via self-hosted
-   milsymbol; neutral frame for both sides, fill colour = side identity (UA blue, RU red), never friend/hostile.
-   Declutter: units sharing a cell fan out in screen space (UA left, RU right); at mid zoom only the senior few per cell
-   and side show, with a "+N more" tag; zoomed out, each cell shows one symbol per side with a count; hidden when the
-   camera is very high. Horizon-culled each frame; paints on demand (requestRender). */
+   Data: layers/orbat/orbat_map.json (scripts/orbat/build_orbat.py). Each unit is drawn once at a SCHEMATIC position: its last
+   reported area (named locality, else the middle of its direction), generalized to a ~5 km grid cell, then placed inside its
+   own side's rear area of its direction (0-40 km behind the front line, never across it or in the gray zone), deeper for higher
+   echelons, and pushed back/sideways when symbols would overlap. Only reports at least 72 hours old; brigade/regiment and above.
+   Symbols: APP-6 / MIL-STD-2525 via self-hosted milsymbol; neutral frame for both sides, fill colour = side identity (UA blue,
+   RU red), never friend/hostile. Solid frame = anchored to a named locality, dashed = direction level.
+   Declutter on screen: units are shown highest echelon first and a symbol is hidden while it would overlap one already shown,
+   so zooming in reveals more; horizon-culled each frame; paints on demand (requestRender). */
 (function (global) {
   'use strict';
-  const FAN_H = 160000;    // camera height (m) below which every unit in a cell is drawn
-  const MID_H = 600000;    // between FAN_H and this: the MID_K senior units per cell and side, plus a "+N more" tag
-  const MID_K = 3;
-  const HIDE_H = 3200000;  // above this the layer hides entirely
-  const COL_N = 6, ROW_H = 30, COL_W = 104;
+  const HIDE_H = 3200000;  // above this camera height the layer hides entirely
   const $ = (id) => document.getElementById(id);
 
   function init(viewer, hooks) {
@@ -23,12 +20,12 @@
     viewer.dataSources.add(ds);
     ds.show = false;
     const occ = new C.EllipsoidalOccluder(C.Ellipsoid.WGS84, C.Cartesian3.ZERO);
-    const st = { on: false, data: null, loading: null, mode: 'fan', units: [], aggs: [], mores: [], cells: {} };
+    const st = { on: false, data: null, loading: null, units: [], shown: 0 };
     const paint = (ms) => { if (global.__boostRender) global.__boostRender(ms || 600); else scene.requestRender(); };
-    const ECH_RANK = { regiment: 0, brigade: 1, division: 2, corps: 3, army: 4, group: 5 };
+    const ECH_RANK = { regiment: 0, brigade: 0, division: 1, corps: 2, army: 3, group: 4 };
 
-    function canvasFor(sy, label, extra) {
-      const opts = O.symOpts(sy, Object.assign({ size: 20, uniqueDesignation: label, infoColor: '#ffffff', infoSize: 46, outlineWidth: 4, outlineColor: 'rgba(6,16,31,0.92)', frameColor: '#06101f' }, extra || {}));
+    function canvasFor(sy) {
+      const opts = O.symOpts(sy, { size: 20, uniqueDesignation: sy.short, infoColor: '#ffffff', infoSize: 46, outlineWidth: 4, outlineColor: 'rgba(6,16,31,0.92)', frameColor: '#06101f' });
       const m = new global.ms.Symbol(O.sidc(sy, sy.map.precision === 'axis' ? 'A' : 'P'), opts);
       return { canvas: m.asCanvas(Math.min(2, global.devicePixelRatio || 1)), anchor: m.getAnchor(), size: m.getSize() };
     }
@@ -36,74 +33,51 @@
     function build(d) {
       ds.entities.suspendEvents();
       ds.entities.removeAll();
-      st.units = []; st.aggs = []; st.mores = []; st.cells = {};
-      d.symbols.forEach((sy) => { const k = sy.map.pos.join(','); (st.cells[k] = st.cells[k] || []).push(sy); });
-      Object.keys(st.cells).sort().forEach((k) => {
-        const list = st.cells[k];
-        const [lon, lat] = list[0].map.pos;
-        const pos = C.Cartesian3.fromDegrees(lon, lat, 0);
-        ['ua', 'ru'].forEach((side) => {
-          const mine = list.filter((s) => s.side === side).sort((a, b) => (ECH_RANK[b.echelon] - ECH_RANK[a.echelon]) || a.short.localeCompare(b.short, 'en', { numeric: true }));
-          if (!mine.length) return;
-          const dir = side === 'ua' ? -1 : 1;
-          mine.forEach((sy, i) => {
-            const col = Math.floor(i / COL_N), row = i % COL_N;
-            const r = canvasFor(sy, sy.short);
-            const rows = Math.min(COL_N, mine.length);
-            const ox = dir * (COL_W / 2 + col * COL_W) - r.anchor.x + (dir < 0 ? -10 : 18);
-            const oy = (row - (rows - 1) / 2) * ROW_H - r.anchor.y;
-            const e = ds.entities.add({
-              position: pos,
-              billboard: { image: r.canvas, width: r.size.width, height: r.size.height, horizontalOrigin: C.HorizontalOrigin.LEFT, verticalOrigin: C.VerticalOrigin.TOP,
-                pixelOffset: new C.Cartesian2(ox, oy), disableDepthTestDistance: Number.POSITIVE_INFINITY,
-                scaleByDistance: new C.NearFarScalar(6e4, 1.1, 1.2e6, 0.75), pixelOffsetScaleByDistance: new C.NearFarScalar(6e4, 1.1, 1.2e6, 0.75) }
-            });
-            e.__orbat = { kind: 'unit', sym: sy };
-            e.__rank = i;
-            st.units.push(e);
-          });
-          if (mine.length > MID_K) {
-            const rows = Math.min(COL_N, mine.length);
-            const m = ds.entities.add({
-              position: pos,
-              label: { text: '+' + (mine.length - MID_K) + ' more', font: '600 12px system-ui, sans-serif', fillColor: C.Color.WHITE, outlineColor: C.Color.fromCssColorString('#06101f'), outlineWidth: 3,
-                style: C.LabelStyle.FILL_AND_OUTLINE, horizontalOrigin: dir < 0 ? C.HorizontalOrigin.RIGHT : C.HorizontalOrigin.LEFT, verticalOrigin: C.VerticalOrigin.CENTER,
-                pixelOffset: new C.Cartesian2(dir * (COL_W / 2 + 4), (MID_K - (rows - 1) / 2) * ROW_H), disableDepthTestDistance: Number.POSITIVE_INFINITY,
-                scaleByDistance: new C.NearFarScalar(6e4, 1.1, 1.2e6, 0.75), pixelOffsetScaleByDistance: new C.NearFarScalar(6e4, 1.1, 1.2e6, 0.75) }
-            });
-            m.__orbat = { kind: 'cell', side: side, list: mine, sym: mine[0] };
-            st.mores.push(m);
-          }
-          // zoomed-out stand-in: the senior unit plus a count
-          const top = mine[0];
-          const r = canvasFor(top, mine.length > 1 ? top.short + ' +' + (mine.length - 1) : top.short);
-          const e = ds.entities.add({
-            position: pos,
-            billboard: { image: r.canvas, width: r.size.width, height: r.size.height, horizontalOrigin: C.HorizontalOrigin.LEFT, verticalOrigin: C.VerticalOrigin.TOP,
-              pixelOffset: new C.Cartesian2((dir < 0 ? -r.size.width - 6 : 6) + (dir < 0 ? 0 : 0), -r.anchor.y), disableDepthTestDistance: Number.POSITIVE_INFINITY,
-              scaleByDistance: new C.NearFarScalar(4e5, 1.0, 3e6, 0.7) }
-          });
-          e.__orbat = { kind: 'cell', side: side, list: mine, sym: top };
-          st.aggs.push(e);
+      st.units = [];
+      d.symbols.forEach((sy) => {
+        const r = canvasFor(sy);
+        const e = ds.entities.add({
+          position: C.Cartesian3.fromDegrees(sy.map.pos[0], sy.map.pos[1], 0),
+          billboard: { image: r.canvas, width: r.size.width, height: r.size.height, horizontalOrigin: C.HorizontalOrigin.LEFT, verticalOrigin: C.VerticalOrigin.TOP,
+            pixelOffset: new C.Cartesian2(-r.anchor.x, -r.anchor.y), disableDepthTestDistance: Number.POSITIVE_INFINITY,
+            scaleByDistance: new C.NearFarScalar(6e4, 1.0, 1.2e6, 0.7), pixelOffsetScaleByDistance: new C.NearFarScalar(6e4, 1.0, 1.2e6, 0.7) }
         });
+        e.__orbat = { kind: 'unit', sym: sy };
+        e.__box = { w: r.size.width, h: r.size.height, ax: r.anchor.x, ay: r.anchor.y };
+        e.__prio = (ECH_RANK[sy.echelon] || 0) * 10 + (sy.side === 'ua' ? 1 : 0);   // higher echelon first; UA/RU alternate at equal rank
+        st.units.push(e);
       });
+      st.order = st.units.slice().sort((a, b) => b.__prio - a.__prio || a.__orbat.sym.id.localeCompare(b.__orbat.sym.id));
       ds.entities.resumeEvents();
       cull();
     }
 
     function camH() { return scene.globe.ellipsoid.cartesianToCartographic(viewer.camera.positionWC).height; }
+    // Horizon cull + screen-space declutter (greedy: senior units first, hide what would overlap a symbol already shown).
     function cull() {
       if (!st.on || !st.data) return;
       const h = camH();
       ds.show = h < HIDE_H;
       if (!ds.show) return;
-      const mode = h < FAN_H ? 'fan' : h < MID_H ? 'mid' : 'agg';
-      st.mode = mode;
       occ.cameraPosition = viewer.camera.positionWC;
-      const t = viewer.clock.currentTime;
-      for (const e of st.units) e.show = (mode === 'fan' || (mode === 'mid' && e.__rank < MID_K)) && occ.isPointVisible(e.position.getValue(t));
-      for (const e of st.mores) e.show = mode === 'mid' && occ.isPointVisible(e.position.getValue(t));
-      for (const e of st.aggs) e.show = mode === 'agg' && occ.isPointVisible(e.position.getValue(t));
+      const t = viewer.clock.currentTime, sc = h < 6e4 ? 1.0 : h > 1.2e6 ? 0.7 : 1.0 - 0.3 * (h - 6e4) / 1.14e6;
+      const boxes = [];
+      let n = 0;
+      for (const e of st.order) {
+        let vis = false;
+        const pos = e.position.getValue(t);
+        if (pos && occ.isPointVisible(pos)) {
+          const w = C.SceneTransforms.worldToWindowCoordinates(scene, pos);
+          if (w) {
+            const b = e.__box, x0 = w.x - b.ax * sc, y0 = w.y - b.ay * sc, x1 = x0 + b.w * sc, y1 = y0 + b.h * sc;
+            vis = true;
+            for (let i = 0; i < boxes.length; i++) { const q = boxes[i]; if (x0 < q[2] && x1 > q[0] && y0 < q[3] && y1 > q[1]) { vis = false; break; } }
+            if (vis) boxes.push([x0 - 1, y0 - 1, x1 + 1, y1 + 1]);
+          }
+        }
+        e.show = vis; if (vis) n++;
+      }
+      st.shown = n;
     }
     scene.preRender.addEventListener(() => { if (st.on && st.data) cull(); });
 
@@ -127,9 +101,10 @@
       };
       const n = d.symbols.length, loc = d.symbols.filter((s) => s.map.precision === 'locality').length;
       leg.innerHTML = '<div class="obleg-row">' + ex('ua', 'locality') + 'Ukraine ' + ex('ru', 'locality') + 'Russia</div>' +
-        '<div class="obleg-row">' + ex('ru', 'axis') + 'dashed = direction only (axis-level)</div>' +
-        '<div class="kicker">Colour shows which side a unit belongs to, not a judgment; same neutral frame for both. ' + n + ' units (' + loc + ' at a named locality). ' +
-        'Approximate (~5 km cell) and delayed (reports &ge;72 h old). As of ' + esc(U.fmtDate(d.as_of)) + '. <a href="methodology.html#orbat-map">How symbols are placed</a></div>';
+        '<div class="obleg-row">' + ex('ru', 'axis') + 'dashed = direction level (no village named)</div>' +
+        '<div class="kicker">Colour shows which side a unit belongs to, not a judgment; same neutral frame for both. ' + n + ' units (' + loc + ' tied to a named locality). ' +
+        'Symbol position is schematic within its direction: on its own side of the front, deeper for higher echelons and spread so symbols do not overlap; the last reported area is generalized to ~5 km. ' +
+        'Reports are delayed (at least 72 h old). Zoom in to show more units. As of ' + esc(U.fmtDate(d.as_of)) + '. <a href="methodology.html#orbat-map">How symbols are placed</a></div>';
     }
 
     // ---- card ----
@@ -138,21 +113,10 @@
     }
     function open(hit) {
       const card = $('card'); if (!card) return;
-      if (hit.kind === 'cell') {
-        const head = hit.list.length + (hit.side === 'ua' ? ' Ukrainian' : ' Russian') + ' unit' + (hit.list.length > 1 ? 's' : '') + ' here';
-        card.innerHTML = '<button class="x" aria-label="Close card" type="button">&times;</button><div class="kicker">Unit symbols &middot; ' + esc(hit.sym.sector_name) + '</div><h2>' + esc(head) + '</h2>' +
-          '<ul class="obc-list">' + hit.list.map((sy, i) => '<li><button type="button" class="obc-pick" data-i="' + i + '">' + symImg(sy) + '<span><b>' + esc(sy.short) + '</b> ' + esc(sy.name) + '</span></button></li>').join('') + '</ul>' +
-          '<p class="kicker">Zoom in to see each unit separately.</p>';
-        card.hidden = false; card.scrollTop = 0;
-        card.querySelector('.x').onclick = () => { card.hidden = true; };
-        card.querySelectorAll('.obc-pick').forEach((b) => { b.onclick = () => open({ kind: 'unit', sym: hit.list[+b.dataset.i] }); });
-        if (hooks && hooks.onOpen) hooks.onOpen();
-        return;
-      }
       const sy = hit.sym, m = sy.map;
       const where = m.precision === 'locality'
         ? 'Near <b>' + esc(m.area) + '</b> (named locality, reported ' + esc(U.fmtDate(m.date)) + ')'
-        : '<b>' + esc(m.area) + '</b> (direction only; drawn at the middle of that stretch of front, dashed frame)';
+        : '<b>' + esc(m.area) + '</b> (direction only; schematic spot in that sector, dashed frame)';
       const srcLi = sy.sightings.map((s) => {
         const src = sy.sources[s.source] || {};
         return '<li><span class="ob-sdate">' + esc(U.fmtDate(s.date)) + '</span>' + U.sg(s.group) + U.gradeTag(s.grade) +
@@ -164,8 +128,8 @@
         '<dl class="obc-dl"><dt>Side</dt><dd>' + esc(U.SIDE[sy.side]) + '</dd><dt>Echelon</dt><dd>' + esc(U.ECH[sy.echelon] || sy.echelon) + '</dd>' +
         '<dt>Parent</dt><dd>' + esc(sy.parent_name || 'not stated in the sources') + '</dd>' +
         '<dt>Last reported</dt><dd>' + esc(U.fmtDate(sy.last_reported)) + ' <span class="ob-status ob-' + esc(sy.status) + '">' + esc(U.STATUS[sy.status] || sy.status) + '</span></dd>' +
-        '<dt>Area</dt><dd>' + where + '</dd><dt>Confidence</dt><dd>' + U.gradeTag(sy.grade) + ' ' + esc((U.GRADE[sy.grade] || '').replace(/^[A-D] - /, '')) + '</dd></dl>' +
-        '<p class="kicker ob-guard">Position is approximate (snapped to a ~5 km grid cell) and delayed (only reports at least 72 hours old). It marks where sources last placed the unit, not its current location or strength. Colour = side, not a judgment.</p>' +
+        '<dt>Reported area</dt><dd>' + where + '</dd><dt>Confidence</dt><dd>' + U.gradeTag(sy.grade) + ' ' + esc((U.GRADE[sy.grade] || '').replace(/^[A-D] - /, '')) + '</dd></dl>' +
+        '<p class="kicker ob-guard">Symbol position is schematic within the sector: it is placed on this side of the front, deeper for higher echelons and moved so symbols do not overlap, so it is displaced on purpose (here ' + esc(String(m.shift_km || 0)) + ' km from its preferred spot, ' + esc(String(m.depth_km)) + ' km behind the line). The last reported area it starts from is only generalized to ~5 km, and reports are delayed (at least 72 hours old). It is not the unit\u2019s current location or strength. Colour = side, not a judgment.</p>' +
         '<h3>Sources (' + sy.sightings.length + ')</h3><ul class="obc-src">' + srcLi + '</ul>' +
         '<p class="kicker">Whole tree for this direction: <a href="orbat/?sector=' + encodeURIComponent(sy.sector) + '&amp;side=' + esc(sy.side) + '">Task organization page</a> &middot; <a href="methodology.html#orbat-map">Method</a></p>';
       card.hidden = false; card.scrollTop = 0;
@@ -173,8 +137,8 @@
       if (hooks && hooks.onOpen) hooks.onOpen();
     }
     function pick(p) { const e = p && p.id; return e && e.__orbat ? e.__orbat : null; }
-    const hitKey = (h) => 'ob:' + (h.kind === 'cell' ? 'cell:' + h.side + ':' + h.sym.map.pos.join(',') : h.sym.id);
-    const hitLabel = (h) => h.kind === 'cell' ? h.list.length + ' ' + (h.side === 'ua' ? 'Ukrainian' : 'Russian') + ' unit(s) here' : 'Unit: ' + h.sym.short + ' (' + U.SIDE[h.sym.side] + ')';
+    const hitKey = (h) => 'ob:' + h.sym.id;
+    const hitLabel = (h) => 'Unit: ' + h.sym.short + ' (' + U.SIDE[h.sym.side] + ')';
 
     const cb = $('orbatOn');
     if (cb) { cb.addEventListener('change', () => setOn(cb.checked)); if (cb.checked) setTimeout(() => setOn(true), 1200); }

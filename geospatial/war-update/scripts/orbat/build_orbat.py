@@ -43,7 +43,17 @@ ORBAT_SECTORS = [  # every Ukrainian General Staff direction in layers/sectors, 
     dict(id="orikhiv", stretch="ua-orikhiv", name="Orikhiv direction (Zaporizhzhia)"),
     dict(id="prydniprovske", stretch="ua-prydniprovske", name="Prydniprovske direction (Dnipro river, Kherson)"),
 ]
-GRID_LAT, GRID_LON = 0.05, 0.075   # ~5.5 km cells; the validator rejects any map point off this grid
+GRID_LAT, GRID_LON = 0.05, 0.075   # ~5.5 km cells: the generalized ANCHOR of every symbol; the validator rejects an anchor off this grid
+# --- schematic placement (symbol position = anchor displaced on purpose, inside the unit's own side and direction) ---
+BAND_KM = 40.0        # rear area depth behind the front line, per side
+GAP_KM = 2.5          # never closer than this to the front line (also keeps clear of the gray zone)
+# echelon -> (preferred depth, deepest allowed) km behind the line; lower echelons sit nearest the line
+DEPTH = {"regiment": (3.0, 16.0), "brigade": (3.0, 16.0), "division": (14.0, 26.0), "corps": (22.0, 33.0),
+         "army": (30.0, 38.0), "group": (36.0, BAND_KM - 0.5)}
+BOX_KM = (9.0, 5.0)   # symbol footprint (east-west, north-south) used for de-confliction at close zoom
+BOX_SCALES = (1.0, 0.8, 0.65)
+STEP_KM = 1.5
+POS_DP = 2            # schematic positions are rounded to 0.01 deg (~1 km)
 PREFER_PLACE_DAYS = 14
 FAMILY = {"ukraine_official": "ua_official", "ukraine_milblogger": "ua_milblogger_osint", "russia_official": "ru_official",
           "russia_milblogger": "ru_milblogger", "independent": "independent", "western_official": "independent"}
@@ -129,6 +139,116 @@ def overlaps(stretch, polys, min_share=0.15):
     return sorted(out)
 
 
+def xy_ll(x, y, lat0=48.0):
+    return y / 110.57, x / (111.32 * math.cos(math.radians(lat0)))   # (lat, lon)
+
+
+def load_areas(stretches, polys):
+    """Rear-area polygon per (direction stretch id, side) in km space, plus the forbidden zone (gray zone + contact line)."""
+    from shapely.geometry import LineString, Polygon, MultiPolygon, shape
+    from shapely.ops import unary_union
+    proj = lambda ring: [km_xy(*c[:2]) for c in ring]  # noqa: E731
+    uapoly = unary_union([MultiPolygon([Polygon(proj(rs[0])) for rs in ([g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"])]).buffer(0)
+                          for sid, g in polys.items() if sid.startswith("ua-")])
+    fdir = os.path.join(ROOT, "layers", "frontline")
+    fidx = json.load(open(os.path.join(fdir, "front_latest.json")))
+    fc = json.load(open(os.path.join(fdir, fidx["line"])))
+    forb, lines = [], []
+    for f in fc["features"]:
+        k = f["properties"].get("kind")
+        if k == "gray_zone":
+            g = f["geometry"]
+            parts = [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]
+            forb.append(MultiPolygon([Polygon(proj(rs[0]), [proj(r) for r in rs[1:]]) for rs in parts]).buffer(0))
+        elif k == "contact_line":
+            lines.append(LineString(proj(f["geometry"]["coordinates"])))
+    forb.append(unary_union(lines).buffer(GAP_KM))
+    forbidden = unary_union(forb)
+    areas = {}
+    for sid, coords in stretches.items():
+        if not sid.startswith("ua-"):
+            continue
+        ln = LineString(proj(coords))
+        left = ln.buffer(BAND_KM, single_sided=True, cap_style=2, join_style=2, mitre_limit=2.0)
+        right = ln.buffer(-BAND_KM, single_sided=True, cap_style=2, join_style=2, mitre_limit=2.0)
+        ua_left = left.intersection(uapoly).area >= right.intersection(uapoly).area
+        ua_band, ru_band = (left, right) if ua_left else (right, left)
+        # sign of the left-hand normal that points into each side's own territory
+        areas[sid] = dict(line=ln, ua_sign=1 if ua_left else -1,
+                          ua=ua_band.difference(forbidden).buffer(0), ru=ru_band.difference(forbidden).buffer(0))
+    return areas
+
+
+def place_group(areas, items):
+    """Schematic placement for the units of ONE (direction, side). items: dicts with id, echelon, s0 (anchor km along the
+    line or None), date, side. Returns {id: dict(pos=(lat, lon), depth, shift)} and a 'crowded' flag."""
+    from shapely.geometry import Point
+    from shapely.prepared import prep
+    ln, sign = areas["line"], areas["ua_sign"] if items[0]["side"] == "ua" else -areas["ua_sign"]
+    poly = areas[items[0]["side"]]
+    pp = prep(poly)
+    L = ln.length
+
+    def frame(s, d):
+        a, b = ln.interpolate(max(0, s - 2.0)), ln.interpolate(min(L, s + 2.0))
+        tx, ty = b.x - a.x, b.y - a.y
+        n = math.hypot(tx, ty) or 1.0
+        nx, ny = -ty / n * sign, tx / n * sign
+        c = ln.interpolate(s)
+        x, y = c.x + nx * d, c.y + ny * d
+        lat, lon = xy_ll(x, y)
+        lat, lon = round(lat, POS_DP), round(lon, POS_DP)
+        return km_xy(lon, lat), (lat, lon)
+
+    order = sorted(items, key=lambda r: (-ECHELONS.index(r["echelon"]), r["date"] and -dt.date.fromisoformat(r["date"]).toordinal(), r["id"]))
+    for scale in BOX_SCALES:
+        bw, bh = BOX_KM[0] * scale, BOX_KM[1] * scale
+        placed, out, crowded = [], {}, False
+        for r in order:
+            d0, dmax = DEPTH[r["echelon"]]
+            s0 = min(max(r["s0"], 0.0), L)
+            lat_offs = [0.0]
+            k = 1
+            while k * 2.5 <= L:
+                lat_offs += [k * 2.5, -k * 2.5]
+                k += 1
+            depths = lambda lo, hi: [lo + i * STEP_KM for i in range(int((hi - lo) / STEP_KM) + 1)]  # noqa: E731
+            tries = [(0.0, depths(d0, dmax))] + [(o, depths(d0, dmax)) for o in lat_offs[1:]] + [(o, depths(dmax, BAND_KM - 0.5)) for o in lat_offs]
+            best = None
+            for off, ds_ in tries:
+                s = s0 + off
+                if s < 0 or s > L:
+                    continue
+                for d in ds_:
+                    (x, y), ll = frame(s, d)
+                    if not pp.contains(Point(x, y)):
+                        continue
+                    if any(abs(x - px) < bw and abs(y - py) < bh for px, py in placed):
+                        continue
+                    best = (x, y, ll, d, off)
+                    break
+                if best:
+                    break
+            if not best:   # nothing free: take the preferred spot clamped into the area and flag the sector as crowded
+                crowded = True
+                for d in depths(d0, BAND_KM - 0.5):
+                    (x, y), ll = frame(s0, d)
+                    if pp.contains(Point(x, y)):
+                        best = (x, y, ll, d, 0.0)
+                        break
+                if not best:
+                    c = poly.representative_point()
+                    lat, lon = xy_ll(c.x, c.y)
+                    best = (c.x, c.y, (round(lat, POS_DP), round(lon, POS_DP)), d0, 0.0)
+            x, y, ll, d, off = best
+            (ix, iy), _ = frame(s0, d0)
+            placed.append((x, y))
+            out[r["id"]] = dict(pos=(ll[1], ll[0]), depth=round(d, 1), shift=round(math.hypot(x - ix, y - iy), 1), s=round(s0 + off, 1))
+        if not crowded:
+            break
+    return out, crowded, scale
+
+
 def snap(lon, lat):
     return [round(round(lon / GRID_LON) * GRID_LON, 4), round(round(lat / GRID_LAT) * GRID_LAT, 4)]
 
@@ -209,6 +329,9 @@ def build(as_of, out_dir):
             if r["unit"] not in latest or r["date"] > latest[r["unit"]][1]["date"]:
                 latest[r["unit"]] = (sid_, r)
     symbols = []
+    areas = load_areas(stretches, polys)
+    place_stats = dict(units=0, displaced=0, max_shift_km=0.0, crowded=[], tight=[])
+    pending = defaultdict(list)   # (sector id, side) -> items for place_group
     for sec in ORBAT_SECTORS:
         rows = per[sec["id"]]
         units = {}
@@ -250,7 +373,28 @@ def build(as_of, out_dir):
                 else:
                     b = sorted(rs, key=lambda r: r["date"], reverse=True)[0]
                     pt, prec, area = mid_of(stretches[sec["stretch"]]), "axis", sec["name"]
-                n["map"] = dict(pos=snap(*pt), precision=prec, area=area, basis=b["id"], date=b["date"])
+                anc = snap(*pt)
+                n["map"] = dict(anchor=anc, precision=prec, area=area, basis=b["id"], date=b["date"])
+                ln = areas[sec["stretch"]]["line"]
+                from shapely.geometry import Point
+                s0 = ln.length / 2 if prec == "axis" else ln.project(Point(*km_xy(*anc)))
+                pending[(sec["id"], n["side"])].append(dict(id=uid, echelon=n["echelon"], s0=s0, date=b["date"], side=n["side"], node=n, stretch=sec["stretch"]))
+        for side_ in ("ru", "ua"):
+            items = pending.pop((sec["id"], side_), [])
+            if not items:
+                continue
+            res, crowded, scale = place_group(areas[sec["stretch"]], items)
+            for it in items:
+                r_ = res[it["id"]]
+                it["node"]["map"].update(pos=[r_["pos"][0], r_["pos"][1]], depth_km=r_["depth"], shift_km=r_["shift"])
+                place_stats["units"] += 1
+                if r_["shift"] > 0.5:
+                    place_stats["displaced"] += 1
+                place_stats["max_shift_km"] = max(place_stats["max_shift_km"], r_["shift"])
+            if crowded:
+                place_stats["crowded"].append("%s/%s" % (sec["id"], side_))
+            elif scale < 1.0:
+                place_stats["tight"].append("%s/%s (footprint x%.2f)" % (sec["id"], side_, scale))
         for n in nodes.values():
             if n["parent"]:
                 nodes[n["parent"]]["children"].append(n["id"])
@@ -321,6 +465,7 @@ def build(as_of, out_dir):
                                     sources={k: dict(publisher=SG.SOURCES[k]["publisher"], title=SG.SOURCES[k]["title"], date=SG.SOURCES[k]["date"], url=SG.SOURCES[k]["url"]) for k in srcl}))
         print("%-14s RU %2d units, UA %2d units, %2d sightings shown, held %s, overlaps %s" % (
             sec["id"], len(shown["ru"]), len(shown["ua"]), sum(counts.values()), dict(held[sec["id"]]), out["sector_ids"]))
+    index["placement"] = dict(band_km=BAND_KM, gap_km=GAP_KM, depth_km={k: list(v) for k, v in DEPTH.items()}, box_km=list(BOX_KM), **place_stats)
     index["sources_total"] = len(all_src)
     index["outside_sectors"] = len(outside)
     index["unlocated_rows"] = sum(len(v) for v in unlocated.values())

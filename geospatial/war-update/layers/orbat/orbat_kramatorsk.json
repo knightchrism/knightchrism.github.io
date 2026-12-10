@@ -44,14 +44,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.8,
      48.6
     ],
     "precision": "locality",
     "area": "Chasiv Yar",
     "basis": "mz07-17tr",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     37.79,
+     48.6
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -103,14 +109,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.8,
      48.6
     ],
     "precision": "locality",
     "area": "Chasiv Yar",
     "basis": "mz07-24mrr",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     37.76,
+     48.55
+    ],
+    "depth_km": 7.5,
+    "shift_km": 6.0
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -143,14 +155,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.8,
      48.6
     ],
     "precision": "locality",
     "area": "Chasiv Yar",
     "basis": "mz07-26mrr",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     37.79,
+     48.48
+    ],
+    "depth_km": 15.0,
+    "shift_km": 13.3
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -183,14 +201,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.8,
      48.6
     ],
     "precision": "locality",
     "area": "Chasiv Yar",
     "basis": "mz07-28mrr",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     37.93,
+     48.6
+    ],
+    "depth_km": 12.0,
+    "shift_km": 10.4
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -223,14 +247,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.8,
      48.65
     ],
     "precision": "axis",
     "area": "Kramatorsk direction (Chasiv Yar)",
     "basis": "tg-dva_ma-101582-ru-33mrr",
-    "date": "2026-11-05"
+    "date": "2026-11-05",
+    "pos": [
+     38.07,
+     48.6
+    ],
+    "depth_km": 22.0,
+    "shift_km": 19.1
    },
    "last_reported": "2026-11-05",
    "status": "likely",
@@ -331,14 +361,20 @@
    ],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.8,
      48.6
     ],
     "precision": "locality",
     "area": "Chasiv Yar",
     "basis": "mz07-70mrd",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     37.89,
+     48.53
+    ],
+    "depth_km": 14.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -371,14 +407,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.8,
      48.65
     ],
     "precision": "axis",
     "area": "Kramatorsk direction (Chasiv Yar)",
     "basis": "tg-mod_ru-68680-ru-72mrb",
-    "date": "2026-11-01"
+    "date": "2026-11-01",
+    "pos": [
+     37.83,
+     48.66
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-01",
    "status": "likely",
@@ -411,14 +453,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.8,
      48.6
     ],
     "precision": "locality",
     "area": "Chasiv Yar",
     "basis": "mz07-81spar",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     37.95,
+     48.48
+    ],
+    "depth_km": 20.5,
+    "shift_km": 17.8
    },
    "last_reported": "2026-11-07",
    "status": "likely",

@@ -34,7 +34,7 @@ def main():
         'with who reports them, how strong the evidence is, and when each was last reported. Built from dated, sourced claims; '
         'every unit links to the reports behind it.</p></div></section>'
         '<section class="band"><div class="wrap">'
-        '<div class="ob-guardbox"><b>Approximate and delayed.</b> Units are listed for a whole direction. On the globe each unit sits on a ~5&nbsp;km grid cell at its most recent reported locality or, failing that, the middle of its reported direction; never an exact position. '
+        '<div class="ob-guardbox"><b>Approximate and delayed.</b> Units are listed for a whole direction. On the globe each unit is drawn at a schematic spot on its own side of the front within its direction, deeper for higher echelons; its last reported area is only generalized to ~5&nbsp;km, so a symbol is never an exact position. '
         'The smallest unit shown is a brigade or regiment (battalions are mentioned only inside the parent brigade&rsquo;s note). '
         'Nothing newer than <b>72 hours</b> is shown, so this is not real-time position data. '
         'Method: <a href="' + P + 'methodology.html#orbat">methodology</a>.</div>'

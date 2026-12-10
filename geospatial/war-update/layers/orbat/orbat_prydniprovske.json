@@ -69,14 +69,20 @@
     }
    ],
    "map": {
-    "pos": [
+    "anchor": [
      33.525,
      46.85
     ],
     "precision": "axis",
     "area": "Prydniprovske direction (Dnipro river, Kherson)",
     "basis": "tg-rybar-84176-ru-49a",
-    "date": "2026-10-26"
+    "date": "2026-10-26",
+    "pos": [
+     33.58,
+     46.57
+    ],
+    "depth_km": 30.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-10-26",
    "status": "likely",
@@ -130,14 +136,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      33.525,
      46.85
     ],
     "precision": "axis",
     "area": "Prydniprovske direction (Dnipro river, Kherson)",
     "basis": "gs42769-34nib",
-    "date": "2026-11-02"
+    "date": "2026-11-02",
+    "pos": [
+     33.52,
+     46.86
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-02",
    "status": "likely",
@@ -170,14 +182,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      33.525,
      46.85
     ],
     "precision": "axis",
     "area": "Prydniprovske direction (Dnipro river, Kherson)",
     "basis": "gs43111-426uasr",
-    "date": "2026-12-07"
+    "date": "2026-12-07",
+    "pos": [
+     33.51,
+     46.92
+    ],
+    "depth_km": 9.0,
+    "shift_km": 6.7
    },
    "last_reported": "2026-12-07",
    "status": "current",
