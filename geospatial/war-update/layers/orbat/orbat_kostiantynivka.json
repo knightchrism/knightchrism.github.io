@@ -130,14 +130,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.575,
      48.45
     ],
     "precision": "axis",
     "area": "Kostiantynivka direction (Toretsk)",
     "basis": "mz07-3ac",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     37.49,
+     48.28
+    ],
+    "depth_km": 22.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -198,14 +204,20 @@
     }
    ],
    "map": {
-    "pos": [
+    "anchor": [
      37.575,
      48.45
     ],
     "precision": "axis",
     "area": "Kostiantynivka direction (Toretsk)",
     "basis": "tg-mod_ru-68810-ru-77mrr",
-    "date": "2026-11-06"
+    "date": "2026-11-06",
+    "pos": [
+     37.55,
+     48.43
+    ],
+    "depth_km": 4.5,
+    "shift_km": 2.3
    },
    "last_reported": "2026-11-06",
    "status": "likely",
@@ -247,14 +259,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.575,
      48.45
     ],
     "precision": "axis",
     "area": "Kostiantynivka direction (Toretsk)",
     "basis": "isw1202-84mrd",
-    "date": "2026-12-02"
+    "date": "2026-12-02",
+    "pos": [
+     37.52,
+     48.35
+    ],
+    "depth_km": 14.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-12-02",
    "status": "current",
@@ -332,14 +350,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.725,
      48.55
     ],
     "precision": "locality",
     "area": "Kostiantynivka",
     "basis": "gs42921-36nib",
-    "date": "2026-11-16"
+    "date": "2026-11-16",
+    "pos": [
+     37.68,
+     48.64
+    ],
+    "depth_km": 4.5,
+    "shift_km": 1.3
    },
    "last_reported": "2026-11-16",
    "status": "current",
@@ -372,14 +396,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.725,
      48.55
     ],
     "precision": "locality",
     "area": "Kostiantynivka",
     "basis": "gs42921-93mb",
-    "date": "2026-11-16"
+    "date": "2026-11-16",
+    "pos": [
+     37.66,
+     48.69
+    ],
+    "depth_km": 10.5,
+    "shift_km": 7.0
    },
    "last_reported": "2026-11-16",
    "status": "current",

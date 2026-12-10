@@ -172,14 +172,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.95,
      48.8
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "tg-motopa-57916-ru-119aar",
-    "date": "2026-12-06"
+    "date": "2026-12-06",
+    "pos": [
+     38.16,
+     48.91
+    ],
+    "depth_km": 15.0,
+    "shift_km": 13.9
    },
    "last_reported": "2026-12-06",
    "status": "current",
@@ -212,14 +218,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.95,
      48.8
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "mz07-123mrb",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     38.05,
+     48.83
+    ],
+    "depth_km": 4.5,
+    "shift_km": 1.9
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -252,14 +264,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.95,
      48.8
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "mz07-127mrb",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     38.18,
+     48.85
+    ],
+    "depth_km": 15.0,
+    "shift_km": 11.7
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -298,14 +316,20 @@
    ],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.725,
      48.85
     ],
     "precision": "locality",
     "area": "Mykolaivka",
     "basis": "mz07-3a",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     38.36,
+     48.93
+    ],
+    "depth_km": 30.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -338,14 +362,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.95,
      48.8
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "mz07-6mrb",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     38.04,
+     48.78
+    ],
+    "depth_km": 3.0,
+    "shift_km": 4.5
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -395,14 +425,20 @@
     }
    ],
    "map": {
-    "pos": [
+    "anchor": [
      37.95,
      48.8
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "mz07-85mrb",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     38.18,
+     48.8
+    ],
+    "depth_km": 13.5,
+    "shift_km": 11.4
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -435,14 +471,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.95,
      48.8
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "mz07-88mrb",
-    "date": "2026-11-07"
+    "date": "2026-11-07",
+    "pos": [
+     38.03,
+     48.89
+    ],
+    "depth_km": 4.5,
+    "shift_km": 7.7
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -496,14 +538,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.95,
      48.8
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "gs42982-10asb",
-    "date": "2026-11-23"
+    "date": "2026-11-23",
+    "pos": [
+     37.79,
+     48.77
+    ],
+    "depth_km": 15.0,
+    "shift_km": 12.7
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -536,14 +584,20 @@
    "children": [],
    "unlocated": [],
    "map": {
-    "pos": [
+    "anchor": [
      37.95,
      48.8
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "tg-mod_ru-69340-ua-28mb",
-    "date": "2026-11-26"
+    "date": "2026-11-26",
+    "pos": [
+     37.95,
+     48.81
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-26",
    "status": "current",

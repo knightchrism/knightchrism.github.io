@@ -7,13 +7,15 @@ Exit 1 on any error. Checks:
           one of the 11 claimant groups, place or direction (a known direction id, or "any" for a
           row with no location that never places a symbol), echelon >= regiment,
           parent chain exists and has no cycles, place names geocode.
-  output: no coordinates/geometry anywhere except `map.pos`, which must sit exactly on the
-          0.05 x 0.075 deg grid (~5 km generalization, nothing finer); every unit echelon >= regiment; newest shown sighting
+  output: no coordinates/geometry anywhere except `map.anchor` (exactly on the 0.05 x 0.075 deg
+          grid: the ~5 km generalized last-reported area) and `map.pos` (the schematic symbol position:
+          0.01 deg, inside the unit's own side and direction rear area, clear of the front line and gray
+          zone, within 60 km of its anchor); every unit echelon >= regiment; newest shown sighting
           at least 72 hours (3 full days) old; status matches the 30/90-day windows; every cited
           source has a URL; every node is reachable from a root; index lists every sector file;
           orbat_map.json symbols obey the same hold / echelon / grid / URL rules and match their sector file.
 """
-import argparse, datetime as dt, json, os, re, sys
+import argparse, datetime as dt, json, math, os, re, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HERE))
@@ -27,7 +29,7 @@ ECH = set(B.ECHELONS)
 TYPES = {"mot", "mech", "armor", "art", "sp_art", "rocket", "airassault", "naval", "uav", "sof", "inf", "combat"}
 DATE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 URL = re.compile(r"^https?://[^\s]+$")
-FORBIDDEN_KEYS = {"lon", "lat", "lng", "coordinates", "geometry", "coords", "x", "y", "bbox", "place", "near", "pos", "_pt"}
+FORBIDDEN_KEYS = {"lon", "lat", "lng", "coordinates", "geometry", "coords", "x", "y", "bbox", "place", "near", "pos", "anchor", "_pt"}
 DIRECTIONS = {s["id"] for s in B.ORBAT_SECTORS} | {"any"}
 
 
@@ -36,15 +38,17 @@ def on_grid(v, step):
     return abs(q - round(q)) < 1e-6 and round(v, 4) == v
 
 
-def check_pos(pos, where, err):
+def check_pos(pos, where, err, kind="anchor"):
     if not (isinstance(pos, list) and len(pos) == 2 and all(isinstance(v, (int, float)) for v in pos)):
-        err.append("%s: map.pos must be [lon, lat]" % where)
+        err.append("%s: map.%s must be [lon, lat]" % (where, kind))
         return
     lon, lat = pos
-    if not (on_grid(lon, B.GRID_LON) and on_grid(lat, B.GRID_LAT)):
-        err.append("%s: map.pos %s is not snapped to the %.3f x %.3f deg grid" % (where, pos, B.GRID_LAT, B.GRID_LON))
+    if kind == "anchor" and not (on_grid(lon, B.GRID_LON) and on_grid(lat, B.GRID_LAT)):
+        err.append("%s: map.anchor %s is not snapped to the %.3f x %.3f deg grid" % (where, pos, B.GRID_LAT, B.GRID_LON))
+    if kind == "pos" and round(lon, 2) != lon or kind == "pos" and round(lat, 2) != lat:
+        err.append("%s: map.pos %s finer than 0.01 deg" % (where, pos))
     if not (20 < lon < 45 and 43 < lat < 53.5):
-        err.append("%s: map.pos %s outside the Ukraine theatre" % (where, pos))
+        err.append("%s: map.%s %s outside the Ukraine theatre" % (where, kind, pos))
 
 
 def check_input(err):
@@ -116,10 +120,12 @@ def check_input(err):
 def walk_keys(o, path, err, fn):
     if isinstance(o, dict):
         for k, v in o.items():
-            if k == "pos" and path.endswith(".map"):
-                check_pos(v, fn + " " + path, err)
+            if k in ("pos", "anchor") and path.endswith(".map"):
+                check_pos(v, fn + " " + path, err, k)
                 continue
             if k == "grid" and isinstance(v, dict):
+                continue
+            if k in ("depth_km", "shift_km", "band_km", "gap_km", "max_shift_km"):
                 continue
             if k in FORBIDDEN_KEYS:
                 err.append("%s: forbidden key %r in output (%s)" % (fn, k, path))
@@ -226,6 +232,23 @@ def check_map(layers, as_of, err, sector_maps):
                 err.append(w + ": source without URL")
         if sector_maps.get((sy["sector"], sy["id"])) != sy["map"]:
             err.append(w + ": map entry differs from its sector file")
+    # geometry guardrails on the schematic position: own side + own direction, clear of the line and gray zone
+    try:
+        from shapely.geometry import Point
+        idx = json.load(open(os.path.join(layers, "orbat_latest.json"), encoding="utf-8"))
+        _, stretches, polys, _n = B.load_sectors()
+        areas = B.load_areas(stretches, polys)
+        stretch_of = {s_["id"]: s_["stretch"] for s_ in B.ORBAT_SECTORS}
+        for sy in m["symbols"]:
+            w = "orbat_map.json %s" % sy["id"]
+            pt = Point(*B.km_xy(*sy["map"]["pos"]))
+            if not areas[stretch_of[sy["sector"]]][sy["side"]].buffer(0.3).contains(pt):
+                err.append(w + ": map.pos is outside its own side's rear area for the direction (or in the gray zone / across the line)")
+            a, p_ = sy["map"]["anchor"], sy["map"]["pos"]
+            if math.dist(B.km_xy(*a), B.km_xy(*p_)) > 60:
+                err.append(w + ": map.pos is more than 60 km from its generalized anchor")
+    except ImportError:
+        err.append("orbat_map.json: shapely is required to check symbol positions")
     if len(seen) != len(sector_maps):
         err.append("orbat_map.json: %d symbols but %d mapped units in sector files" % (len(seen), len(sector_maps)))
 
