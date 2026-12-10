@@ -456,3 +456,47 @@ ul.locev li{margin:.15rem 0}
 @media (min-width:701px) and (max-width:860px), (min-width:701px) and (max-height:520px){
   .sgpanel{position:fixed;left:.4rem;top:calc(var(--flt-b,3.4rem) + .3rem);width:min(330px,calc(100% - .8rem));max-height:calc(100dvh - var(--flt-b,3.4rem) - 1rem)}
 }
+
+/* "Report a correction" button + panel (js/feedback.js). Bottom-right; the Cesium credits run along the very bottom, so the button sits just above them,
+   and the front-line legend moves up above it. */
+.fb-btn{position:absolute;right:12px;bottom:76px;z-index:8;display:inline-flex;align-items:center;gap:.45rem;min-height:44px;padding:0 1.05rem 0 .85rem;
+  background:#f2c230;color:#07152a;border:2px solid #07152a;border-radius:999px;font:800 .92rem/1 Inter,system-ui,sans-serif;letter-spacing:.01em;
+  box-shadow:0 0 0 2px #f2c230,0 4px 16px rgba(0,0,0,.6);cursor:pointer}
+.fb-btn:hover{background:#ffd54a}
+.fb-btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.fb-btn svg{flex:none}
+.fb-short{display:none}
+/* Tablet widths: the event card spans the map's bottom, so keep the button under the card (card z-index 6) instead of on top of it. */
+@media (min-width:701px) and (max-width:900px){ .fb-btn{z-index:5} }
+@media (min-width:861px){ .fllegend{bottom:132px} }
+@media (max-width:860px){
+  .fb-btn{right:10px;bottom:10px;padding:0 .8rem 0 .65rem;font-size:.8rem}
+  .fb-long{display:none} .fb-short{display:inline}
+}
+/* Tablets 701-860: brief sits below the map; lift the button above the Cesium credit lines at the map's bottom edge. */
+@media (min-width:701px) and (max-width:860px){ .fb-btn{bottom:76px} }
+/* Phones: the brief is a bottom sheet (default 128 px); sit level with the Home button just above it. */
+@media (max-width:700px){ .fb-btn{bottom:140px} }
+.fb-modal{position:fixed;inset:0;z-index:70;background:rgba(3,10,22,.72);display:flex;align-items:center;justify-content:center;padding:1rem}
+.fb-modal[hidden]{display:none}
+.fb-inner{width:min(480px,100%);max-height:calc(100dvh - 2rem);overflow:auto;background:#07152a;border:1px solid var(--gold);border-radius:12px;padding:.9rem 1.1rem 1rem;box-shadow:0 10px 40px rgba(0,0,0,.6);display:flex;flex-direction:column;gap:.35rem;font-size:.88rem}
+.fb-head{display:flex;align-items:center;justify-content:space-between;gap:.5rem}
+.fb-head h2{margin:0;font-size:1.1rem;color:var(--gold)}
+.fb-x{background:none;border:0;color:var(--muted);font-size:1.6rem;width:44px;height:44px;cursor:pointer}
+.fb-note{margin:0;color:var(--muted);font-size:.8rem}
+.fb-ctx{background:var(--navy2);border-left:3px solid var(--gold);border-radius:4px;padding:.4rem .6rem;font-size:.78rem;line-height:1.45}
+.fb-v{color:var(--ink);font-weight:600}.fb-k{color:var(--muted)}
+.fb-inner label{font-weight:600;margin-top:.3rem}
+.fb-inner label b{color:#f2c230}
+.fb-opt{font-weight:400;color:var(--muted);font-size:.78rem}
+.fb-inner textarea,.fb-inner input{background:var(--navy3);color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:.5rem .6rem;font:inherit;width:100%;box-sizing:border-box}
+.fb-inner textarea{resize:vertical;min-height:90px}
+.fb-inner [aria-invalid=true]{border-color:#e5383b}
+.fb-err{color:#ff8a8c;font-size:.8rem}
+.fb-actions{display:flex;gap:.5rem;margin-top:.5rem;flex-wrap:wrap}
+.fb-send{background:#f2c230;color:#07152a;border:0;border-radius:6px;font-weight:800;padding:0 1rem;min-height:44px;cursor:pointer}
+.fb-cancel{background:transparent;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:0 1rem;min-height:44px;cursor:pointer}
+.fb-alt{margin:.4rem 0 0;font-size:.78rem;color:var(--muted)}
+.fb-addr{color:var(--ink);font-weight:600;user-select:all}
+.fb-copy{background:var(--navy2);color:var(--gold);border:1px solid var(--line);border-radius:5px;font-size:.74rem;padding:.2rem .5rem;cursor:pointer;margin:.15rem .1rem}
+.fb-copied{color:#7ee2a8}
