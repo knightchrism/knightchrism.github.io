@@ -45,6 +45,10 @@
     "book a 20-minute scoping call": "Scoping call",
     "book a 20 minute scoping call": "Scoping call"
   };
+  var TWINS = [
+    "Digital twins",
+    "Digital twin scoping call"
+  ];
   var MAPS = [
     "Custom fantasy map",
     "Orvandel parchment map",
@@ -133,6 +137,13 @@
     if (AGENTS[a].toLowerCase() === key) {
       choose("Data preparation & automation");
       show("Requested: " + AGENTS[a]);
+      return;
+    }
+  }
+  for (var d = 0; d < TWINS.length; d++) {
+    if (TWINS[d].toLowerCase() === key) {
+      choose("Custom maps & dashboards");
+      show("Requested: " + TWINS[d]);
       return;
     }
   }
