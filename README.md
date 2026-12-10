@@ -40,6 +40,7 @@ The home hero is the 3D night globe restored from the live site (MapLibre GL 5.2
 
 ## Change log
 
+- 2026-12-10: Rewrote the opening of the TorchGeo NAIP roads post so it says why a GIS reader would run it. AI-assisted; no secrets.
 - 2026-12-10: Blog post, Mark roads on a NAIP tile with TorchGeo (Arlington Hills, Jacksonville). AI-assisted; no secrets.
 - 2026-12-09: Blog post, Host a vector map with no server (PMTiles, Florida counties). AI-assisted; no secrets.
 - 2026-12-08: Added GeoLibre to the Open-Source GIS feed. AI-assisted; no secrets.
