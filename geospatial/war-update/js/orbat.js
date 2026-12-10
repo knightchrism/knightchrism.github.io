@@ -1,8 +1,9 @@
-/* GeoKnight GIS - Daily War Update: task organization (order of battle) pilot.
+/* GeoKnight GIS - Daily War Update: task organization (order of battle), front-wide.
    Renders layers/orbat/*.json (built by scripts/orbat/build_orbat.py) as unit trees with APP-6 / MIL-STD-2525 symbols
-   (milsymbol, MIT, self-hosted under vendor/, loaded only when a tree is shown).
-   Guardrails: sector-level only (no unit markers on the map, no coordinates in the data), brigade/regiment minimum echelon,
-   and nothing newer than 72 hours. Used by the sector card ("Task organization" tab) and by orbat/index.html. */
+   (milsymbol, MIT, self-hosted under vendor/, loaded only when needed).
+   Symbols use the NEUTRAL frame for both sides; fill colour is identity only (Ukraine blue, Russia red), not friend/hostile.
+   Guardrails: brigade/regiment minimum echelon and nothing newer than 72 hours. The globe layer (js/orbat-map.js) shows
+   each unit on a ~5 km grid cell only. Used by the sector card ("Task organization" tab), the globe and orbat/index.html. */
 (function (global) {
   'use strict';
   const MS_SRC = 'vendor/milsymbol-3.0.6/milsymbol.js';
@@ -42,14 +43,19 @@
     if (!msReady) msReady = new Promise((res, rej) => { const s = document.createElement('script'); s.src = root + MS_SRC; s.onload = () => res(global.ms); s.onerror = rej; document.head.appendChild(s); });
     return msReady;
   }
+  // Identity colours (not friend/hostile): neutral frame 'N' for both sides, fill by side.
+  const SIDE_FILL = { ua: '#2f6fd6', ru: '#c62f32' };
+  function sidc(n, status) {   // 2525C letter SIDC; status 'A' draws a dashed frame (used for axis-level placement)
+    const st = status || 'P', e = ECH_CODE[n.echelon] || '-';
+    return n.type === 'sof' ? 'SNF' + st + 'G-----' + '-' + e + '---' : 'SNG' + st + (FN[n.type] || 'UC----') + '-' + e + '---';
+  }
+  function symOpts(n, extra) { return Object.assign({ size: 22, fillColor: SIDE_FILL[n.side] || '#888', frameColor: '#0b1f3a', iconColor: '#ffffff', fillOpacity: 1 }, extra || {}); }
   const symCache = {};
   function symbol(n) {
     const key = n.side + n.type + n.echelon;
     if (symCache[key]) return symCache[key];
     const M = global.ms; if (!M) return '';
-    const aff = n.side === 'ua' ? 'F' : 'H';
-    const sidc = n.type === 'sof' ? 'S' + aff + 'FPG-----' + '-' + ECH_CODE[n.echelon] + '---' : 'S' + aff + 'GP' + (FN[n.type] || 'UC----') + '-' + (ECH_CODE[n.echelon] || '-') + '---';
-    try { symCache[key] = new M.Symbol(sidc, { size: 22 }).toDataURL(); } catch (e) { symCache[key] = ''; }
+    try { symCache[key] = new M.Symbol(sidc(n), symOpts(n)).toDataURL(); } catch (e) { symCache[key] = ''; }
     return symCache[key];
   }
 
@@ -111,7 +117,7 @@
     const h = d.held || {}; const n = side ? (h[side] || 0) : (h.ru || 0) + (h.ua || 0);
     return n ? '<p class="kicker ob-held">' + n + ' newer report' + (n > 1 ? 's are' : ' is') + ' held back until 72 hours have passed (no real-time positions).</p>' : '';
   }
-  const GUARD = 'Sector-level only: units are listed for the whole direction, never plotted at a place. Minimum echelon is brigade/regiment. Nothing newer than 72 hours is shown. Settlement names appear only inside quoted source notes.';
+  const GUARD = 'Units are listed for the whole direction. On the globe each unit sits on a ~5 km grid cell at its most recent reported locality or, failing that, the middle of its reported direction: approximate and delayed, never exact. Minimum echelon is brigade/regiment. Nothing newer than 72 hours is shown. Symbol colour shows which side a unit belongs to, not a judgment.';
 
   // ---- sector card tab (globe) ----
   async function decorate(card, sectorId, side) {
@@ -123,7 +129,7 @@
     const ov = document.createElement('div'); ov.className = 'ob-pane'; ov.dataset.pane = 'ov';
     [...card.childNodes].forEach((c) => { if (c !== x) ov.appendChild(c); });
     const tabs = document.createElement('div'); tabs.className = 'ob-tabs'; tabs.setAttribute('role', 'tablist');
-    tabs.innerHTML = '<button type="button" role="tab" class="ob-tab" data-tab="ov" aria-selected="true">Overview</button><button type="button" role="tab" class="ob-tab" data-tab="to" aria-selected="false">Task organization <span class="ob-pilot">pilot</span></button>';
+    tabs.innerHTML = '<button type="button" role="tab" class="ob-tab" data-tab="ov" aria-selected="true">Overview</button><button type="button" role="tab" class="ob-tab" data-tab="to" aria-selected="false">Task organization</button>';
     const to = document.createElement('div'); to.className = 'ob-pane'; to.dataset.pane = 'to'; to.hidden = true;
     card.appendChild(tabs); card.appendChild(ov); card.appendChild(to);
     const st = { side: (side || 'UA').toLowerCase(), sec: hits[0].id, status: new Set(['current', 'likely']) };
@@ -131,7 +137,7 @@
     async function render() {
       to.innerHTML = '<p class="kicker">Loading task organization&hellip;</p>';
       let d; try { [d] = await Promise.all([sector(st.sec), loadMs().catch(() => null)]); } catch (e) { to.innerHTML = '<p class="kicker">Task organization failed to load.</p>'; return; }
-      to.innerHTML = '<div class="kicker">Task organization (pilot) &middot; ' + esc(d.name) + ' &middot; as of ' + esc(fmtDate(d.as_of)) + '</div>' +
+      to.innerHTML = '<div class="kicker">Task organization &middot; ' + esc(d.name) + ' &middot; as of ' + esc(fmtDate(d.as_of)) + '</div>' +
         (hits.length > 1 ? '<label class="ob-sel">Sector <select data-k="sec">' + hits.map((h) => '<option value="' + esc(h.id) + '"' + (h.id === st.sec ? ' selected' : '') + '>' + esc(h.name) + '</option>').join('') + '</select></label>' : '') +
         '<div class="ob-sidesw" role="group" aria-label="Side">' + ['ru', 'ua'].map((s) => '<button type="button" data-side="' + s + '" aria-pressed="' + (st.side === s) + '" class="ob-sbtn ob-sb-' + s + '">' + SIDE[s] + '</button>').join('') + '</div>' +
         statusBar('c', st.status) + '<p class="kicker ob-guard">' + esc(GUARD) + '</p>' + heldNote(d, st.side) +
@@ -159,7 +165,7 @@
     const st = { sec: ix.sectors.some((s) => s.id === qs.get('sector')) ? qs.get('sector') : ix.sectors[0].id,
       side: ['ru', 'ua', 'both'].indexOf(qs.get('side')) >= 0 ? qs.get('side') : 'both', status: new Set(['current', 'likely']), q: '' };
     el.innerHTML = '<div class="ob-controls">' +
-      '<label class="ob-sel">Sector <select id="obSec">' + ix.sectors.map((s) => '<option value="' + esc(s.id) + '">' + esc(s.name) + '</option>').join('') + '<option disabled>More sectors coming</option></select></label>' +
+      '<label class="ob-sel">Sector <select id="obSec">' + ix.sectors.map((s) => '<option value="' + esc(s.id) + '">' + esc(s.name) + '</option>').join('') + '</select></label>' +
       '<div class="ob-sidesw" role="group" aria-label="Side">' + [['ru', 'Russia'], ['ua', 'Ukraine'], ['both', 'Both']].map(([k, l]) => '<button type="button" data-side="' + k + '" class="ob-sbtn ob-sb-' + k + '">' + l + '</button>').join('') + '</div>' +
       '<label class="ob-sel ob-search">Search <input id="obQ" type="search" placeholder="Unit name or number" autocomplete="off"></label>' +
       statusBar('p', st.status) + '</div><div id="obOut" aria-live="polite"></div>';
@@ -187,7 +193,9 @@
     global.__ready = true;
   }
 
-  global.WarOrbat = { configure: configure, decorate: decorate, mountPage: mountPage, index: index };
+  global.WarOrbat = { configure: configure, decorate: decorate, mountPage: mountPage, index: index,
+    getJSON: getJSON, loadMs: loadMs, sidc: sidc, symOpts: symOpts, SIDE_FILL: SIDE_FILL,
+    util: { esc: esc, safeUrl: safeUrl, fmtDate: fmtDate, sg: sg, gradeTag: gradeTag, ECH: ECH, SIDE: SIDE, STATUS: STATUS, GRADE: GRADE, GROUP: GROUP } };
   const me = document.currentScript;
   if (me && me.dataset.page) {
     configure({ base: me.dataset.base || '../layers/orbat/', root: me.dataset.root || '../' });

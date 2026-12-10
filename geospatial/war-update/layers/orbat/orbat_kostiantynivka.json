@@ -1,0 +1,476 @@
+{
+ "id": "kostiantynivka",
+ "name": "Kostiantynivka direction (Toretsk)",
+ "as_of": "2026-12-10",
+ "newest_allowed": "2026-12-07",
+ "newest_shown": "2026-12-02",
+ "ua_direction": "ua-kostiantynivka",
+ "sector_ids": [
+  "ru-yug",
+  "ua-kostiantynivka"
+ ],
+ "roots": {
+  "ru": [
+   "ru-yug",
+   "ru-dnepr"
+  ],
+  "ua": [
+   "ua-93mb",
+   "ua-36nib"
+  ]
+ },
+ "units": {
+  "ru-18a": {
+   "id": "ru-18a",
+   "name": "18th Combined Arms Army",
+   "short": "18 CAA",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-dnepr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-70mrd"
+   ],
+   "last_reported": "2026-10-26",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ru-26mrr": {
+   "id": "ru-26mrr",
+   "name": "26th Motorized Rifle Regiment",
+   "short": "26 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-70mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-dva_ma-101064-ru-26mrr",
+     "date": "2026-10-26",
+     "group": "russia_milblogger",
+     "source": "TG-dva_majors-101064",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Two Majors post names the 26th Motorized Rifle Regiment striking targets around Kramatorsk; placed only at the Kostiantynivka direction (axis level)."
+    },
+    {
+     "id": "tg-dva_ma-100896-ru-26mrr",
+     "date": "2026-10-23",
+     "group": "russia_milblogger",
+     "source": "TG-dva_majors-100896",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Two Majors post names the 26th Motorized Rifle Regiment striking targets around Kramatorsk; placed only at the Kostiantynivka direction (axis level)."
+    },
+    {
+     "id": "tg-dva_ma-100640-ru-26mrr",
+     "date": "2026-10-18",
+     "group": "russia_milblogger",
+     "source": "TG-dva_majors-100640",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Two Majors post names the 26th Motorized Rifle Regiment striking targets around Kramatorsk; placed only at the Kostiantynivka direction (axis level)."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "last_reported": "2026-10-26",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "russia_milblogger"
+   ]
+  },
+  "ru-3a": {
+   "id": "ru-3a",
+   "name": "3rd Combined Arms Army",
+   "short": "3 CAA",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-yug",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-84mrd"
+   ],
+   "last_reported": "2026-12-02",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-3ac": {
+   "id": "ru-3ac",
+   "name": "3rd Army Corps",
+   "short": "3 AC",
+   "side": "ru",
+   "echelon": "corps",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-yug",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-3ac",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets: 3rd Army Corps adjoining, attacking toward Predtechyne - Bezimenne."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.575,
+     48.45
+    ],
+    "precision": "axis",
+    "area": "Kostiantynivka direction (Toretsk)",
+    "basis": "mz07-3ac",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-70mrd": {
+   "id": "ru-70mrd",
+   "name": "70th Motorized Rifle Division",
+   "short": "70 MRD",
+   "side": "ru",
+   "echelon": "division",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-18a",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-26mrr"
+   ],
+   "last_reported": "2026-10-26",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ru-77mrr": {
+   "id": "ru-77mrr",
+   "name": "77th Separate Motorized Rifle Regiment",
+   "short": "77 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-yug",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68810-ru-77mrr",
+     "date": "2026-11-06",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68810",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 77th Separate Motorized Rifle Regiment (Yug grouping) striking targets around Druzhkivka; placed only at the Kostiantynivka direction (axis level)."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-68809-ru-77mrr",
+     "date": "2026-11-06",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68809",
+     "grade": "C",
+     "note": "Russian MoD post names the 77th Separate Motorized Rifle Regiment (Yug grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     37.575,
+     48.45
+    ],
+    "precision": "axis",
+    "area": "Kostiantynivka direction (Toretsk)",
+    "basis": "tg-mod_ru-68810-ru-77mrr",
+    "date": "2026-11-06"
+   },
+   "last_reported": "2026-11-06",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-84mrd": {
+   "id": "ru-84mrd",
+   "name": "84th Motorized Rifle Division",
+   "short": "84 MRD",
+   "side": "ru",
+   "echelon": "division",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-3a",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "isw1202-84mrd",
+     "date": "2026-12-02",
+     "group": "russia_official",
+     "source": "ISW1202",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "ISW: the Russian MoD says the 84th MRD (reformed from the 4th MRB of the 3rd CAA) operates on the Kostiantynivka direction."
+    },
+    {
+     "id": "mz07-84mrd",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets: 84th MRD on the Kostiantynivka-Kramatorsk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.575,
+     48.45
+    ],
+    "precision": "axis",
+    "area": "Kostiantynivka direction (Toretsk)",
+    "basis": "isw1202-84mrd",
+    "date": "2026-12-02"
+   },
+   "last_reported": "2026-12-02",
+   "status": "current",
+   "grade": "B",
+   "groups": [
+    "russia_official",
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-dnepr": {
+   "id": "ru-dnepr",
+   "name": "Dnepr Group of Forces",
+   "short": "Dnepr",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "Dnepr"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-18a"
+   ],
+   "last_reported": "2026-10-26",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ru-yug": {
+   "id": "ru-yug",
+   "name": "Yug (South) Group of Forces",
+   "short": "Yug",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "Yug"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-3a",
+    "ru-3ac",
+    "ru-77mrr"
+   ],
+   "last_reported": "2026-12-02",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ua-36nib": {
+   "id": "ua-36nib",
+   "name": "36th Separate Marine Brigade",
+   "short": "36 OBrMP",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "naval",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42921-36nib",
+     "date": "2026-11-16",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42921",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 36th Separate Marine Brigade defending inside Kostiantynivka."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.725,
+     48.55
+    ],
+    "precision": "locality",
+    "area": "Kostiantynivka",
+    "basis": "gs42921-36nib",
+    "date": "2026-11-16"
+   },
+   "last_reported": "2026-11-16",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-93mb": {
+   "id": "ua-93mb",
+   "name": "93rd Separate Mechanized Brigade \"Kholodnyi Yar\"",
+   "short": "93 OMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42921-93mb",
+     "date": "2026-11-16",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42921",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 93rd Separate Mechanized Brigade \"Kholodnyi Yar\" holding west of Kostiantynivka, blocking moves toward Druzhkivka and Kramatorsk."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.725,
+     48.55
+    ],
+    "precision": "locality",
+    "area": "Kostiantynivka",
+    "basis": "gs42921-93mb",
+    "date": "2026-11-16"
+   },
+   "last_reported": "2026-11-16",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  }
+ },
+ "disagreements": [],
+ "counts_by_group": {
+  "russia_milblogger": 3,
+  "russia_official": 2,
+  "ukraine_milblogger": 2,
+  "ukraine_official": 2
+ },
+ "counts_by_side": {
+  "ru": 7,
+  "ua": 2
+ },
+ "counts_by_family": {
+  "ru": {
+   "ru_milblogger": 3,
+   "ru_official": 2,
+   "ua_milblogger_osint": 2
+  },
+  "ua": {
+   "ua_official": 2
+  }
+ },
+ "held": {},
+ "gaps": [
+  "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+  "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
+ ],
+ "sources": {
+  "ISW1202": {
+   "publisher": "Institute for the Study of War (text)",
+   "title": "Russian Offensive Campaign Assessment, December 2, 2026",
+   "date": "2026-12-02",
+   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/",
+   "claimant": "Russian Ministry of Defence (as reported by ISW)"
+  },
+  "MZ1107": {
+   "publisher": "Tverezo (Kostiantyn Mashovets)",
+   "title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+   "date": "2026-11-07",
+   "url": "https://tverezo.net/news-from-the-fronts-07-11-2026/",
+   "claimant": "Kostiantyn Mashovets (Ukrainian military observer)"
+  },
+  "TG-GeneralStaffZSU-42921": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Від Костянтинівки до Ростова: Дяка воїнам, чия бойова робота була ефективною",
+   "date": "2026-11-16",
+   "url": "https://t.me/GeneralStaffZSU/42921",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-dva_majors-100640": {
+   "publisher": "Dva Mayora / Two Majors (Telegram)",
+   "title": "Центр Краматорска",
+   "date": "2026-10-18",
+   "url": "https://t.me/dva_majors/100640",
+   "claimant": "Two Majors (Russian milblogger)"
+  },
+  "TG-dva_majors-100896": {
+   "publisher": "Dva Mayora / Two Majors (Telegram)",
+   "title": "Краматорско-Дружковское направление",
+   "date": "2026-10-23",
+   "url": "https://t.me/dva_majors/100896",
+   "claimant": "Two Majors (Russian milblogger)"
+  },
+  "TG-dva_majors-101064": {
+   "publisher": "Dva Mayora / Two Majors (Telegram)",
+   "title": "Центр Краматорска",
+   "date": "2026-10-26",
+   "url": "https://t.me/dva_majors/101064",
+   "claimant": "Two Majors (Russian milblogger)"
+  },
+  "TG-mod_russia-68809": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "FPV-налет на врага",
+   "date": "2026-11-06",
+   "url": "https://t.me/mod_russia/68809",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68810": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Главное за день",
+   "date": "2026-11-06",
+   "url": "https://t.me/mod_russia/68810",
+   "claimant": "Russian Ministry of Defence"
+  }
+ }
+}

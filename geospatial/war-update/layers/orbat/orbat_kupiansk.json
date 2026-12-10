@@ -1,0 +1,874 @@
+{
+ "id": "kupiansk",
+ "name": "Kupiansk direction (Oskil, Borova)",
+ "as_of": "2026-12-10",
+ "newest_allowed": "2026-12-07",
+ "newest_shown": "2026-12-07",
+ "ua_direction": "ua-kupiansk",
+ "sector_ids": [
+  "ru-sever",
+  "ru-zapad",
+  "ua-kupiansk"
+ ],
+ "roots": {
+  "ru": [
+   "ru-zapad"
+  ],
+  "ua": [
+   "ua-77aab",
+   "ua-9uasb",
+   "ua-429uasb"
+  ]
+ },
+ "units": {
+  "ru-121mrr": {
+   "id": "ru-121mrr",
+   "name": "121st Motorized Rifle Regiment",
+   "short": "121 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-68mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-121mrr",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 68th MRD on the Kupiansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-121mrr",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-122mrr": {
+   "id": "ru-122mrr",
+   "name": "122nd Motorized Rifle Regiment",
+   "short": "122 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-68mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-122mrr",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 68th MRD on the Kupiansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-122mrr",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-153tr": {
+   "id": "ru-153tr",
+   "name": "153rd Tank Regiment",
+   "short": "153 TR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "armor",
+   "aliases": [],
+   "parent": "ru-47td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-153tr",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-153tr",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-1ta": {
+   "id": "ru-1ta",
+   "name": "1st Guards Tank Army",
+   "short": "1 GTA",
+   "side": "ru",
+   "echelon": "army",
+   "type": "armor",
+   "aliases": [],
+   "parent": "ru-zapad",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-1ta",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets: the 1st Guards Tank Army (Zapad group) carries the main effort on the Kupiansk direction."
+    }
+   ],
+   "children": [
+    "ru-47td",
+    "ru-4td",
+    "ru-288ab"
+   ],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-69621-ru-1ta",
+     "date": "2026-12-05",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69621",
+     "grade": "C",
+     "note": "Russian MoD post names the 1st Guards Tank Army (Zapad grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-69155-ru-1ta",
+     "date": "2026-11-19",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69155",
+     "grade": "C",
+     "note": "Russian MoD post names the 1st Guards Tank Army (Zapad grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-68257-ru-1ta",
+     "date": "2026-10-16",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68257",
+     "grade": "C",
+     "note": "Russian MoD post names the 1st Guards Tank Army (Zapad grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-1ta",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-26tr": {
+   "id": "ru-26tr",
+   "name": "26th Tank Regiment",
+   "short": "26 TR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "armor",
+   "aliases": [],
+   "parent": "ru-47td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-26tr",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-26tr",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-272mrr": {
+   "id": "ru-272mrr",
+   "name": "272nd Motorized Rifle Regiment",
+   "short": "272 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-47td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-272mrr",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-272mrr",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-288ab": {
+   "id": "ru-288ab",
+   "name": "288th Guards Artillery Brigade",
+   "short": "288 AB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "art",
+   "aliases": [],
+   "parent": "ru-1ta",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-288ab",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it with the 1st Guards Tank Army on the Kupiansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-288ab",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-347mrr": {
+   "id": "ru-347mrr",
+   "name": "347th Motorized Rifle Regiment",
+   "short": "347 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-47td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-347mrr",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-347mrr",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-380mrr": {
+   "id": "ru-380mrr",
+   "name": "380th Motorized Rifle Regiment",
+   "short": "380 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-47td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-380mrr",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-380mrr",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-47td": {
+   "id": "ru-47td",
+   "name": "47th Tank Division",
+   "short": "47 TD",
+   "side": "ru",
+   "echelon": "division",
+   "type": "armor",
+   "aliases": [],
+   "parent": "ru-1ta",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-47td",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets: main effort along Pishchane - Kurylivka - Kupiansk-Vuzlovyi."
+    }
+   ],
+   "children": [
+    "ru-153tr",
+    "ru-26tr",
+    "ru-272mrr",
+    "ru-347mrr",
+    "ru-380mrr",
+    "ru-744spar"
+   ],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-47td",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-4td": {
+   "id": "ru-4td",
+   "name": "4th Guards Tank Division",
+   "short": "4 TD",
+   "side": "ru",
+   "echelon": "division",
+   "type": "armor",
+   "aliases": [],
+   "parent": "ru-1ta",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-4td",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets: most of the 4th Tank Division is north / northeast of Borova."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-4td",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-68mrd": {
+   "id": "ru-68mrd",
+   "name": "68th Motorized Rifle Division",
+   "short": "68 MRD",
+   "side": "ru",
+   "echelon": "division",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-6a",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-68mrd",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets: 68th MRD of the 6th CAA on the Kupiansk direction."
+    }
+   ],
+   "children": [
+    "ru-121mrr",
+    "ru-122mrr"
+   ],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-68mrd",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-6a": {
+   "id": "ru-6a",
+   "name": "6th Combined Arms Army",
+   "short": "6 CAA",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-zapad",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68272-ru-6a",
+     "date": "2026-10-16",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68272",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 6th Combined Arms Army in connection with Kupiansk."
+    }
+   ],
+   "children": [
+    "ru-68mrd"
+   ],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-69205-ru-6a",
+     "date": "2026-11-21",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69205",
+     "grade": "C",
+     "note": "Russian MoD post names the 6th Combined Arms Army (Sever grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-69122-ru-6a",
+     "date": "2026-11-18",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69122",
+     "grade": "C",
+     "note": "Russian MoD post names the 6th Combined Arms Army (Sever grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     37.65,
+     49.7
+    ],
+    "precision": "locality",
+    "area": "Kupiansk",
+    "basis": "tg-mod_ru-68272-ru-6a",
+    "date": "2026-10-16"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-744spar": {
+   "id": "ru-744spar",
+   "name": "744th Self-Propelled Artillery Regiment",
+   "short": "744 SPAR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "sp_art",
+   "aliases": [],
+   "parent": "ru-47td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz21-744spar",
+     "date": "2026-11-21",
+     "group": "ukraine_milblogger",
+     "source": "MZ1121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "mz21-744spar",
+    "date": "2026-11-21"
+   },
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-zapad": {
+   "id": "ru-zapad",
+   "name": "Zapad (West) Group of Forces",
+   "short": "Zapad",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "Zapad"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-1ta",
+    "ru-6a"
+   ],
+   "last_reported": "2026-11-21",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ua-429uasb": {
+   "id": "ua-429uasb",
+   "name": "429th Separate Unmanned Systems Brigade \"Achilles\"",
+   "short": "429 OBrBpS",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "uav",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs43111-429uasb",
+     "date": "2026-12-07",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43111",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 429th Separate Unmanned Systems Brigade \"Achilles\" drone brigade working the Kupiansk, Velykyi Burluk, Vovchansk and Dvorichna directions."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "gs43111-429uasb",
+    "date": "2026-12-07"
+   },
+   "last_reported": "2026-12-07",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-77aab": {
+   "id": "ua-77aab",
+   "name": "77th Separate Airmobile Brigade",
+   "short": "77 OAeMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "airassault",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs43036-77aab",
+     "date": "2026-11-30",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43036",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 77th Separate Airmobile Brigade holding its assigned zone on the Kupiansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "gs43036-77aab",
+    "date": "2026-11-30"
+   },
+   "last_reported": "2026-11-30",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-9uasb": {
+   "id": "ua-9uasb",
+   "name": "9th Separate Unmanned Systems Brigade",
+   "short": "9 OBrBpS",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "uav",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs43036-9uasb",
+     "date": "2026-11-30",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43036",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 9th Separate Unmanned Systems Brigade drone brigade active on the Kupiansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.65,
+     49.75
+    ],
+    "precision": "axis",
+    "area": "Kupiansk direction (Oskil, Borova)",
+    "basis": "gs43036-9uasb",
+    "date": "2026-11-30"
+   },
+   "last_reported": "2026-11-30",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  }
+ },
+ "disagreements": [],
+ "counts_by_group": {
+  "russia_official": 1,
+  "ukraine_milblogger": 13,
+  "ukraine_official": 3
+ },
+ "counts_by_side": {
+  "ru": 14,
+  "ua": 3
+ },
+ "counts_by_family": {
+  "ru": {
+   "ru_official": 1,
+   "ua_milblogger_osint": 13
+  },
+  "ua": {
+   "ua_official": 3
+  }
+ },
+ "held": {},
+ "gaps": [
+  "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+  "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
+ ],
+ "sources": {
+  "MZ1121": {
+   "publisher": "Tverezo (Kostiantyn Mashovets)",
+   "title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+   "date": "2026-11-21",
+   "url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/",
+   "claimant": "Kostiantyn Mashovets (Ukrainian military observer)"
+  },
+  "TG-GeneralStaffZSU-43036": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "«Кілзони», активні дії, 6 473 вильоти та результативні ракетні удари.",
+   "date": "2026-11-30",
+   "url": "https://t.me/GeneralStaffZSU/43036",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-43111": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+   "date": "2026-12-07",
+   "url": "https://t.me/GeneralStaffZSU/43111",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-mod_russia-68257": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Разгром вражеских позиций",
+   "date": "2026-10-16",
+   "url": "https://t.me/mod_russia/68257",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68272": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Начальник Генерального штаба ВС РФ: группировка «Запад» развивает наступление",
+   "date": "2026-10-16",
+   "url": "https://t.me/mod_russia/68272",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69122": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Гром среди ясного неба",
+   "date": "2026-11-18",
+   "url": "https://t.me/mod_russia/69122",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69155": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Закалённые огнём: Артиллеристам 1-й гвардейской танковой армии группировки «Запад» вручили боевые награды.",
+   "date": "2026-11-19",
+   "url": "https://t.me/mod_russia/69155",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69205": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "От наших ударов у врага закрываются «глаза»",
+   "date": "2026-11-21",
+   "url": "https://t.me/mod_russia/69205",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69621": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Когда очередная цель поражена, сдерживать эмоции просто невозможно",
+   "date": "2026-12-05",
+   "url": "https://t.me/mod_russia/69621",
+   "claimant": "Russian Ministry of Defence"
+  }
+ }
+}

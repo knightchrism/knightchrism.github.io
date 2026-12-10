@@ -1,0 +1,1804 @@
+{
+ "id": "oleksandrivka",
+ "name": "Oleksandrivka direction (Velyka Novosilka)",
+ "as_of": "2026-12-10",
+ "newest_allowed": "2026-12-07",
+ "newest_shown": "2026-12-07",
+ "ua_direction": "ua-oleksandrivka",
+ "sector_ids": [
+  "ru-tsentr",
+  "ru-vostok",
+  "ua-oleksandrivka"
+ ],
+ "roots": {
+  "ru": [
+   "ru-tsentr",
+   "ru-439mrr",
+   "ru-vostok"
+  ],
+  "ua": [
+   "ua-80tr",
+   "ua-azov-grp",
+   "ua-79aab",
+   "ua-95aab",
+   "ua-south-grp",
+   "ua-142mb",
+   "ua-80aab"
+  ]
+ },
+ "units": {
+  "ru-120ab": {
+   "id": "ru-120ab",
+   "name": "120th Guards Artillery Brigade",
+   "short": "120 Bde",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "art",
+   "aliases": [
+    "120th AB"
+   ],
+   "parent": "ru-41caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-69539-ru-120ab",
+     "date": "2026-12-02",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69539",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 120th Guards Artillery Brigade on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-69477-ru-120ab",
+     "date": "2026-11-30",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69477",
+     "grade": "C",
+     "note": "Russian MoD post names the 120th Guards Artillery Brigade (Tsentr grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "tg-mod_ru-69539-ru-120ab",
+    "date": "2026-12-02"
+   },
+   "last_reported": "2026-12-02",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-177nir": {
+   "id": "ru-177nir",
+   "name": "177th Separate Naval Infantry Regiment",
+   "short": "177 Rgt",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "naval",
+   "aliases": [
+    "177th OMR"
+   ],
+   "parent": "ru-tsentr",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68271-ru-177nir",
+     "date": "2026-10-16",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68271",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 177th Separate Naval Infantry Regiment on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-68465-ru-177nir",
+     "date": "2026-10-23",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68465",
+     "grade": "C",
+     "note": "Russian MoD post names the 177th Separate Naval Infantry Regiment (Tsentr grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "last_reported": "2026-10-16",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-228mrr": {
+   "id": "ru-228mrr",
+   "name": "228th Motorized Rifle Regiment",
+   "short": "228 Rgt",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "228th MRR"
+   ],
+   "parent": "ru-90td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz12-228mrr",
+     "date": "2026-10-12",
+     "group": "ukraine_milblogger",
+     "source": "MZ1012",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 90th Tank Division on the Novopavlivka - Velyka Novosilka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "last_reported": "2026-10-12",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-239tr": {
+   "id": "ru-239tr",
+   "name": "239th Guards Tank Regiment",
+   "short": "239 Rgt",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "armor",
+   "aliases": [
+    "239th TR"
+   ],
+   "parent": "ru-90td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz12-239tr",
+     "date": "2026-10-12",
+     "group": "ukraine_milblogger",
+     "source": "MZ1012",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 90th Tank Division on the Novopavlivka - Velyka Novosilka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "last_reported": "2026-10-12",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-27mrd": {
+   "id": "ru-27mrd",
+   "name": "27th Guards Motorized Rifle Division",
+   "short": "27 Div",
+   "side": "ru",
+   "echelon": "division",
+   "type": "mot",
+   "aliases": [
+    "27th MRD"
+   ],
+   "parent": "ru-2caa",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-506mrr"
+   ],
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ru-29caa": {
+   "id": "ru-29caa",
+   "name": "29th Combined Arms Army",
+   "short": "29 Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "29th CAA"
+   ],
+   "parent": "ru-vostok",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz12-29caa",
+     "date": "2026-10-12",
+     "group": "ukraine_milblogger",
+     "source": "MZ1012",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets: 29th CAA (Vostok group) on the Novopavlivka - Velyka Novosilka direction."
+    }
+   ],
+   "children": [
+    "ru-36smrb",
+    "ru-430mrr"
+   ],
+   "unlocated": [
+    {
+     "id": "tg-voin_d-22192-ru-29caa",
+     "date": "2026-11-26",
+     "group": "russia_milblogger",
+     "source": "TG-voin_dv-22192",
+     "grade": "D",
+     "note": "Voin DV post names the 29th Combined Arms Army (Vostok grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-68790-ru-29caa",
+     "date": "2026-11-06",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68790",
+     "grade": "C",
+     "note": "Russian MoD post names the 29th Combined Arms Army (Vostok grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "mz12-29caa",
+    "date": "2026-10-12"
+   },
+   "last_reported": "2026-10-12",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-2caa": {
+   "id": "ru-2caa",
+   "name": "2nd Guards Combined Arms Army",
+   "short": "2 Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "2nd CAA",
+    "2 ОА"
+   ],
+   "parent": "ru-tsentr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-27mrd"
+   ],
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ru-36smrb": {
+   "id": "ru-36smrb",
+   "name": "36th Guards Separate Motorized Rifle Brigade",
+   "short": "36 Bde",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "36th SMRB"
+   ],
+   "parent": "ru-29caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz12-36smrb",
+     "date": "2026-10-12",
+     "group": "ukraine_milblogger",
+     "source": "MZ1012",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it with the 29th CAA on the Novopavlivka - Velyka Novosilka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "last_reported": "2026-10-12",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-39mrb": {
+   "id": "ru-39mrb",
+   "name": "39th Guards Separate Motorized Rifle Brigade",
+   "short": "39 MRB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-68c",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz12-39mrb",
+     "date": "2026-10-12",
+     "group": "ukraine_milblogger",
+     "source": "MZ1012",
+     "grade": "D",
+     "claimed_parent": "ru-29caa",
+     "note": "Mashovets: 39th SMRB (68th AC) attached on the Novopavlivka - Velyka Novosilka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "mz12-39mrb",
+    "date": "2026-10-12"
+   },
+   "last_reported": "2026-10-12",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-400spar": {
+   "id": "ru-400spar",
+   "name": "400th Guards Self-Propelled Artillery Regiment",
+   "short": "400 SPAR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "sp_art",
+   "aliases": [],
+   "parent": "ru-90td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68798-ru-400spar",
+     "date": "2026-11-06",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68798",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 400th Guards Self-Propelled Artillery Regiment on the Oleksandrivka direction."
+    },
+    {
+     "id": "mz12-400spar",
+     "date": "2026-10-12",
+     "group": "ukraine_milblogger",
+     "source": "MZ1012",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 90th Tank Division on the Novopavlivka - Velyka Novosilka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-68523-ru-400spar",
+     "date": "2026-10-25",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68523",
+     "grade": "C",
+     "note": "Russian MoD post names the 400th Guards Self-Propelled Artillery Regiment (Tsentr grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "tg-mod_ru-68798-ru-400spar",
+    "date": "2026-11-06"
+   },
+   "last_reported": "2026-11-06",
+   "status": "likely",
+   "grade": "B",
+   "groups": [
+    "russia_official",
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-41caa": {
+   "id": "ru-41caa",
+   "name": "41st Combined Arms Army",
+   "short": "41 Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "41st CAA"
+   ],
+   "parent": "ru-tsentr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-120ab",
+    "ru-55smrb",
+    "ru-74smrb"
+   ],
+   "last_reported": "2026-12-02",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-428mrr": {
+   "id": "ru-428mrr",
+   "name": "428th Motorized Rifle Regiment",
+   "short": "428 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-90td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz12-428mrr",
+     "date": "2026-10-12",
+     "group": "ukraine_milblogger",
+     "source": "MZ1012",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 90th Tank Division on the Novopavlivka - Velyka Novosilka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "mz12-428mrr",
+    "date": "2026-10-12"
+   },
+   "last_reported": "2026-10-12",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-430mrr": {
+   "id": "ru-430mrr",
+   "name": "430th Motorized Rifle Regiment",
+   "short": "430 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-29caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz12-430mrr",
+     "date": "2026-10-12",
+     "group": "ukraine_milblogger",
+     "source": "MZ1012",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it with the 29th CAA on the Novopavlivka - Velyka Novosilka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "mz12-430mrr",
+    "date": "2026-10-12"
+   },
+   "last_reported": "2026-10-12",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-439mrr": {
+   "id": "ru-439mrr",
+   "name": "439th Motorized Rifle Regiment",
+   "short": "439 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-69519-ru-439mrr",
+     "date": "2026-12-01",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69519",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 439th Motorized Rifle Regiment on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "tg-mod_ru-69519-ru-439mrr",
+    "date": "2026-12-01"
+   },
+   "last_reported": "2026-12-01",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-506mrr": {
+   "id": "ru-506mrr",
+   "name": "506th Guards Motorized Rifle Regiment",
+   "short": "506 Rgt",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "506th MRR"
+   ],
+   "parent": "ru-27mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68820-ru-506mrr",
+     "date": "2026-11-07",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68820",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 506th Guards Motorized Rifle Regiment on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-69639-ru-506mrr",
+     "date": "2026-12-06",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69639",
+     "grade": "C",
+     "note": "Russian MoD post names the 506th Guards Motorized Rifle Regiment (Tsentr grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-51caa": {
+   "id": "ru-51caa",
+   "name": "51st Guards Combined Arms Army",
+   "short": "51 Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "51st CAA"
+   ],
+   "parent": "ru-tsentr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-5smrb",
+    "ru-9smrb"
+   ],
+   "last_reported": "2026-11-03",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ru-55smrb": {
+   "id": "ru-55smrb",
+   "name": "55th Separate Motorized Rifle Brigade (Mountain)",
+   "short": "55 Bde",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "55th SMRB"
+   ],
+   "parent": "ru-41caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68841-ru-55smrb",
+     "date": "2026-11-08",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68841",
+     "grade": "C",
+     "claimed_parent": "ru-tsentr",
+     "note": "Russian MoD post names the 55th Separate Motorized Rifle Brigade (Mountain) (Tsentr grouping) on the Oleksandrivka direction."
+    },
+    {
+     "id": "tg-mod_ru-68616-ru-55smrb",
+     "date": "2026-10-29",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68616",
+     "grade": "C",
+     "claimed_parent": "ru-tsentr",
+     "note": "Russian MoD post names the 55th Separate Motorized Rifle Brigade (Mountain) (Tsentr grouping) on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "last_reported": "2026-11-08",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-5smrb": {
+   "id": "ru-5smrb",
+   "name": "5th Separate Motorized Rifle Brigade",
+   "short": "5 Bde",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "5th SMRB"
+   ],
+   "parent": "ru-51caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68271-ru-5smrb",
+     "date": "2026-10-16",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68271",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 5th Separate Motorized Rifle Brigade on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "last_reported": "2026-10-16",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-61nib": {
+   "id": "ru-61nib",
+   "name": "61st Separate Naval Infantry Brigade",
+   "short": "61 Bde",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "naval",
+   "aliases": [
+    "61st OMBRM"
+   ],
+   "parent": "ru-tsentr",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68271-ru-61nib",
+     "date": "2026-10-16",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68271",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 61st Separate Naval Infantry Brigade on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-69549-ru-61nib",
+     "date": "2026-12-02",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69549",
+     "grade": "C",
+     "note": "Russian MoD post names the 61st Separate Naval Infantry Brigade (Tsentr grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-68669-ru-61nib",
+     "date": "2026-10-31",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68669",
+     "grade": "C",
+     "note": "Russian MoD post names the 61st Separate Naval Infantry Brigade (Tsentr grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-68611-ru-61nib",
+     "date": "2026-10-28",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68611",
+     "grade": "C",
+     "note": "Russian MoD post names the 61st Separate Naval Infantry Brigade (Tsentr grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-68465-ru-61nib",
+     "date": "2026-10-23",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68465",
+     "grade": "C",
+     "note": "Russian MoD post names the 61st Separate Naval Infantry Brigade (Tsentr grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "last_reported": "2026-10-16",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-68c": {
+   "id": "ru-68c",
+   "name": "68th Army Corps",
+   "short": "68 AC",
+   "side": "ru",
+   "echelon": "corps",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-vostok",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-39mrb"
+   ],
+   "last_reported": "2026-10-12",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ru-6tr": {
+   "id": "ru-6tr",
+   "name": "6th Guards Tank Regiment",
+   "short": "6 TR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "armor",
+   "aliases": [],
+   "parent": "ru-90td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz12-6tr",
+     "date": "2026-10-12",
+     "group": "ukraine_milblogger",
+     "source": "MZ1012",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 90th Tank Division on the Novopavlivka - Velyka Novosilka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-68309-ru-6tr",
+     "date": "2026-10-17",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68309",
+     "grade": "C",
+     "note": "Russian MoD post names the 6th Guards Tank Regiment (Tsentr grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "last_reported": "2026-10-12",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-74smrb": {
+   "id": "ru-74smrb",
+   "name": "74th Guards Separate Motorized Rifle Brigade",
+   "short": "74 Bde",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "74th SMRB"
+   ],
+   "parent": "ru-41caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-69285-ru-74smrb",
+     "date": "2026-11-24",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69285",
+     "grade": "C",
+     "claimed_parent": "ru-tsentr",
+     "note": "Russian MoD post names the 74th Guards Separate Motorized Rifle Brigade (Tsentr grouping) on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-68088-ru-74smrb",
+     "date": "2026-10-10",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68088",
+     "grade": "C",
+     "note": "Russian MoD post names the 74th Guards Separate Motorized Rifle Brigade (Tsentr grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "tg-mod_ru-69285-ru-74smrb",
+    "date": "2026-11-24"
+   },
+   "last_reported": "2026-11-24",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-80tr": {
+   "id": "ru-80tr",
+   "name": "80th Guards Tank Regiment",
+   "short": "80 TR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "armor",
+   "aliases": [],
+   "parent": "ru-90td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-69115-ru-80tr",
+     "date": "2026-11-18",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69115",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 80th Guards Tank Regiment (Tsentr grouping) on the Oleksandrivka direction."
+    },
+    {
+     "id": "tg-mod_ru-68525-ru-80tr",
+     "date": "2026-10-25",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68525",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 80th Guards Tank Regiment (Tsentr grouping) on the Oleksandrivka direction."
+    },
+    {
+     "id": "mz12-80tr",
+     "date": "2026-10-12",
+     "group": "ukraine_milblogger",
+     "source": "MZ1012",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 90th Tank Division on the Novopavlivka - Velyka Novosilka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-68475-ru-80tr",
+     "date": "2026-10-23",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68475",
+     "grade": "C",
+     "note": "Russian MoD post names the 80th Guards Tank Regiment (Tsentr grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "tg-mod_ru-69115-ru-80tr",
+    "date": "2026-11-18"
+   },
+   "last_reported": "2026-11-18",
+   "status": "current",
+   "grade": "B",
+   "groups": [
+    "russia_official",
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-90td": {
+   "id": "ru-90td",
+   "name": "90th Guards Tank Division",
+   "short": "90 Div",
+   "side": "ru",
+   "echelon": "division",
+   "type": "armor",
+   "aliases": [
+    "90th TD"
+   ],
+   "parent": "ru-tsentr",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-69560-ru-90td",
+     "date": "2026-12-03",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69560",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 90th Guards Tank Division (Tsentr grouping) on the Oleksandrivka direction."
+    },
+    {
+     "id": "tg-mod_ru-68525-ru-90td",
+     "date": "2026-10-25",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68525",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 90th Guards Tank Division (Tsentr grouping) on the Oleksandrivka direction."
+    },
+    {
+     "id": "mz12-90td",
+     "date": "2026-10-12",
+     "group": "ukraine_milblogger",
+     "source": "MZ1012",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets: 90th Tank Division (Tsentr group) on the Novopavlivka - Velyka Novosilka direction."
+    }
+   ],
+   "children": [
+    "ru-228mrr",
+    "ru-239tr",
+    "ru-400spar",
+    "ru-428mrr",
+    "ru-6tr",
+    "ru-80tr"
+   ],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-68523-ru-90td",
+     "date": "2026-10-25",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68523",
+     "grade": "C",
+     "note": "Russian MoD post names the 90th Guards Tank Division (Tsentr grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "tg-mod_ru-69560-ru-90td",
+    "date": "2026-12-03"
+   },
+   "last_reported": "2026-12-03",
+   "status": "current",
+   "grade": "B",
+   "groups": [
+    "russia_official",
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-9smrb": {
+   "id": "ru-9smrb",
+   "name": "9th Separate Motorized Rifle Brigade",
+   "short": "9 Bde",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "9th SMRB"
+   ],
+   "parent": "ru-51caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68740-ru-9smrb",
+     "date": "2026-11-03",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68740",
+     "grade": "C",
+     "claimed_parent": "ru-tsentr",
+     "note": "Russian MoD post names the 9th Separate Motorized Rifle Brigade (Tsentr grouping) on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "last_reported": "2026-11-03",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-tsentr": {
+   "id": "ru-tsentr",
+   "name": "Tsentr (Center) Group of Forces",
+   "short": "Tsentr",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "GoF Center",
+    "Центр"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-2caa",
+    "ru-41caa",
+    "ru-51caa",
+    "ru-90td",
+    "ru-61nib",
+    "ru-177nir"
+   ],
+   "last_reported": "2026-12-03",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-vostok": {
+   "id": "ru-vostok",
+   "name": "Vostok (East) Group of Forces",
+   "short": "Vostok",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "GoF East",
+    "Восток"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-29caa",
+    "ru-68c"
+   ],
+   "last_reported": "2026-10-12",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ua-142mb": {
+   "id": "ua-142mb",
+   "name": "142nd Separate Mechanized Brigade",
+   "short": "142 OMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42921-142mb",
+     "date": "2026-11-16",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42921",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 142nd Separate Mechanized Brigade repelling assaults on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "gs42921-142mb",
+    "date": "2026-11-16"
+   },
+   "last_reported": "2026-11-16",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-31ombr": {
+   "id": "ua-31ombr",
+   "name": "31st Separate Mechanized Brigade",
+   "short": "31 Bde",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [
+    "31st Mech"
+   ],
+   "parent": "ua-south-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42982-31ombr",
+     "date": "2026-11-23",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42982",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 31st Separate Mechanized Brigade advancing and holding gained lines on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "gs42982-31ombr",
+    "date": "2026-11-23"
+   },
+   "last_reported": "2026-11-23",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-37nib": {
+   "id": "ua-37nib",
+   "name": "37th Separate Marine Brigade",
+   "short": "37 OBrMP",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "naval",
+   "aliases": [],
+   "parent": "ua-south-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42852-37nib",
+     "date": "2026-11-09",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42852",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 37th Separate Marine Brigade holding the longest defensive stretch on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "gs42852-37nib",
+    "date": "2026-11-09"
+   },
+   "last_reported": "2026-11-09",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-425osp": {
+   "id": "ua-425osp",
+   "name": "425th Separate Assault Regiment \"Skela\"",
+   "short": "425 Rgt",
+   "side": "ua",
+   "echelon": "regiment",
+   "type": "inf",
+   "aliases": [
+    "Skela"
+   ],
+   "parent": "ua-azov-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-deepst-24044-ua-425osp",
+     "date": "2026-11-30",
+     "group": "ukraine_milblogger",
+     "source": "TG-DeepStateUA-24044",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "DeepState post (text claim) names the 425th Separate Assault Regiment \"Skela\" in connection with Filiia."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "last_reported": "2026-11-30",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ua-79aab": {
+   "id": "ua-79aab",
+   "name": "79th Separate Air Assault Brigade",
+   "short": "79 ODShBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "airassault",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs43036-79aab",
+     "date": "2026-11-30",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43036",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 79th Separate Air Assault Brigade performing combat tasks on the Oleksandrivka direction."
+    },
+    {
+     "id": "gs42769-79aab",
+     "date": "2026-11-02",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42769",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 79th Separate Air Assault Brigade conducting offensive action (direction named in later posts: Oleksandrivka)."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "gs43036-79aab",
+    "date": "2026-11-30"
+   },
+   "last_reported": "2026-11-30",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-80aab": {
+   "id": "ua-80aab",
+   "name": "80th Separate Air Assault Brigade",
+   "short": "80 ODShBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "airassault",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42982-80aab",
+     "date": "2026-11-23",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42982",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 80th Separate Air Assault Brigade conducting offensive action on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "gs42982-80aab",
+    "date": "2026-11-23"
+   },
+   "last_reported": "2026-11-23",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-80tr": {
+   "id": "ua-80tr",
+   "name": "80th Separate Tank Regiment",
+   "short": "80 REG",
+   "side": "ua",
+   "echelon": "regiment",
+   "type": "armor",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-69125-ua-80tr",
+     "date": "2026-11-18",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69125",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 80th Separate Tank Regiment on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "tg-mod_ru-69125-ua-80tr",
+    "date": "2026-11-18"
+   },
+   "last_reported": "2026-11-18",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ua-82odshbr": {
+   "id": "ua-82odshbr",
+   "name": "82nd Separate Air Assault Brigade",
+   "short": "82 Bde",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "airassault",
+   "aliases": [
+    "82nd ODShBr"
+   ],
+   "parent": "ua-south-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42921-82odshbr",
+     "date": "2026-11-16",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42921",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 82nd Separate Air Assault Brigade conducting offensive action on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "last_reported": "2026-11-16",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-95aab": {
+   "id": "ua-95aab",
+   "name": "95th Separate Air Assault Brigade",
+   "short": "95 ODShBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "airassault",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs43111-95aab",
+     "date": "2026-12-07",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43111",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 95th Separate Air Assault Brigade performing combat tasks on the Oleksandrivka direction."
+    },
+    {
+     "id": "gs42852-95aab",
+     "date": "2026-11-09",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42852",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 95th Separate Air Assault Brigade conducting offensive action on the Oleksandrivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "gs43111-95aab",
+    "date": "2026-12-07"
+   },
+   "last_reported": "2026-12-07",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-azov-grp": {
+   "id": "ua-azov-grp",
+   "name": "\"Azov\" Group of Forces",
+   "short": "\"Azov\" Group of Forces",
+   "side": "ua",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "угруповання Азов"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ua-425osp"
+   ],
+   "last_reported": "2026-11-30",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ua-south-grp": {
+   "id": "ua-south-grp",
+   "name": "\"South\" Group of Forces",
+   "short": "\"South\" Group of Forces",
+   "side": "ua",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "ОСУВ Південь"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ua-31ombr",
+    "ua-37nib",
+    "ua-82odshbr"
+   ],
+   "last_reported": "2026-11-23",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  }
+ },
+ "disagreements": [
+  {
+   "unit": "ru-9smrb",
+   "kind": "parent",
+   "text": "9th Separate Motorized Rifle Brigade: sources attribute it to 51st Guards Combined Arms Army / Tsentr (Center) Group of Forces.",
+   "sightings": [
+    "tg-mod_ru-68740-ru-9smrb"
+   ]
+  },
+  {
+   "unit": "ru-55smrb",
+   "kind": "parent",
+   "text": "55th Separate Motorized Rifle Brigade (Mountain): sources attribute it to 41st Combined Arms Army / Tsentr (Center) Group of Forces.",
+   "sightings": [
+    "tg-mod_ru-68841-ru-55smrb",
+    "tg-mod_ru-68616-ru-55smrb"
+   ]
+  },
+  {
+   "unit": "ru-74smrb",
+   "kind": "parent",
+   "text": "74th Guards Separate Motorized Rifle Brigade: sources attribute it to 41st Combined Arms Army / Tsentr (Center) Group of Forces.",
+   "sightings": [
+    "tg-mod_ru-69285-ru-74smrb"
+   ]
+  },
+  {
+   "unit": "ru-39mrb",
+   "kind": "parent",
+   "text": "39th Guards Separate Motorized Rifle Brigade: sources attribute it to 29th Combined Arms Army / 68th Army Corps.",
+   "sightings": [
+    "mz12-39mrb"
+   ]
+  }
+ ],
+ "counts_by_group": {
+  "russia_official": 16,
+  "ukraine_milblogger": 12,
+  "ukraine_official": 9
+ },
+ "counts_by_side": {
+  "ru": 26,
+  "ua": 11
+ },
+ "counts_by_family": {
+  "ru": {
+   "ru_official": 15,
+   "ua_milblogger_osint": 11
+  },
+  "ua": {
+   "ru_official": 1,
+   "ua_milblogger_osint": 1,
+   "ua_official": 9
+  }
+ },
+ "held": {},
+ "gaps": [
+  "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+  "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
+ ],
+ "sources": {
+  "MZ1012": {
+   "publisher": "Tverezo (Kostiantyn Mashovets)",
+   "title": "News from the fronts. 12.10.2026 (Novopavlivka / Velyka Novosilka direction)",
+   "date": "2026-10-12",
+   "url": "https://tverezo.net/news-from-the-fronts-12-10-2026/",
+   "claimant": "Kostiantyn Mashovets (Ukrainian military observer)"
+  },
+  "TG-DeepStateUA-24044": {
+   "publisher": "DeepState (Telegram, text only)",
+   "title": "В смузі відповідальності УВ «Азов» силами бійців 425 ОШП \"Скеля\" в координації із суміжними підрозділами було ",
+   "date": "2026-11-30",
+   "url": "https://t.me/DeepStateUA/24044",
+   "claimant": "DeepState (Ukrainian OSINT project; text claim only)"
+  },
+  "TG-GeneralStaffZSU-42769": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "РЕЗУЛЬТАТИ ТИЖНЯ. Дякуємо підрозділам Сил оборони України",
+   "date": "2026-11-02",
+   "url": "https://t.me/GeneralStaffZSU/42769",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-42852": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Тиждень, який противник запам'ятає: дякуємо воїнам Сил оборони України",
+   "date": "2026-11-09",
+   "url": "https://t.me/GeneralStaffZSU/42852",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-42921": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Від Костянтинівки до Ростова: Дяка воїнам, чия бойова робота була ефективною",
+   "date": "2026-11-16",
+   "url": "https://t.me/GeneralStaffZSU/42921",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-42982": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+   "date": "2026-11-23",
+   "url": "https://t.me/GeneralStaffZSU/42982",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-43036": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "«Кілзони», активні дії, 6 473 вильоти та результативні ракетні удари.",
+   "date": "2026-11-30",
+   "url": "https://t.me/GeneralStaffZSU/43036",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-43111": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+   "date": "2026-12-07",
+   "url": "https://t.me/GeneralStaffZSU/43111",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-mod_russia-68088": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Здесь куётся характер",
+   "date": "2026-10-10",
+   "url": "https://t.me/mod_russia/68088",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68271": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Валерий Герасимов: войсками группировки «Центр» освобождён город Доброполье – один из основных узлов обороны п",
+   "date": "2026-10-16",
+   "url": "https://t.me/mod_russia/68271",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68309": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Рекс, 6-й гвардейский танковый полк, группировка «Центр».",
+   "date": "2026-10-17",
+   "url": "https://t.me/mod_russia/68309",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68465": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Ударная сила «Центра»: морпехи рассказали подробности освобождения Доброполья.",
+   "date": "2026-10-23",
+   "url": "https://t.me/mod_russia/68465",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68475": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Хуже зверей: всушники добили своих раненых",
+   "date": "2026-10-23",
+   "url": "https://t.me/mod_russia/68475",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68523": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Спасибо за вашу работу, парни!",
+   "date": "2026-10-25",
+   "url": "https://t.me/mod_russia/68523",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68525": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Гвардейцы «Центра» ломают сопротивление ВСУ и берут пленных в ближнем бою",
+   "date": "2026-10-25",
+   "url": "https://t.me/mod_russia/68525",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68611": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Огненный шторм от морпехов",
+   "date": "2026-10-28",
+   "url": "https://t.me/mod_russia/68611",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68616": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Работает «тридцатка»",
+   "date": "2026-10-29",
+   "url": "https://t.me/mod_russia/68616",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68669": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Точечная ликвидация",
+   "date": "2026-10-31",
+   "url": "https://t.me/mod_russia/68669",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68740": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Главное за день",
+   "date": "2026-11-03",
+   "url": "https://t.me/mod_russia/68740",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68790": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Сквозь огонь и помехи",
+   "date": "2026-11-06",
+   "url": "https://t.me/mod_russia/68790",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68798": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "За мужество, профессионализм и самоотверженность, проявленные в ходе выполнения боевых задач, удостоены госуда",
+   "date": "2026-11-06",
+   "url": "https://t.me/mod_russia/68798",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68820": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Знакомьтесь — Юрий Белов, сапёр подразделения беспилотных систем 506го мотострелкового полка. Путь к решению в",
+   "date": "2026-11-07",
+   "url": "https://t.me/mod_russia/68820",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68841": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Отвага высшей пробы",
+   "date": "2026-11-08",
+   "url": "https://t.me/mod_russia/68841",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69115": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Вышли в эфир ВСУ и разнесли десять опорников",
+   "date": "2026-11-18",
+   "url": "https://t.me/mod_russia/69115",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69125": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Главное за день",
+   "date": "2026-11-18",
+   "url": "https://t.me/mod_russia/69125",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69285": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "«Спасибо, что спасли папу» – такие письма для военных медиков дороже любых наград.",
+   "date": "2026-11-24",
+   "url": "https://t.me/mod_russia/69285",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69477": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Высокая оценка боевой работы",
+   "date": "2026-11-30",
+   "url": "https://t.me/mod_russia/69477",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69519": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "«Заходили там, где противник не ожидал»",
+   "date": "2026-12-01",
+   "url": "https://t.me/mod_russia/69519",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69539": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Сергей Кореневский и Эрнест Кожоев служат в расчете самоходной артиллерийской установки 2С19 «Мста-С» в 120-й ",
+   "date": "2026-12-02",
+   "url": "https://t.me/mod_russia/69539",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69549": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Фронтовой конвейер морпехов",
+   "date": "2026-12-02",
+   "url": "https://t.me/mod_russia/69549",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69560": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Видим все и бьем без промаха",
+   "date": "2026-12-03",
+   "url": "https://t.me/mod_russia/69560",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69639": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Дроноводы-снабженцы в деле",
+   "date": "2026-12-06",
+   "url": "https://t.me/mod_russia/69639",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-voin_dv-22192": {
+   "publisher": "Voin DV (Telegram)",
+   "title": "Герои СВО: позывной Бидончик",
+   "date": "2026-11-26",
+   "url": "https://t.me/voin_dv/22192",
+   "claimant": "Voin DV (Russian milblogger)"
+  }
+ }
+}
