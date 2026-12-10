@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "categories": [
     {
       "key": "desktop",
@@ -918,7 +918,8 @@
       "links": [
         {"label": "Homepage", "url": "https://torchgeo.org"},
         {"label": "Source", "url": "https://github.com/torchgeo/torchgeo"},
-        {"label": "Docs", "url": "https://docs.torchgeo.org/en/stable/"}
+        {"label": "Docs", "url": "https://docs.torchgeo.org/en/stable/"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/torchgeo-roads-on-naip/"}
       ],
       "credit": {"maintainer": "TorchGeo contributors", "license": "MIT"},
       "added": "2026-12-08"
