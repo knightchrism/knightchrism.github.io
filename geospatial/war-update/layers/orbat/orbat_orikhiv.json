@@ -1,0 +1,354 @@
+{
+ "id": "orikhiv",
+ "name": "Orikhiv direction (Zaporizhzhia)",
+ "as_of": "2026-12-10",
+ "newest_allowed": "2026-12-07",
+ "newest_shown": "2026-12-07",
+ "ua_direction": "ua-orikhiv",
+ "sector_ids": [
+  "ru-dnepr",
+  "ua-orikhiv"
+ ],
+ "roots": {
+  "ru": [
+   "ru-328aar",
+   "ru-vostok"
+  ],
+  "ua": [
+   "ua-412uasb",
+   "ua-128asb",
+   "ua-south-grp"
+  ]
+ },
+ "units": {
+  "ru-29caa": {
+   "id": "ru-29caa",
+   "name": "29th Combined Arms Army",
+   "short": "29 Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "29th CAA"
+   ],
+   "parent": "ru-vostok",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-36smrb"
+   ],
+   "last_reported": "2026-11-20",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-328aar": {
+   "id": "ru-328aar",
+   "name": "328th Guards Air Assault Regiment",
+   "short": "328 AAR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "airassault",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68404-ru-328aar",
+     "date": "2026-10-21",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68404",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 328th Guards Air Assault Regiment in connection with Yuliivka."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     35.4,
+     47.7
+    ],
+    "precision": "locality",
+    "area": "Yuliivka",
+    "basis": "tg-mod_ru-68404-ru-328aar",
+    "date": "2026-10-21"
+   },
+   "last_reported": "2026-10-21",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-36smrb": {
+   "id": "ru-36smrb",
+   "name": "36th Guards Separate Motorized Rifle Brigade",
+   "short": "36 Bde",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "36th SMRB"
+   ],
+   "parent": "ru-29caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-voin_d-22121-ru-36smrb",
+     "date": "2026-11-20",
+     "group": "russia_milblogger",
+     "source": "TG-voin_dv-22121",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Voin DV post names the 36th Guards Separate Motorized Rifle Brigade on the Orikhiv (Zaporizhzhia) direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     35.475,
+     47.5
+    ],
+    "precision": "axis",
+    "area": "Orikhiv direction (Zaporizhzhia)",
+    "basis": "tg-voin_d-22121-ru-36smrb",
+    "date": "2026-11-20"
+   },
+   "last_reported": "2026-11-20",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "russia_milblogger"
+   ]
+  },
+  "ru-vostok": {
+   "id": "ru-vostok",
+   "name": "Vostok (East) Group of Forces",
+   "short": "Vostok",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "GoF East",
+    "Восток"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-29caa"
+   ],
+   "last_reported": "2026-11-20",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ua-118mb": {
+   "id": "ua-118mb",
+   "name": "118th Separate Mechanized Brigade",
+   "short": "118 OMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [],
+   "parent": "ua-south-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs43111-118mb",
+     "date": "2026-12-07",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43111",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 118th Separate Mechanized Brigade holding positions on the Orikhiv direction in the area of Mala Tokmachka."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     35.925,
+     47.55
+    ],
+    "precision": "locality",
+    "area": "Mala Tokmachka",
+    "basis": "gs43111-118mb",
+    "date": "2026-12-07"
+   },
+   "last_reported": "2026-12-07",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-128asb": {
+   "id": "ua-128asb",
+   "name": "128th Separate Mountain Assault Brigade",
+   "short": "128 OGShBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "inf",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs43050-128asb",
+     "date": "2026-12-02",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43050",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 128th Separate Mountain Assault Brigade command post of the brigade that holds the front around Stepnohirsk and Lukianivske (Zaporizhzhia direction)."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     35.4,
+     47.6
+    ],
+    "precision": "locality",
+    "area": "Stepnohirsk",
+    "basis": "gs43050-128asb",
+    "date": "2026-12-02"
+   },
+   "last_reported": "2026-12-02",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-412uasb": {
+   "id": "ua-412uasb",
+   "name": "412th Separate Unmanned Systems Brigade \"Nemesis\"",
+   "short": "412 OBrBpS",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "uav",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42982-412uasb",
+     "date": "2026-11-23",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42982",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 412th Separate Unmanned Systems Brigade \"Nemesis\" cited on the Zaporizhzhia direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     35.475,
+     47.5
+    ],
+    "precision": "axis",
+    "area": "Orikhiv direction (Zaporizhzhia)",
+    "basis": "gs42982-412uasb",
+    "date": "2026-11-23"
+   },
+   "last_reported": "2026-11-23",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-south-grp": {
+   "id": "ua-south-grp",
+   "name": "\"South\" Group of Forces",
+   "short": "\"South\" Group of Forces",
+   "side": "ua",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "ОСУВ Південь"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ua-118mb"
+   ],
+   "last_reported": "2026-12-07",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  }
+ },
+ "disagreements": [],
+ "counts_by_group": {
+  "russia_milblogger": 1,
+  "russia_official": 1,
+  "ukraine_official": 3
+ },
+ "counts_by_side": {
+  "ru": 2,
+  "ua": 3
+ },
+ "counts_by_family": {
+  "ru": {
+   "ru_milblogger": 1,
+   "ru_official": 1
+  },
+  "ua": {
+   "ua_official": 3
+  }
+ },
+ "held": {
+  "ru": 2
+ },
+ "gaps": [
+  "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+  "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
+ ],
+ "sources": {
+  "TG-GeneralStaffZSU-42982": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+   "date": "2026-11-23",
+   "url": "https://t.me/GeneralStaffZSU/42982",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-43050": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Запорізький напрямок. Командний пункт 128-ї окремої гірсько-штурмової Закарпатської бригади, яка тримає фронт ",
+   "date": "2026-12-02",
+   "url": "https://t.me/GeneralStaffZSU/43050",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-43111": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+   "date": "2026-12-07",
+   "url": "https://t.me/GeneralStaffZSU/43111",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-mod_russia-68404": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Андрей Белоусов – гвардейцам-десантникам, взявшим Юльевку: эта победа продолжает героический путь и славные тр",
+   "date": "2026-10-21",
+   "url": "https://t.me/mod_russia/68404",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-voin_dv-22121": {
+   "publisher": "Voin DV (Telegram)",
+   "title": "36 омсбр уничтожает НСУ противника на Запорожском направлении",
+   "date": "2026-11-20",
+   "url": "https://t.me/voin_dv/22121",
+   "claimant": "Voin DV (Russian milblogger)"
+  }
+ }
+}

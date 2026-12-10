@@ -36,7 +36,7 @@
   const toast = (m) => { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 7000); };
 
   const state = { dates: [], idx: 0, theater: 'ukraine', cats: new Set(Object.keys(CATS)), days: {}, selected: null, prevDays: true, tab: 'brief', briefOpen: false, onlyMedia: false, groups: null };
-  let warLayers = null, warFront = null, warSat = null, warLoc = null, warSectors = null;
+  let warLayers = null, warFront = null, warSat = null, warLoc = null, warSectors = null, warOrbatMap = null;
   // ---------- "Claimed by" source groups (js/sourcegroups.js) ----------
   const SG = window.WarSG, SG_KEY = 'wu.claimedBy';
   function loadGroups() {
@@ -679,6 +679,8 @@
   function pickId(p) {
     if (!C.defined(p)) return null;
     if (Array.isArray(p.id)) { const evs = p.id.filter((e) => e && e.properties && e.properties.ev); if (evs.length) return { type: 'cluster', ents: evs }; }
+    const oh = warOrbatMap && warOrbatMap.pick(p);
+    if (oh) return { type: 'orbat', hit: oh };
     const fh = warFront && warFront.pick(p);
     if (fh) return { type: 'front', hit: fh };
     const sh = warSat && warSat.pick(p);
@@ -709,6 +711,7 @@
     else if (hit.type === 'front') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warFront.open(hit.hit); }
     else if (hit.type === 'site') { state.selected = null; ring.show = false; refreshSelectedIcon(); warLayers.openSite(hit.site); }
     else if (hit.type === 'sector') { warSectors.open(hit.hit); }
+    else if (hit.type === 'orbat') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warOrbatMap.open(hit.hit); }
     else if (hit.type === 'sat') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warSat.open(hit.hit); }
   }
   function openCluster(hit) {
@@ -729,6 +732,7 @@
     if (h.type === 'sat') return warSat.hitKey(h.hit);
     if (h.type === 'loc') return warLoc.hitKey(h.hit);
     if (h.type === 'sector') return warSectors.hitKey(h.hit);
+    if (h.type === 'orbat') return warOrbatMap.hitKey(h.hit);
     return 'fr:' + (warFront ? warFront.hitKey(h.hit) : '');
   }
   function hitLabel(h) {
@@ -738,6 +742,7 @@
     if (h.type === 'sat') return warSat.hitLabel(h.hit);
     if (h.type === 'loc') return warLoc.hitLabel(h.hit);
     if (h.type === 'sector') return warSectors.hitLabel(h.hit);
+    if (h.type === 'orbat') return warOrbatMap.hitLabel(h.hit);
     return warFront ? warFront.hitLabel(h.hit) : 'Front line';
   }
   function hideChooser() { const m = $('pickMenu'); if (m) m.hidden = true; }
@@ -976,6 +981,9 @@
     if (window.WarSat) {
       warSat = window.WarSat.init(viewer, { toast: toast });
     }
+    if (window.WarOrbatMap) {
+      warOrbatMap = window.WarOrbatMap.init(viewer, { toast: toast, onOpen: () => { if (warLoc) warLoc.clear(); writeHashSoon(); } });
+    }
     if (window.WarLOC) {
       warLoc = window.WarLOC.init(viewer, { toast: toast, events: allEvents, curDate: () => state.dates[state.idx],
         openEvent: (id) => { const ev = allEvents().find((x) => x.id === id); if (ev) selectEvent(ev, true); },
@@ -986,6 +994,6 @@
     hashReady = true; writeHash();
     window.__ready = true;
   }
-  window.__app = { checkForUpdate, setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; }, loc: function () { return warLoc; }, sectors: function () { return warSectors; } };
+  window.__app = { checkForUpdate, setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; }, loc: function () { return warLoc; }, sectors: function () { return warSectors; }, orbatMap: function () { return warOrbatMap; } };
   load();
 })();

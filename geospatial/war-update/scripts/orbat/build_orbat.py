@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Build the task-organization (order of battle) pilot layer from scripts/orbat/sightings.py.
+"""Build the front-wide task-organization (order of battle) layer from scripts/orbat/sightings.py.
 
-Outputs (no coordinates, sector-level only):
-  layers/orbat/orbat_<sector>.json   one file per enabled ORBAT sector
-  layers/orbat/orbat_latest.json     index (as_of, sectors, counts)
+Outputs:
+  layers/orbat/orbat_<sector>.json   one file per Ukrainian General Staff direction (tree, sightings, sources)
+  layers/orbat/orbat_latest.json     index (as_of, sectors, counts by side and source family)
+  layers/orbat/orbat_map.json        globe symbols: one per unit, generalized to a ~5 km grid cell
+                                     (lat step 0.05 deg, lon step 0.075 deg), never finer
 
   python3 scripts/orbat/build_orbat.py [--as-of YYYY-MM-DD] [--out layers/orbat]
 
@@ -14,6 +16,10 @@ Method (layers/orbat/METHODOLOGY.md):
   * Status by the newest sighting: current <=30 days, likely 31-90, historical >90.
   * 72-hour hold: sightings dated less than 3 full days before --as-of are held back (counted, not shown).
   * Brigade/regiment is the minimum echelon; parents are shown when a child is placed or they are sighted.
+  * Map symbol: the unit's most recent reported area. Among its sightings within 14 days of its newest
+    one, a named locality wins over a direction-only report ("locality" precision); otherwise the point
+    is the middle of that direction's front stretch ("axis" precision). Either way the point is snapped
+    to the 0.05 x 0.075 deg grid. Rows with direction "any" (no location) never place a symbol.
 """
 import argparse, datetime as dt, json, math, os, sys
 from collections import Counter, defaultdict
@@ -23,10 +29,25 @@ ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, HERE)
 import sightings as SG  # noqa: E402
 
-ORBAT_SECTORS = [  # enable more here to expand front-wide (id, UA stretch id, display name)
+ORBAT_SECTORS = [  # every Ukrainian General Staff direction in layers/sectors, north to south (id, UA stretch id, display name)
+    dict(id="n-sloboz", stretch="ua-n-sloboz", name="North Slobozhanshchyna (Chernihiv / Sumy border)"),
+    dict(id="s-sloboz", stretch="ua-s-sloboz", name="South Slobozhanshchyna (Kharkiv border, Vovchansk)"),
+    dict(id="kupiansk", stretch="ua-kupiansk", name="Kupiansk direction (Oskil, Borova)"),
+    dict(id="lyman", stretch="ua-lyman", name="Lyman direction"),
+    dict(id="sloviansk", stretch="ua-sloviansk", name="Sloviansk direction (Siversk)"),
+    dict(id="kramatorsk", stretch="ua-kramatorsk", name="Kramatorsk direction (Chasiv Yar)"),
+    dict(id="kostiantynivka", stretch="ua-kostiantynivka", name="Kostiantynivka direction (Toretsk)"),
     dict(id="pokrovsk", stretch="ua-pokrovsk", name="Pokrovsk direction (incl. Dobropillia)"),
+    dict(id="oleksandrivka", stretch="ua-oleksandrivka", name="Oleksandrivka direction (Velyka Novosilka)"),
     dict(id="huliaipole", stretch="ua-huliaipole", name="Huliaipole direction"),
+    dict(id="orikhiv", stretch="ua-orikhiv", name="Orikhiv direction (Zaporizhzhia)"),
+    dict(id="prydniprovske", stretch="ua-prydniprovske", name="Prydniprovske direction (Dnipro river, Kherson)"),
 ]
+GRID_LAT, GRID_LON = 0.05, 0.075   # ~5.5 km cells; the validator rejects any map point off this grid
+PREFER_PLACE_DAYS = 14
+FAMILY = {"ukraine_official": "ua_official", "ukraine_milblogger": "ua_milblogger_osint", "russia_official": "ru_official",
+          "russia_milblogger": "ru_milblogger", "independent": "independent", "western_official": "independent"}
+ECH_ABBR = {"regiment": "Rgt", "brigade": "Bde", "division": "Div", "corps": "Corps", "army": "Army", "group": "GoF"}
 BUFFER_KM = 30
 HOLD_DAYS = 3
 ECHELONS = ["regiment", "brigade", "division", "corps", "army", "group"]
@@ -108,6 +129,32 @@ def overlaps(stretch, polys, min_share=0.15):
     return sorted(out)
 
 
+def snap(lon, lat):
+    return [round(round(lon / GRID_LON) * GRID_LON, 4), round(round(lat / GRID_LAT) * GRID_LAT, 4)]
+
+
+def mid_of(coords):
+    pts = [km_xy(*c[:2]) for c in coords]
+    seg = [math.dist(pts[i], pts[i + 1]) for i in range(len(pts) - 1)]
+    half, acc = sum(seg) / 2, 0
+    for i, L in enumerate(seg):
+        if acc + L >= half:
+            t = (half - acc) / L if L else 0
+            a, b = coords[i], coords[i + 1]
+            return a[0] + t * (b[0] - a[0]), a[1] + t * (b[1] - a[1])
+        acc += L
+    return coords[-1][:2]
+
+
+def short_of(uid):
+    U = SG.UNITS[uid]
+    if U.get("short"):
+        return U["short"]
+    import re
+    m = re.match(r"(\d+)", U["name"])
+    return (m.group(1) + " " + ECH_ABBR[U["echelon"]]) if m else U["name"].split(" (")[0]
+
+
 def status_of(days):
     return "current" if days <= 30 else "likely" if days <= 90 else "historical"
 
@@ -121,7 +168,12 @@ def build(as_of, out_dir):
     per = defaultdict(list)
     held = defaultdict(Counter)
     outside = []
+    unlocated = defaultdict(list)
     for s in SG.SIGHTINGS:
+        if s["direction"] == "any" and not s["place"]:
+            if (as_of - dt.date.fromisoformat(s["date"])).days >= HOLD_DAYS:
+                unlocated[s["unit"]].append(s)
+            continue
         d = dt.date.fromisoformat(s["date"])
         age = (as_of - d).days
         if s["place"]:
@@ -130,12 +182,13 @@ def build(as_of, out_dir):
             dkm, sid = dists[0]
             sec = by_stretch.get(sid) if dkm <= BUFFER_KM else None
             if sec is None:
-                outside.append(dict(id=s["id"], reason="nearest UA direction %s (%.0f km) is not in the pilot" % (sid, dkm)))
+                outside.append(dict(id=s["id"], reason="nearest UA direction %s is %.0f km away (> %d km)" % (sid, dkm, BUFFER_KM)))
                 continue
+            s = dict(s, _pt=(loc["lon"], loc["lat"]))
         else:
             sec = s["direction"]
             if sec not in enabled:
-                outside.append(dict(id=s["id"], reason="direction %s not in the pilot" % sec))
+                outside.append(dict(id=s["id"], reason="direction %s is not a known direction" % sec))
                 continue
         side = SG.UNITS[s["unit"]]["side"]
         if age < HOLD_DAYS:
@@ -146,9 +199,16 @@ def build(as_of, out_dir):
     hold_until = (as_of - dt.timedelta(days=HOLD_DAYS)).isoformat()
     os.makedirs(out_dir, exist_ok=True)
     index = dict(as_of=as_of.isoformat(), newest_allowed=hold_until, hold_hours=72, buffer_km=BUFFER_KM,
-                 sectors=[], coming="More sectors coming: the pilot covers two Ukrainian General Staff directions.",
+                 sectors=[], coming=None, grid=dict(lat_step=GRID_LAT, lon_step=GRID_LON),
                  method="methodology.html#orbat", sources_total=0)
     all_src = set()
+    # newest placed sighting per unit across the whole front -> its map sector
+    latest = {}
+    for sid_, rows in per.items():
+        for r in rows:
+            if r["unit"] not in latest or r["date"] > latest[r["unit"]][1]["date"]:
+                latest[r["unit"]] = (sid_, r)
+    symbols = []
     for sec in ORBAT_SECTORS:
         rows = per[sec["id"]]
         units = {}
@@ -162,7 +222,7 @@ def build(as_of, out_dir):
             if uid in nodes:
                 return nodes[uid]
             U = SG.UNITS[uid]
-            n = dict(id=uid, name=U["name"], side=U["side"], echelon=U["echelon"], type=U["type"], aliases=U.get("aliases", []),
+            n = dict(id=uid, name=U["name"], short=short_of(uid), side=U["side"], echelon=U["echelon"], type=U["type"], aliases=U.get("aliases", []),
                      parent=U["parent"], direct=False, sightings=[], children=[])
             nodes[uid] = n
             if U["parent"]:
@@ -175,6 +235,22 @@ def build(as_of, out_dir):
                 n["sightings"].append(dict(id=r["id"], date=r["date"], group=r["group"], source=r["source"], grade=r["grade"],
                                            claimed_parent=r["claimed_parent"], note=r["note"]))
                 all_src.add(r["source"])
+            extra = sorted(unlocated.get(uid, []), key=lambda r: r["date"], reverse=True)[:5]
+            n["unlocated"] = [dict(id=r["id"], date=r["date"], group=r["group"], source=r["source"], grade=r["grade"], note=r["note"]) for r in extra]
+            for r in extra:
+                all_src.add(r["source"])
+            if latest[uid][0] == sec["id"]:
+                rs = u["sightings"]
+                newest = max(r["date"] for r in rs)
+                cut = (dt.date.fromisoformat(newest) - dt.timedelta(days=PREFER_PLACE_DAYS)).isoformat()
+                placed = sorted([r for r in rs if r.get("_pt") and r["date"] >= cut], key=lambda r: r["date"], reverse=True)
+                if placed:
+                    b = placed[0]
+                    pt, prec, area = b["_pt"], "locality", b["place"].split(" (")[0]
+                else:
+                    b = sorted(rs, key=lambda r: r["date"], reverse=True)[0]
+                    pt, prec, area = mid_of(stretches[sec["stretch"]]), "axis", sec["name"]
+                n["map"] = dict(pos=snap(*pt), precision=prec, area=area, basis=b["id"], date=b["date"])
         for n in nodes.values():
             if n["parent"]:
                 nodes[n["parent"]]["children"].append(n["id"])
@@ -214,28 +290,50 @@ def build(as_of, out_dir):
             if all(any(s["id"] == sid for n in nodes.values() for s in n["sightings"]) for sid in dsg["sightings"]):
                 disagreements.append(dsg)
         counts = Counter(s["group"] for n in nodes.values() for s in n["sightings"])
+        fam = defaultdict(Counter)
+        for n in nodes.values():
+            for s_ in n["sightings"]:
+                fam[n["side"]][FAMILY.get(s_["group"], "other")] += 1
         shown = {side: sorted(n["id"] for n in nodes.values() if n["side"] == side) for side in ("ru", "ua")}
         newest = max((s["date"] for n in nodes.values() for s in n["sightings"]), default=None)
-        srcs = sorted({s["source"] for n in nodes.values() for s in n["sightings"]})
+        srcs = sorted({s["source"] for n in nodes.values() for s in n["sightings"] + n.get("unlocated", [])})
         out = dict(id=sec["id"], name=sec["name"], as_of=as_of.isoformat(), newest_allowed=hold_until, newest_shown=newest,
-                   ua_direction=sec["stretch"], sector_ids=overlaps(stretches[sec["stretch"]], polys),
+                   ua_direction=sec["stretch"], sector_ids=(lambda o: sorted(set(o) | {sec["stretch"]}) if o else [])(overlaps(stretches[sec["stretch"]], polys)),
                    roots=roots, units={k: nodes[k] for k in sorted(nodes)},
                    disagreements=disagreements, counts_by_group=dict(sorted(counts.items())),
                    counts_by_side={s: sum(len(n["sightings"]) for n in nodes.values() if n["side"] == s) for s in ("ru", "ua")},
-                   held=dict(held[sec["id"]]), gaps=GAPS.get(sec["id"], []),
+                   counts_by_family={k: dict(sorted(v.items())) for k, v in sorted(fam.items())},
+                   held=dict(held[sec["id"]]), gaps=GAPS.get(sec["id"], []) + GAPS_ALL,
                    sources={k: SG.SOURCES[k] for k in srcs})
         fn = "orbat_%s.json" % sec["id"]
         json.dump(out, open(os.path.join(out_dir, fn), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
         index["sectors"].append(dict(id=sec["id"], name=sec["name"], file=fn, sector_ids=out["sector_ids"], ua_direction=sec["stretch"],
                                      units={s: len(v) for s, v in shown.items()}, sightings=sum(counts.values()), held=dict(held[sec["id"]]),
-                                     newest_shown=newest))
-        print("%-11s RU %2d units, UA %2d units, %2d sightings shown, held %s, overlaps %s" % (
+                                     sightings_by_side=out["counts_by_side"], by_family=out["counts_by_family"], newest_shown=newest))
+        for n in nodes.values():
+            if n.get("map"):
+                srcl = sorted({s_["source"] for s_ in n["sightings"]})
+                symbols.append(dict(id=n["id"], sector=sec["id"], sector_name=sec["name"], name=n["name"], short=n["short"], side=n["side"],
+                                    echelon=n["echelon"], type=n["type"], parent=n["parent"],
+                                    parent_name=SG.UNITS[n["parent"]]["name"] if n["parent"] else None,
+                                    status=n["status"], grade=n["grade"], last_reported=n["last_reported"], map=n["map"],
+                                    sightings=[dict(date=s_["date"], group=s_["group"], grade=s_["grade"], source=s_["source"], note=s_["note"]) for s_ in n["sightings"]],
+                                    sources={k: dict(publisher=SG.SOURCES[k]["publisher"], title=SG.SOURCES[k]["title"], date=SG.SOURCES[k]["date"], url=SG.SOURCES[k]["url"]) for k in srcl}))
+        print("%-14s RU %2d units, UA %2d units, %2d sightings shown, held %s, overlaps %s" % (
             sec["id"], len(shown["ru"]), len(shown["ua"]), sum(counts.values()), dict(held[sec["id"]]), out["sector_ids"]))
     index["sources_total"] = len(all_src)
-    index["outside_pilot"] = len(outside)
+    index["outside_sectors"] = len(outside)
+    index["unlocated_rows"] = sum(len(v) for v in unlocated.values())
+    index["map"] = dict(file="orbat_map.json", symbols=len(symbols))
+    symbols.sort(key=lambda x: (x["side"], x["sector"], x["id"]))
+    json.dump(dict(as_of=as_of.isoformat(), newest_allowed=hold_until, hold_hours=72, grid=dict(lat_step=GRID_LAT, lon_step=GRID_LON),
+                   note="Approximate and delayed: each symbol sits on a ~5 km grid cell at the unit's most recent reported locality or, "
+                        "failing that, the middle of its reported direction; only reports at least 72 hours old are used. Colour shows "
+                        "which side a unit belongs to, not a judgment.", symbols=symbols),
+              open(os.path.join(out_dir, "orbat_map.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     json.dump(index, open(os.path.join(out_dir, "orbat_latest.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     for o in outside:
-        print("  outside pilot:", o["id"], "-", o["reason"])
+        print("  outside sectors:", o["id"], "-", o["reason"])
     return index
 
 
@@ -257,17 +355,21 @@ DISAGREE = {
              text="225th: called an assault battalion before the 7th Corps arrived (Ukrainska Pravda interviewer) and a regiment by the corps commander and Militarnyi; shown as a regiment."),
     ],
 }
+GAPS_ALL = [
+    "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+    "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size.",
+]
 GAPS = {
     "pokrovsk": [
         "Ukrainian brigades of the 1st NGU Corps beyond the 12th (e.g. National Guard units the 1st OShP commander says held the defence) are not named in the sources opened.",
         "Russian MoD briefings in the window name villages for the Tsentr group but rarely the credited unit; only the 1437th MRR claim (Petrivske) was found with a unit and place.",
-        "No geolocated footage (grade A) write-ups by named geolocators were found for this pilot.",
+        "No geolocated footage (grade A) write-ups by named geolocators were found for this direction.",
         "Mediazona/BBC Russian loss data by unit was not used: their public tables do not tie units to these settlements.",
     ],
     "huliaipole": [
         "Only six Ukrainian formations are named; the Zaporizhzhia city award (6 Dec) speaks of ten brigades and regiments under the 7th Corps without naming them.",
         "Russian MoD capture claims for the Vostok group name units only for some villages; Russian milblogger reporting was limited to one war correspondent remark.",
-        "No geolocated footage (grade A) write-ups by named geolocators were found for this pilot.",
+        "No geolocated footage (grade A) write-ups by named geolocators were found for this direction.",
     ],
 }
 

@@ -1,0 +1,541 @@
+{
+ "id": "kramatorsk",
+ "name": "Kramatorsk direction (Chasiv Yar)",
+ "as_of": "2026-12-10",
+ "newest_allowed": "2026-12-07",
+ "newest_shown": "2026-11-07",
+ "ua_direction": "ua-kramatorsk",
+ "sector_ids": [
+  "ru-yug",
+  "ua-kostiantynivka",
+  "ua-kramatorsk"
+ ],
+ "roots": {
+  "ru": [
+   "ru-yug",
+   "ru-72mrb",
+   "ru-33mrr",
+   "ru-dnepr"
+  ],
+  "ua": []
+ },
+ "units": {
+  "ru-17tr": {
+   "id": "ru-17tr",
+   "name": "17th Tank Regiment",
+   "short": "17 TR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "armor",
+   "aliases": [],
+   "parent": "ru-70mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-17tr",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 70th MRD on the Chasiv Yar - Druzhkivka line."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.8,
+     48.6
+    ],
+    "precision": "locality",
+    "area": "Chasiv Yar",
+    "basis": "mz07-17tr",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-18a": {
+   "id": "ru-18a",
+   "name": "18th Combined Arms Army",
+   "short": "18 CAA",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-dnepr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-70mrd"
+   ],
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ru-24mrr": {
+   "id": "ru-24mrr",
+   "name": "24th Motorized Rifle Regiment",
+   "short": "24 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-70mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-24mrr",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 70th MRD on the Chasiv Yar - Druzhkivka line."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.8,
+     48.6
+    ],
+    "precision": "locality",
+    "area": "Chasiv Yar",
+    "basis": "mz07-24mrr",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-26mrr": {
+   "id": "ru-26mrr",
+   "name": "26th Motorized Rifle Regiment",
+   "short": "26 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-70mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-26mrr",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 70th MRD on the Chasiv Yar - Druzhkivka line."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.8,
+     48.6
+    ],
+    "precision": "locality",
+    "area": "Chasiv Yar",
+    "basis": "mz07-26mrr",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-28mrr": {
+   "id": "ru-28mrr",
+   "name": "28th Motorized Rifle Regiment",
+   "short": "28 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-70mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-28mrr",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 70th MRD on the Chasiv Yar - Druzhkivka line."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.8,
+     48.6
+    ],
+    "precision": "locality",
+    "area": "Chasiv Yar",
+    "basis": "mz07-28mrr",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-33mrr": {
+   "id": "ru-33mrr",
+   "name": "33rd Guards Motorized Rifle Regiment",
+   "short": "33 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-dva_ma-101582-ru-33mrr",
+     "date": "2026-11-05",
+     "group": "russia_milblogger",
+     "source": "TG-dva_majors-101582",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Two Majors post names the 33rd Guards Motorized Rifle Regiment on the Kramatorsk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.8,
+     48.65
+    ],
+    "precision": "axis",
+    "area": "Kramatorsk direction (Chasiv Yar)",
+    "basis": "tg-dva_ma-101582-ru-33mrr",
+    "date": "2026-11-05"
+   },
+   "last_reported": "2026-11-05",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "russia_milblogger"
+   ]
+  },
+  "ru-3a": {
+   "id": "ru-3a",
+   "name": "3rd Combined Arms Army",
+   "short": "3 CAA",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-yug",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68271-ru-3a",
+     "date": "2026-10-16",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68271",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 3rd Combined Arms Army in connection with Sloviansk."
+    }
+   ],
+   "children": [
+    "ru-6mrb"
+   ],
+   "unlocated": [],
+   "last_reported": "2026-11-05",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-6mrb": {
+   "id": "ru-6mrb",
+   "name": "6th Separate Motorized Rifle Brigade",
+   "short": "6 MRB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-3a",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68784-ru-6mrb",
+     "date": "2026-11-05",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68784",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 6th Separate Motorized Rifle Brigade striking targets around Sloviansk; placed only at the Kramatorsk direction (axis level)."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "last_reported": "2026-11-05",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-70mrd": {
+   "id": "ru-70mrd",
+   "name": "70th Motorized Rifle Division",
+   "short": "70 MRD",
+   "side": "ru",
+   "echelon": "division",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-18a",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-70mrd",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": "ru-3a",
+     "note": "Mashovets: 70th MRD (18th CAA, Dnepr group; operationally under the 3rd CAA) on the Chasiv Yar - Druzhkivka line, advancing west of Fedorivka."
+    }
+   ],
+   "children": [
+    "ru-17tr",
+    "ru-24mrr",
+    "ru-26mrr",
+    "ru-28mrr",
+    "ru-81spar"
+   ],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.8,
+     48.6
+    ],
+    "precision": "locality",
+    "area": "Chasiv Yar",
+    "basis": "mz07-70mrd",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-72mrb": {
+   "id": "ru-72mrb",
+   "name": "72nd Separate Motorized Rifle Brigade",
+   "short": "72 MRB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68680-ru-72mrb",
+     "date": "2026-11-01",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68680",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 72nd Separate Motorized Rifle Brigade on the Kramatorsk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.8,
+     48.65
+    ],
+    "precision": "axis",
+    "area": "Kramatorsk direction (Chasiv Yar)",
+    "basis": "tg-mod_ru-68680-ru-72mrb",
+    "date": "2026-11-01"
+   },
+   "last_reported": "2026-11-01",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-81spar": {
+   "id": "ru-81spar",
+   "name": "81st Self-Propelled Artillery Regiment",
+   "short": "81 SPAR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "sp_art",
+   "aliases": [],
+   "parent": "ru-70mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-81spar",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it in the 70th MRD on the Chasiv Yar - Druzhkivka line."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.8,
+     48.6
+    ],
+    "precision": "locality",
+    "area": "Chasiv Yar",
+    "basis": "mz07-81spar",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-dnepr": {
+   "id": "ru-dnepr",
+   "name": "Dnepr Group of Forces",
+   "short": "Dnepr",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "Dnepr"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-18a"
+   ],
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ru-yug": {
+   "id": "ru-yug",
+   "name": "Yug (South) Group of Forces",
+   "short": "Yug",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "Yug"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-3a"
+   ],
+   "last_reported": "2026-11-05",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  }
+ },
+ "disagreements": [
+  {
+   "unit": "ru-70mrd",
+   "kind": "parent",
+   "text": "70th Motorized Rifle Division: sources attribute it to 18th Combined Arms Army / 3rd Combined Arms Army.",
+   "sightings": [
+    "mz07-70mrd"
+   ]
+  }
+ ],
+ "counts_by_group": {
+  "russia_milblogger": 1,
+  "russia_official": 3,
+  "ukraine_milblogger": 6
+ },
+ "counts_by_side": {
+  "ru": 10,
+  "ua": 0
+ },
+ "counts_by_family": {
+  "ru": {
+   "ru_milblogger": 1,
+   "ru_official": 3,
+   "ua_milblogger_osint": 6
+  }
+ },
+ "held": {},
+ "gaps": [
+  "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+  "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
+ ],
+ "sources": {
+  "MZ1107": {
+   "publisher": "Tverezo (Kostiantyn Mashovets)",
+   "title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+   "date": "2026-11-07",
+   "url": "https://tverezo.net/news-from-the-fronts-07-11-2026/",
+   "claimant": "Kostiantyn Mashovets (Ukrainian military observer)"
+  },
+  "TG-dva_majors-101582": {
+   "publisher": "Dva Mayora / Two Majors (Telegram)",
+   "title": "Воздушная дуэль на Дружковском направлении",
+   "date": "2026-11-05",
+   "url": "https://t.me/dva_majors/101582",
+   "claimant": "Two Majors (Russian milblogger)"
+  },
+  "TG-mod_russia-68271": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Валерий Герасимов: войсками группировки «Центр» освобождён город Доброполье – один из основных узлов обороны п",
+   "date": "2026-10-16",
+   "url": "https://t.me/mod_russia/68271",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68680": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Привал не удался : дроноводы 72-й отдельной мотострелковой бригады «Южной» группировки ликвидировали группу ук",
+   "date": "2026-11-01",
+   "url": "https://t.me/mod_russia/68680",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68784": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Дроноводы расчищают путь пехоте",
+   "date": "2026-11-05",
+   "url": "https://t.me/mod_russia/68784",
+   "claimant": "Russian Ministry of Defence"
+  }
+ }
+}

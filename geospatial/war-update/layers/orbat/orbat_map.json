@@ -1,0 +1,6571 @@
+{
+"as_of": "2026-12-10",
+"newest_allowed": "2026-12-07",
+"hold_hours": 72,
+"grid": {
+"lat_step": 0.05,
+"lon_step": 0.075
+},
+"note": "Approximate and delayed: each symbol sits on a ~5 km grid cell at the unit's most recent reported locality or, failing that, the middle of its reported direction; only reports at least 72 hours old are used. Colour shows which side a unit belongs to, not a judgment.",
+"symbols": [
+{
+"id": "ru-104aar",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "104th Guards Air Assault Regiment",
+"short": "104 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "airassault",
+"parent": "ru-76aad",
+"parent_name": "76th Guards Air Assault Division (VDV)",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-104aar",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Reinforcement: the 76th Air Assault Division \"likely\" operates with 1-2 consolidated tactical groups, \"likely\" its 104th and/or 234th regiments."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-114mrr",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "114th Guards Motorized Rifle Regiment",
+"short": "114 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-127mrd",
+"parent_name": "127th Motorized Rifle Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-114mrr",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Mashovets lists the 127th MRD (114th, 143rd, 394th MRR, 218th TR, 872nd SPAR) with the 5th CAA's main forces in the Huliaipole direction."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-120nid",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "120th Naval Infantry Division",
+"short": "120 Div",
+"side": "ru",
+"echelon": "division",
+"type": "naval",
+"parent": "ru-vostok",
+"parent_name": "Vostok (East) Group of Forces",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-120nid",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Mashovets: parts and units of the 120th Naval Infantry Division were introduced into battle (wording does not fix the direction; listed in the Huliaipole review)."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-143mrr",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "143rd Motorized Rifle Regiment",
+"short": "143 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-127mrd",
+"parent_name": "127th Motorized Rifle Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-143mrr",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Listed with the 127th MRD, 5th CAA, Huliaipole direction."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-14sof",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "14th Separate Special Purpose (Spetsnaz) Brigade",
+"short": "14 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "sof",
+"parent": "ru-vostok",
+"parent_name": "Vostok (East) Group of Forces",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-14sof",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Eastern Military District asset; \"likely\" operating in the 5th and 35th CAA sectors with most of its forces."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-165ab",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "165th Artillery Brigade",
+"short": "165 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "art",
+"parent": "ru-35caa",
+"parent_name": "35th Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-165ab",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Listed with the 35th CAA, Huliaipole direction."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-218tr",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "218th Tank Regiment",
+"short": "218 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "armor",
+"parent": "ru-127mrd",
+"parent_name": "127th Motorized Rifle Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-218tr",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Listed with the 127th MRD, 5th CAA, Huliaipole direction."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-234aar",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "234th Guards Air Assault Regiment",
+"short": "234 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "airassault",
+"parent": "ru-76aad",
+"parent_name": "76th Guards Air Assault Division (VDV)",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-234aar",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Reinforcement: \"likely\" the 104th and/or 234th regiment of the 76th Air Assault Division."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-305ab",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "305th Artillery Brigade",
+"short": "305 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "art",
+"parent": "ru-5caa",
+"parent_name": "5th Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-305ab",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Listed with the 5th CAA, Huliaipole direction."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-338rab",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "338th Guards Rocket Artillery Brigade",
+"short": "338 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "rocket",
+"parent": "ru-vostok",
+"parent_name": "Vostok (East) Group of Forces",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-338rab",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Eastern Military District asset; \"likely\" operating in favour of the 5th and 35th CAAs."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-38smrb",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "38th Guards Separate Motorized Rifle Brigade",
+"short": "38 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-35caa",
+"parent_name": "35th Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-38smrb",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Listed with the 35th CAA's main forces; Mashovets adds that part of the 38th brigade was \"possibly\" returned from the Oleksandrivka direction in November."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-394mrr",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "394th Guards Motorized Rifle Regiment",
+"short": "394 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-127mrd",
+"parent_name": "127th Motorized Rifle Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-394mrr",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Listed with the 127th MRD, 5th CAA, Huliaipole direction."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-40nib",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "40th Separate Naval Infantry Brigade",
+"short": "40 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "naval",
+"parent": "ru-vostok",
+"parent_name": "Vostok (East) Group of Forces",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-40nib",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Reinforcement with main forces, \"likely\" in the 35th CAA sector; Mashovets lists a naval infantry battalion, an air assault battalion, a reconnaissance battalion and a self-propelled artillery battalion."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-50usb",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "50th Separate Unmanned Systems Brigade \"Varyag\"",
+"short": "50 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "uav",
+"parent": "ru-vostok",
+"parent_name": "Vostok (East) Group of Forces",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-50usb",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Reinforcement from the Supreme Command reserve: \"likely\" operating in the 5th and 35th CAA sectors with part of its forces."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-57smrb",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "57th Guards Separate Motorized Rifle Brigade",
+"short": "57 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-5caa",
+"parent_name": "5th Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-57smrb",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Listed with the 5th CAA's main forces, Huliaipole direction."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-60smrb",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "60th Separate Motorized Rifle Brigade",
+"short": "60 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-5caa",
+"parent_name": "5th Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-60smrb",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Listed with the 5th CAA's main forces, Huliaipole direction."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-64smrb",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "64th Guards Separate Motorized Rifle Brigade",
+"short": "64 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-35caa",
+"parent_name": "35th Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-64smrb",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Listed with the 35th CAA's main forces, Huliaipole direction."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-69scb",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "69th Separate Covering Brigade",
+"short": "69 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-35caa",
+"parent_name": "35th Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-69scb",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Listed with the 35th CAA; Mashovets says it was returned from the Oleksandrivka direction in November."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-872spar",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "872nd Self-Propelled Artillery Regiment",
+"short": "872 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "sp_art",
+"parent": "ru-127mrd",
+"parent_name": "127th Motorized Rifle Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mz30-ru-872spar",
+"date": "2026-11-29"
+},
+"sightings": [
+{
+"date": "2026-11-29",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1130",
+"note": "Listed with the 127th MRD, 5th CAA, Huliaipole direction."
+}
+],
+"sources": {
+"MZ1130": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
+"date": "2026-12-01",
+"url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-vostok",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "Vostok (East) Group of Forces",
+"short": "Vostok",
+"side": "ru",
+"echelon": "group",
+"type": "combat",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-29",
+"map": {
+"pos": [
+35.925,
+47.7
+],
+"precision": "locality",
+"area": "Chervonyi Yar",
+"basis": "tg-modrus-68392-ru-vostok",
+"date": "2026-10-21"
+},
+"sightings": [
+{
+"date": "2026-10-21",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68392",
+"note": "Russian MoD post claims units of the Vostok (East) Group of Forces captured Chervonyi Yar (claim, not independently confirmed)."
+},
+{
+"date": "2026-10-20",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68369",
+"note": "Russian MoD post claims units of the Vostok (East) Group of Forces captured Tymoshivka (claim, not independently confirmed)."
+},
+{
+"date": "2026-10-19",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68345",
+"note": "Russian MoD post claims units of the Vostok (East) Group of Forces captured Omelnyk (claim, not independently confirmed)."
+},
+{
+"date": "2026-10-12",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68134",
+"note": "Russian MoD post claims units of the Vostok (East) Group of Forces captured Mykilske (claim, not independently confirmed)."
+}
+],
+"sources": {
+"TG-mod_russia-68134": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Подразделения группировки войск «Восток» освободили населенный пункт Никольское Запорожской области.",
+"date": "2026-10-12",
+"url": "https://t.me/mod_russia/68134"
+},
+"TG-mod_russia-68345": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Подразделения группировки войск «Восток» освободили населенный пункт Омельник Запорожской области.",
+"date": "2026-10-19",
+"url": "https://t.me/mod_russia/68345"
+},
+"TG-mod_russia-68369": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Подразделения группировки войск «Восток» освободили населенный пункт Тимошевка Запорожской области.",
+"date": "2026-10-20",
+"url": "https://t.me/mod_russia/68369"
+},
+"TG-mod_russia-68392": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Подразделения группировки войск «Восток» освободили населенный пункт Червоный Яр Запорожской области.",
+"date": "2026-10-21",
+"url": "https://t.me/mod_russia/68392"
+}
+}
+},
+{
+"id": "ru-3ac",
+"sector": "kostiantynivka",
+"sector_name": "Kostiantynivka direction (Toretsk)",
+"name": "3rd Army Corps",
+"short": "3 AC",
+"side": "ru",
+"echelon": "corps",
+"type": "combat",
+"parent": "ru-yug",
+"parent_name": "Yug (South) Group of Forces",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.575,
+48.45
+],
+"precision": "axis",
+"area": "Kostiantynivka direction (Toretsk)",
+"basis": "mz07-3ac",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets: 3rd Army Corps adjoining, attacking toward Predtechyne - Bezimenne."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-77mrr",
+"sector": "kostiantynivka",
+"sector_name": "Kostiantynivka direction (Toretsk)",
+"name": "77th Separate Motorized Rifle Regiment",
+"short": "77 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-yug",
+"parent_name": "Yug (South) Group of Forces",
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-11-06",
+"map": {
+"pos": [
+37.575,
+48.45
+],
+"precision": "axis",
+"area": "Kostiantynivka direction (Toretsk)",
+"basis": "tg-mod_ru-68810-ru-77mrr",
+"date": "2026-11-06"
+},
+"sightings": [
+{
+"date": "2026-11-06",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68810",
+"note": "Russian MoD post names the 77th Separate Motorized Rifle Regiment (Yug grouping) striking targets around Druzhkivka; placed only at the Kostiantynivka direction (axis level)."
+}
+],
+"sources": {
+"TG-mod_russia-68810": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Главное за день",
+"date": "2026-11-06",
+"url": "https://t.me/mod_russia/68810"
+}
+}
+},
+{
+"id": "ru-84mrd",
+"sector": "kostiantynivka",
+"sector_name": "Kostiantynivka direction (Toretsk)",
+"name": "84th Motorized Rifle Division",
+"short": "84 MRD",
+"side": "ru",
+"echelon": "division",
+"type": "mot",
+"parent": "ru-3a",
+"parent_name": "3rd Combined Arms Army",
+"status": "current",
+"grade": "B",
+"last_reported": "2026-12-02",
+"map": {
+"pos": [
+37.575,
+48.45
+],
+"precision": "axis",
+"area": "Kostiantynivka direction (Toretsk)",
+"basis": "isw1202-84mrd",
+"date": "2026-12-02"
+},
+"sightings": [
+{
+"date": "2026-12-02",
+"group": "russia_official",
+"grade": "C",
+"source": "ISW1202",
+"note": "ISW: the Russian MoD says the 84th MRD (reformed from the 4th MRB of the 3rd CAA) operates on the Kostiantynivka direction."
+},
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets: 84th MRD on the Kostiantynivka-Kramatorsk direction."
+}
+],
+"sources": {
+"ISW1202": {
+"publisher": "Institute for the Study of War (text)",
+"title": "Russian Offensive Campaign Assessment, December 2, 2026",
+"date": "2026-12-02",
+"url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-2-2026/"
+},
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-17tr",
+"sector": "kramatorsk",
+"sector_name": "Kramatorsk direction (Chasiv Yar)",
+"name": "17th Tank Regiment",
+"short": "17 TR",
+"side": "ru",
+"echelon": "regiment",
+"type": "armor",
+"parent": "ru-70mrd",
+"parent_name": "70th Motorized Rifle Division",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.8,
+48.6
+],
+"precision": "locality",
+"area": "Chasiv Yar",
+"basis": "mz07-17tr",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets lists it in the 70th MRD on the Chasiv Yar - Druzhkivka line."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-24mrr",
+"sector": "kramatorsk",
+"sector_name": "Kramatorsk direction (Chasiv Yar)",
+"name": "24th Motorized Rifle Regiment",
+"short": "24 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-70mrd",
+"parent_name": "70th Motorized Rifle Division",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.8,
+48.6
+],
+"precision": "locality",
+"area": "Chasiv Yar",
+"basis": "mz07-24mrr",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets lists it in the 70th MRD on the Chasiv Yar - Druzhkivka line."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-26mrr",
+"sector": "kramatorsk",
+"sector_name": "Kramatorsk direction (Chasiv Yar)",
+"name": "26th Motorized Rifle Regiment",
+"short": "26 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-70mrd",
+"parent_name": "70th Motorized Rifle Division",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.8,
+48.6
+],
+"precision": "locality",
+"area": "Chasiv Yar",
+"basis": "mz07-26mrr",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets lists it in the 70th MRD on the Chasiv Yar - Druzhkivka line."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-28mrr",
+"sector": "kramatorsk",
+"sector_name": "Kramatorsk direction (Chasiv Yar)",
+"name": "28th Motorized Rifle Regiment",
+"short": "28 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-70mrd",
+"parent_name": "70th Motorized Rifle Division",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.8,
+48.6
+],
+"precision": "locality",
+"area": "Chasiv Yar",
+"basis": "mz07-28mrr",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets lists it in the 70th MRD on the Chasiv Yar - Druzhkivka line."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-33mrr",
+"sector": "kramatorsk",
+"sector_name": "Kramatorsk direction (Chasiv Yar)",
+"name": "33rd Guards Motorized Rifle Regiment",
+"short": "33 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": null,
+"parent_name": null,
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-05",
+"map": {
+"pos": [
+37.8,
+48.65
+],
+"precision": "axis",
+"area": "Kramatorsk direction (Chasiv Yar)",
+"basis": "tg-dva_ma-101582-ru-33mrr",
+"date": "2026-11-05"
+},
+"sightings": [
+{
+"date": "2026-11-05",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-dva_majors-101582",
+"note": "Two Majors post names the 33rd Guards Motorized Rifle Regiment on the Kramatorsk direction."
+}
+],
+"sources": {
+"TG-dva_majors-101582": {
+"publisher": "Dva Mayora / Two Majors (Telegram)",
+"title": "Воздушная дуэль на Дружковском направлении",
+"date": "2026-11-05",
+"url": "https://t.me/dva_majors/101582"
+}
+}
+},
+{
+"id": "ru-70mrd",
+"sector": "kramatorsk",
+"sector_name": "Kramatorsk direction (Chasiv Yar)",
+"name": "70th Motorized Rifle Division",
+"short": "70 MRD",
+"side": "ru",
+"echelon": "division",
+"type": "mot",
+"parent": "ru-18a",
+"parent_name": "18th Combined Arms Army",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.8,
+48.6
+],
+"precision": "locality",
+"area": "Chasiv Yar",
+"basis": "mz07-70mrd",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets: 70th MRD (18th CAA, Dnepr group; operationally under the 3rd CAA) on the Chasiv Yar - Druzhkivka line, advancing west of Fedorivka."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-72mrb",
+"sector": "kramatorsk",
+"sector_name": "Kramatorsk direction (Chasiv Yar)",
+"name": "72nd Separate Motorized Rifle Brigade",
+"short": "72 MRB",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": null,
+"parent_name": null,
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-11-01",
+"map": {
+"pos": [
+37.8,
+48.65
+],
+"precision": "axis",
+"area": "Kramatorsk direction (Chasiv Yar)",
+"basis": "tg-mod_ru-68680-ru-72mrb",
+"date": "2026-11-01"
+},
+"sightings": [
+{
+"date": "2026-11-01",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68680",
+"note": "Russian MoD post names the 72nd Separate Motorized Rifle Brigade on the Kramatorsk direction."
+}
+],
+"sources": {
+"TG-mod_russia-68680": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Привал не удался : дроноводы 72-й отдельной мотострелковой бригады «Южной» группировки ликвидировали группу ук",
+"date": "2026-11-01",
+"url": "https://t.me/mod_russia/68680"
+}
+}
+},
+{
+"id": "ru-81spar",
+"sector": "kramatorsk",
+"sector_name": "Kramatorsk direction (Chasiv Yar)",
+"name": "81st Self-Propelled Artillery Regiment",
+"short": "81 SPAR",
+"side": "ru",
+"echelon": "regiment",
+"type": "sp_art",
+"parent": "ru-70mrd",
+"parent_name": "70th Motorized Rifle Division",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.8,
+48.6
+],
+"precision": "locality",
+"area": "Chasiv Yar",
+"basis": "mz07-81spar",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets lists it in the 70th MRD on the Chasiv Yar - Druzhkivka line."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-121mrr",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "121st Motorized Rifle Regiment",
+"short": "121 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-68mrd",
+"parent_name": "68th Motorized Rifle Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-121mrr",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets lists it in the 68th MRD on the Kupiansk direction."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-122mrr",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "122nd Motorized Rifle Regiment",
+"short": "122 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-68mrd",
+"parent_name": "68th Motorized Rifle Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-122mrr",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets lists it in the 68th MRD on the Kupiansk direction."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-153tr",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "153rd Tank Regiment",
+"short": "153 TR",
+"side": "ru",
+"echelon": "regiment",
+"type": "armor",
+"parent": "ru-47td",
+"parent_name": "47th Tank Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-153tr",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-1ta",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "1st Guards Tank Army",
+"short": "1 GTA",
+"side": "ru",
+"echelon": "army",
+"type": "armor",
+"parent": "ru-zapad",
+"parent_name": "Zapad (West) Group of Forces",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-1ta",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets: the 1st Guards Tank Army (Zapad group) carries the main effort on the Kupiansk direction."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-26tr",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "26th Tank Regiment",
+"short": "26 TR",
+"side": "ru",
+"echelon": "regiment",
+"type": "armor",
+"parent": "ru-47td",
+"parent_name": "47th Tank Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-26tr",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-272mrr",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "272nd Motorized Rifle Regiment",
+"short": "272 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-47td",
+"parent_name": "47th Tank Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-272mrr",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-288ab",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "288th Guards Artillery Brigade",
+"short": "288 AB",
+"side": "ru",
+"echelon": "brigade",
+"type": "art",
+"parent": "ru-1ta",
+"parent_name": "1st Guards Tank Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-288ab",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets lists it with the 1st Guards Tank Army on the Kupiansk direction."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-347mrr",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "347th Motorized Rifle Regiment",
+"short": "347 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-47td",
+"parent_name": "47th Tank Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-347mrr",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-380mrr",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "380th Motorized Rifle Regiment",
+"short": "380 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-47td",
+"parent_name": "47th Tank Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-380mrr",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-47td",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "47th Tank Division",
+"short": "47 TD",
+"side": "ru",
+"echelon": "division",
+"type": "armor",
+"parent": "ru-1ta",
+"parent_name": "1st Guards Tank Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-47td",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets: main effort along Pishchane - Kurylivka - Kupiansk-Vuzlovyi."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-4td",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "4th Guards Tank Division",
+"short": "4 TD",
+"side": "ru",
+"echelon": "division",
+"type": "armor",
+"parent": "ru-1ta",
+"parent_name": "1st Guards Tank Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-4td",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets: most of the 4th Tank Division is north / northeast of Borova."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-68mrd",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "68th Motorized Rifle Division",
+"short": "68 MRD",
+"side": "ru",
+"echelon": "division",
+"type": "mot",
+"parent": "ru-6a",
+"parent_name": "6th Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-68mrd",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets: 68th MRD of the 6th CAA on the Kupiansk direction."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-6a",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "6th Combined Arms Army",
+"short": "6 CAA",
+"side": "ru",
+"echelon": "army",
+"type": "combat",
+"parent": "ru-zapad",
+"parent_name": "Zapad (West) Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.7
+],
+"precision": "locality",
+"area": "Kupiansk",
+"basis": "tg-mod_ru-68272-ru-6a",
+"date": "2026-10-16"
+},
+"sightings": [
+{
+"date": "2026-10-16",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68272",
+"note": "Russian MoD post names the 6th Combined Arms Army in connection with Kupiansk."
+}
+],
+"sources": {
+"TG-mod_russia-68272": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Начальник Генерального штаба ВС РФ: группировка «Запад» развивает наступление",
+"date": "2026-10-16",
+"url": "https://t.me/mod_russia/68272"
+}
+}
+},
+{
+"id": "ru-744spar",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "744th Self-Propelled Artillery Regiment",
+"short": "744 SPAR",
+"side": "ru",
+"echelon": "regiment",
+"type": "sp_art",
+"parent": "ru-47td",
+"parent_name": "47th Tank Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-21",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "mz21-744spar",
+"date": "2026-11-21"
+},
+"sightings": [
+{
+"date": "2026-11-21",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1121",
+"note": "Mashovets lists it in the 47th Tank Division on the Kupiansk direction."
+}
+],
+"sources": {
+"MZ1121": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 21.11.2026 (Kupiansk direction)",
+"date": "2026-11-21",
+"url": "https://tverezo.net/news-from-the-fronts-11-21-2026-video/"
+}
+}
+},
+{
+"id": "ru-25a",
+"sector": "lyman",
+"sector_name": "Lyman direction",
+"name": "25th Combined Arms Army",
+"short": "25 CAA",
+"side": "ru",
+"echelon": "army",
+"type": "combat",
+"parent": "ru-zapad",
+"parent_name": "Zapad (West) Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+38.1,
+49.3
+],
+"precision": "axis",
+"area": "Lyman direction",
+"basis": "tg-mod_ru-69233-ru-25a",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-69233",
+"note": "Russian MoD post names the 25th Combined Arms Army (Zapad grouping) on the Lyman direction."
+},
+{
+"date": "2026-10-24",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68506",
+"note": "Russian MoD post names the 25th Combined Arms Army (Zapad grouping) on the Lyman direction."
+}
+],
+"sources": {
+"TG-mod_russia-68506": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Кровью и потом",
+"date": "2026-10-24",
+"url": "https://t.me/mod_russia/68506"
+},
+"TG-mod_russia-69233": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Пресс для вражеских «жестянок»",
+"date": "2026-11-22",
+"url": "https://t.me/mod_russia/69233"
+}
+}
+},
+{
+"id": "ru-41mrr",
+"sector": "n-sloboz",
+"sector_name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+"name": "41st Motorized Rifle Regiment",
+"short": "41 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-44c",
+"parent_name": "44th Army Corps",
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-11-02",
+"map": {
+"pos": [
+35.025,
+51.0
+],
+"precision": "locality",
+"area": "Barylivka",
+"basis": "tg-mod_ru-68713-ru-41mrr",
+"date": "2026-11-02"
+},
+"sightings": [
+{
+"date": "2026-11-02",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68713",
+"note": "Russian MoD post names the 41st Motorized Rifle Regiment (Sever grouping) in connection with Barylivka."
+},
+{
+"date": "2026-11-02",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68720",
+"note": "Russian MoD post names the 41st Motorized Rifle Regiment in connection with Barylivka."
+}
+],
+"sources": {
+"TG-mod_russia-68713": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Сработали по красоте!",
+"date": "2026-11-02",
+"url": "https://t.me/mod_russia/68713"
+},
+"TG-mod_russia-68720": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Главное за день",
+"date": "2026-11-02",
+"url": "https://t.me/mod_russia/68720"
+}
+}
+},
+{
+"id": "ru-44c",
+"sector": "n-sloboz",
+"sector_name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+"name": "44th Army Corps",
+"short": "44 AC",
+"side": "ru",
+"echelon": "corps",
+"type": "combat",
+"parent": "ru-sever",
+"parent_name": "Sever (North) Group of Forces",
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-11-02",
+"map": {
+"pos": [
+35.025,
+51.0
+],
+"precision": "locality",
+"area": "Barylivka",
+"basis": "tg-mod_ru-68713-ru-44c",
+"date": "2026-11-02"
+},
+"sightings": [
+{
+"date": "2026-11-02",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68713",
+"note": "Russian MoD post names the 44th Army Corps (Sever grouping) in connection with Barylivka."
+}
+],
+"sources": {
+"TG-mod_russia-68713": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Сработали по красоте!",
+"date": "2026-11-02",
+"url": "https://t.me/mod_russia/68713"
+}
+}
+},
+{
+"id": "ru-sever",
+"sector": "n-sloboz",
+"sector_name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+"name": "Sever (North) Group of Forces",
+"short": "Sever",
+"side": "ru",
+"echelon": "group",
+"type": "combat",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-10",
+"map": {
+"pos": [
+35.025,
+51.0
+],
+"precision": "locality",
+"area": "Mykilske",
+"basis": "tg-modrus-68902-ru-sever",
+"date": "2026-11-10"
+},
+"sightings": [
+{
+"date": "2026-11-10",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68902",
+"note": "Russian MoD post claims units of the Sever (North) Group of Forces captured Mykilske (claim, not independently confirmed)."
+},
+{
+"date": "2026-10-28",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68601",
+"note": "Russian MoD post claims units of the Sever (North) Group of Forces captured Barylivka (claim, not independently confirmed)."
+}
+],
+"sources": {
+"TG-mod_russia-68601": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Подразделения группировки войск «Север» освободили населенный пункт Бариловка в Сумской области.",
+"date": "2026-10-28",
+"url": "https://t.me/mod_russia/68601"
+},
+"TG-mod_russia-68902": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Подразделения группировки войск «Север» освободили населенный пункт Никольское Сумской области.",
+"date": "2026-11-10",
+"url": "https://t.me/mod_russia/68902"
+}
+}
+},
+{
+"id": "ru-120ab",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "120th Guards Artillery Brigade",
+"short": "120 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "art",
+"parent": "ru-41caa",
+"parent_name": "41st Combined Arms Army",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-02",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "tg-mod_ru-69539-ru-120ab",
+"date": "2026-12-02"
+},
+"sightings": [
+{
+"date": "2026-12-02",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-69539",
+"note": "Russian MoD post names the 120th Guards Artillery Brigade on the Oleksandrivka direction."
+}
+],
+"sources": {
+"TG-mod_russia-69539": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Сергей Кореневский и Эрнест Кожоев служат в расчете самоходной артиллерийской установки 2С19 «Мста-С» в 120-й ",
+"date": "2026-12-02",
+"url": "https://t.me/mod_russia/69539"
+}
+}
+},
+{
+"id": "ru-29caa",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "29th Combined Arms Army",
+"short": "29 Army",
+"side": "ru",
+"echelon": "army",
+"type": "combat",
+"parent": "ru-vostok",
+"parent_name": "Vostok (East) Group of Forces",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-10-12",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "mz12-29caa",
+"date": "2026-10-12"
+},
+"sightings": [
+{
+"date": "2026-10-12",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1012",
+"note": "Mashovets: 29th CAA (Vostok group) on the Novopavlivka - Velyka Novosilka direction."
+}
+],
+"sources": {
+"MZ1012": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 12.10.2026 (Novopavlivka / Velyka Novosilka direction)",
+"date": "2026-10-12",
+"url": "https://tverezo.net/news-from-the-fronts-12-10-2026/"
+}
+}
+},
+{
+"id": "ru-39mrb",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "39th Guards Separate Motorized Rifle Brigade",
+"short": "39 MRB",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-68c",
+"parent_name": "68th Army Corps",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-10-12",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "mz12-39mrb",
+"date": "2026-10-12"
+},
+"sightings": [
+{
+"date": "2026-10-12",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1012",
+"note": "Mashovets: 39th SMRB (68th AC) attached on the Novopavlivka - Velyka Novosilka direction."
+}
+],
+"sources": {
+"MZ1012": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 12.10.2026 (Novopavlivka / Velyka Novosilka direction)",
+"date": "2026-10-12",
+"url": "https://tverezo.net/news-from-the-fronts-12-10-2026/"
+}
+}
+},
+{
+"id": "ru-400spar",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "400th Guards Self-Propelled Artillery Regiment",
+"short": "400 SPAR",
+"side": "ru",
+"echelon": "regiment",
+"type": "sp_art",
+"parent": "ru-90td",
+"parent_name": "90th Guards Tank Division",
+"status": "likely",
+"grade": "B",
+"last_reported": "2026-11-06",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "tg-mod_ru-68798-ru-400spar",
+"date": "2026-11-06"
+},
+"sightings": [
+{
+"date": "2026-11-06",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68798",
+"note": "Russian MoD post names the 400th Guards Self-Propelled Artillery Regiment on the Oleksandrivka direction."
+},
+{
+"date": "2026-10-12",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1012",
+"note": "Mashovets lists it in the 90th Tank Division on the Novopavlivka - Velyka Novosilka direction."
+}
+],
+"sources": {
+"MZ1012": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 12.10.2026 (Novopavlivka / Velyka Novosilka direction)",
+"date": "2026-10-12",
+"url": "https://tverezo.net/news-from-the-fronts-12-10-2026/"
+},
+"TG-mod_russia-68798": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "За мужество, профессионализм и самоотверженность, проявленные в ходе выполнения боевых задач, удостоены госуда",
+"date": "2026-11-06",
+"url": "https://t.me/mod_russia/68798"
+}
+}
+},
+{
+"id": "ru-428mrr",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "428th Motorized Rifle Regiment",
+"short": "428 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-90td",
+"parent_name": "90th Guards Tank Division",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-10-12",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "mz12-428mrr",
+"date": "2026-10-12"
+},
+"sightings": [
+{
+"date": "2026-10-12",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1012",
+"note": "Mashovets lists it in the 90th Tank Division on the Novopavlivka - Velyka Novosilka direction."
+}
+],
+"sources": {
+"MZ1012": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 12.10.2026 (Novopavlivka / Velyka Novosilka direction)",
+"date": "2026-10-12",
+"url": "https://tverezo.net/news-from-the-fronts-12-10-2026/"
+}
+}
+},
+{
+"id": "ru-430mrr",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "430th Motorized Rifle Regiment",
+"short": "430 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-29caa",
+"parent_name": "29th Combined Arms Army",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-10-12",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "mz12-430mrr",
+"date": "2026-10-12"
+},
+"sightings": [
+{
+"date": "2026-10-12",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1012",
+"note": "Mashovets lists it with the 29th CAA on the Novopavlivka - Velyka Novosilka direction."
+}
+],
+"sources": {
+"MZ1012": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 12.10.2026 (Novopavlivka / Velyka Novosilka direction)",
+"date": "2026-10-12",
+"url": "https://tverezo.net/news-from-the-fronts-12-10-2026/"
+}
+}
+},
+{
+"id": "ru-439mrr",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "439th Motorized Rifle Regiment",
+"short": "439 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-01",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "tg-mod_ru-69519-ru-439mrr",
+"date": "2026-12-01"
+},
+"sightings": [
+{
+"date": "2026-12-01",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-69519",
+"note": "Russian MoD post names the 439th Motorized Rifle Regiment on the Oleksandrivka direction."
+}
+],
+"sources": {
+"TG-mod_russia-69519": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "«Заходили там, где противник не ожидал»",
+"date": "2026-12-01",
+"url": "https://t.me/mod_russia/69519"
+}
+}
+},
+{
+"id": "ru-74smrb",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "74th Guards Separate Motorized Rifle Brigade",
+"short": "74 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-41caa",
+"parent_name": "41st Combined Arms Army",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-24",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "tg-mod_ru-69285-ru-74smrb",
+"date": "2026-11-24"
+},
+"sightings": [
+{
+"date": "2026-11-24",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-69285",
+"note": "Russian MoD post names the 74th Guards Separate Motorized Rifle Brigade (Tsentr grouping) on the Oleksandrivka direction."
+}
+],
+"sources": {
+"TG-mod_russia-69285": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "«Спасибо, что спасли папу» – такие письма для военных медиков дороже любых наград.",
+"date": "2026-11-24",
+"url": "https://t.me/mod_russia/69285"
+}
+}
+},
+{
+"id": "ru-80tr",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "80th Guards Tank Regiment",
+"short": "80 TR",
+"side": "ru",
+"echelon": "regiment",
+"type": "armor",
+"parent": "ru-90td",
+"parent_name": "90th Guards Tank Division",
+"status": "current",
+"grade": "B",
+"last_reported": "2026-11-18",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "tg-mod_ru-69115-ru-80tr",
+"date": "2026-11-18"
+},
+"sightings": [
+{
+"date": "2026-11-18",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-69115",
+"note": "Russian MoD post names the 80th Guards Tank Regiment (Tsentr grouping) on the Oleksandrivka direction."
+},
+{
+"date": "2026-10-25",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68525",
+"note": "Russian MoD post names the 80th Guards Tank Regiment (Tsentr grouping) on the Oleksandrivka direction."
+},
+{
+"date": "2026-10-12",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1012",
+"note": "Mashovets lists it in the 90th Tank Division on the Novopavlivka - Velyka Novosilka direction."
+}
+],
+"sources": {
+"MZ1012": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 12.10.2026 (Novopavlivka / Velyka Novosilka direction)",
+"date": "2026-10-12",
+"url": "https://tverezo.net/news-from-the-fronts-12-10-2026/"
+},
+"TG-mod_russia-68525": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Гвардейцы «Центра» ломают сопротивление ВСУ и берут пленных в ближнем бою",
+"date": "2026-10-25",
+"url": "https://t.me/mod_russia/68525"
+},
+"TG-mod_russia-69115": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Вышли в эфир ВСУ и разнесли десять опорников",
+"date": "2026-11-18",
+"url": "https://t.me/mod_russia/69115"
+}
+}
+},
+{
+"id": "ru-90td",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "90th Guards Tank Division",
+"short": "90 Div",
+"side": "ru",
+"echelon": "division",
+"type": "armor",
+"parent": "ru-tsentr",
+"parent_name": "Tsentr (Center) Group of Forces",
+"status": "current",
+"grade": "B",
+"last_reported": "2026-12-03",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "tg-mod_ru-69560-ru-90td",
+"date": "2026-12-03"
+},
+"sightings": [
+{
+"date": "2026-12-03",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-69560",
+"note": "Russian MoD post names the 90th Guards Tank Division (Tsentr grouping) on the Oleksandrivka direction."
+},
+{
+"date": "2026-10-25",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68525",
+"note": "Russian MoD post names the 90th Guards Tank Division (Tsentr grouping) on the Oleksandrivka direction."
+},
+{
+"date": "2026-10-12",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1012",
+"note": "Mashovets: 90th Tank Division (Tsentr group) on the Novopavlivka - Velyka Novosilka direction."
+}
+],
+"sources": {
+"MZ1012": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 12.10.2026 (Novopavlivka / Velyka Novosilka direction)",
+"date": "2026-10-12",
+"url": "https://tverezo.net/news-from-the-fronts-12-10-2026/"
+},
+"TG-mod_russia-68525": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Гвардейцы «Центра» ломают сопротивление ВСУ и берут пленных в ближнем бою",
+"date": "2026-10-25",
+"url": "https://t.me/mod_russia/68525"
+},
+"TG-mod_russia-69560": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Видим все и бьем без промаха",
+"date": "2026-12-03",
+"url": "https://t.me/mod_russia/69560"
+}
+}
+},
+{
+"id": "ru-328aar",
+"sector": "orikhiv",
+"sector_name": "Orikhiv direction (Zaporizhzhia)",
+"name": "328th Guards Air Assault Regiment",
+"short": "328 AAR",
+"side": "ru",
+"echelon": "regiment",
+"type": "airassault",
+"parent": null,
+"parent_name": null,
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-10-21",
+"map": {
+"pos": [
+35.4,
+47.7
+],
+"precision": "locality",
+"area": "Yuliivka",
+"basis": "tg-mod_ru-68404-ru-328aar",
+"date": "2026-10-21"
+},
+"sightings": [
+{
+"date": "2026-10-21",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68404",
+"note": "Russian MoD post names the 328th Guards Air Assault Regiment in connection with Yuliivka."
+}
+],
+"sources": {
+"TG-mod_russia-68404": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Андрей Белоусов – гвардейцам-десантникам, взявшим Юльевку: эта победа продолжает героический путь и славные тр",
+"date": "2026-10-21",
+"url": "https://t.me/mod_russia/68404"
+}
+}
+},
+{
+"id": "ru-36smrb",
+"sector": "orikhiv",
+"sector_name": "Orikhiv direction (Zaporizhzhia)",
+"name": "36th Guards Separate Motorized Rifle Brigade",
+"short": "36 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-29caa",
+"parent_name": "29th Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-20",
+"map": {
+"pos": [
+35.475,
+47.5
+],
+"precision": "axis",
+"area": "Orikhiv direction (Zaporizhzhia)",
+"basis": "tg-voin_d-22121-ru-36smrb",
+"date": "2026-11-20"
+},
+"sightings": [
+{
+"date": "2026-11-20",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-voin_dv-22121",
+"note": "Voin DV post names the 36th Guards Separate Motorized Rifle Brigade on the Orikhiv (Zaporizhzhia) direction."
+}
+],
+"sources": {
+"TG-voin_dv-22121": {
+"publisher": "Voin DV (Telegram)",
+"title": "36 омсбр уничтожает НСУ противника на Запорожском направлении",
+"date": "2026-11-20",
+"url": "https://t.me/voin_dv/22121"
+}
+}
+},
+{
+"id": "ru-110smrb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "110th Separate Motorized Rifle Brigade",
+"short": "110 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-51caa",
+"parent_name": "51st Guards Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-110smrb",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-114smrb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "114th Separate Motorized Rifle Brigade",
+"short": "114 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-51caa",
+"parent_name": "51st Guards Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-114smrb",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-132smrb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "132nd Separate Motorized Rifle Brigade",
+"short": "132 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-51caa",
+"parent_name": "51st Guards Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-132smrb",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-137asb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "137th Separate Assault Brigade",
+"short": "137 AsltB",
+"side": "ru",
+"echelon": "brigade",
+"type": "inf",
+"parent": "ru-tsentr",
+"parent_name": "Tsentr (Center) Group of Forces",
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-10-12",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "tg-mod_ru-68145-ru-137asb",
+"date": "2026-10-12"
+},
+"sightings": [
+{
+"date": "2026-10-12",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68145",
+"note": "Russian MoD post names the 137th Separate Assault Brigade (Tsentr grouping) on the Pokrovsk direction."
+}
+],
+"sources": {
+"TG-mod_russia-68145": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "«Гордость и честь – служить в штурмовой бригаде!»",
+"date": "2026-10-12",
+"url": "https://t.me/mod_russia/68145"
+}
+}
+},
+{
+"id": "ru-14ab",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "14th Artillery Brigade",
+"short": "14 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "art",
+"parent": "ru-51caa",
+"parent_name": "51st Guards Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-14ab",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-15smrb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "15th Guards Separate Motorized Rifle Brigade",
+"short": "15 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-2caa",
+"parent_name": "2nd Guards Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-15smrb",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-177nir",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "177th Separate Naval Infantry Regiment",
+"short": "177 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "naval",
+"parent": "ru-tsentr",
+"parent_name": "Tsentr (Center) Group of Forces",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.125,
+48.45
+],
+"precision": "locality",
+"area": "Dobropillia",
+"basis": "mz22-ru-177nir",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets: the 177th regiment is the alternative to the 61st brigade in the same sentence (either/or), Dobropillia area."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-1smrb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "1st Separate Motorized Rifle Brigade",
+"short": "1 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-51caa",
+"parent_name": "51st Guards Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-1smrb",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-228mrr",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "228th Motorized Rifle Regiment",
+"short": "228 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-90td",
+"parent_name": "90th Guards Tank Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-228mrr",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets: \"may be\" separate units of the 90th Tank Division on the Tsentr right flank toward Druzhkivka - probably one battalion each from the 228th MRR and 239th TR."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-239tr",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "239th Guards Tank Regiment",
+"short": "239 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "armor",
+"parent": "ru-90td",
+"parent_name": "90th Guards Tank Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-239tr",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets: probably one battalion of the 239th TR, toward Druzhkivka (right flank of the Tsentr group)."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-268spar",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "268th Guards Self-Propelled Artillery Regiment",
+"short": "268 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "sp_art",
+"parent": "ru-27mrd",
+"parent_name": "27th Guards Motorized Rifle Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-268spar",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-30smrb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "30th Separate Motorized Rifle Brigade",
+"short": "30 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-2caa",
+"parent_name": "2nd Guards Combined Arms Army",
+"status": "current",
+"grade": "B",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-30smrb",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+},
+{
+"date": "2026-10-13",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68167",
+"note": "Russian MoD post names the 30th Separate Motorized Rifle Brigade (Tsentr grouping) on the Pokrovsk direction."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+},
+"TG-mod_russia-68167": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Капкан для вражеских «птиц»",
+"date": "2026-10-13",
+"url": "https://t.me/mod_russia/68167"
+}
+}
+},
+{
+"id": "ru-35smrb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "35th Guards Separate Motorized Rifle Brigade",
+"short": "35 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-41caa",
+"parent_name": "41st Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-35smrb",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets: the 41st CAA mainly operates west and northwest of Pokrovsk; part of its forces was evidently regrouped to the right flank of the Tsentr group toward the Dobropillia-Kramatorsk road."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-385ab",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "385th Guards Artillery Brigade",
+"short": "385 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "art",
+"parent": "ru-2caa",
+"parent_name": "2nd Guards Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-385ab",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-433mrr",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "433rd Guards Motorized Rifle Regiment",
+"short": "433 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-27mrd",
+"parent_name": "27th Guards Motorized Rifle Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-433mrr",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-506mrr",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "506th Guards Motorized Rifle Regiment",
+"short": "506 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-27mrd",
+"parent_name": "27th Guards Motorized Rifle Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-506mrr",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-51caa",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "51st Guards Combined Arms Army",
+"short": "51 Army",
+"side": "ru",
+"echelon": "army",
+"type": "combat",
+"parent": "ru-tsentr",
+"parent_name": "Tsentr (Center) Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "tg-mod_ru-68188-ru-51caa",
+"date": "2026-10-14"
+},
+"sightings": [
+{
+"date": "2026-10-14",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68188",
+"note": "Russian MoD post names the 51st Guards Combined Arms Army (Tsentr grouping) on the Pokrovsk direction."
+}
+],
+"sources": {
+"TG-mod_russia-68188": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Разбили в щепки",
+"date": "2026-10-14",
+"url": "https://t.me/mod_russia/68188"
+}
+}
+},
+{
+"id": "ru-55smrb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "55th Separate Motorized Rifle Brigade (Mountain)",
+"short": "55 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-41caa",
+"parent_name": "41st Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-55smrb",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets: the 41st CAA mainly operates west and northwest of Pokrovsk; part of its forces was evidently regrouped to the right flank of the Tsentr group toward the Dobropillia-Kramatorsk road."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-589mrr",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "589th Guards Motorized Rifle Regiment",
+"short": "589 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-27mrd",
+"parent_name": "27th Guards Motorized Rifle Division",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-589mrr",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-5cmdtr",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "5th Separate Commandant's Regiment",
+"short": "5 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "inf",
+"parent": "ru-51caa",
+"parent_name": "51st Guards Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-10",
+"map": {
+"pos": [
+37.2,
+48.4
+],
+"precision": "locality",
+"area": "Bilytske",
+"basis": "isw1110-5cmdt",
+"date": "2026-11-10"
+},
+"sightings": [
+{
+"date": "2026-11-10",
+"group": "independent",
+"grade": "D",
+"source": "ISW1110",
+"note": "ISW order-of-battle note: elements of the 5th Separate Commandant's Regiment (\"reportedly\" of the 51st CAA) reportedly operating near Bilytske (southeast of Dobropillia)."
+}
+],
+"sources": {
+"ISW1110": {
+"publisher": "Institute for the Study of War (text)",
+"title": "Russian Offensive Campaign Assessment, November 10, 2026",
+"date": "2026-11-10",
+"url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-10-2026/"
+}
+}
+},
+{
+"id": "ru-5smrb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "5th Separate Motorized Rifle Brigade",
+"short": "5 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-51caa",
+"parent_name": "51st Guards Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-5smrb",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-61nib",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "61st Separate Naval Infantry Brigade",
+"short": "61 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "naval",
+"parent": "ru-tsentr",
+"parent_name": "Tsentr (Center) Group of Forces",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.125,
+48.45
+],
+"precision": "locality",
+"area": "Dobropillia",
+"basis": "mz22-ru-61nib",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets: separate units \"from the 61st Separate Naval Infantry Brigade OR the 177th Separate Naval Infantry Regiment\" in the Dobropillia area (either/or)."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-6tr",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "6th Guards Tank Regiment",
+"short": "6 TR",
+"side": "ru",
+"echelon": "regiment",
+"type": "armor",
+"parent": "ru-90td",
+"parent_name": "90th Guards Tank Division",
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-11-04",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "tg-mod_ru-68753-ru-6tr",
+"date": "2026-11-04"
+},
+"sightings": [
+{
+"date": "2026-11-04",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68753",
+"note": "Russian MoD post names the 6th Guards Tank Regiment on the Pokrovsk direction."
+}
+],
+"sources": {
+"TG-mod_russia-68753": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "«Наш 125-й калибр все-таки дает о себе знать!»",
+"date": "2026-11-04",
+"url": "https://t.me/mod_russia/68753"
+}
+}
+},
+{
+"id": "ru-9smrb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "9th Separate Motorized Rifle Brigade",
+"short": "9 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-51caa",
+"parent_name": "51st Guards Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-22",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mz22-ru-9smrb",
+"date": "2026-11-22"
+},
+"sightings": [
+{
+"date": "2026-11-22",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1122",
+"note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+}
+],
+"sources": {
+"MZ1122": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+"date": "2026-11-22",
+"url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-tsentr",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "Tsentr (Center) Group of Forces",
+"short": "Tsentr",
+"side": "ru",
+"echelon": "group",
+"type": "combat",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-04",
+"map": {
+"pos": [
+36.9,
+48.4
+],
+"precision": "locality",
+"area": "Petrivske",
+"basis": "tg-modrus-69584-ru-tsentr",
+"date": "2026-12-04"
+},
+"sightings": [
+{
+"date": "2026-12-04",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-69584",
+"note": "Russian MoD post claims units of the Tsentr (Center) Group of Forces captured Petrivske (claim, not independently confirmed)."
+},
+{
+"date": "2026-11-11",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68927",
+"note": "Russian MoD post claims units of the Tsentr (Center) Group of Forces captured Shylivka (claim, not independently confirmed)."
+},
+{
+"date": "2026-10-12",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68133",
+"note": "Russian MoD post claims units of the Tsentr (Center) Group of Forces captured Lidyne (claim, not independently confirmed)."
+}
+],
+"sources": {
+"TG-mod_russia-68133": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Подразделения группировки войск «Центр» освободили населенный пункт Лидино Донецкой Народной Республики.",
+"date": "2026-10-12",
+"url": "https://t.me/mod_russia/68133"
+},
+"TG-mod_russia-68927": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Подразделения группировки войск «Центр» освободили населенный пункт Шиловка Донецкой Народной Республики.",
+"date": "2026-11-11",
+"url": "https://t.me/mod_russia/68927"
+},
+"TG-mod_russia-69584": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Подразделения группировки войск «Центр» в результате активных наступательных действий освободили населенный пу",
+"date": "2026-12-04",
+"url": "https://t.me/mod_russia/69584"
+}
+}
+},
+{
+"id": "ru-49a",
+"sector": "prydniprovske",
+"sector_name": "Prydniprovske direction (Dnipro river, Kherson)",
+"name": "49th Combined Arms Army",
+"short": "49 CAA",
+"side": "ru",
+"echelon": "army",
+"type": "combat",
+"parent": "ru-dnepr",
+"parent_name": "Dnepr Group of Forces",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-10-26",
+"map": {
+"pos": [
+33.525,
+46.85
+],
+"precision": "axis",
+"area": "Prydniprovske direction (Dnipro river, Kherson)",
+"basis": "tg-rybar-84176-ru-49a",
+"date": "2026-10-26"
+},
+"sightings": [
+{
+"date": "2026-10-26",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-rybar-84176",
+"note": "Rybar post names the 49th Combined Arms Army on the Prydniprovske (Dnipro river) direction."
+},
+{
+"date": "2026-10-26",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-dva_majors-101022",
+"note": "Two Majors post names the 49th Combined Arms Army on the Prydniprovske (Dnipro river) direction."
+}
+],
+"sources": {
+"TG-dva_majors-101022": {
+"publisher": "Dva Mayora / Two Majors (Telegram)",
+"title": "Сводка на утро 26 октября 2026 года",
+"date": "2026-10-26",
+"url": "https://t.me/dva_majors/101022"
+},
+"TG-rybar-84176": {
+"publisher": "Rybar (Telegram)",
+"title": "Сводка на утро 26 октября 2026 года",
+"date": "2026-10-26",
+"url": "https://t.me/rybar/84176"
+}
+}
+},
+{
+"id": "ru-104artb",
+"sector": "s-sloboz",
+"sector_name": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+"name": "104th Artillery Brigade",
+"short": "104 AB",
+"side": "ru",
+"echelon": "brigade",
+"type": "art",
+"parent": "ru-14c",
+"parent_name": "14th Army Corps",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-12-05",
+"map": {
+"pos": [
+36.825,
+50.3
+],
+"precision": "axis",
+"area": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+"basis": "isw1207-104ab",
+"date": "2026-12-05"
+},
+"sightings": [
+{
+"date": "2026-12-05",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "ISW1207",
+"note": "ISW cites Mashovets (Dec 5): the 104th Artillery Brigade (14th Army Corps) is operating in northern Kharkiv region."
+}
+],
+"sources": {
+"ISW1207": {
+"publisher": "Institute for the Study of War (text)",
+"title": "Russian Offensive Campaign Assessment, December 7, 2026",
+"date": "2026-12-07",
+"url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-7-2026/"
+}
+}
+},
+{
+"id": "ru-82mrr",
+"sector": "s-sloboz",
+"sector_name": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+"name": "82nd Motorized Rifle Regiment",
+"short": "82 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-sever",
+"parent_name": "Sever (North) Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-02",
+"map": {
+"pos": [
+36.9,
+50.15
+],
+"precision": "locality",
+"area": "Sosnovyi Bir",
+"basis": "tg-mod_ru-69543-ru-82mrr",
+"date": "2026-12-02"
+},
+"sightings": [
+{
+"date": "2026-12-02",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-69543",
+"note": "Russian MoD post names the 82nd Motorized Rifle Regiment (Sever grouping) in connection with Sosnovyi Bir."
+},
+{
+"date": "2026-12-02",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-69551",
+"note": "Russian MoD post names the 82nd Motorized Rifle Regiment (Sever grouping) in connection with Sosnovyi Bir."
+}
+],
+"sources": {
+"TG-mod_russia-69543": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "«Птички», тепловизоры и ложные манёвры: детали штурма Соснового Бора",
+"date": "2026-12-02",
+"url": "https://t.me/mod_russia/69543"
+},
+"TG-mod_russia-69551": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Главное за день",
+"date": "2026-12-02",
+"url": "https://t.me/mod_russia/69551"
+}
+}
+},
+{
+"id": "ru-119aar",
+"sector": "sloviansk",
+"sector_name": "Sloviansk direction (Siversk)",
+"name": "119th Airborne Regiment",
+"short": "119 AAR",
+"side": "ru",
+"echelon": "regiment",
+"type": "airassault",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "D",
+"last_reported": "2026-12-06",
+"map": {
+"pos": [
+37.95,
+48.8
+],
+"precision": "axis",
+"area": "Sloviansk direction (Siversk)",
+"basis": "tg-motopa-57916-ru-119aar",
+"date": "2026-12-06"
+},
+"sightings": [
+{
+"date": "2026-12-06",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57916",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-12-05",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57883",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-12-05",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57900",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-12-04",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57870",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-12-03",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57832",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-11-27",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57768",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-11-26",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57740",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-11-25",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57722",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-11-24",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57681",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-11-24",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57694",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-11-23",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57652",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-11-16",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57423",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-11-13",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57361",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-11-06",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57246",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+},
+{
+"date": "2026-11-05",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "TG-motopatriot78-57239",
+"note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+}
+],
+"sources": {
+"TG-motopatriot78-57239": {
+"publisher": "Motopatriot (Telegram)",
+"title": "Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. Бойцы 201-го полка се",
+"date": "2026-11-05",
+"url": "https://t.me/motopatriot78/57239"
+},
+"TG-motopatriot78-57246": {
+"publisher": "Motopatriot (Telegram)",
+"title": "За ночь пришла 1000 рублей. Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полк",
+"date": "2026-11-06",
+"url": "https://t.me/motopatriot78/57246"
+},
+"TG-motopatriot78-57361": {
+"publisher": "Motopatriot (Telegram)",
+"title": "Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. Бойцы 201-го полка се",
+"date": "2026-11-13",
+"url": "https://t.me/motopatriot78/57361"
+},
+"TG-motopatriot78-57423": {
+"publisher": "Motopatriot (Telegram)",
+"title": "Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. Бойцы 201-го полка се",
+"date": "2026-11-16",
+"url": "https://t.me/motopatriot78/57423"
+},
+"TG-motopatriot78-57652": {
+"publisher": "Motopatriot (Telegram)",
+"title": "Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. Бойцы 201-го полка се",
+"date": "2026-11-23",
+"url": "https://t.me/motopatriot78/57652"
+},
+"TG-motopatriot78-57681": {
+"publisher": "Motopatriot (Telegram)",
+"title": "К сожалению, с прошлого поста ничего не пришло. Продолжаем сбор.",
+"date": "2026-11-24",
+"url": "https://t.me/motopatriot78/57681"
+},
+"TG-motopatriot78-57694": {
+"publisher": "Motopatriot (Telegram)",
+"title": "Ставлю сбор на ночь. Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. ",
+"date": "2026-11-24",
+"url": "https://t.me/motopatriot78/57694"
+},
+"TG-motopatriot78-57722": {
+"publisher": "Motopatriot (Telegram)",
+"title": "К сожалению, после предыдущего поста пришло всего 500 рублей, но ничего, не унываем. Уважаемые подписчики, про",
+"date": "2026-11-25",
+"url": "https://t.me/motopatriot78/57722"
+},
+"TG-motopatriot78-57740": {
+"publisher": "Motopatriot (Telegram)",
+"title": "Сбор, увы, идёт очень слабо. С такими темпами только 201-му полку 3 месяца собирать. Давайте как обычно попроб",
+"date": "2026-11-26",
+"url": "https://t.me/motopatriot78/57740"
+},
+"TG-motopatriot78-57768": {
+"publisher": "Motopatriot (Telegram)",
+"title": "Понемногу сбор вроде двигается вперёд. Давайте поднажмём, чтобы быстрее первые две птицы отправить бойцам на С",
+"date": "2026-11-27",
+"url": "https://t.me/motopatriot78/57768"
+},
+"TG-motopatriot78-57832": {
+"publisher": "Motopatriot (Telegram)",
+"title": "На один Мавик для 201-го полка собрано, продолжаем дальше. Уважаемые подписчики, продолжаем сбор для 201-го по",
+"date": "2026-12-03",
+"url": "https://t.me/motopatriot78/57832"
+},
+"TG-motopatriot78-57870": {
+"publisher": "Motopatriot (Telegram)",
+"title": "Пятничный вечерний пост, отвлекитесь от отдыха и по возможности окажите помощь бойцам. Уважаемые подписчики, п",
+"date": "2026-12-04",
+"url": "https://t.me/motopatriot78/57870"
+},
+"TG-motopatriot78-57883": {
+"publisher": "Motopatriot (Telegram)",
+"title": "Пятничный вечерний пост принёс всего 500 рублей, но, надеюсь, сегодня будет получше. Уважаемые подписчики, про",
+"date": "2026-12-05",
+"url": "https://t.me/motopatriot78/57883"
+},
+"TG-motopatriot78-57900": {
+"publisher": "Motopatriot (Telegram)",
+"title": "Очень медленно идём, увы. Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ",
+"date": "2026-12-05",
+"url": "https://t.me/motopatriot78/57900"
+},
+"TG-motopatriot78-57916": {
+"publisher": "Motopatriot (Telegram)",
+"title": "Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. Бойцы 201-го полка се",
+"date": "2026-12-06",
+"url": "https://t.me/motopatriot78/57916"
+}
+}
+},
+{
+"id": "ru-123mrb",
+"sector": "sloviansk",
+"sector_name": "Sloviansk direction (Siversk)",
+"name": "123rd Separate Motorized Rifle Brigade",
+"short": "123 MRB",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-3a",
+"parent_name": "3rd Combined Arms Army",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.95,
+48.8
+],
+"precision": "axis",
+"area": "Sloviansk direction (Siversk)",
+"basis": "mz07-123mrb",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets lists it with the 3rd CAA (Yug group), whose main effort is toward Mykolaivka near Sloviansk."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-127mrb",
+"sector": "sloviansk",
+"sector_name": "Sloviansk direction (Siversk)",
+"name": "127th Separate Motorized Rifle Brigade",
+"short": "127 MRB",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-3a",
+"parent_name": "3rd Combined Arms Army",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.95,
+48.8
+],
+"precision": "axis",
+"area": "Sloviansk direction (Siversk)",
+"basis": "mz07-127mrb",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets lists it with the 3rd CAA (Yug group), whose main effort is toward Mykolaivka near Sloviansk."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-3a",
+"sector": "sloviansk",
+"sector_name": "Sloviansk direction (Siversk)",
+"name": "3rd Combined Arms Army",
+"short": "3 CAA",
+"side": "ru",
+"echelon": "army",
+"type": "combat",
+"parent": "ru-yug",
+"parent_name": "Yug (South) Group of Forces",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.725,
+48.85
+],
+"precision": "locality",
+"area": "Mykolaivka",
+"basis": "mz07-3a",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets: main effort of the 3rd CAA toward Mykolaivka near Sloviansk."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-6mrb",
+"sector": "sloviansk",
+"sector_name": "Sloviansk direction (Siversk)",
+"name": "6th Separate Motorized Rifle Brigade",
+"short": "6 MRB",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-3a",
+"parent_name": "3rd Combined Arms Army",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.95,
+48.8
+],
+"precision": "axis",
+"area": "Sloviansk direction (Siversk)",
+"basis": "mz07-6mrb",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets lists it with the 3rd CAA (Yug group), whose main effort is toward Mykolaivka near Sloviansk."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-85mrb",
+"sector": "sloviansk",
+"sector_name": "Sloviansk direction (Siversk)",
+"name": "85th Separate Motorized Rifle Brigade",
+"short": "85 MRB",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-3a",
+"parent_name": "3rd Combined Arms Army",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.95,
+48.8
+],
+"precision": "axis",
+"area": "Sloviansk direction (Siversk)",
+"basis": "mz07-85mrb",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets lists it with the 3rd CAA (Yug group), whose main effort is toward Mykolaivka near Sloviansk."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ru-88mrb",
+"sector": "sloviansk",
+"sector_name": "Sloviansk direction (Siversk)",
+"name": "88th Separate Motorized Rifle Brigade",
+"short": "88 MRB",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-3a",
+"parent_name": "3rd Combined Arms Army",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-11-07",
+"map": {
+"pos": [
+37.95,
+48.8
+],
+"precision": "axis",
+"area": "Sloviansk direction (Siversk)",
+"basis": "mz07-88mrb",
+"date": "2026-11-07"
+},
+"sightings": [
+{
+"date": "2026-11-07",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "MZ1107",
+"note": "Mashovets lists it with the 3rd CAA (Yug group), whose main effort is toward Mykolaivka near Sloviansk."
+}
+],
+"sources": {
+"MZ1107": {
+"publisher": "Tverezo (Kostiantyn Mashovets)",
+"title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+"date": "2026-11-07",
+"url": "https://tverezo.net/news-from-the-fronts-07-11-2026/"
+}
+}
+},
+{
+"id": "ua-102obrtro",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "102nd Separate Territorial Defence Brigade",
+"short": "102 Bde",
+"side": "ua",
+"echelon": "brigade",
+"type": "inf",
+"parent": "ua-south-grp",
+"parent_name": "\"South\" Group of Forces",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-09-23",
+"map": {
+"pos": [
+36.3,
+47.65
+],
+"precision": "locality",
+"area": "Huliaipole",
+"basis": "nv0923-102",
+"date": "2026-09-23"
+},
+"sightings": [
+{
+"date": "2026-09-23",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "NV0923",
+"note": "DeepState's Pohorilyi describes problems in the sectors of the 102nd and 108th territorial defence brigades near Huliaipole."
+}
+],
+"sources": {
+"NV0923": {
+"publisher": "NV (quoting DeepState's Roman Pohorilyi)",
+"title": "Fighting near Huliaipole, Orikhiv and Dobropillia - DeepState on the situation",
+"date": "2026-09-23",
+"url": "https://nv.ua/ukr/ukraine/events/boji-v-rayoni-gulyaypolya-orihova-ta-dobropillya-u-deepstate-rozpovili-pro-situaciyu-50643653.html"
+}
+}
+},
+{
+"id": "ua-108obrtro",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "108th Separate Territorial Defence Brigade",
+"short": "108 Bde",
+"side": "ua",
+"echelon": "brigade",
+"type": "inf",
+"parent": "ua-south-grp",
+"parent_name": "\"South\" Group of Forces",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-09-23",
+"map": {
+"pos": [
+36.3,
+47.65
+],
+"precision": "locality",
+"area": "Huliaipole",
+"basis": "nv0923-108",
+"date": "2026-09-23"
+},
+"sightings": [
+{
+"date": "2026-09-23",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "NV0923",
+"note": "DeepState's Pohorilyi: the 108th TDF brigade's sector near Huliaipole (problems reported)."
+}
+],
+"sources": {
+"NV0923": {
+"publisher": "NV (quoting DeepState's Roman Pohorilyi)",
+"title": "Fighting near Huliaipole, Orikhiv and Dobropillia - DeepState on the situation",
+"date": "2026-09-23",
+"url": "https://nv.ua/ukr/ukraine/events/boji-v-rayoni-gulyaypolya-orihova-ta-dobropillya-u-deepstate-rozpovili-pro-situaciyu-50643653.html"
+}
+}
+},
+{
+"id": "ua-225osp",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "225th Separate Assault Regiment",
+"short": "225 Rgt",
+"side": "ua",
+"echelon": "regiment",
+"type": "inf",
+"parent": "ua-7rrc",
+"parent_name": "7th Rapid Reaction Corps (Air Assault Forces)",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-10",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "up1110-225",
+"date": "2026-11-10"
+},
+"sightings": [
+{
+"date": "2026-11-10",
+"group": "ukraine_official",
+"grade": "C",
+"source": "UP1110",
+"note": "Lasiichuk names the 225th regiment (the interviewer calls it the 225th assault battalion before the corps arrived; now a regiment)."
+},
+{
+"date": "2026-09-26",
+"group": "ukraine_official",
+"grade": "C",
+"source": "MIL0926",
+"note": "Named among units under the 7th Corps' operational control on the Huliaipole direction."
+},
+{
+"date": "2026-09-23",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "NV0923",
+"note": "DeepState's Pohorilyi: units of the 225th are stabilising the situation near Huliaipole under the 7th Corps."
+}
+],
+"sources": {
+"MIL0926": {
+"publisher": "Militarnyi",
+"title": "The 7th Corps of the Air Assault Forces has entered the Huliaipole direction",
+"date": "2026-09-26",
+"url": "https://militarnyi.com/uk/news/7-j-korpus-dshv-zajshov-na-gulyajpilskyj-napryamok/"
+},
+"NV0923": {
+"publisher": "NV (quoting DeepState's Roman Pohorilyi)",
+"title": "Fighting near Huliaipole, Orikhiv and Dobropillia - DeepState on the situation",
+"date": "2026-09-23",
+"url": "https://nv.ua/ukr/ukraine/events/boji-v-rayoni-gulyaypolya-orihova-ta-dobropillya-u-deepstate-rozpovili-pro-situaciyu-50643653.html"
+},
+"UP1110": {
+"publisher": "Ukrainska Pravda",
+"title": "Interview: 7th Air Assault Corps commander Yevhen Lasiichuk",
+"date": "2026-11-10",
+"url": "https://www.pravda.com.ua/articles/2026/11/10/8061990/"
+}
+}
+},
+{
+"id": "ua-33ombr",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "33rd Separate Mechanized Brigade",
+"short": "33 Bde",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": "ua-south-grp",
+"parent_name": "\"South\" Group of Forces",
+"status": "likely",
+"grade": "D",
+"last_reported": "2026-09-23",
+"map": {
+"pos": [
+36.3,
+47.65
+],
+"precision": "locality",
+"area": "Huliaipole",
+"basis": "nv0923-33",
+"date": "2026-09-23"
+},
+"sightings": [
+{
+"date": "2026-09-23",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "NV0923",
+"note": "DeepState's Pohorilyi mentions the 33rd brigade near Huliaipole."
+}
+],
+"sources": {
+"NV0923": {
+"publisher": "NV (quoting DeepState's Roman Pohorilyi)",
+"title": "Fighting near Huliaipole, Orikhiv and Dobropillia - DeepState on the situation",
+"date": "2026-09-23",
+"url": "https://nv.ua/ukr/ukraine/events/boji-v-rayoni-gulyaypolya-orihova-ta-dobropillya-u-deepstate-rozpovili-pro-situaciyu-50643653.html"
+}
+}
+},
+{
+"id": "ua-5oshbr",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "5th Separate Assault Kyiv Brigade",
+"short": "5 Bde",
+"side": "ua",
+"echelon": "brigade",
+"type": "inf",
+"parent": "ua-7rrc",
+"parent_name": "7th Rapid Reaction Corps (Air Assault Forces)",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-10",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "up1110-5",
+"date": "2026-11-10"
+},
+"sightings": [
+{
+"date": "2026-11-10",
+"group": "ukraine_official",
+"grade": "C",
+"source": "UP1110",
+"note": "Lasiichuk: \"my assault component is the 5th and 92nd assault brigades and the 225th regiment\"."
+},
+{
+"date": "2026-09-26",
+"group": "ukraine_official",
+"grade": "C",
+"source": "MIL0926",
+"note": "Named among units under the 7th Corps' operational control on the Huliaipole direction."
+}
+],
+"sources": {
+"MIL0926": {
+"publisher": "Militarnyi",
+"title": "The 7th Corps of the Air Assault Forces has entered the Huliaipole direction",
+"date": "2026-09-26",
+"url": "https://militarnyi.com/uk/news/7-j-korpus-dshv-zajshov-na-gulyajpilskyj-napryamok/"
+},
+"UP1110": {
+"publisher": "Ukrainska Pravda",
+"title": "Interview: 7th Air Assault Corps commander Yevhen Lasiichuk",
+"date": "2026-11-10",
+"url": "https://www.pravda.com.ua/articles/2026/11/10/8061990/"
+}
+}
+},
+{
+"id": "ua-7rrc",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "7th Rapid Reaction Corps (Air Assault Forces)",
+"short": "7 Corps",
+"side": "ua",
+"echelon": "corps",
+"type": "airassault",
+"parent": "ua-south-grp",
+"parent_name": "\"South\" Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-06",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "riam1206-7",
+"date": "2026-12-06"
+},
+"sightings": [
+{
+"date": "2026-12-06",
+"group": "ukraine_official",
+"grade": "C",
+"source": "RIAM1206",
+"note": "Zaporizhzhia city awards troops of ten brigades and regiments that hold the Huliaipole direction under the command of the 7th Air Assault Corps (units not named)."
+},
+{
+"date": "2026-12-03",
+"group": "ukraine_official",
+"grade": "C",
+"source": "ISW1203",
+"note": "ISW: 7th Rapid Reaction Corps spokesperson Col. Volodymyr Polevyi on Russian losses in a recent mechanized assault in the Hulyaipole direction."
+},
+{
+"date": "2026-11-12",
+"group": "ukraine_official",
+"grade": "C",
+"source": "ISW1112",
+"note": "ISW: the Ukrainian 7th Corps reported striking a Russian drone launch site in occupied Huliaipole."
+},
+{
+"date": "2026-11-10",
+"group": "ukraine_official",
+"grade": "C",
+"source": "UP1110",
+"note": "Corps commander Lasiichuk: the corps HQ has been on the Huliaipole direction for several months, commanding brigades that are not its own."
+},
+{
+"date": "2026-09-26",
+"group": "ukraine_official",
+"grade": "C",
+"source": "MIL0926",
+"note": "The 7th Rapid Reaction Corps of the Air Assault Forces began operating on the Huliaipole direction."
+}
+],
+"sources": {
+"ISW1112": {
+"publisher": "Institute for the Study of War (text)",
+"title": "Russian Offensive Campaign Assessment, November 12, 2026",
+"date": "2026-11-12",
+"url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-12-2026/"
+},
+"ISW1203": {
+"publisher": "Institute for the Study of War (text)",
+"title": "Russian Offensive Campaign Assessment, December 3, 2026",
+"date": "2026-12-03",
+"url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-3-2026/"
+},
+"MIL0926": {
+"publisher": "Militarnyi",
+"title": "The 7th Corps of the Air Assault Forces has entered the Huliaipole direction",
+"date": "2026-09-26",
+"url": "https://militarnyi.com/uk/news/7-j-korpus-dshv-zajshov-na-gulyajpilskyj-napryamok/"
+},
+"RIAM1206": {
+"publisher": "RIA-Pivden",
+"title": "Zaporizhzhia honours troops of ten brigades and regiments holding the Huliaipole direction",
+"date": "2026-12-06",
+"url": "https://ria-m.tv/ua/news/419973/u-zaporijji-nagorodili-viyskovih-desyati-brigad-i-polkiv-yaki-trimayut-oboronu-na-gulyaypilskomu-napryamku.html"
+},
+"UP1110": {
+"publisher": "Ukrainska Pravda",
+"title": "Interview: 7th Air Assault Corps commander Yevhen Lasiichuk",
+"date": "2026-11-10",
+"url": "https://www.pravda.com.ua/articles/2026/11/10/8061990/"
+}
+}
+},
+{
+"id": "ua-82odshbr",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "82nd Separate Air Assault Brigade",
+"short": "82 Bde",
+"side": "ua",
+"echelon": "brigade",
+"type": "airassault",
+"parent": "ua-south-grp",
+"parent_name": "\"South\" Group of Forces",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-11-17",
+"map": {
+"pos": [
+35.925,
+47.9
+],
+"precision": "locality",
+"area": "Tersianka",
+"basis": "vd1117-82",
+"date": "2026-11-17"
+},
+"sightings": [
+{
+"date": "2026-11-17",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "VD1117",
+"note": "War correspondent Aleksandr Kots (cited by Voennoe Delo): the Ukrainian 82nd Air Assault Brigade faced Russian forces near Tersianka."
+}
+],
+"sources": {
+"VD1117": {
+"publisher": "Voennoe Delo",
+"title": "Important line taken: what changed after the capture of Zalivnoye",
+"date": "2026-11-17",
+"url": "https://voennoedelo.com/posts/id91940-vazhnyj-rubezh-vzjat-chto-izmenilos-posle-osvobozhdenija-zalivnogo"
+}
+}
+},
+{
+"id": "ua-92oshbr",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "92nd Separate Assault Brigade (named after Ivan Sirko)",
+"short": "92 Bde",
+"side": "ua",
+"echelon": "brigade",
+"type": "inf",
+"parent": "ua-7rrc",
+"parent_name": "7th Rapid Reaction Corps (Air Assault Forces)",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-10",
+"map": {
+"pos": [
+36.225,
+47.75
+],
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "up1110-92",
+"date": "2026-11-10"
+},
+"sightings": [
+{
+"date": "2026-11-10",
+"group": "ukraine_official",
+"grade": "C",
+"source": "UP1110",
+"note": "Lasiichuk names the 92nd assault brigade in the corps' assault component."
+},
+{
+"date": "2026-09-26",
+"group": "ukraine_official",
+"grade": "C",
+"source": "MIL0926",
+"note": "Named among units under the 7th Corps' operational control on the Huliaipole direction."
+}
+],
+"sources": {
+"MIL0926": {
+"publisher": "Militarnyi",
+"title": "The 7th Corps of the Air Assault Forces has entered the Huliaipole direction",
+"date": "2026-09-26",
+"url": "https://militarnyi.com/uk/news/7-j-korpus-dshv-zajshov-na-gulyajpilskyj-napryamok/"
+},
+"UP1110": {
+"publisher": "Ukrainska Pravda",
+"title": "Interview: 7th Air Assault Corps commander Yevhen Lasiichuk",
+"date": "2026-11-10",
+"url": "https://www.pravda.com.ua/articles/2026/11/10/8061990/"
+}
+}
+},
+{
+"id": "ua-36nib",
+"sector": "kostiantynivka",
+"sector_name": "Kostiantynivka direction (Toretsk)",
+"name": "36th Separate Marine Brigade",
+"short": "36 OBrMP",
+"side": "ua",
+"echelon": "brigade",
+"type": "naval",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-16",
+"map": {
+"pos": [
+37.725,
+48.55
+],
+"precision": "locality",
+"area": "Kostiantynivka",
+"basis": "gs42921-36nib",
+"date": "2026-11-16"
+},
+"sightings": [
+{
+"date": "2026-11-16",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42921",
+"note": "Ukrainian General Staff weekly recognition: the 36th Separate Marine Brigade defending inside Kostiantynivka."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42921": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Від Костянтинівки до Ростова: Дяка воїнам, чия бойова робота була ефективною",
+"date": "2026-11-16",
+"url": "https://t.me/GeneralStaffZSU/42921"
+}
+}
+},
+{
+"id": "ua-93mb",
+"sector": "kostiantynivka",
+"sector_name": "Kostiantynivka direction (Toretsk)",
+"name": "93rd Separate Mechanized Brigade \"Kholodnyi Yar\"",
+"short": "93 OMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-16",
+"map": {
+"pos": [
+37.725,
+48.55
+],
+"precision": "locality",
+"area": "Kostiantynivka",
+"basis": "gs42921-93mb",
+"date": "2026-11-16"
+},
+"sightings": [
+{
+"date": "2026-11-16",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42921",
+"note": "Ukrainian General Staff weekly recognition: the 93rd Separate Mechanized Brigade \"Kholodnyi Yar\" holding west of Kostiantynivka, blocking moves toward Druzhkivka and Kramatorsk."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42921": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Від Костянтинівки до Ростова: Дяка воїнам, чия бойова робота була ефективною",
+"date": "2026-11-16",
+"url": "https://t.me/GeneralStaffZSU/42921"
+}
+}
+},
+{
+"id": "ua-429uasb",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "429th Separate Unmanned Systems Brigade \"Achilles\"",
+"short": "429 OBrBpS",
+"side": "ua",
+"echelon": "brigade",
+"type": "uav",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-07",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "gs43111-429uasb",
+"date": "2026-12-07"
+},
+"sightings": [
+{
+"date": "2026-12-07",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43111",
+"note": "Ukrainian General Staff weekly recognition: the 429th Separate Unmanned Systems Brigade \"Achilles\" drone brigade working the Kupiansk, Velykyi Burluk, Vovchansk and Dvorichna directions."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-43111": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+"date": "2026-12-07",
+"url": "https://t.me/GeneralStaffZSU/43111"
+}
+}
+},
+{
+"id": "ua-77aab",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "77th Separate Airmobile Brigade",
+"short": "77 OAeMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "airassault",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-30",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "gs43036-77aab",
+"date": "2026-11-30"
+},
+"sightings": [
+{
+"date": "2026-11-30",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43036",
+"note": "Ukrainian General Staff weekly recognition: the 77th Separate Airmobile Brigade holding its assigned zone on the Kupiansk direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-43036": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "«Кілзони», активні дії, 6 473 вильоти та результативні ракетні удари.",
+"date": "2026-11-30",
+"url": "https://t.me/GeneralStaffZSU/43036"
+}
+}
+},
+{
+"id": "ua-9uasb",
+"sector": "kupiansk",
+"sector_name": "Kupiansk direction (Oskil, Borova)",
+"name": "9th Separate Unmanned Systems Brigade",
+"short": "9 OBrBpS",
+"side": "ua",
+"echelon": "brigade",
+"type": "uav",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-30",
+"map": {
+"pos": [
+37.65,
+49.75
+],
+"precision": "axis",
+"area": "Kupiansk direction (Oskil, Borova)",
+"basis": "gs43036-9uasb",
+"date": "2026-11-30"
+},
+"sightings": [
+{
+"date": "2026-11-30",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43036",
+"note": "Ukrainian General Staff weekly recognition: the 9th Separate Unmanned Systems Brigade drone brigade active on the Kupiansk direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-43036": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "«Кілзони», активні дії, 6 473 вильоти та результативні ракетні удари.",
+"date": "2026-11-30",
+"url": "https://t.me/GeneralStaffZSU/43036"
+}
+}
+},
+{
+"id": "ua-125mb",
+"sector": "lyman",
+"sector_name": "Lyman direction",
+"name": "125th Separate Heavy Mechanized Brigade",
+"short": "125 OVMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-23",
+"map": {
+"pos": [
+38.1,
+49.3
+],
+"precision": "axis",
+"area": "Lyman direction",
+"basis": "gs42982-125mb",
+"date": "2026-11-23"
+},
+"sightings": [
+{
+"date": "2026-11-23",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42982",
+"note": "Ukrainian General Staff weekly recognition: the 125th Separate Heavy Mechanized Brigade active on the Lyman direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42982": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+"date": "2026-11-23",
+"url": "https://t.me/GeneralStaffZSU/42982"
+}
+}
+},
+{
+"id": "ua-3asb",
+"sector": "lyman",
+"sector_name": "Lyman direction",
+"name": "3rd Separate Assault Brigade",
+"short": "3 OShBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "inf",
+"parent": null,
+"parent_name": null,
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-10-26",
+"map": {
+"pos": [
+38.1,
+49.3
+],
+"precision": "axis",
+"area": "Lyman direction",
+"basis": "gs42693-3asb",
+"date": "2026-10-26"
+},
+"sightings": [
+{
+"date": "2026-10-26",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42693",
+"note": "Ukrainian General Staff weekly recognition: the 3rd Separate Assault Brigade recognised for its part in offensive action within operation \"Vivaldi\" (Lyman direction per other General Staff posts)."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42693": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Результати тижня: Дякуємо підрозділам Сил оборони України!",
+"date": "2026-10-26",
+"url": "https://t.me/GeneralStaffZSU/42693"
+}
+}
+},
+{
+"id": "ua-66mb",
+"sector": "lyman",
+"sector_name": "Lyman direction",
+"name": "66th Separate Mechanized Brigade",
+"short": "66 OMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-30",
+"map": {
+"pos": [
+38.1,
+49.3
+],
+"precision": "axis",
+"area": "Lyman direction",
+"basis": "tg-deepst-24046-ua-66mb",
+"date": "2026-11-30"
+},
+"sightings": [
+{
+"date": "2026-11-30",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "TG-DeepStateUA-24046",
+"note": "DeepState post (text claim) names the 66th Separate Mechanized Brigade on the Lyman direction."
+},
+{
+"date": "2026-11-30",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43036",
+"note": "Ukrainian General Staff weekly recognition: the 66th Separate Mechanized Brigade consolidated on retaken ground on the Lyman direction after operation \"Vivaldi\"."
+}
+],
+"sources": {
+"TG-DeepStateUA-24046": {
+"publisher": "DeepState (Telegram, text only)",
+"title": "66-та ОМБр офіційно приєдналася до складу Третього армійського корпусу",
+"date": "2026-11-30",
+"url": "https://t.me/DeepStateUA/24046"
+},
+"TG-GeneralStaffZSU-43036": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "«Кілзони», активні дії, 6 473 вильоти та результативні ракетні удари.",
+"date": "2026-11-30",
+"url": "https://t.me/GeneralStaffZSU/43036"
+}
+}
+},
+{
+"id": "ua-106asb",
+"sector": "n-sloboz",
+"sector_name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+"name": "106th Separate Territorial Defense Brigade",
+"short": "106 OBrTrO",
+"side": "ua",
+"echelon": "brigade",
+"type": "inf",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-23",
+"map": {
+"pos": [
+34.275,
+51.45
+],
+"precision": "axis",
+"area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+"basis": "gs42982-106asb",
+"date": "2026-11-23"
+},
+"sightings": [
+{
+"date": "2026-11-23",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42982",
+"note": "Ukrainian General Staff weekly recognition: the 106th Separate Territorial Defense Brigade cited on the North Slobozhanshchyna direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42982": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+"date": "2026-11-23",
+"url": "https://t.me/GeneralStaffZSU/42982"
+}
+}
+},
+{
+"id": "ua-17mb",
+"sector": "n-sloboz",
+"sector_name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+"name": "17th Separate Heavy Mechanized Brigade",
+"short": "17 OVMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-07",
+"map": {
+"pos": [
+34.275,
+51.45
+],
+"precision": "axis",
+"area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+"basis": "gs43111-17mb",
+"date": "2026-12-07"
+},
+"sightings": [
+{
+"date": "2026-12-07",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43111",
+"note": "Ukrainian General Staff weekly recognition: the 17th Separate Heavy Mechanized Brigade cited on the North Slobozhanshchyna direction (strikes into Bryansk region)."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-43111": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+"date": "2026-12-07",
+"url": "https://t.me/GeneralStaffZSU/43111"
+}
+}
+},
+{
+"id": "ua-47mb",
+"sector": "n-sloboz",
+"sector_name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+"name": "47th Separate Mechanized Brigade \"Magura\"",
+"short": "47 OMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-23",
+"map": {
+"pos": [
+34.275,
+51.45
+],
+"precision": "axis",
+"area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+"basis": "gs42982-47mb",
+"date": "2026-11-23"
+},
+"sightings": [
+{
+"date": "2026-11-23",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42982",
+"note": "Ukrainian General Staff weekly recognition: the 47th Separate Mechanized Brigade \"Magura\" cited on the North Slobozhanshchyna direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42982": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+"date": "2026-11-23",
+"url": "https://t.me/GeneralStaffZSU/42982"
+}
+}
+},
+{
+"id": "ua-142mb",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "142nd Separate Mechanized Brigade",
+"short": "142 OMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-16",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "gs42921-142mb",
+"date": "2026-11-16"
+},
+"sightings": [
+{
+"date": "2026-11-16",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42921",
+"note": "Ukrainian General Staff weekly recognition: the 142nd Separate Mechanized Brigade repelling assaults on the Oleksandrivka direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42921": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Від Костянтинівки до Ростова: Дяка воїнам, чия бойова робота була ефективною",
+"date": "2026-11-16",
+"url": "https://t.me/GeneralStaffZSU/42921"
+}
+}
+},
+{
+"id": "ua-31ombr",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "31st Separate Mechanized Brigade",
+"short": "31 Bde",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": "ua-south-grp",
+"parent_name": "\"South\" Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-23",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "gs42982-31ombr",
+"date": "2026-11-23"
+},
+"sightings": [
+{
+"date": "2026-11-23",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42982",
+"note": "Ukrainian General Staff weekly recognition: the 31st Separate Mechanized Brigade advancing and holding gained lines on the Oleksandrivka direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42982": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+"date": "2026-11-23",
+"url": "https://t.me/GeneralStaffZSU/42982"
+}
+}
+},
+{
+"id": "ua-37nib",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "37th Separate Marine Brigade",
+"short": "37 OBrMP",
+"side": "ua",
+"echelon": "brigade",
+"type": "naval",
+"parent": "ua-south-grp",
+"parent_name": "\"South\" Group of Forces",
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-11-09",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "gs42852-37nib",
+"date": "2026-11-09"
+},
+"sightings": [
+{
+"date": "2026-11-09",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42852",
+"note": "Ukrainian General Staff weekly recognition: the 37th Separate Marine Brigade holding the longest defensive stretch on the Oleksandrivka direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42852": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який противник запам'ятає: дякуємо воїнам Сил оборони України",
+"date": "2026-11-09",
+"url": "https://t.me/GeneralStaffZSU/42852"
+}
+}
+},
+{
+"id": "ua-79aab",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "79th Separate Air Assault Brigade",
+"short": "79 ODShBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "airassault",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-30",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "gs43036-79aab",
+"date": "2026-11-30"
+},
+"sightings": [
+{
+"date": "2026-11-30",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43036",
+"note": "Ukrainian General Staff weekly recognition: the 79th Separate Air Assault Brigade performing combat tasks on the Oleksandrivka direction."
+},
+{
+"date": "2026-11-02",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42769",
+"note": "Ukrainian General Staff weekly recognition: the 79th Separate Air Assault Brigade conducting offensive action (direction named in later posts: Oleksandrivka)."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42769": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "РЕЗУЛЬТАТИ ТИЖНЯ. Дякуємо підрозділам Сил оборони України",
+"date": "2026-11-02",
+"url": "https://t.me/GeneralStaffZSU/42769"
+},
+"TG-GeneralStaffZSU-43036": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "«Кілзони», активні дії, 6 473 вильоти та результативні ракетні удари.",
+"date": "2026-11-30",
+"url": "https://t.me/GeneralStaffZSU/43036"
+}
+}
+},
+{
+"id": "ua-80aab",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "80th Separate Air Assault Brigade",
+"short": "80 ODShBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "airassault",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-23",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "gs42982-80aab",
+"date": "2026-11-23"
+},
+"sightings": [
+{
+"date": "2026-11-23",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42982",
+"note": "Ukrainian General Staff weekly recognition: the 80th Separate Air Assault Brigade conducting offensive action on the Oleksandrivka direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42982": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+"date": "2026-11-23",
+"url": "https://t.me/GeneralStaffZSU/42982"
+}
+}
+},
+{
+"id": "ua-80tr",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "80th Separate Tank Regiment",
+"short": "80 REG",
+"side": "ua",
+"echelon": "regiment",
+"type": "armor",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-18",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "tg-mod_ru-69125-ua-80tr",
+"date": "2026-11-18"
+},
+"sightings": [
+{
+"date": "2026-11-18",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-69125",
+"note": "Russian MoD post names the 80th Separate Tank Regiment on the Oleksandrivka direction."
+}
+],
+"sources": {
+"TG-mod_russia-69125": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Главное за день",
+"date": "2026-11-18",
+"url": "https://t.me/mod_russia/69125"
+}
+}
+},
+{
+"id": "ua-95aab",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "95th Separate Air Assault Brigade",
+"short": "95 ODShBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "airassault",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-07",
+"map": {
+"pos": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "gs43111-95aab",
+"date": "2026-12-07"
+},
+"sightings": [
+{
+"date": "2026-12-07",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43111",
+"note": "Ukrainian General Staff weekly recognition: the 95th Separate Air Assault Brigade performing combat tasks on the Oleksandrivka direction."
+},
+{
+"date": "2026-11-09",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42852",
+"note": "Ukrainian General Staff weekly recognition: the 95th Separate Air Assault Brigade conducting offensive action on the Oleksandrivka direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42852": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який противник запам'ятає: дякуємо воїнам Сил оборони України",
+"date": "2026-11-09",
+"url": "https://t.me/GeneralStaffZSU/42852"
+},
+"TG-GeneralStaffZSU-43111": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+"date": "2026-12-07",
+"url": "https://t.me/GeneralStaffZSU/43111"
+}
+}
+},
+{
+"id": "ua-118mb",
+"sector": "orikhiv",
+"sector_name": "Orikhiv direction (Zaporizhzhia)",
+"name": "118th Separate Mechanized Brigade",
+"short": "118 OMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": "ua-south-grp",
+"parent_name": "\"South\" Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-07",
+"map": {
+"pos": [
+35.925,
+47.55
+],
+"precision": "locality",
+"area": "Mala Tokmachka",
+"basis": "gs43111-118mb",
+"date": "2026-12-07"
+},
+"sightings": [
+{
+"date": "2026-12-07",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43111",
+"note": "Ukrainian General Staff weekly recognition: the 118th Separate Mechanized Brigade holding positions on the Orikhiv direction in the area of Mala Tokmachka."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-43111": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+"date": "2026-12-07",
+"url": "https://t.me/GeneralStaffZSU/43111"
+}
+}
+},
+{
+"id": "ua-128asb",
+"sector": "orikhiv",
+"sector_name": "Orikhiv direction (Zaporizhzhia)",
+"name": "128th Separate Mountain Assault Brigade",
+"short": "128 OGShBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "inf",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-02",
+"map": {
+"pos": [
+35.4,
+47.6
+],
+"precision": "locality",
+"area": "Stepnohirsk",
+"basis": "gs43050-128asb",
+"date": "2026-12-02"
+},
+"sightings": [
+{
+"date": "2026-12-02",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43050",
+"note": "Ukrainian General Staff weekly recognition: the 128th Separate Mountain Assault Brigade command post of the brigade that holds the front around Stepnohirsk and Lukianivske (Zaporizhzhia direction)."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-43050": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Запорізький напрямок. Командний пункт 128-ї окремої гірсько-штурмової Закарпатської бригади, яка тримає фронт ",
+"date": "2026-12-02",
+"url": "https://t.me/GeneralStaffZSU/43050"
+}
+}
+},
+{
+"id": "ua-412uasb",
+"sector": "orikhiv",
+"sector_name": "Orikhiv direction (Zaporizhzhia)",
+"name": "412th Separate Unmanned Systems Brigade \"Nemesis\"",
+"short": "412 OBrBpS",
+"side": "ua",
+"echelon": "brigade",
+"type": "uav",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-23",
+"map": {
+"pos": [
+35.475,
+47.5
+],
+"precision": "axis",
+"area": "Orikhiv direction (Zaporizhzhia)",
+"basis": "gs42982-412uasb",
+"date": "2026-11-23"
+},
+"sightings": [
+{
+"date": "2026-11-23",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42982",
+"note": "Ukrainian General Staff weekly recognition: the 412th Separate Unmanned Systems Brigade \"Nemesis\" cited on the Zaporizhzhia direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42982": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+"date": "2026-11-23",
+"url": "https://t.me/GeneralStaffZSU/42982"
+}
+}
+},
+{
+"id": "ua-12azov",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "12th Special Purpose Brigade \"Azov\" (NGU)",
+"short": "12 Bde",
+"side": "ua",
+"echelon": "brigade",
+"type": "inf",
+"parent": "ua-1ngu",
+"parent_name": "1st Corps of the National Guard \"Azov\"",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-10",
+"map": {
+"pos": [
+36.975,
+48.35
+],
+"precision": "locality",
+"area": "Myrne",
+"basis": "vv1110-12",
+"date": "2026-11-10"
+},
+"sightings": [
+{
+"date": "2026-11-10",
+"group": "ukraine_official",
+"grade": "C",
+"source": "VV1110",
+"note": "Officer of the 12th Azov Brigade describes the Pokrovsk sector: Russian forces trying to advance toward Myrne near Dobropillia by infiltration and light vehicles."
+},
+{
+"date": "2026-09-23",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "NV0923",
+"note": "DeepState's Pohorilyi: the situation near Dobropillia was stabilised by the 12th brigade and the Skela regiment, now under the Azov corps."
+}
+],
+"sources": {
+"NV0923": {
+"publisher": "NV (quoting DeepState's Roman Pohorilyi)",
+"title": "Fighting near Huliaipole, Orikhiv and Dobropillia - DeepState on the situation",
+"date": "2026-09-23",
+"url": "https://nv.ua/ukr/ukraine/events/boji-v-rayoni-gulyaypolya-orihova-ta-dobropillya-u-deepstate-rozpovili-pro-situaciyu-50643653.html"
+},
+"VV1110": {
+"publisher": "Skhidnyi Variant",
+"title": "On the Pokrovsk direction the enemy attempts motorized assaults",
+"date": "2026-11-10",
+"url": "https://v-variant.com.ua/na-pokrovskomu-napriamku-vorogh-robit-sprobi-sprobi-motorizovanikh-shturmi/"
+}
+}
+},
+{
+"id": "ua-14ngu",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "14th National Guard Operational Brigade \"Chervona Kalyna\"",
+"short": "14 NGU",
+"side": "ua",
+"echelon": "brigade",
+"type": "inf",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-23",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "gs42982-14ngu",
+"date": "2026-11-23"
+},
+"sightings": [
+{
+"date": "2026-11-23",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42982",
+"note": "Ukrainian General Staff weekly recognition: the 14th National Guard Operational Brigade \"Chervona Kalyna\" cited on the Pokrovsk direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42982": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+"date": "2026-11-23",
+"url": "https://t.me/GeneralStaffZSU/42982"
+}
+}
+},
+{
+"id": "ua-1ngu",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "1st Corps of the National Guard \"Azov\"",
+"short": "1 Corps",
+"side": "ua",
+"echelon": "corps",
+"type": "combat",
+"parent": "ua-azov-grp",
+"parent_name": "\"Azov\" Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-02",
+"map": {
+"pos": [
+37.125,
+48.45
+],
+"precision": "locality",
+"area": "Dobropillia",
+"basis": "sus1204-1ngu",
+"date": "2026-12-02"
+},
+"sightings": [
+{
+"date": "2026-12-02",
+"group": "ukraine_official",
+"grade": "C",
+"source": "SUS1204",
+"note": "Suspilne: on 2 Dec the commander of the 1st NGU Corps \"Azov\", Denys Prokopenko, reported to the President the full clearing of Dobropillia."
+}
+],
+"sources": {
+"SUS1204": {
+"publisher": "Suspilne",
+"title": "Commander of the 1st Separate Assault Regiment on how Dobropillia was cleared",
+"date": "2026-12-04",
+"url": "https://suspilne.media/donbas/1461245-namagalisa-ne-rizikuvati-osobovim-skladom-komandir-1-osp-rozpoviv-ak-sili-oboroni-zacistili-dobropilla/"
+}
+}
+},
+{
+"id": "ua-1osp",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "1st Separate Assault Regiment (named after Dmytro Kotsiubailo)",
+"short": "1 Rgt",
+"side": "ua",
+"echelon": "regiment",
+"type": "inf",
+"parent": "ua-azov-grp",
+"parent_name": "\"Azov\" Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-07",
+"map": {
+"pos": [
+37.125,
+48.45
+],
+"precision": "locality",
+"area": "Dobropillia",
+"basis": "gs1207-1osp",
+"date": "2026-12-07"
+},
+"sightings": [
+{
+"date": "2026-12-07",
+"group": "ukraine_official",
+"grade": "C",
+"source": "GS1207",
+"note": "General Staff weekly commendation: in the \"Azov\" Group of Forces, on the Pokrovsk axis, the 1st Separate Assault Regiment is taking part in clearing Dobropillia; operation under the command of the Azov grouping."
+},
+{
+"date": "2026-12-07",
+"group": "ukraine_official",
+"grade": "C",
+"source": "NV1207",
+"note": "NV relaying the same General Staff commendation (1st OShP of the Azov grouping clearing Dobropillia)."
+},
+{
+"date": "2026-12-04",
+"group": "ukraine_official",
+"grade": "C",
+"source": "SUS1204",
+"note": "Regiment commander Dmytro Filatov: the 1st OShP was regrouped from the Zaporizhzhia to the Dobropillia direction and, with the 425th \"Skela\" and 25th assault regiments, cleared Dobropillia; National Guard units held the defence. Says the main Russian effort used brigade reconnaissance battalions and naval infantry."
+}
+],
+"sources": {
+"GS1207": {
+"publisher": "Armed Forces of Ukraine (General Staff)",
+"title": "514 drones shot down and the clearing of Dobropillia. Gratitude to Defence Forces units",
+"date": "2026-12-07",
+"url": "https://www.zsu.gov.ua/en/news/514-drones-shot-down-and-the-clearing-of-dobropillia-gratitude-to-defence-forces-units"
+},
+"NV1207": {
+"publisher": "NV",
+"title": "Azov destroyed columns of Russian equipment preparing to enter Dobropillia - General Staff",
+"date": "2026-12-07",
+"url": "https://nv.ua/ukr/ukraine/events/dobropillya-azov-zachishchaye-misto-vid-rosiyan-i-znishchiv-koloni-tehniki-50665964.html"
+},
+"SUS1204": {
+"publisher": "Suspilne",
+"title": "Commander of the 1st Separate Assault Regiment on how Dobropillia was cleared",
+"date": "2026-12-04",
+"url": "https://suspilne.media/donbas/1461245-namagalisa-ne-rizikuvati-osobovim-skladom-komandir-1-osp-rozpoviv-ak-sili-oboroni-zacistili-dobropilla/"
+}
+}
+},
+{
+"id": "ua-25osp",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "25th Assault Regiment",
+"short": "25 Rgt",
+"side": "ua",
+"echelon": "regiment",
+"type": "inf",
+"parent": "ua-azov-grp",
+"parent_name": "\"Azov\" Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-04",
+"map": {
+"pos": [
+37.125,
+48.45
+],
+"precision": "locality",
+"area": "Dobropillia",
+"basis": "sus1204-25",
+"date": "2026-12-04"
+},
+"sightings": [
+{
+"date": "2026-12-04",
+"group": "ukraine_official",
+"grade": "C",
+"source": "SUS1204",
+"note": "Named by the 1st OShP commander among the units that cleared Dobropillia."
+}
+],
+"sources": {
+"SUS1204": {
+"publisher": "Suspilne",
+"title": "Commander of the 1st Separate Assault Regiment on how Dobropillia was cleared",
+"date": "2026-12-04",
+"url": "https://suspilne.media/donbas/1461245-namagalisa-ne-rizikuvati-osobovim-skladom-komandir-1-osp-rozpoviv-ak-sili-oboroni-zacistili-dobropilla/"
+}
+}
+},
+{
+"id": "ua-32mb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "32nd Separate Mechanized Brigade",
+"short": "32 OMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": null,
+"parent_name": null,
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-11-02",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "gs42769-32mb",
+"date": "2026-11-02"
+},
+"sightings": [
+{
+"date": "2026-11-02",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42769",
+"note": "Ukrainian General Staff weekly recognition: the 32nd Separate Mechanized Brigade holding its line on the Pokrovsk direction; claims about 110 Russian personnel hit per week."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42769": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "РЕЗУЛЬТАТИ ТИЖНЯ. Дякуємо підрозділам Сил оборони України",
+"date": "2026-11-02",
+"url": "https://t.me/GeneralStaffZSU/42769"
+}
+}
+},
+{
+"id": "ua-414uasb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "414th Separate Unmanned Systems Brigade \"Madyar's Birds\"",
+"short": "414 OBrBpS",
+"side": "ua",
+"echelon": "brigade",
+"type": "uav",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-16",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "gs42921-414uasb",
+"date": "2026-11-16"
+},
+"sightings": [
+{
+"date": "2026-11-16",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42921",
+"note": "Ukrainian General Staff weekly recognition: the 414th Separate Unmanned Systems Brigade \"Madyar's Birds\" most effective unmanned-systems unit of the week, working on the Pokrovsk direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42921": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Від Костянтинівки до Ростова: Дяка воїнам, чия бойова робота була ефективною",
+"date": "2026-11-16",
+"url": "https://t.me/GeneralStaffZSU/42921"
+}
+}
+},
+{
+"id": "ua-425osp",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "425th Separate Assault Regiment \"Skela\"",
+"short": "425 Rgt",
+"side": "ua",
+"echelon": "regiment",
+"type": "inf",
+"parent": "ua-azov-grp",
+"parent_name": "\"Azov\" Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-04",
+"map": {
+"pos": [
+37.125,
+48.45
+],
+"precision": "locality",
+"area": "Dobropillia",
+"basis": "sus1204-425",
+"date": "2026-12-04"
+},
+"sightings": [
+{
+"date": "2026-12-04",
+"group": "ukraine_official",
+"grade": "C",
+"source": "SUS1204",
+"note": "Named by the 1st OShP commander among the units that carried out the search-and-strike clearing of Dobropillia."
+},
+{
+"date": "2026-09-23",
+"group": "ukraine_milblogger",
+"grade": "D",
+"source": "NV0923",
+"note": "DeepState's Pohorilyi: Skela regiment, with the 12th brigade, stabilised the area near Dobropillia, \"now under the Azov corps\"."
+}
+],
+"sources": {
+"NV0923": {
+"publisher": "NV (quoting DeepState's Roman Pohorilyi)",
+"title": "Fighting near Huliaipole, Orikhiv and Dobropillia - DeepState on the situation",
+"date": "2026-09-23",
+"url": "https://nv.ua/ukr/ukraine/events/boji-v-rayoni-gulyaypolya-orihova-ta-dobropillya-u-deepstate-rozpovili-pro-situaciyu-50643653.html"
+},
+"SUS1204": {
+"publisher": "Suspilne",
+"title": "Commander of the 1st Separate Assault Regiment on how Dobropillia was cleared",
+"date": "2026-12-04",
+"url": "https://suspilne.media/donbas/1461245-namagalisa-ne-rizikuvati-osobovim-skladom-komandir-1-osp-rozpoviv-ak-sili-oboroni-zacistili-dobropilla/"
+}
+}
+},
+{
+"id": "ua-427uasb",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "427th Separate Unmanned Systems Brigade \"Rarog\"",
+"short": "427 OBrBpS",
+"side": "ua",
+"echelon": "brigade",
+"type": "uav",
+"parent": null,
+"parent_name": null,
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-11-02",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "gs42769-427uasb",
+"date": "2026-11-02"
+},
+"sightings": [
+{
+"date": "2026-11-02",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42769",
+"note": "Ukrainian General Staff weekly recognition: the 427th Separate Unmanned Systems Brigade \"Rarog\" drone operators most active on the Pokrovsk direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42769": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "РЕЗУЛЬТАТИ ТИЖНЯ. Дякуємо підрозділам Сил оборони України",
+"date": "2026-11-02",
+"url": "https://t.me/GeneralStaffZSU/42769"
+}
+}
+},
+{
+"id": "ua-8ab",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "8th Artillery Brigade \"Harmash\" (1st NGU Corps \"Azov\")",
+"short": "8 ABr",
+"side": "ua",
+"echelon": "brigade",
+"type": "art",
+"parent": "ua-1ngu",
+"parent_name": "1st Corps of the National Guard \"Azov\"",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-30",
+"map": {
+"pos": [
+37.05,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "gs43036-8ab",
+"date": "2026-11-30"
+},
+"sightings": [
+{
+"date": "2026-11-30",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43036",
+"note": "Ukrainian General Staff weekly recognition: the 8th Artillery Brigade \"Harmash\" (1st NGU Corps \"Azov\") artillery of the 1st NGU Corps \"Azov\" cited on the Pokrovsk direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-43036": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "«Кілзони», активні дії, 6 473 вильоти та результативні ракетні удари.",
+"date": "2026-11-30",
+"url": "https://t.me/GeneralStaffZSU/43036"
+}
+}
+},
+{
+"id": "ua-34nib",
+"sector": "prydniprovske",
+"sector_name": "Prydniprovske direction (Dnipro river, Kherson)",
+"name": "34th Separate Marine Brigade \"Borysfen\"",
+"short": "34 OBrMP",
+"side": "ua",
+"echelon": "brigade",
+"type": "naval",
+"parent": null,
+"parent_name": null,
+"status": "likely",
+"grade": "C",
+"last_reported": "2026-11-02",
+"map": {
+"pos": [
+33.525,
+46.85
+],
+"precision": "axis",
+"area": "Prydniprovske direction (Dnipro river, Kherson)",
+"basis": "gs42769-34nib",
+"date": "2026-11-02"
+},
+"sightings": [
+{
+"date": "2026-11-02",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42769",
+"note": "Ukrainian General Staff weekly recognition: the 34th Separate Marine Brigade \"Borysfen\" marines assisted journalists during the humanitarian-mission ceasefire at Oleshky (Dnipro river area)."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42769": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "РЕЗУЛЬТАТИ ТИЖНЯ. Дякуємо підрозділам Сил оборони України",
+"date": "2026-11-02",
+"url": "https://t.me/GeneralStaffZSU/42769"
+}
+}
+},
+{
+"id": "ua-426uasr",
+"sector": "prydniprovske",
+"sector_name": "Prydniprovske direction (Dnipro river, Kherson)",
+"name": "426th Separate Unmanned Systems Regiment (Navy)",
+"short": "426 OPBpS",
+"side": "ua",
+"echelon": "regiment",
+"type": "uav",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-07",
+"map": {
+"pos": [
+33.525,
+46.85
+],
+"precision": "axis",
+"area": "Prydniprovske direction (Dnipro river, Kherson)",
+"basis": "gs43111-426uasr",
+"date": "2026-12-07"
+},
+"sightings": [
+{
+"date": "2026-12-07",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43111",
+"note": "Ukrainian General Staff weekly recognition: the 426th Separate Unmanned Systems Regiment (Navy) Navy drone regiment cited on the Prydniprovske direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-43111": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+"date": "2026-12-07",
+"url": "https://t.me/GeneralStaffZSU/43111"
+}
+}
+},
+{
+"id": "ua-127mb",
+"sector": "s-sloboz",
+"sector_name": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+"name": "127th Separate Heavy Mechanized Brigade",
+"short": "127 OVMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-07",
+"map": {
+"pos": [
+36.825,
+50.3
+],
+"precision": "axis",
+"area": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+"basis": "gs43111-127mb",
+"date": "2026-12-07"
+},
+"sightings": [
+{
+"date": "2026-12-07",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43111",
+"note": "Ukrainian General Staff weekly recognition: the 127th Separate Heavy Mechanized Brigade cited on the South Slobozhanshchyna direction."
+},
+{
+"date": "2026-11-09",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42852",
+"note": "Ukrainian General Staff weekly recognition: the 127th Separate Heavy Mechanized Brigade cited on the South Slobozhanshchyna direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42852": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який противник запам'ятає: дякуємо воїнам Сил оборони України",
+"date": "2026-11-09",
+"url": "https://t.me/GeneralStaffZSU/42852"
+},
+"TG-GeneralStaffZSU-43111": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+"date": "2026-12-07",
+"url": "https://t.me/GeneralStaffZSU/43111"
+}
+}
+},
+{
+"id": "ua-57mrb",
+"sector": "s-sloboz",
+"sector_name": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+"name": "57th Separate Motorized Infantry Brigade",
+"short": "57 OMPBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mot",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-07",
+"map": {
+"pos": [
+36.825,
+50.3
+],
+"precision": "axis",
+"area": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+"basis": "gs43111-57mrb",
+"date": "2026-12-07"
+},
+"sightings": [
+{
+"date": "2026-12-07",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-43111",
+"note": "Ukrainian General Staff weekly recognition: the 57th Separate Motorized Infantry Brigade cited on the South Slobozhanshchyna direction."
+},
+{
+"date": "2026-11-16",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42921",
+"note": "Ukrainian General Staff weekly recognition: the 57th Separate Motorized Infantry Brigade thanked for its actions on the Vovchansk direction."
+},
+{
+"date": "2026-11-09",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42852",
+"note": "Ukrainian General Staff weekly recognition: the 57th Separate Motorized Infantry Brigade cited on the South Slobozhanshchyna direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42852": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який противник запам'ятає: дякуємо воїнам Сил оборони України",
+"date": "2026-11-09",
+"url": "https://t.me/GeneralStaffZSU/42852"
+},
+"TG-GeneralStaffZSU-42921": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Від Костянтинівки до Ростова: Дяка воїнам, чия бойова робота була ефективною",
+"date": "2026-11-16",
+"url": "https://t.me/GeneralStaffZSU/42921"
+},
+"TG-GeneralStaffZSU-43111": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+"date": "2026-12-07",
+"url": "https://t.me/GeneralStaffZSU/43111"
+}
+}
+},
+{
+"id": "ua-10asb",
+"sector": "sloviansk",
+"sector_name": "Sloviansk direction (Siversk)",
+"name": "10th Separate Mountain Assault Brigade",
+"short": "10 OGShBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "inf",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-23",
+"map": {
+"pos": [
+37.95,
+48.8
+],
+"precision": "axis",
+"area": "Sloviansk direction (Siversk)",
+"basis": "gs42982-10asb",
+"date": "2026-11-23"
+},
+"sightings": [
+{
+"date": "2026-11-23",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42982",
+"note": "Ukrainian General Staff weekly recognition: the 10th Separate Mountain Assault Brigade seized the initiative on the Sloviansk direction."
+}
+],
+"sources": {
+"TG-GeneralStaffZSU-42982": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+"date": "2026-11-23",
+"url": "https://t.me/GeneralStaffZSU/42982"
+}
+}
+},
+{
+"id": "ua-28mb",
+"sector": "sloviansk",
+"sector_name": "Sloviansk direction (Siversk)",
+"name": "28th Separate Mechanized Brigade",
+"short": "28 OMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-11-26",
+"map": {
+"pos": [
+37.95,
+48.8
+],
+"precision": "axis",
+"area": "Sloviansk direction (Siversk)",
+"basis": "tg-mod_ru-69340-ua-28mb",
+"date": "2026-11-26"
+},
+"sightings": [
+{
+"date": "2026-11-26",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-69340",
+"note": "Russian MoD post names the 28th Separate Mechanized Brigade on the Sloviansk direction."
+}
+],
+"sources": {
+"TG-mod_russia-69340": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "«Отправили на убой»: пленные раскрыли изнанку службы в ВСУ",
+"date": "2026-11-26",
+"url": "https://t.me/mod_russia/69340"
+}
+}
+}
+]
+}

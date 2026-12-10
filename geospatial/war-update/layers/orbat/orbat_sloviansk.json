@@ -1,0 +1,724 @@
+{
+ "id": "sloviansk",
+ "name": "Sloviansk direction (Siversk)",
+ "as_of": "2026-12-10",
+ "newest_allowed": "2026-12-07",
+ "newest_shown": "2026-12-06",
+ "ua_direction": "ua-sloviansk",
+ "sector_ids": [
+  "ru-yug",
+  "ru-zapad",
+  "ua-lyman",
+  "ua-sloviansk"
+ ],
+ "roots": {
+  "ru": [
+   "ru-119aar",
+   "ru-yug"
+  ],
+  "ua": [
+   "ua-28mb",
+   "ua-10asb"
+  ]
+ },
+ "units": {
+  "ru-119aar": {
+   "id": "ru-119aar",
+   "name": "119th Airborne Regiment",
+   "short": "119 AAR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "airassault",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-motopa-57916-ru-119aar",
+     "date": "2026-12-06",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57916",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57883-ru-119aar",
+     "date": "2026-12-05",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57883",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57900-ru-119aar",
+     "date": "2026-12-05",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57900",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57870-ru-119aar",
+     "date": "2026-12-04",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57870",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57832-ru-119aar",
+     "date": "2026-12-03",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57832",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57768-ru-119aar",
+     "date": "2026-11-27",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57768",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57740-ru-119aar",
+     "date": "2026-11-26",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57740",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57722-ru-119aar",
+     "date": "2026-11-25",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57722",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57681-ru-119aar",
+     "date": "2026-11-24",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57681",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57694-ru-119aar",
+     "date": "2026-11-24",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57694",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57652-ru-119aar",
+     "date": "2026-11-23",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57652",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57423-ru-119aar",
+     "date": "2026-11-16",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57423",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57361-ru-119aar",
+     "date": "2026-11-13",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57361",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57246-ru-119aar",
+     "date": "2026-11-06",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57246",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    },
+    {
+     "id": "tg-motopa-57239-ru-119aar",
+     "date": "2026-11-05",
+     "group": "russia_milblogger",
+     "source": "TG-motopatriot78-57239",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Motopatriot post names the 119th Airborne Regiment on the Sloviansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.95,
+     48.8
+    ],
+    "precision": "axis",
+    "area": "Sloviansk direction (Siversk)",
+    "basis": "tg-motopa-57916-ru-119aar",
+    "date": "2026-12-06"
+   },
+   "last_reported": "2026-12-06",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "russia_milblogger"
+   ]
+  },
+  "ru-123mrb": {
+   "id": "ru-123mrb",
+   "name": "123rd Separate Motorized Rifle Brigade",
+   "short": "123 MRB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-3a",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-123mrb",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it with the 3rd CAA (Yug group), whose main effort is toward Mykolaivka near Sloviansk."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.95,
+     48.8
+    ],
+    "precision": "axis",
+    "area": "Sloviansk direction (Siversk)",
+    "basis": "mz07-123mrb",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-127mrb": {
+   "id": "ru-127mrb",
+   "name": "127th Separate Motorized Rifle Brigade",
+   "short": "127 MRB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-3a",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-127mrb",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it with the 3rd CAA (Yug group), whose main effort is toward Mykolaivka near Sloviansk."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.95,
+     48.8
+    ],
+    "precision": "axis",
+    "area": "Sloviansk direction (Siversk)",
+    "basis": "mz07-127mrb",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-3a": {
+   "id": "ru-3a",
+   "name": "3rd Combined Arms Army",
+   "short": "3 CAA",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-yug",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-3a",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets: main effort of the 3rd CAA toward Mykolaivka near Sloviansk."
+    }
+   ],
+   "children": [
+    "ru-123mrb",
+    "ru-127mrb",
+    "ru-6mrb",
+    "ru-85mrb",
+    "ru-88mrb"
+   ],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.725,
+     48.85
+    ],
+    "precision": "locality",
+    "area": "Mykolaivka",
+    "basis": "mz07-3a",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-6mrb": {
+   "id": "ru-6mrb",
+   "name": "6th Separate Motorized Rifle Brigade",
+   "short": "6 MRB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-3a",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-6mrb",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it with the 3rd CAA (Yug group), whose main effort is toward Mykolaivka near Sloviansk."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.95,
+     48.8
+    ],
+    "precision": "axis",
+    "area": "Sloviansk direction (Siversk)",
+    "basis": "mz07-6mrb",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-85mrb": {
+   "id": "ru-85mrb",
+   "name": "85th Separate Motorized Rifle Brigade",
+   "short": "85 MRB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-3a",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-85mrb",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it with the 3rd CAA (Yug group), whose main effort is toward Mykolaivka near Sloviansk."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-69262-ru-85mrb",
+     "date": "2026-11-23",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69262",
+     "grade": "C",
+     "note": "Russian MoD post names the 85th Separate Motorized Rifle Brigade (Yug grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-69277-ru-85mrb",
+     "date": "2026-11-23",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69277",
+     "grade": "C",
+     "note": "Russian MoD post names the 85th Separate Motorized Rifle Brigade (Yug grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     37.95,
+     48.8
+    ],
+    "precision": "axis",
+    "area": "Sloviansk direction (Siversk)",
+    "basis": "mz07-85mrb",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-88mrb": {
+   "id": "ru-88mrb",
+   "name": "88th Separate Motorized Rifle Brigade",
+   "short": "88 MRB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-3a",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz07-88mrb",
+     "date": "2026-11-07",
+     "group": "ukraine_milblogger",
+     "source": "MZ1107",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets lists it with the 3rd CAA (Yug group), whose main effort is toward Mykolaivka near Sloviansk."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.95,
+     48.8
+    ],
+    "precision": "axis",
+    "area": "Sloviansk direction (Siversk)",
+    "basis": "mz07-88mrb",
+    "date": "2026-11-07"
+   },
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-yug": {
+   "id": "ru-yug",
+   "name": "Yug (South) Group of Forces",
+   "short": "Yug",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "Yug"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-3a"
+   ],
+   "last_reported": "2026-11-07",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ua-10asb": {
+   "id": "ua-10asb",
+   "name": "10th Separate Mountain Assault Brigade",
+   "short": "10 OGShBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "inf",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42982-10asb",
+     "date": "2026-11-23",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42982",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 10th Separate Mountain Assault Brigade seized the initiative on the Sloviansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.95,
+     48.8
+    ],
+    "precision": "axis",
+    "area": "Sloviansk direction (Siversk)",
+    "basis": "gs42982-10asb",
+    "date": "2026-11-23"
+   },
+   "last_reported": "2026-11-23",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-28mb": {
+   "id": "ua-28mb",
+   "name": "28th Separate Mechanized Brigade",
+   "short": "28 OMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-69340-ua-28mb",
+     "date": "2026-11-26",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69340",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 28th Separate Mechanized Brigade on the Sloviansk direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     37.95,
+     48.8
+    ],
+    "precision": "axis",
+    "area": "Sloviansk direction (Siversk)",
+    "basis": "tg-mod_ru-69340-ua-28mb",
+    "date": "2026-11-26"
+   },
+   "last_reported": "2026-11-26",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  }
+ },
+ "disagreements": [],
+ "counts_by_group": {
+  "russia_milblogger": 15,
+  "russia_official": 1,
+  "ukraine_milblogger": 6,
+  "ukraine_official": 1
+ },
+ "counts_by_side": {
+  "ru": 21,
+  "ua": 2
+ },
+ "counts_by_family": {
+  "ru": {
+   "ru_milblogger": 15,
+   "ua_milblogger_osint": 6
+  },
+  "ua": {
+   "ru_official": 1,
+   "ua_official": 1
+  }
+ },
+ "held": {},
+ "gaps": [
+  "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+  "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
+ ],
+ "sources": {
+  "MZ1107": {
+   "publisher": "Tverezo (Kostiantyn Mashovets)",
+   "title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",
+   "date": "2026-11-07",
+   "url": "https://tverezo.net/news-from-the-fronts-07-11-2026/",
+   "claimant": "Kostiantyn Mashovets (Ukrainian military observer)"
+  },
+  "TG-GeneralStaffZSU-42982": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+   "date": "2026-11-23",
+   "url": "https://t.me/GeneralStaffZSU/42982",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-mod_russia-69262": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Снесли «избушку» : дроноводы 85-й отдельной мотострелковой бригады группировки «Южная» отрабатывают по пунктам",
+   "date": "2026-11-23",
+   "url": "https://t.me/mod_russia/69262",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69277": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Главное за день",
+   "date": "2026-11-23",
+   "url": "https://t.me/mod_russia/69277",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69340": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "«Отправили на убой»: пленные раскрыли изнанку службы в ВСУ",
+   "date": "2026-11-26",
+   "url": "https://t.me/mod_russia/69340",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-motopatriot78-57239": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. Бойцы 201-го полка се",
+   "date": "2026-11-05",
+   "url": "https://t.me/motopatriot78/57239",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57246": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "За ночь пришла 1000 рублей. Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полк",
+   "date": "2026-11-06",
+   "url": "https://t.me/motopatriot78/57246",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57361": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. Бойцы 201-го полка се",
+   "date": "2026-11-13",
+   "url": "https://t.me/motopatriot78/57361",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57423": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. Бойцы 201-го полка се",
+   "date": "2026-11-16",
+   "url": "https://t.me/motopatriot78/57423",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57652": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. Бойцы 201-го полка се",
+   "date": "2026-11-23",
+   "url": "https://t.me/motopatriot78/57652",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57681": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "К сожалению, с прошлого поста ничего не пришло. Продолжаем сбор.",
+   "date": "2026-11-24",
+   "url": "https://t.me/motopatriot78/57681",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57694": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "Ставлю сбор на ночь. Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. ",
+   "date": "2026-11-24",
+   "url": "https://t.me/motopatriot78/57694",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57722": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "К сожалению, после предыдущего поста пришло всего 500 рублей, но ничего, не унываем. Уважаемые подписчики, про",
+   "date": "2026-11-25",
+   "url": "https://t.me/motopatriot78/57722",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57740": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "Сбор, увы, идёт очень слабо. С такими темпами только 201-му полку 3 месяца собирать. Давайте как обычно попроб",
+   "date": "2026-11-26",
+   "url": "https://t.me/motopatriot78/57740",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57768": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "Понемногу сбор вроде двигается вперёд. Давайте поднажмём, чтобы быстрее первые две птицы отправить бойцам на С",
+   "date": "2026-11-27",
+   "url": "https://t.me/motopatriot78/57768",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57832": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "На один Мавик для 201-го полка собрано, продолжаем дальше. Уважаемые подписчики, продолжаем сбор для 201-го по",
+   "date": "2026-12-03",
+   "url": "https://t.me/motopatriot78/57832",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57870": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "Пятничный вечерний пост, отвлекитесь от отдыха и по возможности окажите помощь бойцам. Уважаемые подписчики, п",
+   "date": "2026-12-04",
+   "url": "https://t.me/motopatriot78/57870",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57883": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "Пятничный вечерний пост принёс всего 500 рублей, но, надеюсь, сегодня будет получше. Уважаемые подписчики, про",
+   "date": "2026-12-05",
+   "url": "https://t.me/motopatriot78/57883",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57900": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "Очень медленно идём, увы. Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ",
+   "date": "2026-12-05",
+   "url": "https://t.me/motopatriot78/57900",
+   "claimant": "Motopatriot (Russian milblogger)"
+  },
+  "TG-motopatriot78-57916": {
+   "publisher": "Motopatriot (Telegram)",
+   "title": "Уважаемые подписчики, продолжаем сбор для 201-го полка, а также бойцам 119-го полка ВДВ. Бойцы 201-го полка се",
+   "date": "2026-12-06",
+   "url": "https://t.me/motopatriot78/57916",
+   "claimant": "Motopatriot (Russian milblogger)"
+  }
+ }
+}

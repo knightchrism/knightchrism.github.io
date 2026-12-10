@@ -1,0 +1,256 @@
+{
+ "id": "prydniprovske",
+ "name": "Prydniprovske direction (Dnipro river, Kherson)",
+ "as_of": "2026-12-10",
+ "newest_allowed": "2026-12-07",
+ "newest_shown": "2026-12-07",
+ "ua_direction": "ua-prydniprovske",
+ "sector_ids": [
+  "ru-dnepr",
+  "ua-prydniprovske"
+ ],
+ "roots": {
+  "ru": [
+   "ru-dnepr"
+  ],
+  "ua": [
+   "ua-34nib",
+   "ua-426uasr"
+  ]
+ },
+ "units": {
+  "ru-49a": {
+   "id": "ru-49a",
+   "name": "49th Combined Arms Army",
+   "short": "49 CAA",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-dnepr",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-rybar-84176-ru-49a",
+     "date": "2026-10-26",
+     "group": "russia_milblogger",
+     "source": "TG-rybar-84176",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Rybar post names the 49th Combined Arms Army on the Prydniprovske (Dnipro river) direction."
+    },
+    {
+     "id": "tg-dva_ma-101022-ru-49a",
+     "date": "2026-10-26",
+     "group": "russia_milblogger",
+     "source": "TG-dva_majors-101022",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Two Majors post names the 49th Combined Arms Army on the Prydniprovske (Dnipro river) direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-69046-ru-49a",
+     "date": "2026-11-15",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69046",
+     "grade": "C",
+     "note": "Russian MoD post names the 49th Combined Arms Army (Dnepr grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-68100-ru-49a",
+     "date": "2026-10-11",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68100",
+     "grade": "C",
+     "note": "Russian MoD post names the 49th Combined Arms Army (Dnepr grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     33.525,
+     46.85
+    ],
+    "precision": "axis",
+    "area": "Prydniprovske direction (Dnipro river, Kherson)",
+    "basis": "tg-rybar-84176-ru-49a",
+    "date": "2026-10-26"
+   },
+   "last_reported": "2026-10-26",
+   "status": "likely",
+   "grade": "D",
+   "groups": [
+    "russia_milblogger"
+   ]
+  },
+  "ru-dnepr": {
+   "id": "ru-dnepr",
+   "name": "Dnepr Group of Forces",
+   "short": "Dnepr",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "Dnepr"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-49a"
+   ],
+   "last_reported": "2026-10-26",
+   "status": "likely",
+   "grade": null,
+   "groups": []
+  },
+  "ua-34nib": {
+   "id": "ua-34nib",
+   "name": "34th Separate Marine Brigade \"Borysfen\"",
+   "short": "34 OBrMP",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "naval",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42769-34nib",
+     "date": "2026-11-02",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42769",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 34th Separate Marine Brigade \"Borysfen\" marines assisted journalists during the humanitarian-mission ceasefire at Oleshky (Dnipro river area)."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     33.525,
+     46.85
+    ],
+    "precision": "axis",
+    "area": "Prydniprovske direction (Dnipro river, Kherson)",
+    "basis": "gs42769-34nib",
+    "date": "2026-11-02"
+   },
+   "last_reported": "2026-11-02",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-426uasr": {
+   "id": "ua-426uasr",
+   "name": "426th Separate Unmanned Systems Regiment (Navy)",
+   "short": "426 OPBpS",
+   "side": "ua",
+   "echelon": "regiment",
+   "type": "uav",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs43111-426uasr",
+     "date": "2026-12-07",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43111",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 426th Separate Unmanned Systems Regiment (Navy) Navy drone regiment cited on the Prydniprovske direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     33.525,
+     46.85
+    ],
+    "precision": "axis",
+    "area": "Prydniprovske direction (Dnipro river, Kherson)",
+    "basis": "gs43111-426uasr",
+    "date": "2026-12-07"
+   },
+   "last_reported": "2026-12-07",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  }
+ },
+ "disagreements": [],
+ "counts_by_group": {
+  "russia_milblogger": 2,
+  "ukraine_official": 2
+ },
+ "counts_by_side": {
+  "ru": 2,
+  "ua": 2
+ },
+ "counts_by_family": {
+  "ru": {
+   "ru_milblogger": 2
+  },
+  "ua": {
+   "ua_official": 2
+  }
+ },
+ "held": {},
+ "gaps": [
+  "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+  "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
+ ],
+ "sources": {
+  "TG-GeneralStaffZSU-42769": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "РЕЗУЛЬТАТИ ТИЖНЯ. Дякуємо підрозділам Сил оборони України",
+   "date": "2026-11-02",
+   "url": "https://t.me/GeneralStaffZSU/42769",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-43111": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+   "date": "2026-12-07",
+   "url": "https://t.me/GeneralStaffZSU/43111",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-dva_majors-101022": {
+   "publisher": "Dva Mayora / Two Majors (Telegram)",
+   "title": "Сводка на утро 26 октября 2026 года",
+   "date": "2026-10-26",
+   "url": "https://t.me/dva_majors/101022",
+   "claimant": "Two Majors (Russian milblogger)"
+  },
+  "TG-mod_russia-68100": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Укрощаем «Бабу-Ягу» и прочую нечисть",
+   "date": "2026-10-11",
+   "url": "https://t.me/mod_russia/68100",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69046": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Не даем противнику расправить крылья",
+   "date": "2026-11-15",
+   "url": "https://t.me/mod_russia/69046",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-rybar-84176": {
+   "publisher": "Rybar (Telegram)",
+   "title": "Сводка на утро 26 октября 2026 года",
+   "date": "2026-10-26",
+   "url": "https://t.me/rybar/84176",
+   "claimant": "Rybar (Russian milblogger)"
+  }
+ }
+}

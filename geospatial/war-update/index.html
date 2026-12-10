@@ -68,6 +68,8 @@ image: /geospatial/war-update/og/war-globe-og.png
         <label><input type="checkbox" id="boundariesOn" checked> Boundaries &amp; labels</label>
         <label><input type="checkbox" id="sitesOn" checked> Major sites</label>
         <span class="flrow"><label><input type="checkbox" id="frontOn" checked> Front line (GeoKnight)</label><button type="button" id="frontInfo" class="flinfo" aria-label="How the front line is made" aria-expanded="false" aria-controls="frontPop">i</button></span>
+        <label><input type="checkbox" id="orbatOn" checked> Unit symbols (task organization)</label>
+        <div id="obLegend" class="oblegend" hidden aria-label="Unit symbol legend"></div>
         <details class="satgrp locgrp" id="locGrp"><summary>Lines of communication</summary>
           <label><input type="checkbox" id="locRail" checked> <i class="lsw rail" aria-hidden="true"></i>Railways <span class="kicker">main &middot; branch</span></label>
           <label><input type="checkbox" id="locRoads"> <i class="lsw road" aria-hidden="true"></i>Major roads <span class="kicker">motorway/trunk &middot; primary</span></label>
@@ -131,6 +133,7 @@ image: /geospatial/war-update/og/war-globe-og.png
 <script src="js/frontline.js"></script>
 <script src="js/sectors.js"></script>
 <script src="js/orbat.js"></script>
+<script src="js/orbat-map.js"></script>
 <script src="js/satellite.js"></script>
 <script src="js/loc.js"></script>
 <script src="js/app.js"></script>

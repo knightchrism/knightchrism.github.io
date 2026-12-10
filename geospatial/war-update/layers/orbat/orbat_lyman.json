@@ -1,0 +1,368 @@
+{
+ "id": "lyman",
+ "name": "Lyman direction",
+ "as_of": "2026-12-10",
+ "newest_allowed": "2026-12-07",
+ "newest_shown": "2026-11-30",
+ "ua_direction": "ua-lyman",
+ "sector_ids": [
+  "ru-zapad",
+  "ua-lyman"
+ ],
+ "roots": {
+  "ru": [
+   "ru-zapad"
+  ],
+  "ua": [
+   "ua-66mb",
+   "ua-3asb",
+   "ua-125mb"
+  ]
+ },
+ "units": {
+  "ru-25a": {
+   "id": "ru-25a",
+   "name": "25th Combined Arms Army",
+   "short": "25 CAA",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-zapad",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-69233-ru-25a",
+     "date": "2026-11-22",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69233",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 25th Combined Arms Army (Zapad grouping) on the Lyman direction."
+    },
+    {
+     "id": "tg-mod_ru-68506-ru-25a",
+     "date": "2026-10-24",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68506",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 25th Combined Arms Army (Zapad grouping) on the Lyman direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-69582-ru-25a",
+     "date": "2026-12-04",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69582",
+     "grade": "C",
+     "note": "Russian MoD post names the 25th Combined Arms Army (Zapad grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-69533-ru-25a",
+     "date": "2026-12-02",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69533",
+     "grade": "C",
+     "note": "Russian MoD post names the 25th Combined Arms Army (Zapad grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-69527-ru-25a",
+     "date": "2026-12-01",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69527",
+     "grade": "C",
+     "note": "Russian MoD post names the 25th Combined Arms Army (Zapad grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-69354-ru-25a",
+     "date": "2026-11-27",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69354",
+     "grade": "C",
+     "note": "Russian MoD post names the 25th Combined Arms Army (Zapad grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-68607-ru-25a",
+     "date": "2026-10-28",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68607",
+     "grade": "C",
+     "note": "Russian MoD post names the 25th Combined Arms Army (Zapad grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "pos": [
+     38.1,
+     49.3
+    ],
+    "precision": "axis",
+    "area": "Lyman direction",
+    "basis": "tg-mod_ru-69233-ru-25a",
+    "date": "2026-11-22"
+   },
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-zapad": {
+   "id": "ru-zapad",
+   "name": "Zapad (West) Group of Forces",
+   "short": "Zapad",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "Zapad"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-25a"
+   ],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ua-125mb": {
+   "id": "ua-125mb",
+   "name": "125th Separate Heavy Mechanized Brigade",
+   "short": "125 OVMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42982-125mb",
+     "date": "2026-11-23",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42982",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 125th Separate Heavy Mechanized Brigade active on the Lyman direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     38.1,
+     49.3
+    ],
+    "precision": "axis",
+    "area": "Lyman direction",
+    "basis": "gs42982-125mb",
+    "date": "2026-11-23"
+   },
+   "last_reported": "2026-11-23",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-3asb": {
+   "id": "ua-3asb",
+   "name": "3rd Separate Assault Brigade",
+   "short": "3 OShBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "inf",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42693-3asb",
+     "date": "2026-10-26",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42693",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 3rd Separate Assault Brigade recognised for its part in offensive action within operation \"Vivaldi\" (Lyman direction per other General Staff posts)."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     38.1,
+     49.3
+    ],
+    "precision": "axis",
+    "area": "Lyman direction",
+    "basis": "gs42693-3asb",
+    "date": "2026-10-26"
+   },
+   "last_reported": "2026-10-26",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-66mb": {
+   "id": "ua-66mb",
+   "name": "66th Separate Mechanized Brigade",
+   "short": "66 OMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-deepst-24046-ua-66mb",
+     "date": "2026-11-30",
+     "group": "ukraine_milblogger",
+     "source": "TG-DeepStateUA-24046",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "DeepState post (text claim) names the 66th Separate Mechanized Brigade on the Lyman direction."
+    },
+    {
+     "id": "gs43036-66mb",
+     "date": "2026-11-30",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43036",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 66th Separate Mechanized Brigade consolidated on retaken ground on the Lyman direction after operation \"Vivaldi\"."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     38.1,
+     49.3
+    ],
+    "precision": "axis",
+    "area": "Lyman direction",
+    "basis": "tg-deepst-24046-ua-66mb",
+    "date": "2026-11-30"
+   },
+   "last_reported": "2026-11-30",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_milblogger",
+    "ukraine_official"
+   ]
+  }
+ },
+ "disagreements": [],
+ "counts_by_group": {
+  "russia_official": 2,
+  "ukraine_milblogger": 1,
+  "ukraine_official": 3
+ },
+ "counts_by_side": {
+  "ru": 2,
+  "ua": 4
+ },
+ "counts_by_family": {
+  "ru": {
+   "ru_official": 2
+  },
+  "ua": {
+   "ua_milblogger_osint": 1,
+   "ua_official": 3
+  }
+ },
+ "held": {},
+ "gaps": [
+  "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+  "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
+ ],
+ "sources": {
+  "TG-DeepStateUA-24046": {
+   "publisher": "DeepState (Telegram, text only)",
+   "title": "66-та ОМБр офіційно приєдналася до складу Третього армійського корпусу",
+   "date": "2026-11-30",
+   "url": "https://t.me/DeepStateUA/24046",
+   "claimant": "DeepState (Ukrainian OSINT project; text claim only)"
+  },
+  "TG-GeneralStaffZSU-42693": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Результати тижня: Дякуємо підрозділам Сил оборони України!",
+   "date": "2026-10-26",
+   "url": "https://t.me/GeneralStaffZSU/42693",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-42982": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+   "date": "2026-11-23",
+   "url": "https://t.me/GeneralStaffZSU/42982",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-43036": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "«Кілзони», активні дії, 6 473 вильоти та результативні ракетні удари.",
+   "date": "2026-11-30",
+   "url": "https://t.me/GeneralStaffZSU/43036",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-mod_russia-68506": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Кровью и потом",
+   "date": "2026-10-24",
+   "url": "https://t.me/mod_russia/68506",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68607": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Воздушное сафари",
+   "date": "2026-10-28",
+   "url": "https://t.me/mod_russia/68607",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69233": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Пресс для вражеских «жестянок»",
+   "date": "2026-11-22",
+   "url": "https://t.me/mod_russia/69233",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69354": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Дали прикурить",
+   "date": "2026-11-27",
+   "url": "https://t.me/mod_russia/69354",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69527": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Кто пчёлок не уважает, того они жалят",
+   "date": "2026-12-01",
+   "url": "https://t.me/mod_russia/69527",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69533": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Точный сброс – минус укрытие",
+   "date": "2026-12-02",
+   "url": "https://t.me/mod_russia/69533",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69582": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Сюрприз с неба: операторы дронов 25-й армии группировки «Запад» разнесли укрытия противника.",
+   "date": "2026-12-04",
+   "url": "https://t.me/mod_russia/69582",
+   "claimant": "Russian Ministry of Defence"
+  }
+ }
+}

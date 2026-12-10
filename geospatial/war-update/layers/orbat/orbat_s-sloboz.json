@@ -1,0 +1,348 @@
+{
+ "id": "s-sloboz",
+ "name": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+ "as_of": "2026-12-10",
+ "newest_allowed": "2026-12-07",
+ "newest_shown": "2026-12-07",
+ "ua_direction": "ua-s-sloboz",
+ "sector_ids": [
+  "ru-sever",
+  "ua-s-sloboz"
+ ],
+ "roots": {
+  "ru": [
+   "ru-sever"
+  ],
+  "ua": [
+   "ua-127mb",
+   "ua-57mrb"
+  ]
+ },
+ "units": {
+  "ru-104artb": {
+   "id": "ru-104artb",
+   "name": "104th Artillery Brigade",
+   "short": "104 AB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "art",
+   "aliases": [],
+   "parent": "ru-14c",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "isw1207-104ab",
+     "date": "2026-12-05",
+     "group": "ukraine_milblogger",
+     "source": "ISW1207",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "ISW cites Mashovets (Dec 5): the 104th Artillery Brigade (14th Army Corps) is operating in northern Kharkiv region."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.825,
+     50.3
+    ],
+    "precision": "axis",
+    "area": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+    "basis": "isw1207-104ab",
+    "date": "2026-12-05"
+   },
+   "last_reported": "2026-12-05",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-14c": {
+   "id": "ru-14c",
+   "name": "14th Army Corps",
+   "short": "14 AC",
+   "side": "ru",
+   "echelon": "corps",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-sever",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-104artb"
+   ],
+   "last_reported": "2026-12-05",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-82mrr": {
+   "id": "ru-82mrr",
+   "name": "82nd Motorized Rifle Regiment",
+   "short": "82 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-sever",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-69543-ru-82mrr",
+     "date": "2026-12-02",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69543",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 82nd Motorized Rifle Regiment (Sever grouping) in connection with Sosnovyi Bir."
+    },
+    {
+     "id": "tg-mod_ru-69551-ru-82mrr",
+     "date": "2026-12-02",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69551",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 82nd Motorized Rifle Regiment (Sever grouping) in connection with Sosnovyi Bir."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.9,
+     50.15
+    ],
+    "precision": "locality",
+    "area": "Sosnovyi Bir",
+    "basis": "tg-mod_ru-69543-ru-82mrr",
+    "date": "2026-12-02"
+   },
+   "last_reported": "2026-12-02",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-sever": {
+   "id": "ru-sever",
+   "name": "Sever (North) Group of Forces",
+   "short": "Sever",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "Sever"
+   ],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-modrus-68603-ru-sever",
+     "date": "2026-10-28",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68603",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post claims units of the Sever (North) Group of Forces captured Alisivka (claim, not independently confirmed)."
+    }
+   ],
+   "children": [
+    "ru-14c",
+    "ru-82mrr"
+   ],
+   "unlocated": [],
+   "last_reported": "2026-12-05",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ua-127mb": {
+   "id": "ua-127mb",
+   "name": "127th Separate Heavy Mechanized Brigade",
+   "short": "127 OVMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs43111-127mb",
+     "date": "2026-12-07",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43111",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 127th Separate Heavy Mechanized Brigade cited on the South Slobozhanshchyna direction."
+    },
+    {
+     "id": "gs42852-127mb",
+     "date": "2026-11-09",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42852",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 127th Separate Heavy Mechanized Brigade cited on the South Slobozhanshchyna direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.825,
+     50.3
+    ],
+    "precision": "axis",
+    "area": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+    "basis": "gs43111-127mb",
+    "date": "2026-12-07"
+   },
+   "last_reported": "2026-12-07",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-57mrb": {
+   "id": "ua-57mrb",
+   "name": "57th Separate Motorized Infantry Brigade",
+   "short": "57 OMPBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs43111-57mrb",
+     "date": "2026-12-07",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43111",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 57th Separate Motorized Infantry Brigade cited on the South Slobozhanshchyna direction."
+    },
+    {
+     "id": "gs42921-57mrb",
+     "date": "2026-11-16",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42921",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 57th Separate Motorized Infantry Brigade thanked for its actions on the Vovchansk direction."
+    },
+    {
+     "id": "gs42852-57mrb",
+     "date": "2026-11-09",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42852",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 57th Separate Motorized Infantry Brigade cited on the South Slobozhanshchyna direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "pos": [
+     36.825,
+     50.3
+    ],
+    "precision": "axis",
+    "area": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+    "basis": "gs43111-57mrb",
+    "date": "2026-12-07"
+   },
+   "last_reported": "2026-12-07",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  }
+ },
+ "disagreements": [],
+ "counts_by_group": {
+  "russia_official": 3,
+  "ukraine_milblogger": 1,
+  "ukraine_official": 5
+ },
+ "counts_by_side": {
+  "ru": 4,
+  "ua": 5
+ },
+ "counts_by_family": {
+  "ru": {
+   "ru_official": 3,
+   "ua_milblogger_osint": 1
+  },
+  "ua": {
+   "ua_official": 5
+  }
+ },
+ "held": {},
+ "gaps": [
+  "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+  "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
+ ],
+ "sources": {
+  "ISW1207": {
+   "publisher": "Institute for the Study of War (text)",
+   "title": "Russian Offensive Campaign Assessment, December 7, 2026",
+   "date": "2026-12-07",
+   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-7-2026/",
+   "claimant": "Kostiantyn Mashovets (as reported by ISW)"
+  },
+  "TG-GeneralStaffZSU-42852": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Тиждень, який противник запам'ятає: дякуємо воїнам Сил оборони України",
+   "date": "2026-11-09",
+   "url": "https://t.me/GeneralStaffZSU/42852",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-42921": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Від Костянтинівки до Ростова: Дяка воїнам, чия бойова робота була ефективною",
+   "date": "2026-11-16",
+   "url": "https://t.me/GeneralStaffZSU/42921",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-43111": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+   "date": "2026-12-07",
+   "url": "https://t.me/GeneralStaffZSU/43111",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-mod_russia-68603": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Подразделения группировки войск «Север» освободили населенный пункт Алисовка в Харьковской области.",
+   "date": "2026-10-28",
+   "url": "https://t.me/mod_russia/68603",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69543": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "«Птички», тепловизоры и ложные манёвры: детали штурма Соснового Бора",
+   "date": "2026-12-02",
+   "url": "https://t.me/mod_russia/69543",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69551": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Главное за день",
+   "date": "2026-12-02",
+   "url": "https://t.me/mod_russia/69551",
+   "claimant": "Russian Ministry of Defence"
+  }
+ }
+}
