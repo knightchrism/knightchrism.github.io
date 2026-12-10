@@ -65,7 +65,10 @@
     let until = 0, raf = 0;
     function pump() { raf = 0; scene.requestRender(); if (performance.now() < until) raf = requestAnimationFrame(pump); }
     function boost(ms) { until = Math.max(until, performance.now() + (ms || 2000)); if (!raf) raf = requestAnimationFrame(pump); }
-    ['pointerdown', 'pointermove', 'pointerup', 'wheel', 'keydown', 'touchstart', 'touchmove', 'click', 'input', 'change', 'resize', 'hashchange', 'visibilitychange'].forEach((ev) => window.addEventListener(ev, () => boost(ev === 'pointermove' ? 600 : 2000), { passive: true, capture: true }));
+    ['pointerdown', 'pointermove', 'pointerup', 'wheel', 'keydown', 'touchstart', 'touchmove', 'click', 'input', 'change', 'resize', 'hashchange', 'visibilitychange'].forEach((ev) => window.addEventListener(ev, (e) => {
+      if (ev === 'pointermove' && !(e.buttons || e.pressure)) return;   // plain hover moves nothing on screen: no frames
+      boost(ev === 'pointermove' ? 600 : ev === 'click' ? 900 : 2000);
+    }, { passive: true, capture: true }));
     viewer.camera.moveStart.addEventListener(() => boost(1500));
     viewer.camera.changed.addEventListener(() => boost(400));
     setInterval(() => scene.requestRender(), 500);
@@ -73,6 +76,14 @@
   })();
   scene.globe.baseColor = C.Color.fromCssColorString('#0b1f3a');
   scene.globe.enableLighting = true;
+  // Cesium's camera controller reads the depth buffer back from the GPU (readPixels, a full pipeline sync) on every mouse-down and
+  // every wheel tick to find the point under the cursor. That stalls the main thread, and far worse when the GPU is shared or busy.
+  // The globe has no 3D models or buildings, so the CPU terrain ray test (globe.pick) gives the same anchor without the stall.
+  try { Object.defineProperty(scene, 'pickPositionSupported', { get: () => false, configurable: true }); } catch (e) { /* keep default */ }
+  // Drawing-buffer size: render at CSS-pixel resolution (never devicePixelRatio x), so a 150 % / 4K display does not draw a 3840x2160 MSAA buffer.
+  viewer.useBrowserRecommendedResolution = true; viewer.resolutionScale = 1;
+  // Phones and low-core machines: 2x MSAA and a slightly coarser terrain/imagery level of detail.
+  if (window.matchMedia('(max-width: 760px), (pointer: coarse)').matches || (navigator.hardwareConcurrency || 8) <= 4) { scene.msaaSamples = 2; scene.globe.maximumScreenSpaceError = 3; }
   scene.globe.depthTestAgainstTerrain = false;
   scene.verticalExaggeration = 3;
   scene.screenSpaceCameraController.minimumZoomDistance = 1500;
@@ -740,7 +751,7 @@
     m.hidden = false;
   }
   handler.setInputAction((click) => {
-    const picks = scene.drillPick(click.position, 10, 6, 6);
+    const picks = scene.drillPick(click.position, 6, 6, 6);
     const all = [], seen = new Set();
     if (warLoc && warLoc.pickAt) warLoc.pickAt(click.position).forEach((f) => picks.push({ __loc: f }));
     if (warFront && warFront.pickAt) warFront.pickAt(click.position).forEach((h) => picks.push({ __front: h }));
@@ -752,12 +763,24 @@
     let hits = all.filter((h) => !isBg(h));
     if (!hits.length) hits = all.filter((h) => isBg(h) && !isGray(h));
     if (!hits.length) hits = all.filter(isGray).slice(0, 3);   // gray zone and/or sector zones
-    if (!hits.length) { hideChooser(); return; }
+    if (!hits.length) { hideChooser(); scene.requestRender(); return; }
     if (hits.length === 1) openHit(hits[0]); else showChooser(hits, click.position);
+    if (window.__boostRender) window.__boostRender(1200); else scene.requestRender();   // selection/highlight changes must paint now
   }, C.ScreenSpaceEventType.LEFT_CLICK);
+  // Hover cursor: scene.pick() renders a pick pass and reads pixels back from the GPU (a pipeline stall), so it must not
+  // run on every mouse-move event. Wait until the pointer pauses (110 ms), and never while a button is down or the camera flies.
+  let hoverTimer = 0, hoverPos = null, hoverDown = false;
+  handler.setInputAction(() => { hoverDown = true; clearTimeout(hoverTimer); }, C.ScreenSpaceEventType.LEFT_DOWN);
+  handler.setInputAction(() => { hoverDown = false; }, C.ScreenSpaceEventType.LEFT_UP);
+  handler.setInputAction(() => { clearTimeout(hoverTimer); }, C.ScreenSpaceEventType.WHEEL);
   handler.setInputAction((m) => {
-    const hit = pickId(scene.pick(m.endPosition));
-    viewer.canvas.style.cursor = hit ? 'pointer' : 'default';
+    hoverPos = m.endPosition; if (hoverDown) return;
+    clearTimeout(hoverTimer);
+    hoverTimer = setTimeout(() => {
+      if (hoverDown || !hoverPos) return;
+      const hit = pickId(scene.pick(hoverPos));
+      viewer.canvas.style.cursor = hit ? 'pointer' : 'default';
+    }, 110);
   }, C.ScreenSpaceEventType.MOUSE_MOVE);
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (state.briefOpen && !isMobile()) { setBrief(false); return; } closeCard(); hideChooser(); } });
 
