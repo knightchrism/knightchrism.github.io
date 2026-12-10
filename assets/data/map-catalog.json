@@ -1,0 +1,46 @@
+{
+  "posts": [
+    {
+      "id": "ice-age-florida",
+      "title": "Ice Age Florida",
+      "series": "",
+      "caption": "Built in Rust (GeoRust, tiny-skia) from NOAA NCEI bathymetry and USGS 3DEP elevation.",
+      "tags": [
+        "#florida",
+        "#iceage",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/ice-age-florida-thumb-800.webp",
+      "link": "/assets/img/map-catalog/ice-age-florida-1600.webp",
+      "date": ""
+    },
+    {
+      "id": "the-waters-of-florida",
+      "title": "The Waters of Florida",
+      "series": "",
+      "caption": "Built in Rust (GeoRust geo and proj, tiny-skia) from USGS NHDPlus HR, FDEP springs and NOAA bathymetry.",
+      "tags": [
+        "#florida",
+        "#water",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/the-waters-of-florida-thumb-800.webp",
+      "link": "/assets/img/map-catalog/the-waters-of-florida-1600.webp",
+      "date": ""
+    },
+    {
+      "id": "every-hurricane-since-1851",
+      "title": "Every Hurricane Since 1851",
+      "series": "",
+      "caption": "Built in Rust (GeoRust geo and proj, tiny-skia) from NOAA's HURDAT2 storm tracks, 1851–2025.",
+      "tags": [
+        "#hurricanes",
+        "#noaa",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/every-hurricane-since-1851-thumb-800.webp",
+      "link": "/assets/img/map-catalog/every-hurricane-since-1851-1600.webp",
+      "date": ""
+    }
+  ]
+}

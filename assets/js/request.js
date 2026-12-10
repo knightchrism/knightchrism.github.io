@@ -14,7 +14,7 @@
     "hosting only": "Managed hosting & maintenance"
   };
   var LEGACY_LABEL = {
-    "starter map": "Starter map",
+    "starter map": "Custom maps & dashboards",
     "custom dashboard": "Custom dashboard",
     "custom dashboard or tool": "Custom dashboard",
     "data pipelines": "Data pipelines",

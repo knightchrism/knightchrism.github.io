@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Host a vector map with no server | GeoKnight GIS</title>
+<meta name="description" content="A practical walk-through: Florida counties from the U.S. Census Bureau, tippecanoe, one PMTiles file, and MapLibre on GitHub Pages. No tile server.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Host a vector map with no server | GeoKnight GIS">
+<meta property="og:description" content="A practical walk-through: Florida counties from the U.S. Census Bureau, tippecanoe, one PMTiles file, and MapLibre on GitHub Pages. No tile server.">
+<meta property="og:url" content="https://geoknightgis.com/blog/host-a-vector-map-with-no-server/">
+<meta property="og:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GeoKnight GIS logo over a night-lights map.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="Host a vector map with no server | GeoKnight GIS">
+<meta name="twitter:description" content="A practical walk-through: Florida counties from the U.S. Census Bureau, tippecanoe, one PMTiles file, and MapLibre on GitHub Pages. No tile server.">
+<meta name="twitter:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<link rel="canonical" href="https://geoknightgis.com/blog/host-a-vector-map-with-no-server/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261209pm">
+<link rel="stylesheet" href="/assets/globe/vendor/maplibre-gl.css">
+<link rel="stylesheet" href="post.css">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/integrations.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M10 7H7a4 4 0 1 0 0 8h3M14 7h3a4 4 0 1 1 0 8h-3M8 12h8"/></svg><span class="navdd-txt"><b>Full-Stack Integration</b><span>Connect maps and data to the systems you already use.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a><a class="navdd-item" href="/solutions/digital-twins.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3zM4 7.5l8 4.5 8-4.5M12 12v9"/></svg><span class="navdd-txt"><b>Digital Twins</b><span>Living 3D and network models of places, utilities and assets.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap">
+<p class="eyebrow gold">Tutorial</p>
+<h1>Host a vector map with no server</h1>
+<p class="lead">GeoJSON, then tippecanoe, then one <code>.pmtiles</code> file. Commit it next to a web page and MapLibre draws it. No tile server.</p>
+<p class="muted">Christopher Michael Knight, GeoKnight GIS · <time datetime="2026-12-09">9 December 2026</time></p>
+</div></section>
+<section class="band"><div class="wrap tut prose">
+<p>I keep getting asked for a map that can live on the same static host as the rest of a site. A tile server is the usual answer, and it is the right answer when the data changes every day. For a county boundary, a trail layer, or a finished study area, I do not want a process sitting there just to slice tiles.</p>
+<p><a href="https://docs.protomaps.com/pmtiles/">PMTiles</a> is one file that holds the whole pyramid. The browser asks the host for the bytes it needs. GitHub Pages already answers those range requests, which is why the map on this page is only a file in the repository.</p>
+
+<h2>What you need</h2>
+<ul>
+<li><code>curl</code> and <code>unzip</code></li>
+<li>GDAL, for <code>ogr2ogr</code>. I used GDAL 3.8.4 from <code>sudo apt-get install gdal-bin</code>.</li>
+<li><a href="https://github.com/felt/tippecanoe">tippecanoe</a>. I built 2.82.0 from the Felt repository with the commands below.</li>
+<li>A static host. This site is GitHub Pages from the <code>main</code> branch.</li>
+</ul>
+<pre><code>sudo apt-get install -y gdal-bin build-essential libsqlite3-dev zlib1g-dev
+git clone --depth 1 https://github.com/felt/tippecanoe.git
+cd tippecanoe
+make -j
+sudo make install
+tippecanoe --version</code></pre>
+<p>That last line printed <code>tippecanoe v2.82.0</code> on the machine where I built this example.</p>
+
+<h2>The example</h2>
+<p>The polygons are the 67 Florida counties from the U.S. Census Bureau 2023 Cartographic Boundary File, national 1:20,000,000 counties, file <code>cb_2023_us_county_20m</code>. I kept the county name, GEOID, and land area, and I dropped every other state. The Bureau publishes the file here:</p>
+<p><a href="https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_20m.zip">https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_20m.zip</a></p>
+<p>The series page is the <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html">Cartographic Boundary Files</a>. Census Bureau data are a work of the U.S. government. The Bureau's <a href="https://www.census.gov/topics/research/research-transparency-public-access/open-data.html">open-data page</a> is the policy I am relying on. The GeoJSON I made is 67 features and 48,989 bytes. The PMTiles file on this page is 31,030 bytes.</p>
+
+<h2>The map</h2>
+<figure>
+<div class="map-frame"><div id="fl-map" role="region" aria-label="Florida counties. Click a county for its name and land area."></div></div>
+<figcaption>Click a county. Outlines are the 2023 Census cartographic counties. No basemap and no tile server.</figcaption>
+</figure>
+
+<ol>
+<li>
+<h2>Download the counties</h2>
+<pre><code>curl -fsSL -o cb_2023_us_county_20m.zip \
+  "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_20m.zip"
+unzip -o cb_2023_us_county_20m.zip</code></pre>
+<p>I ran those two commands and got the shapefile, the dbf, and the prj. The layer has 3,222 counties for the whole country.</p>
+</li>
+<li>
+<h2>Write a Florida GeoJSON</h2>
+<pre><code>ogr2ogr -f GeoJSON florida-counties.geojson cb_2023_us_county_20m.shp \
+  -t_srs EPSG:4326 \
+  -where "STATEFP = '12'" \
+  -select NAME,GEOID,NAMELSAD,ALAND</code></pre>
+<p><code>STATEFP = '12'</code> is Florida. <code>-t_srs EPSG:4326</code> puts the coordinates in longitude and latitude, which is what tippecanoe expects. After this command I had 67 features. Duval County is one of them.</p>
+</li>
+<li>
+<h2>Build the PMTiles file</h2>
+<pre><code>tippecanoe -o florida-counties.pmtiles \
+  -Z0 -z6 \
+  --drop-densest-as-needed \
+  --extend-zooms-if-still-dropping \
+  -l counties \
+  -n "Florida counties, 2023" \
+  -A "U.S. Census Bureau, 2023 Cartographic Boundary File, public domain" \
+  florida-counties.geojson</code></pre>
+<p><code>-l counties</code> is the layer name MapLibre will ask for. <code>-Z0 -z6</code> keeps tiles from the world view through a county view. <code>-zg</code> alone picked zoom 3 for these coarse polygons, which is fine until you zoom in and the lines look soft, so I set the ceiling at 6. The file that command wrote is 31,030 bytes and starts with the bytes <code>PMTiles</code>.</p>
+</li>
+<li>
+<h2>Commit it to the static host</h2>
+<p>Put <code>florida-counties.pmtiles</code> next to the HTML page and commit it. On this site I push <code>main</code>, and GitHub Pages publishes that branch at geoknightgis.com. There is no upload step and no server config. The host just has to answer HTTP range requests. I checked this site with a ranged GET and got <code>206 Partial Content</code>.</p>
+<p>To look at the file before you push, serve the folder and open the page over HTTP. Opening the HTML as a local file will not work, because the browser will not do range reads from <code>file://</code>.</p>
+<pre><code>python3 -m http.server 8766</code></pre>
+</li>
+<li>
+<h2>Draw it with MapLibre</h2>
+<p>I vendored <a href="https://github.com/protomaps/PMTiles">pmtiles.js</a> 4.3.0 and used the MapLibre GL JS 5.24.0 build already in this repository. The protocol handler teaches MapLibre to read a <code>pmtiles://</code> URL as byte ranges.</p>
+<pre><code>&lt;link rel="stylesheet" href="/assets/globe/vendor/maplibre-gl.css"&gt;
+&lt;script src="vendor/pmtiles.js"&gt;&lt;/script&gt;
+&lt;script src="/assets/globe/vendor/maplibre-gl.js"&gt;&lt;/script&gt;
+&lt;div id="fl-map"&gt;&lt;/div&gt;
+&lt;script src="map.js"&gt;&lt;/script&gt;</code></pre>
+<pre><code>var protocol = new pmtiles.Protocol();
+maplibregl.addProtocol("pmtiles", protocol.tile);
+
+var archive = new URL("florida-counties.pmtiles", window.location.href).href;
+var map = new maplibregl.Map({
+  container: "fl-map",
+  style: {
+    version: 8,
+    sources: {
+      counties: {
+        type: "vector",
+        url: "pmtiles://" + archive
+      }
+    },
+    layers: [{
+      id: "counties-fill",
+      type: "fill",
+      source: "counties",
+      "source-layer": "counties",
+      paint: { "fill-color": "#132d52" }
+    }]
+  },
+  bounds: [[-87.7, 24.4], [-79.9, 31.1]]
+});</code></pre>
+<p><code>source-layer</code> has to match <code>-l counties</code>. The full script on this page also draws the gold outline and opens a popup with <code>NAMELSAD</code> and the land area stored in <code>ALAND</code> (square meters, which I convert to square miles).</p>
+</li>
+</ol>
+
+<h2>When it does not show</h2>
+<h3>Range requests</h3>
+<p>PMTiles does not download the whole archive up front. The reader asks for a header, then for the tile directory, then for one tile. In the network panel those responses should be <code>206</code>, with a <code>Content-Range</code> header. A host that ignores <code>Range</code> and always returns <code>200</code> with the entire file will fail once the archive is bigger than a toy. On 9 December 2026 I sent <code>Range: bytes=0-99</code> to a file on geoknightgis.com and got <code>206</code> and <code>accept-ranges: bytes</code>.</p>
+<h3>CORS</h3>
+<p>If the HTML and the <code>.pmtiles</code> file are on the same origin, you do not need a CORS header. If the file is on another host, that host has to send <code>Access-Control-Allow-Origin</code>. This site sends <code>access-control-allow-origin: *</code>. Without that header the browser blocks the range read and the map stays blank.</p>
+<h3>GitHub Pages file size</h3>
+<p>GitHub blocks a file larger than 100 MiB, and it warns above 50 MiB. A published GitHub Pages site may not be larger than 1 GB, and the source repository has a recommended limit of 1 GB. Sixty-seven counties are nothing. A parcel layer for a whole county is where I start dropping zoom levels, or fields, before I commit. The two Pages pages I used are <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits">GitHub Pages limits</a> and <a href="https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github">About large files on GitHub</a>.</p>
+
+<h2>Credits</h2>
+<ul>
+<li><a href="https://docs.protomaps.com/pmtiles/">PMTiles</a>, from <a href="https://github.com/protomaps/PMTiles">Protomaps</a>. The specification is public domain. The JavaScript reader I vendored is BSD-3-Clause.</li>
+<li><a href="https://github.com/felt/tippecanoe">tippecanoe</a>, maintained by Erica Fischer at Felt. BSD-2-Clause.</li>
+<li><a href="https://maplibre.org/maplibre-gl-js/docs/">MapLibre GL JS</a>. BSD-3-Clause. The copy on this site is 5.24.0.</li>
+<li>Counties: U.S. Census Bureau, 2023 Cartographic Boundary File, <code>cb_2023_us_county_20m</code>. Public-domain U.S. government work.</li>
+</ul>
+<p>PMTiles is also in the <a href="/open-source-gis/?cat=vector-tiles">Open-Source GIS feed</a>, under Vector Tiles &amp; Basemaps. I did not write PMTiles, tippecanoe, or MapLibre.</p>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/integrations.html">Full-Stack Integration</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+<a href="/solutions/digital-twins.html">Digital Twins</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+<script src="vendor/pmtiles.js"></script>
+<script src="/assets/globe/vendor/maplibre-gl.js"></script>
+<script src="map.js"></script>
+</body>
+</html>

@@ -26,7 +26,7 @@
   nav.parentNode.insertBefore(toggleBtn,nav);
   header.classList.add('has-toggle');
 
-  const isDesktop=()=>window.matchMedia('(min-width:760px)').matches;
+  const isDesktop=()=>window.matchMedia('(min-width:1280px)').matches;
   const dropdowns=[...nav.querySelectorAll('.navdd')];
   let hideTimer=0;
 
@@ -105,7 +105,7 @@
     if(e.target.closest('a')&&!isDesktop())setMenu(false);
   });
 
-  window.matchMedia('(min-width:760px)').addEventListener('change',e=>{
+  window.matchMedia('(min-width:1280px)').addEventListener('change',e=>{
     if(e.matches)setMenu(false);
     closeAll();
   });

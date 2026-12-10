@@ -1,0 +1,64 @@
+/* Daily War Update - Weapons & Capabilities library (loads after /styles.css and /assets/css/brief.css) */
+.wpage .pagehead .eyebrow a{color:inherit;text-decoration:underline;text-decoration-color:#c9a227}
+.wlib{padding-top:24px}
+.wfilters{display:grid;gap:12px;margin:0 0 22px;padding:16px;border:1px solid var(--line);border-radius:var(--br,6px);background:var(--alt)}
+.wfilters fieldset{border:0;margin:0;padding:0;min-width:0}
+.wfilters legend,.wsearch span{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;font-weight:700;color:var(--navy2);margin-bottom:6px;display:block}
+.wsearch input{width:100%;max-width:520px;font:inherit;padding:.6em .8em;border:1px solid #c5ccd8;border-radius:6px;background:#fff}
+.wsearch input:focus{outline:3px solid var(--gold);outline-offset:1px}
+.wchips{display:flex;flex-wrap:wrap;gap:6px}
+.wchips button{font:inherit;font-size:.85rem;padding:.35em .8em;border-radius:999px;border:1px solid #c5ccd8;background:#fff;color:var(--navy);cursor:pointer}
+.wchips button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.wchips button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wcount{margin:0}
+.wcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.wcard{border:1px solid var(--line);border-radius:var(--br,6px);overflow:hidden;background:#fff;display:flex;flex-direction:column;box-shadow:0 1px 2px rgba(11,31,58,.06)}
+.wcard[hidden]{display:none}
+.wthumb{display:block;aspect-ratio:16/10;background:var(--navy);overflow:hidden}
+.wthumb img{width:100%;height:100%;object-fit:cover;display:block}
+.wthumb.noimg img{object-fit:contain;padding:10%}
+.wpad{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.wpad h3{margin:0;font-size:1.08rem}.wpad h3 a{text-decoration:none;color:var(--navy)}.wpad h3 a:hover{text-decoration:underline;text-decoration-color:#c9a227}
+.wcat{margin:0;font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:var(--mu);font-weight:600}
+.sides{margin:0;display:flex;flex-wrap:wrap;gap:4px}
+.side{font-size:.72rem;font-weight:700;padding:.12em .55em;border-radius:4px;background:#e9edf3;color:var(--navy)}
+.side-russia{background:#fde3e3;color:#8f1d1f}.side-ukraine{background:#e1ecff;color:#123f8c}.side-iran{background:#e3f4e4;color:#245c27}
+.side-houthis{background:#eef6d9;color:#4a5d14}.side-israel{background:#ddf3f6;color:#0d5a63}.side-us_nato{background:#ece6f8;color:#46327a}
+.kchips{list-style:none;margin:2px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:4px}
+.kchips li{font-size:.78rem;padding:.15em .55em;border:1px solid #d9dee7;border-radius:999px;color:var(--ink)}
+.kchips b{color:var(--navy2)}.kchips i{color:var(--mu);font-style:normal}
+.seen{margin:auto 0 0;font-size:.8rem;color:var(--mu)}.seen b{color:var(--navy)}
+.nophoto{font-style:italic}
+/* detail brief */
+.wdhead .sides{margin:.2em 0 .8em}
+.wgrid{display:grid;grid-template-columns:minmax(260px,360px) 1fr;gap:36px;align-items:start}
+.wside{position:sticky;top:84px}
+.wfig{margin:0 0 16px}.wfig img{width:100%;height:auto;border-radius:var(--br,6px);display:block;background:var(--navy)}
+.wfig.noimg img{max-width:240px}
+.wfig figcaption{font-size:.8rem;color:var(--mu);margin-top:6px;line-height:1.45}
+.wfig .credit{color:var(--ink)}
+.facts{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font-size:.88rem;margin:0 0 16px}
+.facts dt{font-weight:700;color:var(--navy2)}.facts dd{margin:0}
+.wmain{max-width:none}
+.tblwrap{overflow-x:auto}
+.wspec{width:100%;border-collapse:collapse;font-size:.92rem}
+.wspec th,.wspec td{border-bottom:1px solid rgba(127,140,160,.35);padding:.6rem .5rem;text-align:left;vertical-align:top}
+.wspec th{width:9.5rem;color:var(--navy)}
+.wspec tr.differs th{border-left:3px solid #c9a227}
+.dflag{display:block;margin-top:4px;font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#8a6d00}
+.claims{display:flex;flex-wrap:wrap;gap:10px}
+.claim{flex:1 1 220px;border:1px solid #dfe4ec;border-radius:6px;padding:8px 10px;background:#fff}
+.claim.conf-low{border-style:dashed}
+.cv{font-weight:700;color:var(--ink);font-size:1rem}
+.cm{font-size:.82rem;margin-top:3px}.cn{font-size:.8rem;color:var(--mu);margin-top:3px}.cs{font-size:.76rem;color:var(--mu);margin-top:4px}
+.uses{padding-left:1.2em}.uses li{margin-bottom:.7em}
+.sgtag{display:inline-block;font-size:.68rem;font-weight:700;padding:.08em .45em;border-radius:4px;margin-right:3px;border-left:3px solid #999;background:#f2f4f7;color:#1b2433;vertical-align:1px}
+.sg-ukraine_official{border-left-color:#3f8cff}.sg-ukraine_milblogger{border-left-color:#9cc3ff}.sg-russia_official{border-left-color:#e5383b}.sg-russia_milblogger{border-left-color:#ff9a8f}
+.sg-israel_official{border-left-color:#4dd0e1}.sg-iran_official{border-left-color:#4caf50}.sg-houthi_official{border-left-color:#a4c639}.sg-armed_group{border-left-color:#ffb74d}
+.sg-western_official{border-left-color:#b39ddb}.sg-other_official{border-left-color:#b0bec5}.sg-independent{border-left-color:#c9a227}
+.quiet{color:var(--mu);font-style:italic}
+@media (max-width:820px){.wgrid{grid-template-columns:1fr;gap:20px}.wside{position:static}.wfig img{max-height:320px;object-fit:cover}.wspec th{width:auto;display:block;border-bottom:0;padding-bottom:0}.wspec td{display:block}}
+.wpage .pagehead .eyebrow,.wpage .pagehead .eyebrow a{color:#e6c35c}
+.wpage .pagehead p.small{margin-top:1.1em;color:#cdd7e6;max-width:78ch}
+.wpage .pagehead .lead{margin-bottom:0}
+.wpage .pagehead .sides .side{font-size:.78rem}

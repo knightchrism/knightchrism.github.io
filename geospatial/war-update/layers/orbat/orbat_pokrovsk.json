@@ -1,0 +1,1140 @@
+{
+ "id": "pokrovsk",
+ "name": "Pokrovsk direction (incl. Dobropillia)",
+ "as_of": "2026-12-09",
+ "newest_allowed": "2026-12-06",
+ "newest_shown": "2026-12-04",
+ "ua_direction": "ua-pokrovsk",
+ "sector_ids": [
+  "ru-tsentr",
+  "ua-pokrovsk"
+ ],
+ "roots": {
+  "ru": [
+   "ru-tsentr"
+  ],
+  "ua": [
+   "ua-azov-grp"
+  ]
+ },
+ "units": {
+  "ru-110smrb": {
+   "id": "ru-110smrb",
+   "name": "110th Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "110th SMRB"
+   ],
+   "parent": "ru-51caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-110smrb",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-51caa",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-114smrb": {
+   "id": "ru-114smrb",
+   "name": "114th Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "114th SMRB"
+   ],
+   "parent": "ru-51caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-114smrb",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-51caa",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-120ab": {
+   "id": "ru-120ab",
+   "name": "120th Guards Artillery Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "art",
+   "aliases": [
+    "120th AB"
+   ],
+   "parent": "ru-41caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-120ab",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-41caa",
+     "note": "Mashovets: the 41st CAA mainly operates west and northwest of Pokrovsk; part of its forces was evidently regrouped to the right flank of the Tsentr group toward the Dobropillia-Kramatorsk road."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-132smrb": {
+   "id": "ru-132smrb",
+   "name": "132nd Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "132nd SMRB"
+   ],
+   "parent": "ru-51caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-132smrb",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-51caa",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-14ab": {
+   "id": "ru-14ab",
+   "name": "14th Artillery Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "art",
+   "aliases": [
+    "14th AB"
+   ],
+   "parent": "ru-51caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-14ab",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-51caa",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-15smrb": {
+   "id": "ru-15smrb",
+   "name": "15th Guards Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "15th SMRB"
+   ],
+   "parent": "ru-2caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-15smrb",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-2caa",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-177nir": {
+   "id": "ru-177nir",
+   "name": "177th Separate Naval Infantry Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "naval",
+   "aliases": [
+    "177th OMR"
+   ],
+   "parent": "ru-tsentr",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-177nir",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets: the 177th regiment is the alternative to the 61st brigade in the same sentence (either/or), Dobropillia area."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-1smrb": {
+   "id": "ru-1smrb",
+   "name": "1st Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "1st SMRB"
+   ],
+   "parent": "ru-51caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-1smrb",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-51caa",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-228mrr": {
+   "id": "ru-228mrr",
+   "name": "228th Motorized Rifle Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "228th MRR"
+   ],
+   "parent": "ru-90td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-228mrr",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-90td",
+     "note": "Mashovets: \"may be\" separate units of the 90th Tank Division on the Tsentr right flank toward Druzhkivka - probably one battalion each from the 228th MRR and 239th TR."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-239tr": {
+   "id": "ru-239tr",
+   "name": "239th Guards Tank Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "armor",
+   "aliases": [
+    "239th TR"
+   ],
+   "parent": "ru-90td",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-239tr",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-90td",
+     "note": "Mashovets: probably one battalion of the 239th TR, toward Druzhkivka (right flank of the Tsentr group)."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-268spar": {
+   "id": "ru-268spar",
+   "name": "268th Guards Self-Propelled Artillery Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "sp_art",
+   "aliases": [
+    "268th SPAR"
+   ],
+   "parent": "ru-27mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-268spar",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-27mrd",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-27mrd": {
+   "id": "ru-27mrd",
+   "name": "27th Guards Motorized Rifle Division",
+   "side": "ru",
+   "echelon": "division",
+   "type": "mot",
+   "aliases": [
+    "27th MRD"
+   ],
+   "parent": "ru-2caa",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-268spar",
+    "ru-433mrr",
+    "ru-506mrr",
+    "ru-589mrr"
+   ],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-2caa": {
+   "id": "ru-2caa",
+   "name": "2nd Guards Combined Arms Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "2nd CAA",
+    "2 ОА"
+   ],
+   "parent": "ru-tsentr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-27mrd",
+    "ru-15smrb",
+    "ru-30smrb",
+    "ru-385ab"
+   ],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-30smrb": {
+   "id": "ru-30smrb",
+   "name": "30th Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "30th SMRB"
+   ],
+   "parent": "ru-2caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-30smrb",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-2caa",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-35smrb": {
+   "id": "ru-35smrb",
+   "name": "35th Guards Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "35th SMRB"
+   ],
+   "parent": "ru-41caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-35smrb",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-41caa",
+     "note": "Mashovets: the 41st CAA mainly operates west and northwest of Pokrovsk; part of its forces was evidently regrouped to the right flank of the Tsentr group toward the Dobropillia-Kramatorsk road."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-385ab": {
+   "id": "ru-385ab",
+   "name": "385th Guards Artillery Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "art",
+   "aliases": [
+    "385th AB"
+   ],
+   "parent": "ru-2caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-385ab",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-2caa",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-41caa": {
+   "id": "ru-41caa",
+   "name": "41st Combined Arms Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "41st CAA"
+   ],
+   "parent": "ru-tsentr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-120ab",
+    "ru-35smrb",
+    "ru-55smrb",
+    "ru-74smrb"
+   ],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-433mrr": {
+   "id": "ru-433mrr",
+   "name": "433rd Guards Motorized Rifle Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "433rd MRR"
+   ],
+   "parent": "ru-27mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-433mrr",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-27mrd",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-506mrr": {
+   "id": "ru-506mrr",
+   "name": "506th Guards Motorized Rifle Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "506th MRR"
+   ],
+   "parent": "ru-27mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-506mrr",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-27mrd",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-51caa": {
+   "id": "ru-51caa",
+   "name": "51st Guards Combined Arms Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "51st CAA"
+   ],
+   "parent": "ru-tsentr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-110smrb",
+    "ru-114smrb",
+    "ru-132smrb",
+    "ru-14ab",
+    "ru-1smrb",
+    "ru-5smrb",
+    "ru-9smrb",
+    "ru-5cmdtr"
+   ],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-55smrb": {
+   "id": "ru-55smrb",
+   "name": "55th Separate Motorized Rifle Brigade (Mountain)",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "55th SMRB"
+   ],
+   "parent": "ru-41caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-55smrb",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-41caa",
+     "note": "Mashovets: the 41st CAA mainly operates west and northwest of Pokrovsk; part of its forces was evidently regrouped to the right flank of the Tsentr group toward the Dobropillia-Kramatorsk road."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-589mrr": {
+   "id": "ru-589mrr",
+   "name": "589th Guards Motorized Rifle Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "589th MRR"
+   ],
+   "parent": "ru-27mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-589mrr",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-27mrd",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-5cmdtr": {
+   "id": "ru-5cmdtr",
+   "name": "5th Separate Commandant's Regiment",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "inf",
+   "aliases": [],
+   "parent": "ru-51caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "isw1110-5cmdt",
+     "date": "2026-11-10",
+     "group": "independent",
+     "source": "ISW1110",
+     "grade": "D",
+     "claimed_parent": "ru-51caa",
+     "note": "ISW order-of-battle note: elements of the 5th Separate Commandant's Regiment (\"reportedly\" of the 51st CAA) reportedly operating near Bilytske (southeast of Dobropillia)."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-10",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "independent"
+   ]
+  },
+  "ru-5smrb": {
+   "id": "ru-5smrb",
+   "name": "5th Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "5th SMRB"
+   ],
+   "parent": "ru-51caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-5smrb",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-51caa",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-61nib": {
+   "id": "ru-61nib",
+   "name": "61st Separate Naval Infantry Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "naval",
+   "aliases": [
+    "61st OMBRM"
+   ],
+   "parent": "ru-tsentr",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-61nib",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Mashovets: separate units \"from the 61st Separate Naval Infantry Brigade OR the 177th Separate Naval Infantry Regiment\" in the Dobropillia area (either/or)."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-74smrb": {
+   "id": "ru-74smrb",
+   "name": "74th Guards Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "74th SMRB"
+   ],
+   "parent": "ru-41caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-74smrb",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-41caa",
+     "note": "Mashovets: the 41st CAA mainly operates west and northwest of Pokrovsk; part of its forces was evidently regrouped to the right flank of the Tsentr group toward the Dobropillia-Kramatorsk road."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-90td": {
+   "id": "ru-90td",
+   "name": "90th Guards Tank Division",
+   "side": "ru",
+   "echelon": "division",
+   "type": "armor",
+   "aliases": [
+    "90th TD"
+   ],
+   "parent": "ru-tsentr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-228mrr",
+    "ru-239tr"
+   ],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-9smrb": {
+   "id": "ru-9smrb",
+   "name": "9th Separate Motorized Rifle Brigade",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "9th SMRB"
+   ],
+   "parent": "ru-51caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mz22-ru-9smrb",
+     "date": "2026-11-22",
+     "group": "ukraine_milblogger",
+     "source": "MZ1122",
+     "grade": "D",
+     "claimed_parent": "ru-51caa",
+     "note": "Mashovets lists it among forces of the Tsentr group in the Dobropillia direction (\"approximately\"); fighting reported along the Matiasheve-Svitle line and toward Dorozhnie-Novyi Donbas and Nove Shakhove-Vilne."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-tsentr": {
+   "id": "ru-tsentr",
+   "name": "Tsentr (Center) Group of Forces",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "GoF Center",
+    "Центр"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-2caa",
+    "ru-41caa",
+    "ru-51caa",
+    "ru-90td",
+    "ru-61nib",
+    "ru-177nir"
+   ],
+   "last_reported": "2026-11-22",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ua-12azov": {
+   "id": "ua-12azov",
+   "name": "12th Special Purpose Brigade \"Azov\" (NGU)",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "inf",
+   "aliases": [
+    "12th Azov Brigade"
+   ],
+   "parent": "ua-1ngu",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "vv1110-12",
+     "date": "2026-11-10",
+     "group": "ukraine_official",
+     "source": "VV1110",
+     "grade": "C",
+     "claimed_parent": "ua-1ngu",
+     "note": "Officer of the 12th Azov Brigade describes the Pokrovsk sector: Russian forces trying to advance toward Myrne near Dobropillia by infiltration and light vehicles."
+    },
+    {
+     "id": "nv0923-12",
+     "date": "2026-09-23",
+     "group": "ukraine_milblogger",
+     "source": "NV0923",
+     "grade": "D",
+     "claimed_parent": "ua-1ngu",
+     "note": "DeepState's Pohorilyi: the situation near Dobropillia was stabilised by the 12th brigade and the Skela regiment, now under the Azov corps."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-11-10",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_milblogger",
+    "ukraine_official"
+   ]
+  },
+  "ua-1ngu": {
+   "id": "ua-1ngu",
+   "name": "1st Corps of the National Guard \"Azov\"",
+   "side": "ua",
+   "echelon": "corps",
+   "type": "combat",
+   "aliases": [
+    "1st NGU Corps"
+   ],
+   "parent": "ua-azov-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "sus1204-1ngu",
+     "date": "2026-12-02",
+     "group": "ukraine_official",
+     "source": "SUS1204",
+     "grade": "C",
+     "claimed_parent": "ua-azov-grp",
+     "note": "Suspilne: on 2 Dec the commander of the 1st NGU Corps \"Azov\", Denys Prokopenko, reported to the President the full clearing of Dobropillia."
+    }
+   ],
+   "children": [
+    "ua-12azov"
+   ],
+   "last_reported": "2026-12-02",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-1osp": {
+   "id": "ua-1osp",
+   "name": "1st Separate Assault Regiment (named after Dmytro Kotsiubailo)",
+   "side": "ua",
+   "echelon": "regiment",
+   "type": "inf",
+   "aliases": [
+    "1st OShP",
+    "1 ОШП"
+   ],
+   "parent": "ua-azov-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "sus1204-1osp",
+     "date": "2026-12-04",
+     "group": "ukraine_official",
+     "source": "SUS1204",
+     "grade": "C",
+     "claimed_parent": "ua-azov-grp",
+     "note": "Regiment commander Dmytro Filatov: the 1st OShP was regrouped from the Zaporizhzhia to the Dobropillia direction and, with the 425th \"Skela\" and 25th assault regiments, cleared Dobropillia; National Guard units held the defence. Says the main Russian effort used brigade reconnaissance battalions and naval infantry."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-12-04",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-25osp": {
+   "id": "ua-25osp",
+   "name": "25th Assault Regiment",
+   "side": "ua",
+   "echelon": "regiment",
+   "type": "inf",
+   "aliases": [],
+   "parent": "ua-azov-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "sus1204-25",
+     "date": "2026-12-04",
+     "group": "ukraine_official",
+     "source": "SUS1204",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Named by the 1st OShP commander among the units that cleared Dobropillia."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-12-04",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-425osp": {
+   "id": "ua-425osp",
+   "name": "425th Separate Assault Regiment \"Skela\"",
+   "side": "ua",
+   "echelon": "regiment",
+   "type": "inf",
+   "aliases": [
+    "Skela"
+   ],
+   "parent": "ua-azov-grp",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "sus1204-425",
+     "date": "2026-12-04",
+     "group": "ukraine_official",
+     "source": "SUS1204",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Named by the 1st OShP commander among the units that carried out the search-and-strike clearing of Dobropillia."
+    },
+    {
+     "id": "nv0923-425",
+     "date": "2026-09-23",
+     "group": "ukraine_milblogger",
+     "source": "NV0923",
+     "grade": "D",
+     "claimed_parent": "ua-1ngu",
+     "note": "DeepState's Pohorilyi: Skela regiment, with the 12th brigade, stabilised the area near Dobropillia, \"now under the Azov corps\"."
+    }
+   ],
+   "children": [],
+   "last_reported": "2026-12-04",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_milblogger",
+    "ukraine_official"
+   ]
+  },
+  "ua-azov-grp": {
+   "id": "ua-azov-grp",
+   "name": "\"Azov\" Group of Forces",
+   "side": "ua",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "угруповання Азов"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ua-1ngu",
+    "ua-1osp",
+    "ua-25osp",
+    "ua-425osp"
+   ],
+   "last_reported": "2026-12-04",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  }
+ },
+ "disagreements": [
+  {
+   "unit": "ua-425osp",
+   "kind": "parent",
+   "text": "425th Separate Assault Regiment \"Skela\": sources attribute it to \"Azov\" Group of Forces / 1st Corps of the National Guard \"Azov\".",
+   "sightings": [
+    "nv0923-425"
+   ]
+  },
+  {
+   "kind": "identity",
+   "unit": "ru-61nib",
+   "sightings": [
+    "mz22-ru-61nib",
+    "mz22-ru-177nir"
+   ],
+   "text": "Russian naval infantry near Dobropillia: Mashovets names either the 61st Naval Infantry Brigade or the 177th Naval Infantry Regiment; the Ukrainian 1st OShP commander speaks only of a Russian naval infantry grouping. Both are shown, graded D."
+  },
+  {
+   "kind": "placement",
+   "unit": "ru-90td",
+   "sightings": [
+    "mz22-ru-228mrr",
+    "mz22-ru-239tr"
+   ],
+   "text": "90th Tank Division elements: Mashovets puts them on the Tsentr right flank toward Druzhkivka, at the edge of this sector (the Kostiantynivka direction); shown here as reported, graded D."
+  },
+  {
+   "kind": "placement",
+   "unit": "ru-41caa",
+   "sightings": [
+    "mz22-ru-35smrb"
+   ],
+   "text": "41st CAA: Mashovets says it mainly operates west and northwest of Pokrovsk, with only part regrouped toward the Dobropillia-Kramatorsk road; which of its brigades moved is not stated."
+  }
+ ],
+ "counts_by_group": {
+  "independent": 1,
+  "ukraine_milblogger": 24,
+  "ukraine_official": 5
+ },
+ "counts_by_side": {
+  "ru": 23,
+  "ua": 7
+ },
+ "held": {
+  "ru": 1,
+  "ua": 2
+ },
+ "gaps": [
+  "Ukrainian brigades of the 1st NGU Corps beyond the 12th (e.g. National Guard units the 1st OShP commander says held the defence) are not named in the sources opened.",
+  "Russian MoD briefings in the window name villages for the Tsentr group but rarely the credited unit; only the 1437th MRR claim (Petrivske) was found with a unit and place.",
+  "No geolocated footage (grade A) write-ups by named geolocators were found for this pilot.",
+  "Mediazona/BBC Russian loss data by unit was not used: their public tables do not tie units to these settlements."
+ ],
+ "sources": {
+  "ISW1110": {
+   "publisher": "Institute for the Study of War (text)",
+   "title": "Russian Offensive Campaign Assessment, November 10, 2026",
+   "date": "2026-11-10",
+   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-10-2026/",
+   "claimant": "ISW order-of-battle note (\"reportedly\")"
+  },
+  "MZ1122": {
+   "publisher": "Tverezo (Kostiantyn Mashovets)",
+   "title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
+   "date": "2026-11-22",
+   "url": "https://tverezo.net/news-from-the-fronts-11-22-2026/",
+   "claimant": "Kostiantyn Mashovets (Ukrainian military observer)"
+  },
+  "NV0923": {
+   "publisher": "NV (quoting DeepState's Roman Pohorilyi)",
+   "title": "Fighting near Huliaipole, Orikhiv and Dobropillia - DeepState on the situation",
+   "date": "2026-09-23",
+   "url": "https://nv.ua/ukr/ukraine/events/boji-v-rayoni-gulyaypolya-orihova-ta-dobropillya-u-deepstate-rozpovili-pro-situaciyu-50643653.html",
+   "claimant": "DeepState (Ukrainian monitoring project) - text statement"
+  },
+  "SUS1204": {
+   "publisher": "Suspilne",
+   "title": "Commander of the 1st Separate Assault Regiment on how Dobropillia was cleared",
+   "date": "2026-12-04",
+   "url": "https://suspilne.media/donbas/1461245-namagalisa-ne-rizikuvati-osobovim-skladom-komandir-1-osp-rozpoviv-ak-sili-oboroni-zacistili-dobropilla/",
+   "claimant": "Dmytro Filatov, commander of the Ukrainian 1st Separate Assault Regiment"
+  },
+  "VV1110": {
+   "publisher": "Skhidnyi Variant",
+   "title": "On the Pokrovsk direction the enemy attempts motorized assaults",
+   "date": "2026-11-10",
+   "url": "https://v-variant.com.ua/na-pokrovskomu-napriamku-vorogh-robit-sprobi-sprobi-motorizovanikh-shturmi/",
+   "claimant": "Vasyl Pereverziev, officer of the Ukrainian 12th Azov Brigade (on Suspilne)"
+  }
+ }
+}

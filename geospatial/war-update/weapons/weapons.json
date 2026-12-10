@@ -1,0 +1,4050 @@
+{
+ "schema_version": 1,
+ "as_of": "2026-12-09",
+ "title": "Daily War Update - Weapons & Capabilities library",
+ "note": "Every spec is a reported claim, attributed to its claimant and source. Values from different claimants are kept side by side.",
+ "entries": [
+  {
+   "id": "shahed-136",
+   "name": "Shahed-136 / Geran-2",
+   "aliases": [
+    "Shahed-136",
+    "Shahed 136",
+    "Shahed-type drones",
+    "Shahed-type drone",
+    "Shahed-type",
+    "Geran-2",
+    "Geran 2",
+    "Герань-2",
+    "Шахед",
+    "Шахеди",
+    "Shahid-136"
+   ],
+   "family": "Shahed / Geran one-way attack drones",
+   "category": "drone",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    },
+    {
+     "side": "iran",
+     "label": "Iran"
+    },
+    {
+     "side": "houthis",
+     "label": "Houthis (Ansar Allah)"
+    }
+   ],
+   "origin": "Iran (Shahed Aviation Industries); licence-built in Russia as Geran-2 (Alabuga, Tatarstan)",
+   "first_combat_use": "2022 (Ukraine, September 2022)",
+   "theaters": [
+    "ukraine",
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,000–2,500",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Shahed-131 and -136",
+      "url": "https://missilethreat.csis.org/missile/shahed-131-and-136/",
+      "date": "2026-06-02",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     },
+     {
+      "value": "about 650",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR), via Kyiv Independent",
+      "source_name": "Kyiv Independent: Shahed drones more dangerous after modifications (HUR)",
+      "url": "https://kyivindependent.com/russian-shahed-drones-more-dangerous-after-modifications-military-intelligence-reports/",
+      "date": "2025-01-30",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "HUR: range of the heavier-warhead version, early 2025"
+     }
+    ],
+    "payload": [
+     {
+      "value": "20–50",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Shahed-131 and -136",
+      "url": "https://missilethreat.csis.org/missile/shahed-131-and-136/",
+      "date": "2026-06-02",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     },
+     {
+      "value": "90",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR), via Kyiv Independent",
+      "source_name": "Kyiv Independent: Shahed drones more dangerous after modifications (HUR)",
+      "url": "https://kyivindependent.com/russian-shahed-drones-more-dangerous-after-modifications-military-intelligence-reports/",
+      "date": "2025-01-30",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "HUR: upgraded warhead on newer Geran-2, up from about 50 kg"
+     }
+    ],
+    "speed": [
+     {
+      "value": "180",
+      "unit": "km/h",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Shahed-131 and -136",
+      "url": "https://missilethreat.csis.org/missile/shahed-131-and-136/",
+      "date": "2026-06-02",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "3.3–3.5",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Shahed-131 and -136",
+      "url": "https://missilethreat.csis.org/missile/shahed-131-and-136/",
+      "date": "2026-06-02",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "wingspan": [
+     {
+      "value": "2.5–3",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Shahed-131 and -136",
+      "url": "https://missilethreat.csis.org/missile/shahed-131-and-136/",
+      "date": "2026-06-02",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "weight": [
+     {
+      "value": "200",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Shahed-131 and -136",
+      "url": "https://missilethreat.csis.org/missile/shahed-131-and-136/",
+      "date": "2026-06-02",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "name": "Shahed-131 / Geran-1",
+     "note": "smaller predecessor (CSIS)"
+    },
+    {
+     "name": "Geran-2 with R-60 or Verba missile",
+     "note": "HUR says some Geran-2s carry an air-to-air missile or MANPADS"
+    },
+    {
+     "name": "Geran-3 / Shahed-238",
+     "note": "jet-powered successor, see its own brief"
+    }
+   ],
+   "countermeasures": [
+    "Mobile fire groups with machine guns",
+    "Interceptor drones (e.g. Sting)",
+    "Electronic warfare / GNSS jamming",
+    "Short-range air defence (Gepard, IRIS-T, NASAMS)",
+    "Helicopters and fighter aircraft"
+   ],
+   "summary": "A delta-wing, piston-engined one-way attack drone designed in Iran and mass-produced in Russia as the Geran-2. Russia launches dozens to hundreds a night against Ukrainian cities and energy sites, often mixed with decoys and missiles. Ukraine's Air Force usually reports them as 'Shahed-type' drones.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/shahed-136.webp",
+     "thumb": "img/shahed-136-480.webp",
+     "width": 1200,
+     "height": 675,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Defense Intelligence of Ukraine",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Geran-2_display_2026-08-10.jpg",
+     "caption": "Foreign technology in Russia’s missiles and drones: intelligence officials showed diplomats samples of Western components found in the aggressor’s weapons.",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "Shahed",
+    "Shaheds"
+   ]
+  },
+  {
+   "id": "shahed-238",
+   "name": "Shahed-238 / Geran-3 (jet)",
+   "aliases": [
+    "Shahed-238",
+    "Shahed 238",
+    "Geran-3",
+    "Geran 3",
+    "Герань-3",
+    "jet-powered Shahed",
+    "jet Shahed"
+   ],
+   "family": "Shahed / Geran one-way attack drones",
+   "category": "drone",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    },
+    {
+     "side": "iran",
+     "label": "Iran"
+    }
+   ],
+   "origin": "Iran (Shahed Aviation Industries); Russian-made as Geran-3",
+   "first_combat_use": "2025 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "speed": [
+     {
+      "value": "300–600",
+      "unit": "km/h",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Shahed-238",
+      "url": "https://missilethreat.csis.org/missile/shahed-238/",
+      "date": "2026-06-02",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "50–90",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Shahed-238",
+      "url": "https://missilethreat.csis.org/missile/shahed-238/",
+      "date": "2026-06-02",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "weight": [
+     {
+      "value": "250–370",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Shahed-238",
+      "url": "https://missilethreat.csis.org/missile/shahed-238/",
+      "date": "2026-06-02",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "3.5",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Shahed-238",
+      "url": "https://missilethreat.csis.org/missile/shahed-238/",
+      "date": "2026-06-02",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "wingspan": [
+     {
+      "value": "3",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Shahed-238",
+      "url": "https://missilethreat.csis.org/missile/shahed-238/",
+      "date": "2026-06-02",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "guidance": [
+     {
+      "value": "Satellite navigation with SADRA inertial unit and Kometa anti-jam receiver; Telefly JT80 turbojet",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-3 UAV",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-3",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "HUR component analysis of recovered drones"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Fighter aircraft and helicopters",
+    "Interceptor drones (harder because of speed)",
+    "Surface-to-air missiles"
+   ],
+   "summary": "A jet-powered development of the Shahed-136 with a turbojet in place of the piston engine, which makes it much faster and harder for mobile fire groups to catch. Ukrainian officials have described some recent night attacks as made up entirely of jet-powered Shahed-type drones.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "geran-4",
+   "name": "Geran-4",
+   "aliases": [
+    "Geran-4",
+    "Geran 4",
+    "Герань-4"
+   ],
+   "family": "Shahed / Geran one-way attack drones",
+   "category": "drone",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "2026 (Ukraine, per HUR)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "770",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-4 UAV (October 2026)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-4-2",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "90",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-4 UAV (October 2026)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-4-2",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "warhead types listed: TBBCH-50, ZBBCH-50 + OFBCH-2, TBBCH-90"
+     }
+    ],
+    "speed": [
+     {
+      "value": "450 max / 320 cruise",
+      "unit": "km/h",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-4 UAV (October 2026)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-4-2",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "3.6",
+      "unit": "m",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-4 UAV (October 2026)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-4-2",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "wingspan": [
+     {
+      "value": "3.05",
+      "unit": "m",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-4 UAV (October 2026)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-4-2",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "weight": [
+     {
+      "value": "up to 450",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-4 UAV (October 2026)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-4-2",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Fighter aircraft",
+    "Surface-to-air missiles",
+    "Interceptor drones"
+   ],
+   "summary": "A Russian jet-powered strike drone that Ukraine's military intelligence documented in October 2026. HUR lists a heavier 90 kg warhead option and a range of about 770 km.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "geran-5",
+   "name": "Geran-5 (K5-K)",
+   "aliases": [
+    "Geran-5",
+    "Geran 5",
+    "Герань-5",
+    "K5-K"
+   ],
+   "family": "Shahed / Geran one-way attack drones",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "2026 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,000",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-5 K5-K",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-5-k5k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "90",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-5 K5-K",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-5-k5k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "TBBCH-90 thermobaric warhead"
+     }
+    ],
+    "speed": [
+     {
+      "value": "more than 450 (cruise)",
+      "unit": "km/h",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-5 K5-K",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-5-k5k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "4",
+      "unit": "m",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-5 K5-K",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-5-k5k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "wingspan": [
+     {
+      "value": "3",
+      "unit": "m",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-5 K5-K",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-5-k5k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "guidance": [
+     {
+      "value": "SADRA inertial navigation, dual-range camera, TRD-200 turbojet",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Geran-5 K5-K",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-geran-5-k5k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Fighter aircraft",
+    "Surface-to-air missiles",
+    "Interceptor drones"
+   ],
+   "summary": "A jet-powered Russian strike weapon that Ukraine's military intelligence classes as a small cruise missile. Ukrainian prosecutors and Russian milbloggers have both attributed specific strikes in December 2026 to it, and Ukraine's Defence Ministry claimed an AI-guided interceptor drone downed one head-on.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "gerbera",
+   "name": "Gerbera (decoy drone)",
+   "aliases": [
+    "Gerbera",
+    "Gerberas",
+    "Gerbera-2",
+    "Гербера"
+   ],
+   "family": "Shahed / Geran one-way attack drones",
+   "category": "drone",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "2024 (Ukraine)",
+   "theaters": [
+    "ukraine",
+    "europe"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,200",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Gerbera-2 UAV",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-gerbera-2",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "Gerbera-2"
+     }
+    ],
+    "payload": [
+     {
+      "value": "up to 25",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Gerbera-2 UAV",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-gerbera-2",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "OFZBCH-10 warhead on armed versions"
+     }
+    ],
+    "speed": [
+     {
+      "value": "up to 200 max / 180 cruise",
+      "unit": "km/h",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Gerbera-2 UAV",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-gerbera-2",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "2.6",
+      "unit": "m",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Gerbera-2 UAV",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-gerbera-2",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "wingspan": [
+     {
+      "value": "3",
+      "unit": "m",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Gerbera-2 UAV",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-gerbera-2",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "name": "Parodiya / other decoys",
+     "note": "other decoy types are reported but not covered here"
+    }
+   ],
+   "countermeasures": [
+    "Machine guns and mobile fire groups",
+    "Electronic warfare",
+    "Interceptor drones"
+   ],
+   "summary": "A cheap foam-and-plywood drone shaped like a Shahed. Russia launches it mainly as a decoy to saturate Ukrainian air defences and reveal their positions; some carry a small warhead or a camera.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/gerbera.webp",
+     "thumb": "img/gerbera-480.webp",
+     "width": 1200,
+     "height": 800,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "State Emergency Service of Ukraine",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Russian_drone_Gerbera,_downed_in_Ukraine_(2025-02-15).webp",
+     "caption": "Russian drone \"Gerbera\", found on a frozen water body in Kyiv region of Ukraine. February 2025.",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "lancet",
+   "name": "Lancet (ZALA Lancet / Izdeliye-51)",
+   "aliases": [
+    "ZALA Lancet",
+    "Izdeliye-51",
+    "Ланцет",
+    "Lancet drone",
+    "Lancet drones"
+   ],
+   "family": "Loitering munitions",
+   "category": "drone",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (ZALA Aero, Kalashnikov Group, Rostec)",
+   "first_combat_use": "2020 (Syria); 2022 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "up to 40",
+      "unit": "km",
+      "claimant_group": "russia_official",
+      "claimant": "ZALA Aero / Kalashnikov (Rostec, manufacturer)",
+      "source_name": "ZALA Aero (Kalashnikov): ZALA Lancet presented",
+      "url": "https://zala-aero.com/en/news/kalashnikov-presented-vysokotochnyj-udarnyj-bespilotnyj-kompleks-zala-lancet/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "manufacturer: radius of up to 40 km"
+     }
+    ],
+    "weight": [
+     {
+      "value": "12 (max take-off)",
+      "unit": "kg",
+      "claimant_group": "russia_official",
+      "claimant": "ZALA Aero / Kalashnikov (Rostec, manufacturer)",
+      "source_name": "ZALA Aero (Kalashnikov): ZALA Lancet presented",
+      "url": "https://zala-aero.com/en/news/kalashnikov-presented-vysokotochnyj-udarnyj-bespilotnyj-kompleks-zala-lancet/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "5",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Lancet (Izdeliye-51)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-lancet",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "HUR: warhead weight"
+     }
+    ],
+    "speed": [
+     {
+      "value": "80",
+      "unit": "km/h",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Lancet (Izdeliye-51)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-lancet",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "low",
+      "note": "HUR figure; likely cruise speed"
+     }
+    ],
+    "guidance": [
+     {
+      "value": "Coordinate, optoelectronic and combined; TV link for terminal control",
+      "unit": "",
+      "claimant_group": "russia_official",
+      "claimant": "ZALA Aero / Kalashnikov (Rostec, manufacturer)",
+      "source_name": "ZALA Aero (Kalashnikov): ZALA Lancet presented",
+      "url": "https://zala-aero.com/en/news/kalashnikov-presented-vysokotochnyj-udarnyj-bespilotnyj-kompleks-zala-lancet/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Electronic warfare",
+    "Nets and cages over vehicles",
+    "Decoys"
+   ],
+   "summary": "A small electric loitering munition used by Russian forces to hunt artillery, air-defence systems and vehicles close behind the front line. The maker and Ukrainian intelligence give different warhead weights.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/lancet.webp",
+     "thumb": "img/lancet-480.webp",
+     "width": 1200,
+     "height": 900,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Mztourist",
+     "source_url": "https://commons.wikimedia.org/wiki/File:ZALA_Lancet_at_IDEX_2025.jpg",
+     "caption": "ZALA Lancet at IDEX 2025",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "Lancet",
+    "Lancets"
+   ]
+  },
+  {
+   "id": "molniya",
+   "name": "Molniya",
+   "aliases": [
+    "Molniya-2",
+    "Молния",
+    "Блискавка"
+   ],
+   "family": "FPV and short-range strike drones",
+   "category": "drone",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "2025 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "guidance": [
+     {
+      "value": "Operator-flown (FPV-style); components catalogued from recovered drones",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Molniya",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-molniya",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Electronic warfare",
+    "Interceptor drones",
+    "Small-arms fire"
+   ],
+   "summary": "A cheap, fixed-wing Russian strike drone flown like an FPV, used to hit targets tens of kilometres behind the front. Ukraine's military intelligence has catalogued its parts. Specifications vary between versions and have not been officially published.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [],
+   "aliases_case_sensitive": [
+    "Molniya"
+   ]
+  },
+  {
+   "id": "fpv-drones",
+   "name": "FPV drones (incl. fibre-optic)",
+   "aliases": [
+    "fibre-optic FPV",
+    "fiber-optic FPV",
+    "fibre-optic drones",
+    "fiber-optic drones",
+    "fibre-optic drone",
+    "fiber-optic drone",
+    "FPV drones",
+    "FPV drone",
+    "оптоволоконный дрон"
+   ],
+   "family": "FPV and short-range strike drones",
+   "category": "drone",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    },
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Russia and Ukraine (many makers)",
+   "first_combat_use": "2024 (Ukraine; Kursk Oblast)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "up to 42",
+      "unit": "km",
+      "claimant_group": "russia_milblogger",
+      "claimant": "Russian developer claims, via WWW1.ru",
+      "source_name": "WWW1.ru: fibre-optic drone \"Knyaz Vandal\" versions up to 42 km",
+      "url": "https://www1.ru/en/news/2026/08/15/428247-optovolokonnyi-dron-kniaz-vandal-polucil-versii-s-dalnostiu-do-42-km-lineika-modifikacii-rassiriaetsia.html",
+      "date": "2026-08-15",
+      "accessed": "2026-12-09",
+      "confidence": "low",
+      "note": "Russian developer claim for longest Knyaz Vandal version"
+     },
+     {
+      "value": "tens of km (spool length)",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Ministry of Defence of Ukraine",
+      "source_name": "Ukraine MoD: fibre-optic drones Khyzhak REBOFF",
+      "url": "https://mod.gov.ua/en/news/resistant-to-enemy-ew-ukrainian-fiber-optic-controlled-drones-khyzhak-reboff",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "Ukrainian MoD on Khyzhak REBOFF fibre-optic drones"
+     }
+    ],
+    "guidance": [
+     {
+      "value": "Wire-guided by optical fibre; immune to radio jamming",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Ministry of Defence of Ukraine",
+      "source_name": "Ukraine MoD: fibre-optic drones Khyzhak REBOFF",
+      "url": "https://mod.gov.ua/en/news/resistant-to-enemy-ew-ukrainian-fiber-optic-controlled-drones-khyzhak-reboff",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Shotguns and small arms",
+    "Nets over roads",
+    "Hitting the operator or the fibre"
+   ],
+   "summary": "Cheap first-person-view attack drones flown by an operator watching a live video feed. They cause a large share of front-line casualties on both sides. Fibre-optic versions trail a thin cable instead of using a radio link, so jamming can't cut them off; the spool length sets their range.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/fpv-drones.webp",
+     "thumb": "img/fpv-drones-480.webp",
+     "width": 1200,
+     "height": 800,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "АрміяІнформ",
+     "source_url": "https://commons.wikimedia.org/wiki/File:UA_fiber-optic_FPV_drone_02.webp",
+     "caption": "Ukrainian FPV drone with fiber-optic communication channel",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "FPV",
+    "FPVs"
+   ]
+  },
+  {
+   "id": "iskander-m",
+   "name": "Iskander-M (9M723)",
+   "aliases": [
+    "Iskander-M",
+    "Iskander M",
+    "9M723",
+    "Искандер-М",
+    "Іскандер-М",
+    "Iskander missiles"
+   ],
+   "family": "Iskander",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (KBM)",
+   "first_combat_use": "2008 (Georgia, reported); 2022 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "400–500",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Iskander (SS-26)",
+      "url": "https://missilethreat.csis.org/missile/ss-26-2/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "480–700",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Iskander (SS-26)",
+      "url": "https://missilethreat.csis.org/missile/ss-26-2/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "7.3",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Iskander (SS-26)",
+      "url": "https://missilethreat.csis.org/missile/ss-26-2/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "weight": [
+     {
+      "value": "3,800–4,020",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Iskander (SS-26)",
+      "url": "https://missilethreat.csis.org/missile/ss-26-2/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "9P78-1 road-mobile launcher (two missiles)",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Iskander (SS-26)",
+      "url": "https://missilethreat.csis.org/missile/ss-26-2/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Patriot PAC-3",
+    "SAMP/T",
+    "Decoys and dispersal of targets"
+   ],
+   "summary": "A road-mobile short-range ballistic missile with a manoeuvring flight path. Russia fires it at Ukrainian cities, airfields and air-defence sites; Ukraine reports some North Korean-made KN-23 missiles alongside it. The S-400's 48N6 missile is sometimes counted with it in Ukrainian Air Force reports.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/iskander-m.webp",
+     "thumb": "img/iskander-m-480.webp",
+     "width": 1024,
+     "height": 768,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "credit": "Boevaya mashina",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Iskander_demo_Army-2016.jpg",
+     "caption": "A launcher 9P78-1 of Russian missile system 9K720 Iskander in foreground and a transloader 9T250 in the background shown at Alabino training ground during military technical forum ARMY-2016.",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "Iskander",
+    "Iskanders"
+   ]
+  },
+  {
+   "id": "iskander-k",
+   "name": "Iskander-K (9M727 / 9M728 cruise missile)",
+   "aliases": [
+    "Iskander-K",
+    "Iskander K",
+    "9M727",
+    "9M728",
+    "Искандер-К",
+    "Іскандер-К"
+   ],
+   "family": "Iskander",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (Novator)",
+   "first_combat_use": "2022 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "500",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: 9M727 (Iskander-K)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-iskander-k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "HUR: 9M727"
+     },
+     {
+      "value": "2,500",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: 9M729 (SSC-8)",
+      "url": "https://missilethreat.csis.org/missile/ssc-8-novator-9m729/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "low",
+      "note": "CSIS: the longer 9M729 (SSC-8) variant"
+     }
+    ],
+    "payload": [
+     {
+      "value": "450",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: 9M727 (Iskander-K)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-iskander-k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "speed": [
+     {
+      "value": "800–900 (cruise)",
+      "unit": "km/h",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: 9M727 (Iskander-K)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-iskander-k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "6.02",
+      "unit": "m",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: 9M727 (Iskander-K)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-iskander-k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "weight": [
+     {
+      "value": "up to 1,500",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: 9M727 (Iskander-K)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-iskander-k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "guidance": [
+     {
+      "value": "Inertial plus SN-99 satellite navigation; flies at 50–150 m",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: 9M727 (Iskander-K)",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-iskander-k",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Fighter aircraft",
+    "Patriot, NASAMS, IRIS-T",
+    "Mobile fire groups (low altitude)"
+   ],
+   "summary": "The cruise-missile option for the Iskander launcher. It flies low and slow compared with the ballistic Iskander-M. The related, longer 9M729 caused the collapse of the INF Treaty.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/iskander-k.webp",
+     "thumb": "img/iskander-k-480.webp",
+     "width": 1024,
+     "height": 768,
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "credit": "Boevaya mashina",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Iskander-K_TEL_Army-2022.jpg",
+     "caption": "Russian Armed Forces Iskander-K TEL 9P78-1 raising two containers for 9M728 missiles, military-technical forum Army-2022, Alabino range, Moscow region, Russia",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "kh-101",
+   "name": "Kh-101",
+   "aliases": [
+    "Kh-101",
+    "Kh 101",
+    "Х-101",
+    "X-101"
+   ],
+   "family": "Raduga air-launched cruise missiles",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (MKB Raduga)",
+   "first_combat_use": "2015 (Syria); 2022 (Ukraine)",
+   "theaters": [
+    "ukraine",
+    "europe"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "2,500–2,800",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kh-101 / Kh-102",
+      "url": "https://missilethreat.csis.org/missile/kh-101-kh-102/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "450",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kh-101 / Kh-102",
+      "url": "https://missilethreat.csis.org/missile/kh-101-kh-102/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "7.45",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kh-101 / Kh-102",
+      "url": "https://missilethreat.csis.org/missile/kh-101-kh-102/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "Tu-160, Tu-95MS, Tu-22M3/5",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kh-101 / Kh-102",
+      "url": "https://missilethreat.csis.org/missile/kh-101-kh-102/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ],
+    "guidance": [
+     {
+      "value": "Satellite navigation (SN-99) and Otblesk-U opto-electronic guidance; TRDD-50A turbofan",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: Kh-101",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-kh-101",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "components per HUR War&Sanctions page for Kh-101"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Fighter aircraft",
+    "Patriot, NASAMS, IRIS-T",
+    "Mobile fire groups"
+   ],
+   "summary": "Russia's main long-range air-launched cruise missile, fired from Tu-95MS and Tu-160 strategic bombers. In late November 2026 three Kh-101s came down in south-eastern Poland, which led to the NATO debate on shooting down missiles over Ukraine.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/kh-101.webp",
+     "thumb": "img/kh-101-480.webp",
+     "width": 1200,
+     "height": 900,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Командування Повітряних Сил ЗСУ / Air Force Command of Ukrainian Armed Forces (license)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Russian_Kh-101_missile_shot_in_Vinnytsia_Oblast,_2023-01-26_(03).jpg",
+     "caption": "Russian Kh-101 cruise missile, shot in Vinnytsia Oblast of Ukraine on 26 January 2023.",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "kh-22-kh-32",
+   "name": "Kh-22 / Kh-32",
+   "aliases": [
+    "Kh-22",
+    "Kh-32",
+    "Kh-22/32",
+    "Х-22",
+    "Х-32"
+   ],
+   "family": "Raduga air-launched cruise missiles",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Soviet Union / Russia (MKB Raduga)",
+   "first_combat_use": "2022 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "up to 1,000",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "Kyiv Independent (citing Ukrainian Air Force and analysts)",
+      "source_name": "Kyiv Independent: Russia steps up attacks with Kh-32 missiles",
+      "url": "https://kyivindependent.com/ukraine-intercepts-nine-kh-32-missiles-what-do-we-know-about-them/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "Kh-32; reporting citing Ukrainian Air Force and analysts"
+     }
+    ],
+    "speed": [
+     {
+      "value": "about Mach 4",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "Kyiv Independent (citing Ukrainian Air Force and analysts)",
+      "source_name": "Kyiv Independent: Russia steps up attacks with Kh-32 missiles",
+      "url": "https://kyivindependent.com/ukraine-intercepts-nine-kh-32-missiles-what-do-we-know-about-them/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "Tu-22M3 bomber",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "Kyiv Independent (citing Ukrainian Air Force and analysts)",
+      "source_name": "Kyiv Independent: Russia steps up attacks with Kh-32 missiles",
+      "url": "https://kyivindependent.com/ukraine-intercepts-nine-kh-32-missiles-what-do-we-know-about-them/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Patriot",
+    "SAMP/T"
+   ],
+   "summary": "A heavy, fast Soviet-era anti-ship missile launched from Tu-22M3 bombers and now used against ground targets; the Kh-32 is the modernised version. Its high, steep dive makes it hard to intercept.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/kh-22-kh-32.webp",
+     "thumb": "img/kh-22-kh-32-480.webp",
+     "width": 1200,
+     "height": 720,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "George Chernilevsky",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Kh-22NA_Kyiv_Museum_2018_G1.jpg",
+     "caption": "Long-range cruise missile Kh-22NA (AS-4 Kitchen) at Ukraine State Aviation Museum.",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "kh-59-kh-69",
+   "name": "Kh-59 / Kh-69",
+   "aliases": [
+    "Kh-59",
+    "Kh-59M2",
+    "Kh-69",
+    "Х-59",
+    "Х-69"
+   ],
+   "family": "Raduga air-launched cruise missiles",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (MKB Raduga)",
+   "first_combat_use": "2022 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "launched from about 400",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "ISW, via Kyiv Independent",
+      "source_name": "Kyiv Independent: ISW says Russia deploying new Kh-69 cruise missile",
+      "url": "https://kyivindependent.com/isw-russia-deploying-new-kh-69-cruise-missile-in-escalating-attacks-on-ukraine/",
+      "date": "2024-04-12",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "ISW: Kh-69 launches from roughly 400 km from targets"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "Su-34, Su-35",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "ISW, via Kyiv Independent",
+      "source_name": "Kyiv Independent: ISW says Russia deploying new Kh-69 cruise missile",
+      "url": "https://kyivindependent.com/isw-russia-deploying-new-kh-69-cruise-missile-in-escalating-attacks-on-ukraine/",
+      "date": "2024-04-12",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Patriot, NASAMS, IRIS-T",
+    "Fighter aircraft"
+   ],
+   "summary": "Tactical air-launched cruise missiles fired by Su-34 and Su-35 jets. The newer Kh-69 has a longer range than its predecessor.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/kh-59-kh-69.webp",
+     "thumb": "img/kh-59-kh-69-480.webp",
+     "width": 1200,
+     "height": 800,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "State Emergency Service of Ukraine",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Russian_missile_Kh-59,_found_in_Kharkiv,_2024-12-26_(01).webp",
+     "caption": "Removing of Russian aircraft missile Kh-59 from the territory of a private house in Kharkiv.",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "kalibr",
+   "name": "Kalibr (3M-14)",
+   "aliases": [
+    "Kalibr",
+    "Kalibrs",
+    "3M-14",
+    "Калибр",
+    "Калібр"
+   ],
+   "family": "Kalibr",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (Novator)",
+   "first_combat_use": "2015 (Syria); 2022 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,500–2,500",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kalibr (SS-N-30A)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-30a/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "450",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kalibr (SS-N-30A)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-30a/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "6.2",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kalibr (SS-N-30A)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-30a/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "Surface ships and submarines",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kalibr (SS-N-30A)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-30a/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Fighter aircraft",
+    "Patriot, NASAMS, IRIS-T",
+    "Strikes on launch ships"
+   ],
+   "summary": "A sea-launched land-attack cruise missile fired from Black Sea Fleet ships and submarines and from the Caspian Sea.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/kalibr.webp",
+     "thumb": "img/kalibr-480.webp",
+     "width": 1200,
+     "height": 675,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Still image from video :File:Из акватории Каспийского моря по террористам в Сирии нанесен удар 18-ю крылатыми ракетами Калибр-НК.ogv (at 01:47)",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%BF%D1%83%D1%81%D0%BA_%D0%9A%D0%B0%D0%BB%D0%B8%D0%B1%D1%80%D0%BE%D0%B2_%D0%B8%D0%B7_%D0%9A%D0%B0%D1%81%D0%BF%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D1%80%D1%8F.jpg",
+     "caption": "Запуск Калибров из Каспийского моря",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "kinzhal",
+   "name": "Kh-47M2 Kinzhal",
+   "aliases": [
+    "Kinzhal",
+    "Kh-47M2",
+    "Кинжал",
+    "Кинджал"
+   ],
+   "family": "Air-launched ballistic missiles",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "2022 (Ukraine, March 2022)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "over 2,000",
+      "unit": "km",
+      "claimant_group": "russia_official",
+      "claimant": "President Putin",
+      "source_name": "Kremlin: Presidential Address to the Federal Assembly, 1 Mar 2018",
+      "url": "http://en.kremlin.ru/events/president/news/56957",
+      "date": "2018-03-01",
+      "accessed": "2026-12-09",
+      "confidence": "low",
+      "note": "Putin, March 2018"
+     },
+     {
+      "value": "1,500–2,000",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kh-47M2 Kinzhal",
+      "url": "https://missilethreat.csis.org/missile/kinzhal/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "speed": [
+     {
+      "value": "Mach 10 (\"10 times faster than the speed of sound\")",
+      "unit": "",
+      "claimant_group": "russia_official",
+      "claimant": "President Putin",
+      "source_name": "Kremlin: Presidential Address to the Federal Assembly, 1 Mar 2018",
+      "url": "http://en.kremlin.ru/events/president/news/56957",
+      "date": "2018-03-01",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     },
+     {
+      "value": "accelerates to Mach 4, may reach Mach 10",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kh-47M2 Kinzhal",
+      "url": "https://missilethreat.csis.org/missile/kinzhal/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "480",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kh-47M2 Kinzhal",
+      "url": "https://missilethreat.csis.org/missile/kinzhal/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "8.0",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kh-47M2 Kinzhal",
+      "url": "https://missilethreat.csis.org/missile/kinzhal/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "Modified MiG-31 (MiG-31K)",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kh-47M2 Kinzhal",
+      "url": "https://missilethreat.csis.org/missile/kinzhal/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Patriot PAC-3 (claimed intercepts)",
+    "Tracking MiG-31K take-offs for warnings"
+   ],
+   "summary": "An air-launched ballistic missile carried by modified MiG-31K jets and described by Russia as hypersonic. Russia says it can't be intercepted; Ukraine says Patriot batteries have shot it down since May 2023.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/kinzhal.webp",
+     "thumb": "img/kinzhal-480.webp",
+     "width": 1200,
+     "height": 643,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "credit": "Администрация Президента России",
+     "source_url": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%93-31_%D1%81_%D0%B3%D0%B8%D0%BF%D0%B5%D1%80%D0%B7%D0%B2%D1%83%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9_%D1%80%D0%B0%D0%BA%D0%B5%D1%82%D0%BE%D0%B9_%C2%AB%D0%9A%D0%B8%D0%BD%D0%B6%D0%B0%D0%BB%C2%BB.jpg",
+     "caption": "Russian air-launched hypersonic missile called Dagger (Kinzhal) placed on the aircraft carrier MiG-31",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "zircon",
+   "name": "3M22 Zircon (Tsirkon)",
+   "aliases": [
+    "Zircon",
+    "Tsirkon",
+    "3M22",
+    "Циркон"
+   ],
+   "family": "Hypersonic cruise missiles",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (NPO Mashinostroyeniya)",
+   "first_combat_use": "2024 (Ukraine, February 2024 per Ukrainian officials)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "over 1,000",
+      "unit": "km",
+      "claimant_group": "russia_official",
+      "claimant": "Defence Minister Shoigu",
+      "source_name": "Kremlin: Frigate Admiral Gorshkov started combat duty, 4 Jan 2023",
+      "url": "http://en.kremlin.ru/events/president/news/70325",
+      "date": "2023-01-04",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     }
+    ],
+    "speed": [
+     {
+      "value": "exceeds Mach 9",
+      "unit": "",
+      "claimant_group": "russia_official",
+      "claimant": "Defence Minister Shoigu",
+      "source_name": "Kremlin: Frigate Admiral Gorshkov started combat duty, 4 Jan 2023",
+      "url": "http://en.kremlin.ru/events/president/news/70325",
+      "date": "2023-01-04",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "Frigates such as Admiral Gorshkov; coastal launchers",
+      "unit": "",
+      "claimant_group": "russia_official",
+      "claimant": "Defence Minister Shoigu",
+      "source_name": "Kremlin: Frigate Admiral Gorshkov started combat duty, 4 Jan 2023",
+      "url": "http://en.kremlin.ru/events/president/news/70325",
+      "date": "2023-01-04",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Patriot (Ukrainian claims)"
+   ],
+   "summary": "A ship- and ground-launched missile Russia calls hypersonic. Ukraine's Air Force has listed it among ballistic and cruise missiles fired in combined attacks, including the attack into December 9, 2026.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/zircon.webp",
+     "thumb": "img/zircon-480.webp",
+     "width": 1157,
+     "height": 1152,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Минобороны РФ",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Zirkon_03.12.2024.jpg",
+     "caption": "Пуск ракеты Циркон",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "oreshnik",
+   "name": "Oreshnik",
+   "aliases": [
+    "Oreshnik",
+    "Орешник",
+    "Орєшнік"
+   ],
+   "family": "Intermediate-range ballistic missiles",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "2024 (Ukraine, Dnipro, 21 Nov 2024)",
+   "theaters": [
+    "ukraine",
+    "europe"
+   ],
+   "specs": {
+    "speed": [
+     {
+      "value": "Mach 10 (2.5–3 km/s)",
+      "unit": "",
+      "claimant_group": "russia_official",
+      "claimant": "President Putin",
+      "source_name": "Kremlin: Statement by the President, 21 Nov 2024",
+      "url": "http://en.kremlin.ru/events/president/news/75614",
+      "date": "2024-11-21",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     }
+    ],
+    "range": [
+     {
+      "value": "3,500–5,470",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Oreshnik",
+      "url": "https://missilethreat.csis.org/missile/oreshnik/",
+      "date": "2026-01-12",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "single warhead or MIRV",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Oreshnik",
+      "url": "https://missilethreat.csis.org/missile/oreshnik/",
+      "date": "2026-01-12",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "No interceptor publicly credited"
+   ],
+   "summary": "An intermediate-range ballistic missile with multiple warheads that Russia first fired at Dnipro in November 2024. Analysts link it to the RS-26 Rubezh design.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "kab-umpk",
+   "name": "KAB / UMPK glide bombs",
+   "aliases": [
+    "glide bombs",
+    "glide bomb",
+    "guided aerial bombs",
+    "guided bombs",
+    "UMPK",
+    "FAB-500",
+    "FAB-1500",
+    "FAB-3000",
+    "КАБ",
+    "УМПК"
+   ],
+   "family": "Guided and glide bombs",
+   "category": "glide bomb",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (Tactical Missiles Corporation and others)",
+   "first_combat_use": "2023 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "up to about 70",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "Ukrainian Air Force spokesman Yurii Ihnat",
+      "source_name": "Censor.NET: Ihnat on countering KAB glide bombs",
+      "url": "https://censor.net/en/news/3451884/f16_will_be_best_way_to_counter_russian_guided_bombs_air_force",
+      "date": "2023-11-01",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "guidance": [
+     {
+      "value": "Kometa jam-resistant satellite navigation plus inertial unit",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine, War&Sanctions: FAB-500T with UMPK-PD",
+      "url": "https://war-sanctions.gur.gov.ua/en/page-umpk-pd",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "UMPK-PD extended-range kit"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "Su-34, Su-35",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Ukrainian Air Force spokesman Yurii Ihnat",
+      "source_name": "Censor.NET: Ihnat on countering KAB glide bombs",
+      "url": "https://censor.net/en/news/3451884/f16_will_be_best_way_to_counter_russian_guided_bombs_air_force",
+      "date": "2023-11-01",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "F-16 and other fighters to push carriers back",
+    "Long-range strikes on airfields",
+    "Patriot against carrier aircraft"
+   ],
+   "summary": "Unguided Soviet-era FAB bombs fitted with a UMPK kit of pop-out wings and satellite guidance, released from Su-34 and Su-35 jets outside the range of most Ukrainian air defences. They are among Russia's most-used weapons against front-line towns.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/kab-umpk.webp",
+     "thumb": "img/kab-umpk-480.webp",
+     "width": 1200,
+     "height": 675,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Ministry of Defence of the Russian Federation",
+     "source_url": "https://commons.wikimedia.org/wiki/File:FAB-500T_with_a_UMPK_kit.png",
+     "caption": "FAB-500T with a UMPK kit under the wing of a Su-34",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "KAB",
+    "KABs"
+   ]
+  },
+  {
+   "id": "s-400",
+   "name": "S-400 Triumf",
+   "aliases": [
+    "S-400",
+    "S 400",
+    "С-400",
+    "S-400 Triumf"
+   ],
+   "family": "S-300 / S-400",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (Almaz-Antey)",
+   "first_combat_use": "2022 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "250–400 (60 ABM)",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: S-400 Triumf",
+      "url": "https://missilethreat.csis.org/defsys/s-400-triumf/",
+      "date": "2021-07-06",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     },
+     {
+      "value": "380 aerodynamic / 60 ballistic",
+      "unit": "km",
+      "claimant_group": "russia_official",
+      "claimant": "Rosoboronexport (state arms exporter)",
+      "source_name": "Rosoboronexport: S-400 Triumph",
+      "url": "https://www.roe.ru/production/protivovozdushnaya-oborona/zenitnye-raketnye-kompleksy-i-ustanovki/zenitnye-raketnye-sistemy-dalnego-deystviya/s-400/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "state exporter"
+     }
+    ],
+    "payload": [
+     {
+      "value": "143 kg HE-fragmentation (48N6)",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: S-400 Triumf",
+      "url": "https://missilethreat.csis.org/defsys/s-400-triumf/",
+      "date": "2021-07-06",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Long-range drones and ATACMS strikes",
+    "Anti-radiation missiles"
+   ],
+   "summary": "Russia's main long-range air-defence system. Its missiles are also fired at ground targets in Ukraine, which Ukraine's Air Force lists with Iskander ballistic missiles.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/s-400.webp",
+     "thumb": "img/s-400-480.webp",
+     "width": 1200,
+     "height": 800,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "credit": "Mike1979 Russia",
+     "source_url": "https://commons.wikimedia.org/wiki/File:51P6_launcher_S-400_Triumf_Army-2022_2022-08-20_2416.jpg",
+     "caption": "Пусковая установка 51П6 на шасси МЗКТ-7930 комплекса С-400 Триумф.",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "mig-31k",
+   "name": "MiG-31K (Kinzhal carrier)",
+   "aliases": [
+    "MiG-31K",
+    "MiG-31",
+    "МиГ-31"
+   ],
+   "family": "Combat aircraft",
+   "category": "aircraft",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Soviet Union / Russia (Mikoyan)",
+   "first_combat_use": "2022 (Ukraine, as Kinzhal carrier)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "launch_platform": [
+     {
+      "value": "Carries one Kh-47M2 Kinzhal",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Kh-47M2 Kinzhal",
+      "url": "https://missilethreat.csis.org/missile/kinzhal/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Strikes on airfields"
+   ],
+   "summary": "A modified MiG-31 interceptor that carries the Kinzhal missile. Its take-offs from Russian or Belarusian airfields trigger nationwide air-raid alerts in Ukraine.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/mig-31k.webp",
+     "thumb": "img/mig-31k-480.webp",
+     "width": 1200,
+     "height": 800,
+     "license": "CC BY-SA 3.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+     "credit": "Boevaya mashina",
+     "source_url": "https://commons.wikimedia.org/wiki/File:MiG-31K_RF-92462_Army-2022.jpg",
+     "caption": "Russian Air Force MiG-31K, blue 36, registration RF-92462 on static display at military-technical forum Army-2022, Kubinka Air Base, Moscow region, Russian Federation",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "patriot",
+   "name": "Patriot (PAC-2 / PAC-3 MSE)",
+   "aliases": [
+    "PAC-3",
+    "PAC-3 MSE",
+    "PAC-2",
+    "MIM-104"
+   ],
+   "family": "Long-range air defence",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    },
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    },
+    {
+     "side": "israel",
+     "label": "Israel"
+    }
+   ],
+   "origin": "United States (Raytheon system; Lockheed Martin PAC-3 MSE)",
+   "first_combat_use": "1991 (Gulf War); 2023 (Ukraine)",
+   "theaters": [
+    "ukraine",
+    "europe",
+    "middle_east"
+   ],
+   "specs": {
+    "guidance": [
+     {
+      "value": "Hit-to-kill; two-pulse solid rocket motor increases altitude and range (no figures published)",
+      "unit": "",
+      "claimant_group": "western_official",
+      "claimant": "Lockheed Martin (manufacturer)",
+      "source_name": "Lockheed Martin: PAC-3 MSE fast facts",
+      "url": "https://www.lockheedmartin.com/content/dam/lockheed-martin/mfc/documents/business-area-landing/26-01176-IAMD-PAC-3-MSE-Fast-Facts.pdf",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "The US-made long-range air- and missile-defence system that is Ukraine's main defence against ballistic missiles. Supplies of PAC-3 interceptors are a recurring issue in the reports; Sweden's first Patriot mission abroad now protects NATO's Rzeszów hub in Poland.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/patriot.webp",
+     "thumb": "img/patriot-480.webp",
+     "width": 1200,
+     "height": 803,
+     "license": "Public domain",
+     "license_url": "",
+     "credit": "U.S. Air Force photo/Tech. Sgt. Denise Johnson",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Patriot_PAC_3_launchers.jpg",
+     "caption": "Patriot PAC-2 and PAC-3 launchers stand ready for their new mission Jan. 2 at an air base in Southwest Asia. More than a dozen Soldiers deployed to the Air Force base to prepare the Patriot equipment ",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "Patriot",
+    "Patriots"
+   ]
+  },
+  {
+   "id": "iris-t-slm",
+   "name": "IRIS-T SLM",
+   "aliases": [
+    "IRIS-T",
+    "IRIS-T SLM",
+    "IRIS T"
+   ],
+   "family": "Medium-range air defence",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    },
+    {
+     "side": "us_nato",
+     "label": "Germany and other NATO states"
+    }
+   ],
+   "origin": "Germany (Diehl Defence)",
+   "first_combat_use": "2022 (Ukraine)",
+   "theaters": [
+    "ukraine",
+    "europe"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "40",
+      "unit": "km",
+      "claimant_group": "western_official",
+      "claimant": "Diehl Defence (manufacturer)",
+      "source_name": "Diehl Defence: IRIS-T SLM",
+      "url": "https://new.diehl.com/defence/en/products/air-defence-systems/iris-t-slm",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "altitude": [
+     {
+      "value": "20",
+      "unit": "km",
+      "claimant_group": "western_official",
+      "claimant": "Diehl Defence (manufacturer)",
+      "source_name": "Diehl Defence: IRIS-T SLM",
+      "url": "https://new.diehl.com/defence/en/products/air-defence-systems/iris-t-slm",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A German medium-range air-defence system that Ukraine uses against cruise missiles and drones. Germany said in December 2026 it would rush more missiles to Ukraine from its own stocks.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/iris-t-slm.webp",
+     "thumb": "img/iris-t-slm-480.webp",
+     "width": 1200,
+     "height": 675,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Air Command West of the UAF",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Iris-t_slm_ukr_af.jpg",
+     "caption": "German made IRIS-T SLM in service with the Ukrainian Air Force",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "nasams",
+   "name": "NASAMS",
+   "aliases": [],
+   "family": "Medium-range air defence",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    },
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    }
+   ],
+   "origin": "Norway / United States (Kongsberg, RTX)",
+   "first_combat_use": "2022 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "AMRAAM-ER: +50% range, +70% altitude vs AMRAAM C7 (no absolute figures)",
+      "unit": "",
+      "claimant_group": "western_official",
+      "claimant": "Kongsberg (manufacturer)",
+      "source_name": "Kongsberg: Raytheon family of missiles for NASAMS",
+      "url": "https://www.kongsberg.com/what-we-do/defence-and-security/integrated-air-and-missile-defence/raytheon-missiles/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A Norwegian-American medium-range system that fires AIM-120 AMRAAM missiles from ground launchers. It protects Kyiv and other cities against cruise missiles and drones.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/nasams.webp",
+     "thumb": "img/nasams-480.webp",
+     "width": 830,
+     "height": 553,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "credit": "Defencie Nederlands",
+     "source_url": "https://commons.wikimedia.org/wiki/File:NASAMS_launcher_Mk2_in_Ductch_service.jpg",
+     "caption": "NASAMS launcher Mk2 in Ductch service",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "NASAMS"
+   ]
+  },
+  {
+   "id": "samp-t",
+   "name": "SAMP/T (incl. SAMP/T NG)",
+   "aliases": [
+    "SAMP/T",
+    "SAMP/T NG",
+    "SAMP-T",
+    "Aster 30"
+   ],
+   "family": "Long-range air defence",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    },
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    }
+   ],
+   "origin": "France / Italy (Eurosam: MBDA and Thales)",
+   "first_combat_use": "2023 (Ukraine)",
+   "theaters": [
+    "ukraine",
+    "europe"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "class 150 (Aster 30 B1NT)",
+      "unit": "km",
+      "claimant_group": "western_official",
+      "claimant": "MBDA (manufacturer)",
+      "source_name": "MBDA: ASTER SAMP/T NG datasheet",
+      "url": "https://www.mbda-systems.com/sites/mbda/files/2024-08/2023%20ASTER%20SAMPT%20NG%20datasheet_0.pdf",
+      "date": "2024-08-01",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "speed": [
+     {
+      "value": "up to Mach 4.5 (Aster 30)",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: SAMP/T",
+      "url": "https://missilethreat.csis.org/defsys/samp-t/",
+      "date": "2021-07-15",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A Franco-Italian long-range air-defence system firing Aster 30 missiles, used by Ukraine against ballistic and cruise missiles. An EU loan in December 2026 covers the new-generation SAMP/T NG.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/samp-t.webp",
+     "thumb": "img/samp-t-480.webp",
+     "width": 1000,
+     "height": 714,
+     "license": "Public domain",
+     "license_url": "",
+     "credit": "Tech. Sgt. Isaac Garden",
+     "source_url": "https://commons.wikimedia.org/wiki/File:SAMP-T_launcher_Italian_Army_Ali_Al_Salem_Airbase,_Kuwait_(2).webp",
+     "caption": "SAMP-T launcher Italian Army Ali Al Salem Airbase, Kuwait",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "piorun",
+   "name": "Piorun",
+   "aliases": [
+    "Piorun",
+    "Piorun MANPADS"
+   ],
+   "family": "Short-range air defence",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    },
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    }
+   ],
+   "origin": "Poland (MESKO)",
+   "first_combat_use": "2022 (Ukraine)",
+   "theaters": [
+    "ukraine",
+    "europe"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "0.4–6.5",
+      "unit": "km",
+      "claimant_group": "western_official",
+      "claimant": "MESKO (Polish state-owned manufacturer)",
+      "source_name": "MESKO: PIORUN MANPADS",
+      "url": "https://www.mesko.com.pl/en/product/piorun-manpads",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "altitude": [
+     {
+      "value": "0.01–4",
+      "unit": "km",
+      "claimant_group": "western_official",
+      "claimant": "MESKO (Polish state-owned manufacturer)",
+      "source_name": "MESKO: PIORUN MANPADS",
+      "url": "https://www.mesko.com.pl/en/product/piorun-manpads",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A Polish shoulder-fired anti-aircraft missile (MANPADS) used by Ukraine against helicopters, drones and cruise missiles.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/piorun.webp",
+     "thumb": "img/piorun-480.webp",
+     "width": 1200,
+     "height": 332,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "credit": "Michał Derela",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Piorun_MSPO25.jpg",
+     "caption": "Piorun MANPADS",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "f-16",
+   "name": "F-16 Fighting Falcon",
+   "aliases": [
+    "F-16",
+    "F-16s",
+    "F-16 Fighting Falcon",
+    "Fighting Falcon"
+   ],
+   "family": "Combat aircraft",
+   "category": "aircraft",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    },
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    }
+   ],
+   "origin": "United States (General Dynamics / Lockheed Martin)",
+   "first_combat_use": "1981 (Israel, Operation Opera); 2024 (Ukraine)",
+   "theaters": [
+    "ukraine",
+    "middle_east",
+    "europe"
+   ],
+   "specs": {
+    "speed": [
+     {
+      "value": "1,500 mph (Mach 2 at altitude)",
+      "unit": "",
+      "claimant_group": "western_official",
+      "claimant": "U.S. Air Force",
+      "source_name": "U.S. Air Force fact sheet: F-16 Fighting Falcon",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104505/f-16-fighting-falcon/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ],
+    "range": [
+     {
+      "value": "more than 2,002 (ferry)",
+      "unit": "miles",
+      "claimant_group": "western_official",
+      "claimant": "U.S. Air Force",
+      "source_name": "U.S. Air Force fact sheet: F-16 Fighting Falcon",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104505/f-16-fighting-falcon/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A US-designed multi-role fighter donated to Ukraine by European countries. Ukraine uses it mainly to shoot down cruise missiles and drones; President Zelensky has asked partners to use their own aircraft to intercept missiles over western Ukraine.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/f-16.webp",
+     "thumb": "img/f-16-480.webp",
+     "width": 1200,
+     "height": 797,
+     "license": "Public domain",
+     "license_url": "",
+     "credit": "TSgt Charles Vaughn",
+     "source_url": "https://commons.wikimedia.org/wiki/File:A_U.S._Air_Force_F-16_Fighting_Falcon_aircraft_taxis_at_Migorod_Air_Base,_Ukraine,_July_16,_2011,_during_Safe_Skies_2011_110716-F-VM449-102.jpg",
+     "caption": "A U.S. Air Force F-16 Fighting Falcon aircraft taxis at Migorod Air Base, Ukraine, July 16, 2011, during Safe Skies 2011. Safe Skies is a joint U.S., Ukraine and Polish exercise during which Air Natio",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "storm-shadow",
+   "name": "Storm Shadow / SCALP-EG",
+   "aliases": [
+    "Storm Shadow",
+    "Storm Shadows",
+    "SCALP",
+    "SCALP-EG"
+   ],
+   "family": "Long-range strike missiles",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    },
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    }
+   ],
+   "origin": "UK / France (MBDA)",
+   "first_combat_use": "2003 (Iraq); 2023 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "in excess of 250",
+      "unit": "km",
+      "claimant_group": "western_official",
+      "claimant": "MBDA (manufacturer)",
+      "source_name": "MBDA: Storm Shadow data sheet (2016)",
+      "url": "https://sldinfo.com/wp-content/uploads/2016/09/Storm-Shadow-Data-Sheet_Layout-1-1.pdf",
+      "date": "2016-09-01",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "export figure"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "An Anglo-French air-launched stealthy cruise missile, carried by Ukraine's Su-24 bombers, used against headquarters, ships and depots in occupied territory and Russia.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/storm-shadow.webp",
+     "thumb": "img/storm-shadow-480.webp",
+     "width": 1024,
+     "height": 768,
+     "license": "CC BY-SA 4.0",
+     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+     "credit": "Boevaya mashina",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Storm_Shadow_SCALP_Mockup_ILA_2018.jpg",
+     "caption": "MBDA Storm Shadow Scalp Demonstrator in black on static display at ILA 2018",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "atacms",
+   "name": "ATACMS",
+   "aliases": [
+    "MGM-140"
+   ],
+   "family": "Long-range strike missiles",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    },
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    }
+   ],
+   "origin": "United States (Lockheed Martin)",
+   "first_combat_use": "1991 (Gulf War); 2023 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "300 (max)",
+      "unit": "km",
+      "claimant_group": "western_official",
+      "claimant": "Lockheed Martin (manufacturer)",
+      "source_name": "Lockheed Martin: ATACMS",
+      "url": "https://www.lockheedmartin.com/en-us/products/army-tactical-missile-system.html",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     },
+     {
+      "value": "165 (Block 1) / 300 (Block 1A)",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: ATACMS",
+      "url": "https://missilethreat.csis.org/missile/atacms/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "160–560 kg; or 300–950 submunitions",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: ATACMS",
+      "url": "https://missilethreat.csis.org/missile/atacms/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "HIMARS (one missile) or M270 (two)",
+      "unit": "",
+      "claimant_group": "western_official",
+      "claimant": "Lockheed Martin (manufacturer)",
+      "source_name": "Lockheed Martin: HIMARS",
+      "url": "https://www.lockheedmartin.com/en-us/products/himars.html",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A US short-range ballistic missile fired from HIMARS and M270 launchers. Russia named ATACMS strikes in November 2024 as the reason for its first Oreshnik launch.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/atacms.webp",
+     "thumb": "img/atacms-480.webp",
+     "width": 576,
+     "height": 720,
+     "license": "Public domain",
+     "license_url": "",
+     "credit": "US Army employee",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Atacms_02.jpg",
+     "caption": "MGM-140 ATACMS",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "ATACMS"
+   ]
+  },
+  {
+   "id": "himars",
+   "name": "HIMARS (M142)",
+   "aliases": [
+    "M142",
+    "GMLRS"
+   ],
+   "family": "Rocket artillery",
+   "category": "artillery/rocket",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    },
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    }
+   ],
+   "origin": "United States (Lockheed Martin)",
+   "first_combat_use": "2022 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "GMLRS beyond 70; ATACMS up to 300",
+      "unit": "km",
+      "claimant_group": "western_official",
+      "claimant": "Lockheed Martin (manufacturer)",
+      "source_name": "Lockheed Martin: HIMARS",
+      "url": "https://www.lockheedmartin.com/en-us/products/himars.html",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A US wheeled rocket launcher that fires six GMLRS guided rockets or one ATACMS missile.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/himars.webp",
+     "thumb": "img/himars-480.webp",
+     "width": 1000,
+     "height": 750,
+     "license": "Public domain",
+     "license_url": "",
+     "credit": "U.S. Army photo",
+     "source_url": "https://commons.wikimedia.org/wiki/File:HIMARS_-_missile_launched.jpg",
+     "caption": "The High Mobility Artillery Rocket System fires the U.S. Army's new guided Multiple Launch Rocket System during testing at White Sands Missile Range.",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "HIMARS"
+   ]
+  },
+  {
+   "id": "neptune",
+   "name": "R-360 Neptune / Long Neptune",
+   "aliases": [
+    "R-360",
+    "Long Neptune",
+    "Нептун"
+   ],
+   "family": "Neptune",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Ukraine (Luch Design Bureau)",
+   "first_combat_use": "2022 (Ukraine; cruiser Moskva, April 2022)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,000 (Long Neptune)",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "President Zelensky, via Militarnyi",
+      "source_name": "Militarnyi: \"Long Neptune\" has reached range of 1000 km",
+      "url": "https://militarnyi.com/en/news/long-neptune-has-reached-range-of-1000-km/",
+      "date": "2025-03-15",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Russian air defence (Russia regularly claims Neptune shoot-downs)"
+   ],
+   "summary": "A Ukrainian cruise missile developed from the Soviet Kh-35, credited with sinking the cruiser Moskva in 2022. The extended-range 'Long Neptune' is used for land attack inside Russia.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/neptune.webp",
+     "thumb": "img/neptune-480.webp",
+     "width": 1200,
+     "height": 807,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Адміністрація Президента України.",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Neptune_cruise_missile_05.jpg",
+     "caption": "Neptune (cruise missile)",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "Neptune",
+    "Neptunes"
+   ]
+  },
+  {
+   "id": "flamingo",
+   "name": "FP-5 Flamingo",
+   "aliases": [
+    "FP-5",
+    "Фламінго"
+   ],
+   "family": "Fire Point long-range weapons",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Ukraine (Fire Point)",
+   "first_combat_use": "2025 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "up to 3,000",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "Fire Point (Ukrainian manufacturer)",
+      "source_name": "Fire Point: UAV system FP-5 Flamingo",
+      "url": "https://firepoint.technology/en/uav-system-fp-5flamingo/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "low",
+      "note": "manufacturer claim, not independently verified"
+     }
+    ],
+    "payload": [
+     {
+      "value": "1,200",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Fire Point (Ukrainian manufacturer)",
+      "source_name": "Fire Point: UAV system FP-5 Flamingo",
+      "url": "https://firepoint.technology/en/uav-system-fp-5flamingo/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "low",
+      "note": "current manufacturer page"
+     },
+     {
+      "value": "nearly 1,150",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Fire Point specification documents, via Janes",
+      "source_name": "Janes: Eurosatory 2026, Fire Point's FP-1, FP-2, FP-5",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/eurosatory-2026-fire-points-fp-1-fp-2-fp-5-uavs-used-in-near-daily-strikes-on-russia",
+      "date": "2026-06-19",
+      "accessed": "2026-12-09",
+      "confidence": "low",
+      "note": "June 2026 spec documents"
+     }
+    ],
+    "speed": [
+     {
+      "value": "950 max / 850–900 cruise",
+      "unit": "km/h",
+      "claimant_group": "ukraine_official",
+      "claimant": "Fire Point (Ukrainian manufacturer)",
+      "source_name": "Fire Point: UAV system FP-5 Flamingo",
+      "url": "https://firepoint.technology/en/uav-system-fp-5flamingo/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     }
+    ],
+    "wingspan": [
+     {
+      "value": "7",
+      "unit": "m",
+      "claimant_group": "ukraine_official",
+      "claimant": "Fire Point (Ukrainian manufacturer)",
+      "source_name": "Fire Point: UAV system FP-5 Flamingo",
+      "url": "https://firepoint.technology/en/uav-system-fp-5flamingo/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     },
+     {
+      "value": "approx. 6",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "GlobalSecurity.org",
+      "source_name": "GlobalSecurity.org: FP-5 Flamingo",
+      "url": "https://www.globalsecurity.org/military/world/ukraine/fp-5-flamingo.htm",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     }
+    ],
+    "weight": [
+     {
+      "value": "6,000 (max take-off)",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Fire Point (Ukrainian manufacturer)",
+      "source_name": "Fire Point: UAV system FP-5 Flamingo",
+      "url": "https://firepoint.technology/en/uav-system-fp-5flamingo/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Russian air defence"
+   ],
+   "summary": "A large Ukrainian ground-launched cruise missile with a very heavy warhead, used for strikes deep inside Russia. The maker's own public figures have changed over time.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/flamingo.webp",
+     "thumb": "img/flamingo-480.webp",
+     "width": 1042,
+     "height": 695,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "President of Ukraine",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Fp-5_flamingo_exhib.jpg",
+     "caption": "Flaminog being shown of in a video address President of Ukraine Volodymyr Zelenskyy on Arms Makers’ Day",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "Flamingo"
+   ]
+  },
+  {
+   "id": "liutyi",
+   "name": "An-196 Liutyi",
+   "aliases": [
+    "Liutyi",
+    "Lyutyi",
+    "An-196",
+    "Лютий"
+   ],
+   "family": "Ukrainian long-range strike drones",
+   "category": "drone",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Ukraine (Antonov / Ukroboronprom)",
+   "first_combat_use": "2024 (Russia)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,000 (design), later conditionally 1,200; 2,000 in other reporting",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "Drone Warfare (analyst site, citing Ukroboronprom)",
+      "source_name": "Drone Warfare: An-196 Liutyi research note",
+      "url": "https://drone-warfare.com/research/an-196-liutyi/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     }
+    ],
+    "payload": [
+     {
+      "value": "about 75",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "Drone Warfare (analyst site, citing Ukroboronprom)",
+      "source_name": "Drone Warfare: An-196 Liutyi research note",
+      "url": "https://drone-warfare.com/research/an-196-liutyi/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Russian air defence and electronic warfare"
+   ],
+   "summary": "A Ukrainian long-range one-way attack drone used against refineries and military sites in Russia. Published range figures vary widely.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/liutyi.webp",
+     "thumb": "img/liutyi-480.webp",
+     "width": 1200,
+     "height": 800,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Krzysztof Popławski",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ukrainian_Liutyi_long-range_strike_drone_at_MSPO_2026_in_Kielce.jpg",
+     "caption": "Ukrainian Liutyi long-range strike drone at MSPO 2026 in Kielce.",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "sting",
+   "name": "Sting interceptor drone",
+   "aliases": [
+    "Sting interceptor",
+    "Sting interceptors"
+   ],
+   "family": "Interceptor drones",
+   "category": "drone",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Ukraine (Wild Hornets)",
+   "first_combat_use": "2025 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "speed": [
+     {
+      "value": "315",
+      "unit": "km/h",
+      "claimant_group": "ukraine_milblogger",
+      "claimant": "Wild Hornets (volunteer developer), via The Defender",
+      "source_name": "The Defender: Wild Hornets' Sting interceptor hits 315 km/h",
+      "url": "https://thedefender.media/en/2025/08/dyki-shershni-showcased-sting-315-km-god/",
+      "date": "2025-08-01",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "developer test flight"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A cheap Ukrainian FPV-style interceptor drone built to ram Shahed and Gerbera drones. Interceptor drones are now a major part of Ukraine's defence against Shaheds.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/sting.webp",
+     "thumb": "img/sting-480.webp",
+     "width": 1200,
+     "height": 634,
+     "license": "CC0",
+     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+     "credit": "Bohdan Donchyk",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Sting_FPV.jpg",
+     "caption": "на фото зображений Безпілотний шахедоперехоплювач Sting копінаї Дикі Шерші, що стоїть у полі.",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "Sting"
+   ]
+  },
+  {
+   "id": "magura",
+   "name": "Magura V5 / V7",
+   "aliases": [
+    "Magura V5",
+    "Magura V7",
+    "Магура"
+   ],
+   "family": "Ukrainian naval drones",
+   "category": "naval drone",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Ukraine (Defence Intelligence of Ukraine / developers)",
+   "first_combat_use": "2023 (Black Sea)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "payload": [
+     {
+      "value": "320",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Developer specifications (Ukraine), via Militarnyi",
+      "source_name": "Militarnyi: MAGURA V5 marine drone developed in Ukraine",
+      "url": "https://militarnyi.com/en/news/magura-v5-marine-drone-developed-in-ukraine/",
+      "date": "2023-09-01",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "speed": [
+     {
+      "value": "42 (burst)",
+      "unit": "knots",
+      "claimant_group": "ukraine_official",
+      "claimant": "Developer specifications (Ukraine), via Militarnyi",
+      "source_name": "Militarnyi: MAGURA V5 marine drone developed in Ukraine",
+      "url": "https://militarnyi.com/en/news/magura-v5-marine-drone-developed-in-ukraine/",
+      "date": "2023-09-01",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "range": [
+     {
+      "value": "about 833 (450 nmi)",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "Developer specifications (Ukraine), via Militarnyi",
+      "source_name": "Militarnyi: MAGURA V5 marine drone developed in Ukraine",
+      "url": "https://militarnyi.com/en/news/magura-v5-marine-drone-developed-in-ukraine/",
+      "date": "2023-09-01",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Helicopters and small arms",
+    "Booms and barriers in harbours"
+   ],
+   "summary": "Ukrainian uncrewed attack boats used by military intelligence against Russian ships in the Black Sea; the V7 version has carried missiles to shoot at aircraft.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [],
+   "aliases_case_sensitive": [
+    "Magura"
+   ]
+  },
+  {
+   "id": "sea-baby",
+   "name": "Sea Baby",
+   "aliases": [
+    "Sea Baby"
+   ],
+   "family": "Ukrainian naval drones",
+   "category": "naval drone",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Ukraine (Security Service of Ukraine, SBU)",
+   "first_combat_use": "2023 (Black Sea; Crimean Bridge)",
+   "theaters": [
+    "ukraine",
+    "europe"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,500 (new generation; earlier 1,000)",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "Security Service of Ukraine (SBU), via Janes",
+      "source_name": "Janes: Ukraine unveils new generation of Sea Baby USVs",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/sea/ukraine-unveils-new-generation-of-sea-baby-usvs",
+      "date": "2025-10-30",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "up to 2,000 (earlier 850)",
+      "unit": "kg",
+      "claimant_group": "ukraine_official",
+      "claimant": "Security Service of Ukraine (SBU), via Janes",
+      "source_name": "Janes: Ukraine unveils new generation of Sea Baby USVs",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/sea/ukraine-unveils-new-generation-of-sea-baby-usvs",
+      "date": "2025-10-30",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Helicopters and small arms",
+    "Booms and barriers in harbours"
+   ],
+   "summary": "The SBU's uncrewed surface vessel, used against Russian warships and the Crimean Bridge. Russia has accused Ukraine of launching naval drones far from the Black Sea, which Ukraine and Albania deny.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/sea-baby.webp",
+     "thumb": "img/sea-baby-480.webp",
+     "width": 917,
+     "height": 917,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Пресцентр СБУ",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Ukrainian_marine_drones.jpg",
+     "caption": "Ukrainian unmanned marine vehicles. Security Service of Ukraine claims same drones attacked Crimean Bridge on 17 July 2023.",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "grad",
+   "name": "BM-21 Grad",
+   "aliases": [
+    "BM-21",
+    "Град"
+   ],
+   "family": "Rocket artillery",
+   "category": "artillery/rocket",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    },
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Soviet Union",
+   "first_combat_use": "1969 (Sino-Soviet border clashes)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "launch_platform": [
+     {
+      "value": "Truck-mounted 40-tube launcher; 10-tube launcher on Sea Baby naval drone",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Security Service of Ukraine (SBU), via Janes",
+      "source_name": "Janes: Ukraine unveils new generation of Sea Baby USVs",
+      "url": "https://www.janes.com/defence-intelligence-insights/defence-news/sea/ukraine-unveils-new-generation-of-sea-baby-usvs",
+      "date": "2025-10-30",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Counter-battery fire",
+    "Drones"
+   ],
+   "summary": "A Soviet-era 122 mm truck-mounted multiple rocket launcher used by both sides, mentioned in reports of shelling of front-line towns. Ukraine's SBU has also mounted a 10-tube Grad launcher on a Sea Baby naval drone.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/grad.webp",
+     "thumb": "img/grad-480.webp",
+     "width": 1200,
+     "height": 800,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "АрміяInform",
+     "source_url": "https://commons.wikimedia.org/wiki/File:UA_36th_bde_BM-21_Grad.jpg",
+     "caption": "Ukrainian BM-21 Grad of 36th Mykhailo Bilynskyi Marine Brigade",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "Grad"
+   ]
+  },
+  {
+   "id": "fattah",
+   "name": "Fattah-1",
+   "aliases": [
+    "Fattah-1",
+    "Fattah-2",
+    "فتاح",
+    "Fattah missile",
+    "Fattah missiles",
+    "Fattah hypersonic"
+   ],
+   "family": "Iranian solid-fuel ballistic missiles",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "iran",
+     "label": "Iran"
+    }
+   ],
+   "origin": "Iran (IRGC Aerospace Force)",
+   "first_combat_use": "2024 (Israel, October 2024, per Iran)",
+   "theaters": [
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,400",
+      "unit": "km",
+      "claimant_group": "iran_official",
+      "claimant": "IRGC / IRNA",
+      "source_name": "IRNA: IRGC unveils home-grown hypersonic missile (GlobalSecurity mirror)",
+      "url": "https://www.globalsecurity.org/wmd/library/news/iran/2023/iran-230606-irna01.htm",
+      "date": "2023-06-06",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     }
+    ],
+    "speed": [
+     {
+      "value": "Mach 13–15 before impact",
+      "unit": "",
+      "claimant_group": "iran_official",
+      "claimant": "IRGC / IRNA",
+      "source_name": "IRNA: IRGC unveils home-grown hypersonic missile (GlobalSecurity mirror)",
+      "url": "https://www.globalsecurity.org/wmd/library/news/iran/2023/iran-230606-irna01.htm",
+      "date": "2023-06-06",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     },
+     {
+      "value": "high terminal speed not exceptional for ballistic missiles; manoeuvre capability unproven",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "Robert Czulda, Stimson Center",
+      "source_name": "Stimson Center: Iran's claims of developing a hypersonic missile raise doubts",
+      "url": "https://www.stimson.org/2023/irans-claims-of-developing-a-hypersonic-missile-raise-doubts/",
+      "date": "2023-06-15",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Arrow 3",
+    "THAAD",
+    "SM-3"
+   ],
+   "summary": "An Iranian medium-range ballistic missile that the IRGC calls hypersonic. Analysts say it appears to be a manoeuvring re-entry vehicle rather than a true hypersonic glide vehicle.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/fattah.webp",
+     "thumb": "img/fattah-480.webp",
+     "width": 1050,
+     "height": 700,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Mohammad Sadegh Nikgostar",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Unveiling_ceremony_of_Fattah_hypersonic_missile_(64).jpg",
+     "caption": "مراسم رونمایی موشک بالستیک هاپرسونیک فتاح، ۱۶ خرداد ۱۴۰۲",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "kheibar-shekan",
+   "name": "Kheibar Shekan",
+   "aliases": [
+    "Kheibar Shekan",
+    "Khaibar Shekan",
+    "Kheybar Shekan",
+    "خیبرشکن"
+   ],
+   "family": "Iranian solid-fuel ballistic missiles",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "iran",
+     "label": "Iran"
+    },
+    {
+     "side": "houthis",
+     "label": "Houthis (Ansar Allah)"
+    }
+   ],
+   "origin": "Iran (IRGC)",
+   "first_combat_use": "2024 (Israel, per Iran)",
+   "theaters": [
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,450",
+      "unit": "km",
+      "claimant_group": "iran_official",
+      "claimant": "IRGC, via Xinhua",
+      "source_name": "Xinhua: Iran unveils ballistic missile with range of 1,450 km",
+      "url": "https://english.news.cn/20220209/60b9b27d66254ec38a6ef2bc3f8e5962/c.html",
+      "date": "2022-02-09",
+      "accessed": "2026-12-09",
+      "confidence": "low",
+      "note": "IRGC claim at unveiling"
+     },
+     {
+      "value": "1,450 declared; 500 kg warhead",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "Alma Research and Education Center (Israel)",
+      "source_name": "Alma Center: \"Palestine 2\" missile launched by the Houthis",
+      "url": "https://israel-alma.org/palestine-2-missile-launched-by-the-houthis-towards-israel-september-15/",
+      "date": "2024-09-18",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Arrow 2/3",
+    "THAAD",
+    "David's Sling"
+   ],
+   "summary": "An Iranian solid-fuel medium-range ballistic missile unveiled in 2022. Israeli analysts say the Houthi 'Palestine-2' appears to be a version of it.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/kheibar-shekan.webp",
+     "thumb": "img/kheibar-shekan-480.webp",
+     "width": 1045,
+     "height": 421,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "M.Sadegh Nikgostar",
+     "source_url": "https://commons.wikimedia.org/wiki/File:32-Kheybar_Shekan_missile_system-%D8%B3%D8%A7%D9%85%D8%A7%D9%86%D9%87_%D9%85%D9%88%D8%B4%DA%A9%DB%8C_%D8%AE%DB%8C%D8%A8%D8%B1%D8%B4%DA%A9%D9%86.jpg",
+     "caption": "Samaneh Moushaki Kheybar Shekan",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "emad",
+   "name": "Emad",
+   "aliases": [
+    "عماد",
+    "Emad missile",
+    "Emad missiles",
+    "Emad-3"
+   ],
+   "family": "Iranian liquid-fuel ballistic missiles",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "iran",
+     "label": "Iran"
+    }
+   ],
+   "origin": "Iran",
+   "first_combat_use": "2024 (Israel, per reports)",
+   "theaters": [
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,700",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Ghadr-1 / Emad",
+      "url": "https://missilethreat.csis.org/missile/emad/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "750",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Ghadr-1 / Emad",
+      "url": "https://missilethreat.csis.org/missile/emad/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "16–16.5",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Ghadr-1 / Emad",
+      "url": "https://missilethreat.csis.org/missile/emad/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Arrow 2/3",
+    "THAAD"
+   ],
+   "summary": "An Iranian liquid-fuel medium-range ballistic missile developed from the Shahab-3 / Ghadr line, with a manoeuvrable re-entry vehicle.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/emad.webp",
+     "thumb": "img/emad-480.webp",
+     "width": 751,
+     "height": 532,
+     "license": "CC BY 4.0",
+     "license_url": "https://creativecommons.org/licenses/by/4.0",
+     "credit": "Mohammad Agah",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Emad_missile_by_Tasnimnews_01.jpg",
+     "caption": "Emad an Iranian-designed, liquid-fuel, intermediate-range ballistic missile.This missile features a newly designed reentry vehicle with a more advanced guidance and control system, making it the count",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "palestine-2",
+   "name": "Palestine-2 (Houthi missile)",
+   "aliases": [
+    "Palestine-2",
+    "Palestine 2",
+    "Falastin-2",
+    "فلسطين 2"
+   ],
+   "family": "Houthi ballistic missiles",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "houthis",
+     "label": "Houthis (Ansar Allah)"
+    }
+   ],
+   "origin": "Yemen (Houthis); analysts link it to Iran's Kheibar Shekan",
+   "first_combat_use": "2024 (Israel, September 2024)",
+   "theaters": [
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "up to 2,150",
+      "unit": "km",
+      "claimant_group": "houthi_official",
+      "claimant": "Houthi military media (Saba)",
+      "source_name": "Saba: Armed Forces disclosed specifications of \"Palestine 2\"",
+      "url": "https://www.saba.ye/en/news3372733.htm",
+      "date": "2024-09-16",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     }
+    ],
+    "speed": [
+     {
+      "value": "up to Mach 16",
+      "unit": "",
+      "claimant_group": "houthi_official",
+      "claimant": "Houthi military media (Saba)",
+      "source_name": "Saba: Armed Forces disclosed specifications of \"Palestine 2\"",
+      "url": "https://www.saba.ye/en/news3372733.htm",
+      "date": "2024-09-16",
+      "accessed": "2026-12-09",
+      "confidence": "low"
+     },
+     {
+      "value": "did not break the speed of sound at any point (IDF, per report)",
+      "unit": "",
+      "claimant_group": "israel_official",
+      "claimant": "Israel Defense Forces, via Israel National News",
+      "source_name": "Israel National News: IDF disputes Houthi claims missile was hypersonic",
+      "url": "https://www.israelnationalnews.com/news/396272",
+      "date": "2024-09-16",
+      "accessed": "2026-12-09",
+      "confidence": "medium",
+      "note": "IDF statement about the 15 Sep 2024 launch"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Arrow 2/3",
+    "THAAD"
+   ],
+   "summary": "A ballistic missile the Houthis call hypersonic and have fired at Israel. The IDF disputed the hypersonic claim, and Israeli analysts say it appears to be an Iranian Kheibar Shekan variant.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "samad",
+   "name": "Samad drones",
+   "aliases": [
+    "Samad-3",
+    "Samad-2",
+    "صماد",
+    "Samad drone",
+    "Samad drones"
+   ],
+   "family": "Houthi long-range drones",
+   "category": "drone",
+   "users": [
+    {
+     "side": "houthis",
+     "label": "Houthis (Ansar Allah)"
+    }
+   ],
+   "origin": "Yemen (Houthis); Iranian-linked design",
+   "first_combat_use": "2018 (Saudi Arabia / UAE)",
+   "theaters": [
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "median model estimate 1,831–2,101 (Samad-3)",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "M. Voskuijl, Science & Global Security",
+      "source_name": "Science & Global Security: Flight performance analysis of the Samad attack drones",
+      "url": "https://scienceandglobalsecurity.org/archive/sgs28voskuijl.pdf",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Saudi and Israeli air defence",
+    "Fighter aircraft"
+   ],
+   "summary": "A family of Houthi long-range one-way attack drones used against Saudi Arabia, the UAE and Israel.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "iron-dome",
+   "name": "Iron Dome",
+   "aliases": [
+    "Iron Dome"
+   ],
+   "family": "Israeli layered air defence",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "israel",
+     "label": "Israel"
+    }
+   ],
+   "origin": "Israel (Rafael; with RTX)",
+   "first_combat_use": "2011 (Gaza rockets)",
+   "theaters": [
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "4–70",
+      "unit": "km",
+      "claimant_group": "israel_official",
+      "claimant": "Rafael (Israeli state-owned manufacturer)",
+      "source_name": "Rafael: Iron Dome",
+      "url": "https://www.rafael.co.il/system/iron-dome/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     },
+     {
+      "value": "up to 70",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Iron Dome",
+      "url": "https://missilethreat.csis.org/defsys/iron-dome/",
+      "date": "2021-07-13",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "unit_cost": [
+     {
+      "value": "about $100 million per battery (2012/13)",
+      "unit": "USD",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Iron Dome",
+      "url": "https://missilethreat.csis.org/defsys/iron-dome/",
+      "date": "2021-07-13",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "Israel's short-range system against rockets, mortars and drones, the lowest layer of its missile defence.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/iron-dome.webp",
+     "thumb": "img/iron-dome-480.webp",
+     "width": 1200,
+     "height": 1804,
+     "license": "CC BY 2.0",
+     "license_url": "https://creativecommons.org/licenses/by/2.0",
+     "credit": "Israel Defense Forces",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Iron_Dome_Battery_Deployed_Near_Ashkelon.jpg",
+     "caption": "April 10, 2011, Pictured here is the Iron Dome battery in Ashkelon which intercepted approximately 8 rockets and Grad missiles launched from the Gaza Strip since its deployment on April 4th. Today the",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "davids-sling",
+   "name": "David's Sling",
+   "aliases": [
+    "David's Sling",
+    "Davids Sling"
+   ],
+   "family": "Israeli layered air defence",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "israel",
+     "label": "Israel"
+    }
+   ],
+   "origin": "Israel / United States (Rafael, RTX)",
+   "first_combat_use": "2023 (Israel)",
+   "theaters": [
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "40–300",
+      "unit": "km",
+      "claimant_group": "israel_official",
+      "claimant": "Rafael (Israeli state-owned manufacturer)",
+      "source_name": "Rafael: David's Sling",
+      "url": "https://www.rafael.co.il/system/medium-long-range-defense-davids-sling/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     },
+     {
+      "value": "40–300; up to Mach 7.5",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: David's Sling",
+      "url": "https://missilethreat.csis.org/defsys/davids-sling/",
+      "date": "2021-07-13",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "Israel's middle-tier system against heavy rockets, cruise missiles and some ballistic missiles, between Iron Dome and Arrow.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/davids-sling.webp",
+     "thumb": "img/davids-sling-480.webp",
+     "width": 1200,
+     "height": 921,
+     "license": "Public domain",
+     "license_url": "",
+     "credit": "United States Missile Defense Agency",
+     "source_url": "https://commons.wikimedia.org/wiki/File:David-Sling-0001.jpg",
+     "caption": "\"David's Sling\" (Hebrew designation \"Sharvit Ksamim\") is an Israeli air defense system. In this photo: an interceptor missile is launched in the final December 2015, which ended successfully with the ",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "arrow",
+   "name": "Arrow 2 / Arrow 3",
+   "aliases": [
+    "Arrow 3",
+    "Arrow 2",
+    "Arrow-3",
+    "Arrow-2",
+    "Arrow interceptor"
+   ],
+   "family": "Israeli layered air defence",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "israel",
+     "label": "Israel"
+    }
+   ],
+   "origin": "Israel / United States (IAI, Boeing)",
+   "first_combat_use": "2017 (Arrow 2, Syria); 2023 (Arrow 3, Red Sea)",
+   "theaters": [
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "Arrow 2: 100 (intercept), altitude 50",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Arrow 2",
+      "url": "https://missilethreat.csis.org/defsys/arrow-2/",
+      "date": "2021-07-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     },
+     {
+      "value": "Arrow 3: flyout up to 2,400 (estimate)",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Arrow 3",
+      "url": "https://missilethreat.csis.org/defsys/arrow-3/",
+      "date": "2026-10-13",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ],
+    "speed": [
+     {
+      "value": "Arrow 2: up to Mach 9",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Arrow 2",
+      "url": "https://missilethreat.csis.org/defsys/arrow-2/",
+      "date": "2021-07-23",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "Israel's upper-tier ballistic-missile defence. Arrow 3 intercepts outside the atmosphere and has been used against Houthi and Iranian ballistic missiles.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/arrow.webp",
+     "thumb": "img/arrow-480.webp",
+     "width": 1200,
+     "height": 932,
+     "license": "Public domain",
+     "license_url": "",
+     "credit": "United States Missile Defense Agency",
+     "source_url": "https://commons.wikimedia.org/wiki/File:Arrow-3_Feb-25-2013.jpg",
+     "caption": "Feb. 25, 2013 - The Israel Missile Defense Organization (IMDO) and the U.S. Missile Defense Agency (MDA) completed a successful flight test of the Arrow-3 interceptor missile. The Arrow-3 interceptor ",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "thaad",
+   "name": "THAAD",
+   "aliases": [],
+   "family": "US missile defence",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    },
+    {
+     "side": "israel",
+     "label": "Israel"
+    }
+   ],
+   "origin": "United States (Lockheed Martin)",
+   "first_combat_use": "2024 (Israel, US-operated)",
+   "theaters": [
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "about 200",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: THAAD",
+      "url": "https://missilethreat.csis.org/system/thaad/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A US system that intercepts ballistic missiles in their final phase, inside or just outside the atmosphere. The US has deployed THAAD batteries to Israel.",
+   "notable_uses": [],
+   "last_updated": "2026-12-09",
+   "images": [
+    {
+     "src": "img/thaad.webp",
+     "thumb": "img/thaad-480.webp",
+     "width": 1200,
+     "height": 960,
+     "license": "Public domain",
+     "license_url": "",
+     "credit": "National Missile Defense image",
+     "source_url": "https://commons.wikimedia.org/wiki/File:THAAD_missile_launch_in_2005_-1.jpg",
+     "caption": "On November 22, 2005 a successful launch was achieved of a THAAD interceptor missile. This test starts a new round of THAAD developmental testing that builds on the investment from earlier THAAD tests",
+     "host": "Wikimedia Commons"
+    }
+   ],
+   "aliases_case_sensitive": [
+    "THAAD"
+   ]
+  },
+  {
+   "id": "mirage-2000",
+   "name": "Mirage 2000 (incl. Mirage 2000-5F)",
+   "aliases": [
+    "Mirage 2000",
+    "Mirage 2000-5",
+    "Mirage 2000-5F",
+    "Mirage 2000s"
+   ],
+   "family": "Combat aircraft",
+   "category": "aircraft",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    },
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    }
+   ],
+   "origin": "France (Dassault Aviation)",
+   "first_combat_use": "",
+   "theaters": [
+    "ukraine",
+    "europe"
+   ],
+   "specs": {
+    "speed": [
+     {
+      "value": "Mach 2.2+ (maximum Mach number)",
+      "unit": "",
+      "claimant_group": "western_official",
+      "claimant": "Dassault Aviation (manufacturer)",
+      "source_name": "Dassault Aviation: Mirage 2000 customer-support data sheet",
+      "url": "https://www.dassault-aviation.com/en/defense/customer-support/operational-aircraft/mirage-2000/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ],
+    "range": [
+     {
+      "value": "830 (combat radius at Mach 0.8 / 15,000 ft, 6 MICA, tanks dropped before combat)",
+      "unit": "nautical miles",
+      "claimant_group": "western_official",
+      "claimant": "Dassault Aviation (manufacturer)",
+      "source_name": "Dassault Aviation: Mirage 2000 customer-support data sheet",
+      "url": "https://www.dassault-aviation.com/en/defense/customer-support/operational-aircraft/mirage-2000/",
+      "date": "2026-12-09",
+      "accessed": "2026-12-09",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A French single-engine multi-role fighter. France has supplied Mirage 2000-5F jets to Ukraine; on Dec 9 2026 Ukraine's Defence Ministry said additional Mirage jets had recently arrived and called them useful against jet-powered drones.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-09-ukr-27",
+     "note": "Ukraine's Defence Ministry reports delivery of additional French Mirage jets"
+    }
+   ],
+   "last_updated": "2026-12-09",
+   "images": [],
+   "aliases_case_sensitive": [
+    "Mirage"
+   ]
+  }
+ ]
+}

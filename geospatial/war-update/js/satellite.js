@@ -40,7 +40,10 @@
     }
     scene.preRender.addEventListener(cull);
 
-    async function imagery() {
+    let imgLoading = null;
+    // The two Sentinel-2 JPEGs (about 1 MB) are fetched the first time the imagery is switched on, not at page load.
+    function imagery() { return imgLoading || (imgLoading = imageryLoad()); }
+    async function imageryLoad() {
       const m = st.meta && st.meta.sentinel2; if (!m || !m.after) return;
       const b = st.meta.bbox, rect = C.Rectangle.fromDegrees(b[0], b[1], b[2], b[3]);
       const credit = new C.Credit('Contains modified Copernicus Sentinel data 2026 (Sentinel-2 L2A)', false);
@@ -50,7 +53,7 @@
       setImg(st.imgMode);
     }
     function setImg(mode) {
-      st.imgMode = mode; const sw = $('satSwipe');
+      st.imgMode = mode; if (mode !== 'off' && !imgLoading) imagery(); const sw = $('satSwipe');
       if (layAfter) { layAfter.show = mode === 'after' || mode === 'swipe'; layAfter.splitDirection = mode === 'swipe' ? C.SplitDirection.RIGHT : C.SplitDirection.NONE; }
       if (layBefore) { layBefore.show = mode === 'before' || mode === 'swipe'; layBefore.splitDirection = mode === 'swipe' ? C.SplitDirection.LEFT : C.SplitDirection.NONE; }
       if (sw) sw.hidden = mode !== 'swipe';
@@ -135,7 +138,6 @@
           ' &middot; FIRMS 7&nbsp;d: ' + esc((meta.firms || {}).hotspots);
       }
       ['s1On', 'dnbrOn', 'firmsOn'].forEach((id) => { const el = $(id); if (el) el.dispatchEvent(new Event('change')); });
-      await imagery();
       const m = $('s2Mode'); if (m) setImg(m.value);
     }
     const ready = load().catch((e) => { console.warn('satellite layers failed', e); if (hooks && hooks.toast) hooks.toast('Satellite layers failed to load.'); });
