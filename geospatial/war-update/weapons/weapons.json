@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "title": "Daily War Update - Weapons & Capabilities library",
  "note": "Every spec is a reported claim, attributed to its claimant and source. Values from different claimants are kept side by side.",
  "entries": [
@@ -4097,6 +4097,186 @@
    "last_updated": "2026-12-10",
    "images": [],
    "aliases_case_sensitive": []
+  },
+  {
+   "id": "parodiya",
+   "name": "Parodiya (decoy drone)",
+   "aliases": [
+    "Parodiya",
+    "Parodiia",
+    "Пародия",
+    "Пародія"
+   ],
+   "family": "Shahed / Geran one-way attack drones",
+   "category": "drone",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "2024 (Ukraine; recorded since at least autumn 2024 per Ukrainian Defence Intelligence)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "payload": [
+     {
+      "value": "none (no warhead)",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine: 'Parodies' that fell in Moldova contain Western-made components",
+      "url": "https://gur.gov.ua/en/content/parodii-z-rf-vpaly-u-moldovi-z-choho-skladaiutsia-falsh-drony-iaki-ahresor-masovo-zastosovuie-u-povitrianykh-atakakh",
+      "date": "2024-11-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium",
+      "note": "HUR says it imitates a Shahed's radar signature with a Luneburg lens"
+     }
+    ],
+    "guidance": [
+     {
+      "value": "flight controller with Western and Chinese components",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine: 'Parodies' that fell in Moldova contain Western-made components",
+      "url": "https://gur.gov.ua/en/content/parodii-z-rf-vpaly-u-moldovi-z-choho-skladaiutsia-falsh-drony-iaki-ahresor-masovo-zastosovuie-u-povitrianykh-atakakh",
+      "date": "2024-11-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Electronic warfare",
+    "Mobile fire groups",
+    "Interceptor drones"
+   ],
+   "summary": "A small, cheap plywood decoy drone with no reported warhead. Ukrainian Defence Intelligence says a Luneburg lens makes it look like a Shahed on radar, so Russia launches it alongside strike drones to draw air-defence fire. Ukraine's Air Force lists it in night reports, including the attack into December 11, 2026.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-11-ukr-01",
+     "note": "Listed by Ukraine's Air Force among decoys in the Dec 11 combined attack"
+    }
+   ],
+   "last_updated": "2026-12-11",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "oniks",
+   "name": "P-800 Oniks (Yakhont)",
+   "aliases": [
+    "Oniks",
+    "P-800",
+    "P-800 Oniks",
+    "Yakhont",
+    "Оникс",
+    "Онікс",
+    "SS-N-26"
+   ],
+   "family": "Supersonic anti-ship cruise missiles",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (NPO Mashinostroyeniya)",
+   "first_combat_use": "In service 2002 per CSIS; used against Ukraine",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "300 (120 on low-altitude trajectory)",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Threat",
+      "source_name": "CSIS Missile Threat: SS-N-26 'Strobile' (P-800 Oniks)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "date": "2026-12-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ],
+    "speed": [
+     {
+      "value": "up to Mach 2.2 (750 m/s)",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Threat",
+      "source_name": "CSIS Missile Threat: SS-N-26 'Strobile' (P-800 Oniks)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "date": "2026-12-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "200 HE or 250 semi-armour-piercing",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Threat",
+      "source_name": "CSIS Missile Threat: SS-N-26 'Strobile' (P-800 Oniks)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "date": "2026-12-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "8.6 (surface-launched) / 8.3 (air-launched)",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Threat",
+      "source_name": "CSIS Missile Threat: SS-N-26 'Strobile' (P-800 Oniks)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "date": "2026-12-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "ships, submarines, aircraft and Bastion-P/S coastal launchers",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Threat",
+      "source_name": "CSIS Missile Threat: SS-N-26 'Strobile' (P-800 Oniks)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "date": "2026-12-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "name": "Yakhont / Yakhont-M",
+     "note": "export ground- and air-launched versions per CSIS"
+    }
+   ],
+   "countermeasures": [],
+   "summary": "A ramjet-powered supersonic anti-ship cruise missile that Russia also fires from Bastion coastal launchers at land targets. A Russian milblogger claimed Oniks missiles were used in the attack on Ukraine into December 11, 2026; Ukraine's Air Force report did not list them.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-11-ukr-24",
+     "note": "Rybar claimed Oniks were used in the Dec 11 combined strike"
+    }
+   ],
+   "last_updated": "2026-12-11",
+   "images": [],
+   "aliases_case_sensitive": [
+    "Onyx"
+   ]
   }
  ]
 }
