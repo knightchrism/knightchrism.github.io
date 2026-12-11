@@ -1,13 +1,15 @@
 {
  "date": "2026-12-11",
- "generated_at": "2026-12-11T06:14:00-05:00",
+ "generated_at": "2026-12-11T18:45:00-05:00",
  "briefs": {
   "ukraine": {
-   "headline": "Russia fires 28 missiles and 150+ drones overnight; five killed; MoD claims Kyiv bridge, Pivdenmash and Kovel substations; car blast kills four in central Kyiv",
+   "headline": "Drone strikes on two Zaporizhzhia buses kill 25; Kyiv car bomb kills a general; Trump says Putin agreed to holiday ceasefires and a 3,404-prisoner swap",
    "text": [
+    "Evening update: Zaporizhzhia officials said a Russian drone strike on a municipal bus killed 20 people and wounded 16 on Dec 11, hours after a strike on a minibus killed five; Dec 12 was declared a day of mourning. Police said the Kyiv car bombing killed Brig. Gen. Serhii Sirchenko and two other officers, and Zelensky said a suspected organiser with ties to Russia left via Poland and Belarus. Trump said Putin agreed to ceasefires on Dec 31-Jan 2 and Jan 6-8 and to finalise a 1,702-for-1,702 prisoner exchange; the Kremlin proposed Dec 15-16 for the swap, Belarus said it would host it, and Zelensky said Ukraine supports the truce. Ukraine's General Staff counted 114 engagements by 22:00, 13 of them on the Pokrovsk direction, and claimed strikes on the Novatek Ust-Luga complex and a Bolkhov semiconductor plant. DeepState said Russia advanced near Kozacha Lopan and the gray zone widened near Vilne, Kucheriv Yar and Krasnopodillia. ISW's Dec 11 assessment and UK Defence Intelligence were not checked for this update.",
     "Ukraine's Air Force said Russia launched Kh-22/32, Kh-101, Iskander-M/S-400 and Zircon missiles and 158 drones overnight into Dec 11 and that 164 targets were downed or suppressed, with hits at 23 locations. Zelensky said 28 missiles and over 150 drones targeted Kyiv and 12 regions, a Kyiv bridge was struck twice, and five people were killed and 11 injured. Officials reported two dead in Kyiv Oblast's Bucha district, two dead in Dnipro and one in Pavlohrad, a woman killed at a food plant in Chernihiv Oblast, and a mother and daughter killed by a drone near Krasnopillia, Sumy Oblast. Naftogaz said seven guided bombs hit the Kherson CHP plant on Dec 10. A new cruise-missile wave targeted Cherkasy Oblast on the morning of Dec 11. Separately, a car explosion in central Kyiv killed at least four people; prosecutors are treating it as a terrorist attack and the mayor said it was unrelated to the Russian strikes.",
     "Front: the General Staff counted 110 engagements on Dec 10, most on the Kostiantynivka axis. ISW's Dec 10 assessment said neither side advanced and called flag-raising footage from Zelena Dolyna likely manipulated. Ukraine's Southern Defence Forces called Russian claims to Orikhiv and Blakytne false, and the Joint Forces spokesman described a Russian 'operational pause' near Kupiansk. The Leningrad governor reported a fire near Ust-Luga port after a drone attack, and ASTRA reported a fire near the Acron chemical plant in Veliky Novgorod. The IAEA said the Zaporizhzhia NPP lost off-site power again on Dec 9. UK Defence Intelligence was not checked for this morning update.",
-    "Russian side: the Russian MoD said its overnight 'massive strike' hit Kyiv's Yuzhny road-rail bridge, the 750 kV Kyivska substation, the Pivdenmash missile plant in Dnipro, two substations in Kovel and a cargo ship north-east of Odesa. It claimed the capture of 'Tikhiy Bor' in Kharkiv Oblast and repeated its Orikhiv, Blakytne, Odarivka and Zelena Dolyna claims in its weekly summary. Rybar claimed hits on Kyiv's CHP-5 and Desnianska substation, WarGonzo claimed Orikhiv is being 'cleared', and Voenkor Kotenok made an unverified claim about who was in the car that exploded in Kyiv. Butusov (Ukrainian milblogger) posted an unverified drone-strike video from Zaporizhzhia Oblast."
+    "Russian side: the Russian MoD said its overnight 'massive strike' hit Kyiv's Yuzhny road-rail bridge, the 750 kV Kyivska substation, the Pivdenmash missile plant in Dnipro, two substations in Kovel and a cargo ship north-east of Odesa. It claimed the capture of 'Tikhiy Bor' in Kharkiv Oblast and repeated its Orikhiv, Blakytne, Odarivka and Zelena Dolyna claims in its weekly summary. Rybar claimed hits on Kyiv's CHP-5 and Desnianska substation, WarGonzo claimed Orikhiv is being 'cleared', and Voenkor Kotenok made an unverified claim about who was in the car that exploded in Kyiv. Butusov (Ukrainian milblogger) posted an unverified drone-strike video from Zaporizhzhia Oblast.",
+    "Russian side (evening): the Russian MoD said daytime strikes hit the Kaniv and Cherkasy dam road-rail bridges and the Zaporizhzhia steel mill, and that the 98th Airborne Division 'locked the encirclement' around 'Kirovo' in Zaporizhzhia Oblast. Two Majors, Military Informant and Voenkor Kotenok claimed hits on Zaporizhzhia's DniproHES and Preobrazhensky bridges, and Military Informant said Ukrainian troops are seeping into northern Kostiantynivka."
    ],
    "sources": [
     {
@@ -65,14 +67,52 @@
     {
      "name": "Butusov Plus, Dec 11 2026",
      "url": "https://t.me/ButusovPlus/35426"
+    },
+    {
+     "name": "Kyiv Post (Zaporizhzhia bus), Dec 11 2026",
+     "url": "https://www.kyivpost.com/post/92721"
+    },
+    {
+     "name": "Ukrainian General Staff 22:00, Dec 11 2026",
+     "url": "https://t.me/GeneralStaffZSU/43147"
+    },
+    {
+     "name": "AP (Trump-Putin call), Dec 11 2026",
+     "url": "https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc"
+    },
+    {
+     "name": "CBS News (Kyiv car bomb), Dec 11 2026",
+     "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/"
+    },
+    {
+     "name": "DeepState (text), Dec 11 2026",
+     "url": "https://t.me/DeepStateUA/24200"
+    },
+    {
+     "name": "Russian MoD (daytime strikes), Dec 11 2026",
+     "url": "https://t.me/mod_russia_en/31061"
+    },
+    {
+     "name": "Russian MoD (Kirovo), Dec 11 2026",
+     "url": "https://t.me/mod_russia_en/31058"
+    },
+    {
+     "name": "Two Majors, Dec 11 2026",
+     "url": "https://t.me/dva_majors/103319"
+    },
+    {
+     "name": "Military Informant, Dec 11 2026",
+     "url": "https://t.me/milinfolive/184633"
     }
    ]
   },
   "middle_east": {
-   "headline": "IRGC says two tankers hit mines in Hormuz; Saudi coalition downs two Houthi drones and denies hitting Sanaa University; Israeli shelling in south Lebanon",
+   "headline": "Houthis declare Jeddah port a target and coalition downs drone and two missiles; Iran sets Hormuz ban for Israel-port callers; Beirut clashes; 10 killed in Gaza",
    "text": [
+    "Evening update: Houthi spokesman Yahya Saree called Jeddah Islamic Port a 'legitimate target' over Saudi strikes on Hodeidah and told people to leave Riyadh's financial district; the Saudi-led coalition said it then intercepted a Houthi drone toward the western region and two ballistic missiles toward Riyadh. Iran's Persian Gulf Strait Authority said ships calling at Israeli ports from Jan 1, 2027 will be barred from Hormuz for 24 months. In Beirut, the army fired tear gas at Hezbollah supporters near the government headquarters on the 11th day of protests. Gaza health officials said Israeli strikes killed at least 10 people across the Strip on the new Israeli government's first day; the Israeli military did not immediately comment.",
     "The IRGC Navy said two oil tankers that left designated routes hit naval mines and caught fire in the Strait of Hormuz; it did not name them and there was no independent confirmation. UKMTO said a tanker was fired on by a skiff 60 nm south-west of Aden, with no injuries. Iran declared Saturday a nationwide holiday to save fuel. The Saudi-led coalition said it intercepted two Houthi drones heading for the Riyadh region and southern Saudi Arabia. Lebanon's NNA reported Israeli shelling near Meifdoun and Zawtar al-Sharqiyah, and Israel's new Prime Minister Gadi Eisenkot held his first cabinet meeting and called Iran a 'major threat'.",
-    "Other voices: Houthi officials said coalition strikes destroyed a Sanaa University laboratory and the Houthi-aligned Yemen Press Agency reported one killed at fuel stations in Bani Matar; coalition spokesman Turki al-Malki denied targeting the university. Houthi official Hizam al-Asad vowed 'an eye for an eye'. Hezbollah's Khalil Rizk said no Lebanese official would stay in office if the group ordered mass protests. No IDF statement was checked for this update, and ISW-CTP's Iran Update was not checked."
+    "Other voices: Houthi officials said coalition strikes destroyed a Sanaa University laboratory and the Houthi-aligned Yemen Press Agency reported one killed at fuel stations in Bani Matar; coalition spokesman Turki al-Malki denied targeting the university. Houthi official Hizam al-Asad vowed 'an eye for an eye'. Hezbollah's Khalil Rizk said no Lebanese official would stay in office if the group ordered mass protests. No IDF statement was checked for this update, and ISW-CTP's Iran Update was not checked.",
+    "Other voices (evening): statements by the Houthis (Saree), the Saudi-led coalition, Iran's strait authority and Gaza health officials are logged as claims; no IDF statement on the Gaza strikes was found."
    ],
    "sources": [
     {
@@ -98,13 +138,30 @@
     {
      "name": "Iran International liveblog, Dec 11 2026",
      "url": "https://www.iranintl.news/en/liveblog/202612052272"
+    },
+    {
+     "name": "Al-Monitor (Reuters), Dec 11 2026",
+     "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port"
+    },
+    {
+     "name": "Riviera Maritime Media, Dec 11 2026",
+     "url": "https://www.rivieramm.com/news-content-hub/iran-houthis-issue-fresh-attack-threats-in-hormuz-and-saudi-arabia-90858"
+    },
+    {
+     "name": "Arab News (AFP), Dec 11 2026",
+     "url": "https://www.arabnews.com/middle-east/lebanese-security-forces-clash-with-hezbollah-supporters-in-beirut-3016125"
+    },
+    {
+     "name": "Jerusalem Post (Reuters), Dec 11 2026",
+     "url": "https://www.jpost.com/middle-east/article-917894"
     }
    ]
   },
   "europe": {
-   "headline": "Zelensky says Russia plans 40,000-strong army in Kaliningrad; Paris to host anti-ballistic missile coalition Dec 16",
+   "headline": "EU envoys agree 22nd Russia sanctions package and 36-month rollover; Kaliningrad build-up claim; Paris missile-defence coalition Dec 16",
    "text": [
-    "Zelensky said Ukrainian military intelligence obtained Russian documents showing a planned new combined arms army of more than 40,000 troops in Kaliningrad Oblast, up from about 3,000 now; Russia has not commented. Macron said he and Zelensky agreed to convene the anti-ballistic missile defence coalition in Paris on Dec 16. No new NATO airspace incidents were found for this morning update; otherwise quiet."
+    "Zelensky said Ukrainian military intelligence obtained Russian documents showing a planned new combined arms army of more than 40,000 troops in Kaliningrad Oblast, up from about 3,000 now; Russia has not commented. Macron said he and Zelensky agreed to convene the anti-ballistic missile defence coalition in Paris on Dec 16. No new NATO airspace incidents were found for this morning update; otherwise quiet.",
+    "Evening update: EU ambassadors agreed the 22nd sanctions package on Dec 11 after Bulgaria lifted its objections, extending all existing Russia sanctions for 36 months; foreign ministers are due to adopt it on Dec 14. Belarus said it would host next week's Russia-Ukraine prisoner exchange (logged under Ukraine). No new NATO airspace incident dated Dec 11 was confirmed for this update."
    ],
    "sources": [
     {
@@ -114,6 +171,10 @@
     {
      "name": "Kyiv Independent (Paris coalition), Dec 11 2026",
      "url": "https://kyivindependent.com/macron-to-convene-ballistic-missile-defense-coalition-in-paris/"
+    },
+    {
+     "name": "Kyiv Independent (EU sanctions), Dec 11 2026",
+     "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/"
     }
    ]
   }
@@ -316,17 +377,18 @@
    "lon": 30.512,
    "location_precision": "neighborhood",
    "place": "Velyka Zhytomyrska Street, Shevchenkivskyi district, central Kyiv",
-   "summary": "Police said a car explosion on Velyka Zhytomyrska Street in central Kyiv on Dec 11 killed at least four people; Interior Minister Ivan Vyhivskyi said a woman was injured. The Prosecutor General's Office said it is being investigated as a terrorist attack, with the SBU taking part. Kyiv Mayor Vitali Klitschko said the blast was not related to the Russian strike on the city. Officials did not identify the victims; a Russian milblogger made an unverified claim about who was in the car (see related).",
+   "summary": "Police said a car explosion on Velyka Zhytomyrska Street in central Kyiv shortly before noon on Dec 11 killed four people and injured a woman. Prosecutors are treating it as a terrorist attack; the SBU called it part of Russia's policy of destabilising Ukraine. Police told CBS News the dead included Brig. Gen. Serhii Sirchenko, deputy commander of Operational Command North, Lt. Col. Bohdan Kalyniuk and Maj. Viktor Romaniuk. Zelensky said a suspected organiser, a retired officer with ties to Russia, crossed into Poland and was then taken out via Belarus. The military denied earlier Telegram claims that 56th Brigade commander Vitalii Demediuk was killed (see related). Mayor Klitschko said the blast was unrelated to the Russian strike.",
    "claimed_by": [
     "Kyiv police",
     "Prosecutor General's Office of Ukraine",
-    "Kyiv Mayor Vitali Klitschko",
-    "Interior Minister Ivan Vyhivskyi (as reported by Kyiv Independent)"
+    "Security Service of Ukraine (SBU)",
+    "President Volodymyr Zelensky",
+    "Interior Minister Ivan Vyhivskyi (as reported by Kyiv Independent, CBS News, Kyiv Post)"
    ],
    "claim_type": "media_report",
    "source_name": "Kyiv Independent, Dec 11 2026",
    "source_url": "https://kyivindependent.com/deadly-car-explosion-rocks-central-kyiv-kills-4/",
-   "confidence": "medium",
+   "confidence": "high",
    "source_groups": [
     "ukraine_official",
     "independent"
@@ -334,7 +396,21 @@
    "related": [
     "2026-12-11-ukr-25"
    ],
-   "elev_m": 150
+   "elev_m": 150,
+   "extra_sources": [
+    {
+     "name": "CBS News, Dec 11 2026",
+     "url": "https://www.cbsnews.com/news/kyiv-car-explosion-ukraine-russia-war-deaths/"
+    },
+    {
+     "name": "Kyiv Post (SBU, Zelensky), Dec 11 2026",
+     "url": "https://www.kyivpost.com/post/92728"
+    },
+    {
+     "name": "AP, Dec 11 2026",
+     "url": "https://apnews.com/article/russia-ukraine-war-kyiv-embassy-ballistic-missiles-78b77d819e3b19773f01337bd4335d73"
+    }
+   ]
   },
   {
    "date": "2026-12-11",
@@ -357,7 +433,11 @@
     "ukraine_official",
     "independent"
    ],
-   "elev_m": 105
+   "elev_m": 105,
+   "related": [
+    "2026-12-11-ukr-31",
+    "2026-12-11-ukr-32"
+   ]
   },
   {
    "date": "2026-12-11",
@@ -502,7 +582,10 @@
     }
    ],
    "terrain_note": "Ust-Luga sits on the Luga Bay of the Gulf of Finland about 120 km west of St Petersburg, near the Estonian border.",
-   "elev_m": 22
+   "elev_m": 22,
+   "related": [
+    "2026-12-11-ukr-38"
+   ]
   },
   {
    "date": "2026-12-11",
@@ -891,7 +974,10 @@
     }
    ],
    "terrain_note": "The Strait of Hormuz is the narrow outlet of the Persian Gulf; Qeshm Island lies along its northern, Iranian side.",
-   "elev_m": 0
+   "elev_m": 0,
+   "related": [
+    "2026-12-11-mea-13"
+   ]
   },
   {
    "date": "2026-12-11",
@@ -943,7 +1029,10 @@
     "other_official",
     "houthi_official"
    ],
-   "elev_m": 616
+   "elev_m": 616,
+   "related": [
+    "2026-12-11-mea-12"
+   ]
   },
   {
    "date": "2026-12-11",
@@ -1110,7 +1199,10 @@
      "url": "https://www.france24.com/ar/%D8%A7%D9%84%D8%B4%D8%B1%D9%82-%D8%A7%D9%84%D8%A3%D9%88%D8%B3%D8%B7/20261211-%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D9%8A%D9%85%D9%86%D9%8A%D8%A9-%D8%A8%D8%B9%D8%AF-%D8%A7%D8%B3%D8%AA%D9%87%D8%AF%D8%A7%D9%81-%D8%AD%D9%88%D8%AB%D9%8A-%D9%84%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D8%AA%D9%88%D9%82%D9%81-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D9%86%D9%81%D8%B7-%D8%A5%D9%8A%D8%B1%D8%A7%D9%86-%D9%88%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1-%D8%A7%D9%84%D8%AA%D9%88%D8%AA%D8%B1-%D9%81%D9%8A-%D9%84%D8%A8%D9%86%D8%A7%D9%86"
     }
    ],
-   "elev_m": 77
+   "elev_m": 77,
+   "related": [
+    "2026-12-11-mea-14"
+   ]
   },
   {
    "date": "2026-12-11",
@@ -1201,6 +1293,598 @@
     }
    ],
    "elev_m": 51
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-28",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8388,
+   "lon": 35.1396,
+   "location_precision": "city",
+   "place": "Zaporizhzhia (marker at city; municipal bus, exact street not given)",
+   "summary": "Acting Zaporizhzhia Oblast head Mykhailo Semikin said a Russian strike on a municipal bus in Zaporizhzhia on the afternoon of Dec 11 killed 20 people and wounded 16, including a child (an earlier count was 11 wounded); he declared Dec 12 a day of mourning. Regional police said a drone hit the bus and that further Shahed strikes followed near the site while emergency crews were working. Prosecutors opened a war-crimes investigation. President Zelensky said the bus was deliberately targeted. No Russian official comment on the bus was found.",
+   "claimed_by": [
+    "Acting Zaporizhzhia Oblast head Mykhailo Semikin",
+    "Zaporizhzhia regional police",
+    "Zaporizhzhia regional prosecutor's office",
+    "President Volodymyr Zelensky (as reported by Kyiv Post)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kyiv Post, Dec 11 2026",
+   "source_url": "https://www.kyivpost.com/post/92721",
+   "confidence": "high",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Zaporizhzhia regional prosecutor's office, Dec 11 2026",
+     "url": "https://zap.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=437169"
+    },
+    {
+     "name": "Interfax-Ukraine, Dec 11 2026",
+     "url": "https://en.interfax.com.ua/news/general/1251048.html"
+    }
+   ],
+   "related": [
+    "2026-12-11-ukr-29"
+   ],
+   "terrain_note": "Zaporizhzhia is the regional capital on the Dnipro, roughly 30-40 km from the nearest front-line sectors to its south and south-east.",
+   "elev_m": 62
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-29",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.844,
+   "lon": 35.13,
+   "location_precision": "city",
+   "place": "Oleksandrivskyi district, Zaporizhzhia (marker approximate; minibus)",
+   "summary": "Kyiv Post reported, citing local authorities and police, that a Russian drone strike hit a passenger minibus in Zaporizhzhia's Oleksandrivskyi district around midday on Dec 11, killing five people and wounding seven and damaging nearby vehicles; it was the first of two strikes on public transport in the city that day. Police said they were documenting it as a possible war crime.",
+   "claimed_by": [
+    "Zaporizhzhia local authorities and police (as reported by Kyiv Post)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kyiv Post, Dec 11 2026",
+   "source_url": "https://www.kyivpost.com/post/92721",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-11-ukr-28"
+   ],
+   "elev_m": 62
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-30",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.865,
+   "lon": 35.108,
+   "location_precision": "neighborhood",
+   "place": "Zaporizhstal steel plant, Zaporizhzhia (Russian MoD target claim; marker approximate)",
+   "summary": "Russia's Defence Ministry said its daytime strikes on Dec 11 with 'high-precision air-based weapons and UAVs' hit the Zaporizhzhia steel mill, which it said produces raw materials for Ukraine's defence industry. The ministry gave no evidence; no Ukrainian official comment on the plant was found. Ukrainian officials separately reported two deadly drone strikes on public transport in the city the same day (see related).",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 11 2026",
+   "source_url": "https://t.me/mod_russia_en/31061",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-11-ukr-28",
+    "2026-12-11-ukr-33"
+   ],
+   "elev_m": 72
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-31",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.77,
+   "lon": 31.483,
+   "location_precision": "town",
+   "place": "Kaniv hydroelectric plant dam bridge, Cherkasy Oblast (Russian MoD target claim; marker approximate)",
+   "summary": "Russia's Defence Ministry said daytime strikes on Dec 11 hit the road-rail bridge of the Kaniv hydroelectric plant dam, which it said was used to move weapons and equipment to Ukrainian forces in Donbas. BBC News Ukrainian reported, citing the Air Force, that part of the morning Kh-101 cruise-missile wave targeted Kaniv; Cherkasy Oblast head Ihor Taburets reported damage to critical infrastructure without details. No Ukrainian official confirmed damage to the bridge.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 11 2026",
+   "source_url": "https://t.me/mod_russia_en/31061",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Interfax (Russia), Dec 11 2026",
+     "url": "https://www.interfax.ru/russia/1135084"
+    },
+    {
+     "name": "BBC News Ukrainian, Dec 11 2026",
+     "url": "https://www.bbc.com/ukrainian/articles/cwz0kjj8eeg3o"
+    }
+   ],
+   "related": [
+    "2026-12-11-ukr-09",
+    "2026-12-11-ukr-32"
+   ],
+   "terrain_note": "The Kaniv dam carries one of the few road-rail crossings of the Dnipro between Kyiv and Cherkasy.",
+   "elev_m": 88
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-32",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.45,
+   "lon": 32.075,
+   "location_precision": "town",
+   "place": "Cherkasy dam bridge, Cherkasy (Russian MoD target claim; marker offset from city)",
+   "summary": "Russia's Defence Ministry said daytime strikes on Dec 11 hit the road-rail bridge of the Cherkasy dam, which it said served Ukrainian military logistics to Donbas. Cherkasy Oblast head Ihor Taburets said 23 cruise missiles and three drones were detected over the oblast, most were shot down, critical infrastructure was damaged, a 14-year-old boy was injured in Cherkasy and homes were damaged in Zolotonosha; he did not mention the bridge (see related).",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 11 2026",
+   "source_url": "https://t.me/mod_russia_en/31061",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "RIA Novosti (MoD statement), Dec 11 2026",
+     "url": "https://ria.ru/20261211/mosty-2137847904.html"
+    },
+    {
+     "name": "Kyiv Independent (Taburets), Dec 11 2026",
+     "url": "https://kyivindependent.com/russia-launches-missile-attack-on-ukraine-explosions-reported-in-cherkasy-oblast/"
+    }
+   ],
+   "related": [
+    "2026-12-11-ukr-09",
+    "2026-12-11-ukr-31"
+   ],
+   "terrain_note": "The Cherkasy dam carries a road and rail line across the Kremenchuk Reservoir east of Cherkasy.",
+   "elev_m": 75
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-33",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.87,
+   "lon": 35.088,
+   "location_precision": "neighborhood",
+   "place": "DniproHES dam and Preobrazhensky bridge, Zaporizhzhia (Russian milblogger claims; marker at DniproHES)",
+   "summary": "Russian milblogger channel Two Majors posted video it said shows one of the strikes on the DniproHES overpass in Zaporizhzhia on Dec 11. Military Informant said a 'Geran-4' drone hit the Preobrazhensky bridge in the morning, causing a fire and closing traffic for several hours before it reopened, and Voenkor Kotenok said a bridge in the city was hit with FAB glide bombs but not brought down. These are unverified milblogger claims; Ukrainian officials did not comment on the bridges.",
+   "claimed_by": [
+    "Two Majors (Russian milblogger, claim)",
+    "Military Informant (Russian milblogger, claim)",
+    "Voenkor Kotenok (Russian milblogger, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), Dec 11 2026",
+   "source_url": "https://t.me/dva_majors/103319",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "Military Informant (Telegram), Dec 11 2026",
+     "url": "https://t.me/milinfolive/184636"
+    },
+    {
+     "name": "Voenkor Kotenok (Telegram), Dec 11 2026",
+     "url": "https://t.me/voenkorKotenok/78789"
+    }
+   ],
+   "related": [
+    "2026-12-11-ukr-30"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/dva_majors/103319",
+     "kind": "video",
+     "label": "Two Majors (Russian milblogger, Telegram): video it says shows a strike on the DniproHES overpass (claim)"
+    }
+   ],
+   "terrain_note": "The DniproHES dam and the Preobrazhensky bridges over Khortytsia island are Zaporizhzhia's main Dnipro crossings.",
+   "elev_m": 34
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-34",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.825,
+   "lon": 35.19,
+   "location_precision": "region",
+   "place": "'Kirovo', Zaporizhzhia Oblast (Russian MoD claim; village not located, marker near Zaporizhzhia)",
+   "summary": "Russia's Defence Ministry said units of the 98th Guards Airborne Division joined the Vostok Group of Forces and 'locked the encirclement around Kirovo' in Zaporizhzhia Oblast, claiming there is 'no way out' for Ukrainian units there. The ministry gave no district, and GeoKnight could not locate a current village of that name, so the marker is a regional placeholder. Ukraine's General Staff said at 22:00 that there were no Russian offensive actions on the Orikhiv direction and six attacks on the Huliaipole direction on Dec 11.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 11 2026",
+   "source_url": "https://t.me/mod_russia_en/31058",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-11-ukr-35"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/mod_russia_en/31058",
+     "kind": "video",
+     "label": "Russian MoD (mod_russia_en): video it says shows 98th Airborne Division units near 'Kirovo' (claim)"
+    }
+   ],
+   "elev_m": 55
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-35",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.5277,
+   "lon": 37.7069,
+   "location_precision": "region",
+   "place": "Front-wide (General Staff 22:00 report; marker at Kostiantynivka, offset)",
+   "summary": "Ukraine's General Staff said in its 22:00 Dec 11 report that there had been 114 combat engagements since the start of the day, with two missile strikes, 33 airstrikes and 104 guided bombs. It reported 13 attacks on the Pokrovsk direction near Sofiivka and Vilne and toward Hruzke, Zolotyi Kolodiaz, Novyi Donbas, Dobropillia and Shylivka; six toward Charivne and Chervona Krynytsia (Huliaipole); five near Kostiantynivka and Dovha Balka; four near Yampil and toward Pyskunivka and Orikhuvatka; and three toward Zelena Dolyna and Dibrova (Lyman). It said Russia made no offensive moves on the Kupiansk, Kramatorsk, Oleksandrivka, Orikhiv and Prydniprovske directions.",
+   "claimed_by": [
+    "General Staff of the Armed Forces of Ukraine (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), Dec 11 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43147",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-11-ukr-34",
+    "2026-12-11-ukr-36"
+   ],
+   "elev_m": 94
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-36",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 50.3296,
+   "lon": 36.1921,
+   "location_precision": "town",
+   "place": "Kozacha Lopan, Kharkiv Oblast (DeepState text; also gray zone near Vilne, Kucheriv Yar, Krasnopodillia)",
+   "summary": "Ukrainian monitoring project DeepState said in a text post on the evening of Dec 11 that Russian forces advanced near Kozacha Lopan in Kharkiv Oblast and that the gray zone widened near Vilne, Kucheriv Yar and Krasnopodillia in the Dobropillia area of Donetsk Oblast. This is a text statement only; GeoKnight does not use DeepState map geometry.",
+   "claimed_by": [
+    "DeepState (Ukrainian monitoring project, text claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "DeepState (Telegram), Dec 11 2026",
+   "source_url": "https://t.me/DeepStateUA/24200",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "related": [
+    "2026-12-11-ukr-35"
+   ],
+   "terrain_note": "Kozacha Lopan lies on the Kharkiv-Belgorod rail line a few kilometres from the Russian border.",
+   "elev_m": 185
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-37",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.548,
+   "lon": 37.71,
+   "location_precision": "town",
+   "place": "Northern Kostiantynivka, Donetsk Oblast (Russian milblogger claim; marker offset north)",
+   "summary": "Russian milblogger channel Military Informant said Ukrainian forces 'continue to seep into' Kostiantynivka from the north and are starting to dig in in the private-housing sector, citing repeated geolocated strikes by Russia's Rubikon drone centre on houses it said Ukrainian troops occupy. This is an unverified milblogger claim; Ukraine's General Staff reported five engagements near Kostiantynivka and Dovha Balka on Dec 11 (see related).",
+   "claimed_by": [
+    "Military Informant (Russian milblogger, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Military Informant (Telegram), Dec 11 2026",
+   "source_url": "https://t.me/milinfolive/184633",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "related": [
+    "2026-12-11-ukr-35"
+   ],
+   "elev_m": 157
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-38",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 59.665,
+   "lon": 28.28,
+   "location_precision": "town",
+   "place": "Novatek Ust-Luga complex near Slobodka, Leningrad Oblast, Russia (Ukrainian General Staff claim; marker offset)",
+   "summary": "Ukraine's General Staff said its forces struck the Novatek-Ust-Luga refinery complex near Slobodka in Leningrad Oblast overnight into Dec 11 and that the extent of damage was being clarified; it said the complex processes more than 6 million tonnes of gas condensate a year into fuel for the Russian army. DeepState wrote that primary fractionation units were damaged and pipelines were burning. Leningrad Oblast Governor Alexander Drozdenko had reported a fire near the port after a drone attack (see related).",
+   "claimed_by": [
+    "General Staff of the Armed Forces of Ukraine (claim)",
+    "DeepState (Ukrainian monitoring project, text)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), Dec 11 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43145",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official",
+    "ukraine_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "DeepState (Telegram), Dec 11 2026",
+     "url": "https://t.me/DeepStateUA/24191"
+    }
+   ],
+   "related": [
+    "2026-12-11-ukr-14"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43145",
+     "kind": "photo",
+     "label": "Ukrainian General Staff (GeneralStaffZSU): photo with its Ust-Luga strike statement"
+    }
+   ],
+   "elev_m": 0
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-39",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 53.4438,
+   "lon": 36.0063,
+   "location_precision": "town",
+   "place": "Bolkhov semiconductor plant, Bolkhov, Oryol Oblast, Russia (Ukrainian General Staff claim)",
+   "summary": "Ukraine's General Staff said Ukrainian forces struck the Bolkhov Semiconductor Devices Plant in Oryol Oblast on Dec 10, hitting a production workshop; it said the plant supplies at least 19 Russian defence enterprises, including makers of Iskander and Kinzhal missiles and Su aircraft. It also claimed hits on a Russian communications hub near Berdiansk and an electronic-warfare unit near Novooleksandrivka, Kherson Oblast. No Russian official comment on Bolkhov was found.",
+   "claimed_by": [
+    "General Staff of the Armed Forces of Ukraine (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), Dec 11 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43142",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43142",
+     "kind": "photo",
+     "label": "Ukrainian General Staff (GeneralStaffZSU): photo with its Bolkhov plant strike statement"
+    }
+   ],
+   "elev_m": 161
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-ukr-40",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "location_precision": "country",
+   "place": "Ukraine (placeholder at Kyiv; Trump-Putin and Trump-Zelensky calls)",
+   "summary": "US President Donald Trump said Russian President Vladimir Putin agreed in a phone call on Dec 11 to holiday ceasefires in Ukraine from Dec 31 to Jan 2 and from Jan 6 to Jan 8, that a Dec 24-26 pause was 'being considered by both sides', and that a 1,702-for-1,702 prisoner exchange agreed in Abu Dhabi was finalized. Kremlin aide Yuri Ushakov said the 45-minute call was at Moscow's initiative and that Putin proposed the exchange for Dec 15-16. Zelensky said Ukraine supports the ceasefire, called the swap 'the largest exchange of this war' and said details still need to be worked out; Belarus's KGB chief Ivan Tertel said the exchanges would take place in Belarus.",
+   "claimed_by": [
+    "US President Donald Trump, Kremlin aide Yuri Ushakov, President Volodymyr Zelensky and Belarus KGB chairman Ivan Tertel (as reported by CBS News, AP and Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "CBS News, Dec 11 2026",
+   "source_url": "https://www.cbsnews.com/news/trump-putin-russia-ukraine-ceasefire-prisoner-swap/",
+   "confidence": "high",
+   "source_groups": [
+    "western_official",
+    "russia_official",
+    "ukraine_official",
+    "other_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "AP, Dec 11 2026",
+     "url": "https://apnews.com/article/trump-putin-ukraine-ceasefie-a9045cb613a418bbf6c25db995bc9abc"
+    },
+    {
+     "name": "Kyiv Independent, Dec 11 2026",
+     "url": "https://kyivindependent.com/trump-zelensky-announce-largest-prisoner-exchange-of-russias-war/"
+    },
+    {
+     "name": "Two Majors (Telegram) relaying the Kremlin readout, Dec 11 2026",
+     "url": "https://t.me/dva_majors/103321"
+    }
+   ],
+   "elev_m": 150
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-mea-11",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 21.48,
+   "lon": 39.17,
+   "location_precision": "town",
+   "place": "Jeddah Islamic Port, Saudi Arabia (threatened target; Houthi statement)",
+   "summary": "Houthi military spokesman Yahya Saree said Jeddah Islamic Port had become a 'legitimate target' in response to Saudi strikes on Yemen's Hodeidah port and urged people near the port to leave; in a separate statement he told people in and around towers in Riyadh's King Abdullah Financial District to evacuate ahead of planned operations. No attack linked to the warnings had been confirmed at the time of the reports.",
+   "claimed_by": [
+    "Houthi military spokesman Yahya Saree (as reported by Reuters via Al-Monitor)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Al-Monitor (Reuters), Dec 11 2026",
+   "source_url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
+   "confidence": "medium",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Riviera Maritime Media, Dec 11 2026",
+     "url": "https://www.rivieramm.com/news-content-hub/iran-houthis-issue-fresh-attack-threats-in-hormuz-and-saudi-arabia-90858"
+    }
+   ],
+   "related": [
+    "2026-12-11-mea-12"
+   ],
+   "terrain_note": "Jeddah Islamic Port is Saudi Arabia's main Red Sea cargo and container port.",
+   "elev_m": 10
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-mea-12",
+   "theater": "middle_east",
+   "category": "air_defense",
+   "lat": 24.718,
+   "lon": 46.682,
+   "location_precision": "region",
+   "place": "Riyadh and western Saudi Arabia (marker offset at Riyadh; Saudi-led coalition)",
+   "summary": "The Saudi-led coalition said shortly after the Houthi warnings that its air defences intercepted and destroyed a Houthi drone launched toward the kingdom's western region, where Jeddah is located, and around midnight local time said it intercepted two ballistic missiles fired toward Riyadh. Al Arabiya reported, citing a senior Saudi official, that Crown Prince Mohammed bin Salman cancelled his attendance at next week's G20 summit.",
+   "claimed_by": [
+    "Saudi-led coalition (as reported by Reuters via Al-Monitor)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Al-Monitor (Reuters), Dec 11 2026",
+   "source_url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-attacks-riyadh-financial-district-jeddah-port",
+   "confidence": "medium",
+   "source_groups": [
+    "other_official"
+   ],
+   "related": [
+    "2026-12-11-mea-11",
+    "2026-12-11-mea-03"
+   ],
+   "elev_m": 631
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-mea-13",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.5,
+   "lon": 56.2,
+   "location_precision": "sea_area",
+   "place": "Strait of Hormuz (placeholder; Iran's Persian Gulf Strait Authority statement)",
+   "summary": "Iran's Persian Gulf Strait Authority said on X that vessels calling at ports in what it called 'occupied Palestine' on or after Jan 1, 2027 will be barred from transiting the Strait of Hormuz for 24 months, and that ships with Israeli-linked origin, destination, ownership or chartering remain generally prohibited. Enforcement criteria were not made clear, Riviera Maritime Media reported.",
+   "claimed_by": [
+    "Iran's Persian Gulf Strait Authority (as reported by Riviera Maritime Media)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Riviera Maritime Media, Dec 11 2026",
+   "source_url": "https://www.rivieramm.com/news-content-hub/iran-houthis-issue-fresh-attack-threats-in-hormuz-and-saudi-arabia-90858",
+   "confidence": "medium",
+   "source_groups": [
+    "iran_official"
+   ],
+   "related": [
+    "2026-12-11-mea-01"
+   ],
+   "elev_m": 0
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-mea-14",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 33.8958,
+   "lon": 35.5003,
+   "location_precision": "neighborhood",
+   "place": "Government headquarters (Grand Serail) area, Beirut",
+   "summary": "Lebanon's National News Agency said the army fired tear gas at Hezbollah supporters who set off fireworks and threw stones toward security forces near the government headquarters in Beirut on the evening of Dec 11, after protesters blocked the airport highway, the Ring and Salim Salam bridges and other roads. AFP said it was the 11th day of protests against a government decision to refer the seizure of half a tonne of explosives belonging to the group to a special criminal court.",
+   "claimed_by": [
+    "Lebanon's National News Agency",
+    "AFP (as reported by Arab News)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Arab News (AFP), Dec 11 2026",
+   "source_url": "https://www.arabnews.com/middle-east/lebanese-security-forces-clash-with-hezbollah-supporters-in-beirut-3016125",
+   "confidence": "high",
+   "source_groups": [
+    "other_official",
+    "independent"
+   ],
+   "related": [
+    "2026-12-11-mea-09"
+   ],
+   "elev_m": 0
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-mea-15",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 31.5017,
+   "lon": 34.4668,
+   "location_precision": "region",
+   "place": "Gaza Strip (marker at Gaza City; strikes also in Khan Younis, Nuseirat, Maghazi)",
+   "summary": "Gaza health officials and medics said Israeli strikes killed at least 10 people across the Gaza Strip on Dec 11, including a couple in a tent in Gaza City's Zeitoun neighbourhood, two brothers in Satawi, two people at a school sheltering displaced people in Daraj and national basketball player Musa Khaled Musa in Maghazi camp, Reuters reported. The Israeli military did not immediately comment. Al Jazeera also reported a Palestinian man shot dead near Ramallah, citing the Palestinian health ministry.",
+   "claimed_by": [
+    "Hamas-run Gaza Health Ministry and medics (as reported by Reuters via Jerusalem Post)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Jerusalem Post (Reuters), Dec 11 2026",
+   "source_url": "https://www.jpost.com/middle-east/article-917894",
+   "confidence": "medium",
+   "source_groups": [
+    "armed_group",
+    "other_official",
+    "independent"
+   ],
+   "extra_sources": [
+    {
+     "name": "Al Jazeera, Dec 11 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/11/israel-launches-deadly-attacks-in-gaza-west-bank-as-eisenkot-takes-power"
+    }
+   ],
+   "elev_m": 34
+  },
+  {
+   "date": "2026-12-11",
+   "id": "2026-12-11-eur-03",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 50.8429,
+   "lon": 4.3826,
+   "location_precision": "city",
+   "place": "Brussels (EU Council)",
+   "summary": "EU ambassadors agreed the bloc's 22nd sanctions package against Russia on Dec 11 after Bulgaria dropped its objections, Kyiv Independent reported. A Council Presidency spokesperson said all existing Russia sanctions will be extended for 36 months instead of annual renewals; the package includes measures on Russian athletes, a visa ban for combatants (watered down at France's request), crypto, defence-industry suppliers and shadow-fleet vessels. Foreign ministers are due to adopt it formally on Dec 14.",
+   "claimed_by": [
+    "EU Council Presidency spokesperson (as reported by Kyiv Independent)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Kyiv Independent, Dec 11 2026",
+   "source_url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
+   "confidence": "high",
+   "source_groups": [
+    "western_official"
+   ],
+   "elev_m": 78
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
  "id": "huliaipole",
  "name": "Huliaipole direction",
- "as_of": "2026-12-10",
- "newest_allowed": "2026-12-07",
- "newest_shown": "2026-12-06",
+ "as_of": "2026-12-11",
+ "newest_allowed": "2026-12-08",
+ "newest_shown": "2026-12-08",
  "ua_direction": "ua-huliaipole",
  "sector_ids": [
   "ru-vostok",
@@ -916,11 +916,11 @@
     "basis": "mz30-ru-60smrb",
     "date": "2026-11-29",
     "pos": [
-     36.51,
+     36.52,
      47.6
     ],
     "depth_km": 6.0,
-    "shift_km": 27.3
+    "shift_km": 27.9
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1277,6 +1277,54 @@
     "ukraine_milblogger"
    ]
   },
+  "ua-154ombr": {
+   "id": "ua-154ombr",
+   "name": "154th Separate Mechanized Brigade",
+   "short": "154 Bde",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [
+    "154th OMBr"
+   ],
+   "parent": "ua-7rrc",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tv24-154",
+     "date": "2026-12-08",
+     "group": "ukraine_official",
+     "source": "TV24_1208",
+     "grade": "C",
+     "claimed_parent": "ua-7rrc",
+     "note": "7th Corps: drone operators of the 154th Mechanized Brigade provided overhead video of the same operation."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "tv24-154",
+    "date": "2026-12-08",
+    "pos": [
+     36.26,
+     47.77
+    ],
+    "depth_km": 4.5,
+    "shift_km": 1.3
+   },
+   "last_reported": "2026-12-08",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
   "ua-225osp": {
    "id": "ua-225osp",
    "name": "225th Separate Assault Regiment",
@@ -1330,14 +1378,14 @@
     "basis": "up1110-225",
     "date": "2026-11-10",
     "pos": [
-     36.19,
-     47.82
+     36.2,
+     47.88
     ],
-    "depth_km": 6.0,
-    "shift_km": 8.0
+    "depth_km": 12.0,
+    "shift_km": 13.8
    },
    "last_reported": "2026-11-10",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_milblogger",
@@ -1438,6 +1486,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "tv24-5",
+     "date": "2026-12-08",
+     "group": "ukraine_official",
+     "source": "TV24_1208",
+     "grade": "C",
+     "claimed_parent": "ua-7rrc",
+     "note": "7th Corps: two kamikaze ground robots of the 5th Assault Brigade struck a Russian dugout on the Huliaipole direction."
+    },
+    {
      "id": "up1110-5",
      "date": "2026-11-10",
      "group": "ukraine_official",
@@ -1465,16 +1522,16 @@
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
-    "basis": "up1110-5",
-    "date": "2026-11-10",
+    "basis": "tv24-5",
+    "date": "2026-12-08",
     "pos": [
-     36.26,
-     47.77
+     36.33,
+     47.82
     ],
-    "depth_km": 4.5,
-    "shift_km": 1.3
+    "depth_km": 12.0,
+    "shift_km": 8.9
    },
-   "last_reported": "2026-11-10",
+   "last_reported": "2026-12-08",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -1542,6 +1599,7 @@
     }
    ],
    "children": [
+    "ua-154ombr",
     "ua-5oshbr",
     "ua-92oshbr",
     "ua-225osp"
@@ -1563,7 +1621,7 @@
     "depth_km": 22.0,
     "shift_km": 0.0
    },
-   "last_reported": "2026-12-06",
+   "last_reported": "2026-12-08",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -1662,14 +1720,14 @@
     "basis": "up1110-92",
     "date": "2026-11-10",
     "pos": [
-     36.33,
+     36.19,
      47.82
     ],
-    "depth_km": 12.0,
-    "shift_km": 8.9
+    "depth_km": 6.0,
+    "shift_km": 8.0
    },
    "last_reported": "2026-11-10",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_official"
@@ -1696,7 +1754,7 @@
     "ua-33ombr",
     "ua-82odshbr"
    ],
-   "last_reported": "2026-12-06",
+   "last_reported": "2026-12-08",
    "status": "current",
    "grade": null,
    "groups": []
@@ -1733,11 +1791,11 @@
   "russia_milblogger": 1,
   "russia_official": 6,
   "ukraine_milblogger": 23,
-  "ukraine_official": 11
+  "ukraine_official": 13
  },
  "counts_by_side": {
   "ru": 24,
-  "ua": 17
+  "ua": 19
  },
  "counts_by_family": {
   "ru": {
@@ -1748,12 +1806,10 @@
    "ru_milblogger": 1,
    "ru_official": 1,
    "ua_milblogger_osint": 4,
-   "ua_official": 11
+   "ua_official": 13
   }
  },
- "held": {
-  "ua": 2
- },
+ "held": {},
  "gaps": [
   "Only six Ukrainian formations are named; the Zaporizhzhia city award (6 Dec) speaks of ten brigades and regiments under the 7th Corps without naming them.",
   "Russian MoD capture claims for the Vostok group name units only for some villages; Russian milblogger reporting was limited to one war correspondent remark.",
@@ -1845,6 +1901,13 @@
    "date": "2026-11-21",
    "url": "https://t.me/mod_russia/69221",
    "claimant": "Russian Ministry of Defence"
+  },
+  "TV24_1208": {
+   "publisher": "24 Kanal",
+   "title": "Kamikaze ground robots drove Russian infantry out of a dugout in Zaporizhzhia region",
+   "date": "2026-12-08",
+   "url": "https://24tv.ua/nrk-gulyaypilskomu-napryamku-roboti-vibili-rosiyan-iz-blindazha_n3222346",
+   "claimant": "Ukrainian 7th Rapid Reaction Corps (via 24 Kanal)"
   },
   "UP1110": {
    "publisher": "Ukrainska Pravda",

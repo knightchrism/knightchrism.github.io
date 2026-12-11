@@ -1,8 +1,8 @@
 {
  "id": "lyman",
  "name": "Lyman direction",
- "as_of": "2026-12-10",
- "newest_allowed": "2026-12-07",
+ "as_of": "2026-12-11",
+ "newest_allowed": "2026-12-08",
  "newest_shown": "2026-11-30",
  "ua_direction": "ua-lyman",
  "sector_ids": [
@@ -171,10 +171,10 @@
     "date": "2026-11-23",
     "pos": [
      37.9,
-     49.3
+     49.31
     ],
     "depth_km": 13.5,
-    "shift_km": 10.7
+    "shift_km": 10.9
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -217,10 +217,10 @@
     "date": "2026-10-26",
     "pos": [
      37.91,
-     49.23
+     49.24
     ],
     "depth_km": 15.0,
-    "shift_km": 11.2
+    "shift_km": 10.6
    },
    "last_reported": "2026-10-26",
    "status": "likely",

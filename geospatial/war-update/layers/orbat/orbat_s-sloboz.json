@@ -1,8 +1,8 @@
 {
  "id": "s-sloboz",
  "name": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
- "as_of": "2026-12-10",
- "newest_allowed": "2026-12-07",
+ "as_of": "2026-12-11",
+ "newest_allowed": "2026-12-08",
  "newest_shown": "2026-12-07",
  "ua_direction": "ua-s-sloboz",
  "sector_ids": [
@@ -217,7 +217,7 @@
     "date": "2026-12-07",
     "pos": [
      36.88,
-     50.29
+     50.3
     ],
     "depth_km": 3.0,
     "shift_km": 0.0
@@ -280,11 +280,11 @@
     "basis": "gs43111-57mrb",
     "date": "2026-12-07",
     "pos": [
-     36.94,
-     50.24
+     36.93,
+     50.25
     ],
-    "depth_km": 10.5,
-    "shift_km": 7.1
+    "depth_km": 9.0,
+    "shift_km": 6.7
    },
    "last_reported": "2026-12-07",
    "status": "current",

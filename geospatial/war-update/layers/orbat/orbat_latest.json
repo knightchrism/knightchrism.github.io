@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-10",
- "newest_allowed": "2026-12-07",
+ "as_of": "2026-12-11",
+ "newest_allowed": "2026-12-08",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
@@ -172,7 +172,9 @@
     "ua": 0
    },
    "sightings": 10,
-   "held": {},
+   "held": {
+    "ua": 1
+   },
    "sightings_by_side": {
     "ru": 10,
     "ua": 0
@@ -227,21 +229,19 @@
    ],
    "ua_direction": "ua-pokrovsk",
    "units": {
-    "ru": 31,
+    "ru": 32,
     "ua": 11
    },
-   "sightings": 45,
-   "held": {
-    "ru": 1
-   },
+   "sightings": 46,
+   "held": {},
    "sightings_by_side": {
-    "ru": 31,
+    "ru": 32,
     "ua": 14
    },
    "by_family": {
     "ru": {
      "independent": 1,
-     "ru_official": 8,
+     "ru_official": 9,
      "ua_milblogger_osint": 22
     },
     "ua": {
@@ -249,7 +249,7 @@
      "ua_official": 12
     }
    },
-   "newest_shown": "2026-12-07"
+   "newest_shown": "2026-12-08"
   },
   {
    "id": "oleksandrivka",
@@ -266,7 +266,9 @@
     "ua": 11
    },
    "sightings": 37,
-   "held": {},
+   "held": {
+    "ua": 1
+   },
    "sightings_by_side": {
     "ru": 26,
     "ua": 11
@@ -295,15 +297,13 @@
    "ua_direction": "ua-huliaipole",
    "units": {
     "ru": 26,
-    "ua": 10
+    "ua": 11
    },
-   "sightings": 41,
-   "held": {
-    "ua": 2
-   },
+   "sightings": 43,
+   "held": {},
    "sightings_by_side": {
     "ru": 24,
-    "ua": 17
+    "ua": 19
    },
    "by_family": {
     "ru": {
@@ -314,10 +314,10 @@
      "ru_milblogger": 1,
      "ru_official": 1,
      "ua_milblogger_osint": 4,
-     "ua_official": 11
+     "ua_official": 13
     }
    },
-   "newest_shown": "2026-12-06"
+   "newest_shown": "2026-12-08"
   },
   {
    "id": "orikhiv",
@@ -334,7 +334,7 @@
    },
    "sightings": 5,
    "held": {
-    "ru": 3
+    "ru": 4
    },
    "sightings_by_side": {
     "ru": 2,
@@ -387,7 +387,7 @@
   "lon_step": 0.075
  },
  "method": "methodology.html#orbat",
- "sources_total": 131,
+ "sources_total": 133,
  "placement": {
   "band_km": 40.0,
   "gap_km": 2.5,
@@ -421,9 +421,9 @@
    9.0,
    5.0
   ],
-  "units": 141,
-  "displaced": 108,
-  "max_shift_km": 39.6,
+  "units": 143,
+  "displaced": 109,
+  "max_shift_km": 38.6,
   "crowded": [],
   "tight": []
  },
@@ -431,6 +431,6 @@
  "unlocated_rows": 85,
  "map": {
   "file": "orbat_map.json",
-  "symbols": 141
+  "symbols": 143
  }
 }

@@ -739,5 +739,20 @@ SOURCES.update({
   "MOD1210-38": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="We broke into the defence: details of assaulting Blakitnoye", date="2026-12-10", url="https://t.me/mod_russia_en/31044", claimant="Russian MoD (claim)"),
 })
 S.append(("mod1210-38", "ru-38smrb", "Blakytne", "Odarivka", None, "2026-12-10", "russia_official", "MOD1210-38", "C", "ru-35caa", "Russian MoD claim (video post): assault detachments of the 38th SMRB (35th CAA, Vostok) took control of Blakitnoye (Blakytne). No Ukrainian confirmation."))
+# --- evening routine 2026-12-11 ---
+SOURCES.update({
+  "MOD1211-1198": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="Getting enemy encircled: 1198th MRR on the battles for Odarovka", date="2026-12-11", url="https://t.me/mod_russia_en/31063", claimant="Russian MoD (claim)"),
+  "MOD1211-98": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="Trap in Zaporozhye: paratroopers from Ivanovo eliminate encirclement around Kirovo", date="2026-12-11", url="https://t.me/mod_russia_en/31058", claimant="Russian MoD (claim)"),
+  "BUT1211-42": dict(publisher="Butusov Plus (Telegram, ButusovPlus)", title="42nd Mechanized Brigade aerial reconnaissance on the Oleksandrivka direction (horse-mounted assault)", date="2026-12-11", url="https://t.me/ButusovPlus/35452", claimant="Yurii Butusov (Ukrainian milblogger) relaying the 42nd Mechanized Brigade's video"),
+  "BUT1211-93": dict(publisher="Butusov Plus (Telegram, ButusovPlus)", title="93rd Brigade 'Kholodnyi Yar' reconnaissance fundraiser for the Kramatorsk direction", date="2026-12-11", url="https://t.me/ButusovPlus/35453", claimant="93rd Mechanized Brigade appeal relayed by Yurii Butusov (Ukrainian milblogger)"),
+})
+UNITS.update({
+  "ru-98vdd": dict(name="98th Guards Airborne Division (VDV)", side="ru", echelon="division", type="airassault", parent="ru-vostok", aliases=["98th Guards Airborne Division", "98th VDD"], short="98 VDD"),
+  "ua-42mb": dict(name="42nd Separate Mechanized Brigade", side="ua", echelon="brigade", type="mech", parent=None, aliases=[], short="42 OMBr"),
+})
+S.append(("mod1211-1198", "ru-1198mrr", "Odarivka", "Blakytne", None, "2026-12-11", "russia_official", "MOD1211-1198", "C", "ru-35caa", "Russian MoD claim (video post): servicemen of the 1198th MRR (35th CAA, Vostok) describe the battles for Odarovka (Odarivka) and a link-up with the Dnepr Group. No Ukrainian confirmation."))
+S.append(("mod1211-98vdd", "ru-98vdd", None, None, "any", "2026-12-11", "russia_official", "MOD1211-98", "C", "ru-vostok", "Russian MoD claim (video post): 98th Guards Airborne Division units joined the Vostok Group and 'locked the encirclement' around 'Kirovo' in Zaporizhzhia region; the village could not be located, so no direction is assigned. No Ukrainian confirmation."))
+S.append(("but1211-42mb", "ua-42mb", None, None, "oleksandrivka", "2026-12-11", "ukraine_milblogger", "BUT1211-42", "C", None, "Butusov relays 42nd Mechanized Brigade aerial-reconnaissance video from the Oleksandrivka direction (brigade's own footage); no settlement named."))
+S.append(("but1211-93mb", "ua-93mb", None, None, "kramatorsk", "2026-12-11", "ukraine_milblogger", "BUT1211-93", "C", None, "93rd Brigade reconnaissance fundraiser relayed by Butusov says its scouts are working on the Kramatorsk direction; no settlement named."))
 SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
 # <<< FRONT-WIDE <<<
