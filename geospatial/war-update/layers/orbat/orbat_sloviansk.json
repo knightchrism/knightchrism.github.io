@@ -1,8 +1,8 @@
 {
  "id": "sloviansk",
  "name": "Sloviansk direction (Siversk)",
- "as_of": "2026-12-11",
- "newest_allowed": "2026-12-08",
+ "as_of": "2026-12-12",
+ "newest_allowed": "2026-12-09",
  "newest_shown": "2026-12-06",
  "ua_direction": "ua-sloviansk",
  "sector_ids": [
@@ -181,11 +181,11 @@
     "basis": "tg-motopa-57916-ru-119aar",
     "date": "2026-12-06",
     "pos": [
-     38.16,
-     48.91
+     38.04,
+     48.72
     ],
-    "depth_km": 15.0,
-    "shift_km": 13.9
+    "depth_km": 3.0,
+    "shift_km": 11.1
    },
    "last_reported": "2026-12-06",
    "status": "current",
@@ -227,11 +227,11 @@
     "basis": "mz07-123mrb",
     "date": "2026-11-07",
     "pos": [
-     38.05,
+     38.04,
      48.83
     ],
     "depth_km": 4.5,
-    "shift_km": 1.9
+    "shift_km": 1.3
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -274,10 +274,10 @@
     "date": "2026-11-07",
     "pos": [
      38.18,
-     48.85
+     48.84
     ],
     "depth_km": 15.0,
-    "shift_km": 11.7
+    "shift_km": 11.4
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -434,11 +434,11 @@
     "basis": "mz07-85mrb",
     "date": "2026-11-07",
     "pos": [
-     38.18,
-     48.8
+     38.15,
+     48.89
     ],
     "depth_km": 13.5,
-    "shift_km": 11.4
+    "shift_km": 11.8
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -480,11 +480,11 @@
     "basis": "mz07-88mrb",
     "date": "2026-11-07",
     "pos": [
-     38.03,
-     48.89
+     38.18,
+     48.78
     ],
-    "depth_km": 4.5,
-    "shift_km": 7.7
+    "depth_km": 13.5,
+    "shift_km": 12.0
    },
    "last_reported": "2026-11-07",
    "status": "likely",

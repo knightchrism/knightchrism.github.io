@@ -1,8 +1,8 @@
 {
  "id": "oleksandrivka",
  "name": "Oleksandrivka direction (Velyka Novosilka)",
- "as_of": "2026-12-11",
- "newest_allowed": "2026-12-08",
+ "as_of": "2026-12-12",
+ "newest_allowed": "2026-12-09",
  "newest_shown": "2026-12-07",
  "ua_direction": "ua-oleksandrivka",
  "sector_ids": [
@@ -71,8 +71,8 @@
     "basis": "tg-mod_ru-69539-ru-120ab",
     "date": "2026-12-02",
     "pos": [
-     36.82,
-     47.9
+     36.81,
+     47.89
     ],
     "depth_km": 3.0,
     "shift_km": 0.0
@@ -266,7 +266,7 @@
     "date": "2026-10-12",
     "pos": [
      37.17,
-     47.84
+     47.85
     ],
     "depth_km": 30.0,
     "shift_km": 0.0
@@ -365,8 +365,8 @@
     "basis": "mz12-39mrb",
     "date": "2026-10-12",
     "pos": [
-     36.88,
-     47.79
+     36.87,
+     47.78
     ],
     "depth_km": 12.0,
     "shift_km": 13.0
@@ -429,11 +429,11 @@
     "basis": "tg-mod_ru-68798-ru-400spar",
     "date": "2026-11-06",
     "pos": [
-     36.85,
-     47.98
+     36.68,
+     47.75
     ],
-    "depth_km": 3.0,
-    "shift_km": 9.1
+    "depth_km": 9.0,
+    "shift_km": 18.3
    },
    "last_reported": "2026-11-06",
    "status": "likely",
@@ -499,11 +499,11 @@
     "basis": "mz12-428mrr",
     "date": "2026-10-12",
     "pos": [
-     36.99,
-     47.98
+     36.67,
+     47.7
     ],
-    "depth_km": 13.5,
-    "shift_km": 15.4
+    "depth_km": 15.0,
+    "shift_km": 23.5
    },
    "last_reported": "2026-10-12",
    "status": "likely",
@@ -545,11 +545,11 @@
     "basis": "mz12-430mrr",
     "date": "2026-10-12",
     "pos": [
-     36.63,
-     47.83
+     36.85,
+     47.98
     ],
-    "depth_km": 3.0,
-    "shift_km": 16.1
+    "depth_km": 4.5,
+    "shift_km": 10.4
    },
    "last_reported": "2026-10-12",
    "status": "likely",
@@ -591,11 +591,11 @@
     "basis": "tg-mod_ru-69519-ru-439mrr",
     "date": "2026-12-01",
     "pos": [
-     36.95,
+     36.94,
      47.92
     ],
     "depth_km": 12.0,
-    "shift_km": 9.9
+    "shift_km": 10.2
    },
    "last_reported": "2026-12-01",
    "status": "current",
@@ -907,8 +907,8 @@
     "basis": "tg-mod_ru-69285-ru-74smrb",
     "date": "2026-11-24",
     "pos": [
-     36.79,
-     47.84
+     36.78,
+     47.83
     ],
     "depth_km": 3.0,
     "shift_km": 7.0
@@ -980,11 +980,11 @@
     "basis": "tg-mod_ru-69115-ru-80tr",
     "date": "2026-11-18",
     "pos": [
-     36.73,
-     47.76
+     36.81,
+     47.73
     ],
-    "depth_km": 10.5,
-    "shift_km": 16.9
+    "depth_km": 13.5,
+    "shift_km": 17.7
    },
    "last_reported": "2026-11-18",
    "status": "current",
@@ -1193,10 +1193,10 @@
     "date": "2026-11-16",
     "pos": [
      36.76,
-     48.02
+     48.01
     ],
-    "depth_km": 4.5,
-    "shift_km": 12.3
+    "depth_km": 3.0,
+    "shift_km": 12.4
    },
    "last_reported": "2026-11-16",
    "status": "current",
@@ -1240,11 +1240,11 @@
     "basis": "gs42982-31ombr",
     "date": "2026-11-23",
     "pos": [
-     36.73,
+     36.62,
      47.96
     ],
-    "depth_km": 4.5,
-    "shift_km": 5.6
+    "depth_km": 12.0,
+    "shift_km": 10.5
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -1287,10 +1287,10 @@
     "date": "2026-11-09",
     "pos": [
      36.62,
-     48.04
+     48.02
     ],
-    "depth_km": 15.0,
-    "shift_km": 16.9
+    "depth_km": 13.5,
+    "shift_km": 15.6
    },
    "last_reported": "2026-11-09",
    "status": "likely",
@@ -1373,11 +1373,11 @@
     "basis": "gs43036-79aab",
     "date": "2026-11-30",
     "pos": [
-     36.58,
-     47.93
+     36.59,
+     47.91
     ],
-    "depth_km": 15.0,
-    "shift_km": 12.1
+    "depth_km": 13.5,
+    "shift_km": 10.5
    },
    "last_reported": "2026-11-30",
    "status": "current",
@@ -1419,11 +1419,11 @@
     "basis": "gs42982-80aab",
     "date": "2026-11-23",
     "pos": [
-     36.6,
-     47.98
+     36.75,
+     47.96
     ],
-    "depth_km": 15.0,
-    "shift_km": 13.0
+    "depth_km": 3.0,
+    "shift_km": 6.8
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -1465,11 +1465,11 @@
     "basis": "tg-mod_ru-69125-ua-80tr",
     "date": "2026-11-18",
     "pos": [
-     36.77,
-     48.07
+     36.78,
+     48.06
     ],
-    "depth_km": 4.5,
-    "shift_km": 17.8
+    "depth_km": 3.0,
+    "shift_km": 18.1
    },
    "last_reported": "2026-11-18",
    "status": "current",
@@ -1552,11 +1552,11 @@
     "basis": "gs43111-95aab",
     "date": "2026-12-07",
     "pos": [
-     36.72,
-     47.91
+     36.73,
+     47.9
     ],
-    "depth_km": 4.5,
-    "shift_km": 1.5
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-12-07",
    "status": "current",
@@ -1666,7 +1666,7 @@
   }
  },
  "held": {
-  "ua": 1
+  "ua": 2
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",

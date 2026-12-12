@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-11",
+ "as_of": "2026-12-12",
  "title": "Daily War Update - Weapons & Capabilities library",
  "note": "Every spec is a reported claim, attributed to its claimant and source. Values from different claimants are kept side by side.",
  "entries": [
@@ -317,7 +317,8 @@
    "aliases": [
     "Geran-4",
     "Geran 4",
-    "Герань-4"
+    "Герань-4",
+    "Geran-4 Seeker"
    ],
    "family": "Shahed / Geran one-way attack drones",
    "category": "drone",
@@ -421,7 +422,7 @@
    ],
    "summary": "A Russian jet-powered strike drone that Ukraine's military intelligence documented in October 2026. HUR lists a heavier 90 kg warhead option and a range of about 770 km.",
    "notable_uses": [],
-   "last_updated": "2026-12-09",
+   "last_updated": "2026-12-12",
    "images": [],
    "aliases_case_sensitive": []
   },
@@ -432,7 +433,9 @@
     "Geran-5",
     "Geran 5",
     "Герань-5",
-    "K5-K"
+    "K5-K",
+    "Geran-5 Seeker",
+    "Geran-5K Seeker"
    ],
    "family": "Shahed / Geran one-way attack drones",
    "category": "cruise missile",
@@ -459,6 +462,18 @@
       "date": "2026-12-09",
       "accessed": "2026-12-09",
       "confidence": "medium"
+     },
+     {
+      "value": "600",
+      "unit": "km",
+      "claimant_group": "russia_milblogger",
+      "claimant": "Voenkor Kotenok (Russian milblogger)",
+      "source_name": "Voenkor Kotenok (Telegram), Dec 12 2026",
+      "url": "https://t.me/voenkorKotenok/78813",
+      "date": "2026-12-12",
+      "accessed": "2026-12-12",
+      "confidence": "low",
+      "note": "claimed for the camera-equipped 'Geran-5K Seeker' variant; unverified"
      }
     ],
     "payload": [
@@ -473,6 +488,18 @@
       "accessed": "2026-12-09",
       "confidence": "medium",
       "note": "TBBCH-90 thermobaric warhead"
+     },
+     {
+      "value": "up to 200",
+      "unit": "kg",
+      "claimant_group": "russia_milblogger",
+      "claimant": "Voenkor Kotenok (Russian milblogger)",
+      "source_name": "Voenkor Kotenok (Telegram), Dec 12 2026",
+      "url": "https://t.me/voenkorKotenok/78813",
+      "date": "2026-12-12",
+      "accessed": "2026-12-12",
+      "confidence": "low",
+      "note": "claimed for the camera-equipped 'Geran-5K Seeker' variant; unverified"
      }
     ],
     "speed": [
@@ -486,6 +513,18 @@
       "date": "2026-12-09",
       "accessed": "2026-12-09",
       "confidence": "medium"
+     },
+     {
+      "value": "up to 600",
+      "unit": "km/h",
+      "claimant_group": "russia_milblogger",
+      "claimant": "Voenkor Kotenok (Russian milblogger)",
+      "source_name": "Voenkor Kotenok (Telegram), Dec 12 2026",
+      "url": "https://t.me/voenkorKotenok/78813",
+      "date": "2026-12-12",
+      "accessed": "2026-12-12",
+      "confidence": "low",
+      "note": "claimed for the camera-equipped 'Geran-5K Seeker' variant; unverified"
      }
     ],
     "length": [
@@ -536,7 +575,7 @@
    ],
    "summary": "A jet-powered Russian strike weapon that Ukraine's military intelligence classes as a small cruise missile. Ukrainian prosecutors and Russian milbloggers have both attributed specific strikes in December 2026 to it, and Ukraine's Defence Ministry claimed an AI-guided interceptor drone downed one head-on.",
    "notable_uses": [],
-   "last_updated": "2026-12-09",
+   "last_updated": "2026-12-12",
    "images": [],
    "aliases_case_sensitive": []
   },

@@ -754,5 +754,11 @@ S.append(("mod1211-1198", "ru-1198mrr", "Odarivka", "Blakytne", None, "2026-12-1
 S.append(("mod1211-98vdd", "ru-98vdd", None, None, "any", "2026-12-11", "russia_official", "MOD1211-98", "C", "ru-vostok", "Russian MoD claim (video post): 98th Guards Airborne Division units joined the Vostok Group and 'locked the encirclement' around 'Kirovo' in Zaporizhzhia region; the village could not be located, so no direction is assigned. No Ukrainian confirmation."))
 S.append(("but1211-42mb", "ua-42mb", None, None, "oleksandrivka", "2026-12-11", "ukraine_milblogger", "BUT1211-42", "C", None, "Butusov relays 42nd Mechanized Brigade aerial-reconnaissance video from the Oleksandrivka direction (brigade's own footage); no settlement named."))
 S.append(("but1211-93mb", "ua-93mb", None, None, "kramatorsk", "2026-12-11", "ukraine_milblogger", "BUT1211-93", "C", None, "93rd Brigade reconnaissance fundraiser relayed by Butusov says its scouts are working on the Kramatorsk direction; no settlement named."))
+SOURCES.update({
+  "MOD1212-50": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="Clean work: Varyag drones never leave AFU missing", date="2026-12-12", url="https://t.me/mod_russia_en/31077", claimant="Russian MoD (claim)"),
+  "BUT1212-79": dict(publisher="Butusov Plus (Telegram, ButusovPlus)", title="79th Air Assault Brigade paratroopers on Operation 'Kyt' and Komar", date="2026-12-12", url="https://t.me/ButusovPlus/35472", claimant="79th Air Assault Brigade servicemen relayed by Yurii Butusov (Ukrainian milblogger)"),
+})
+S.append(("mod1212-50usb", "ru-50usb", None, None, "orikhiv", "2026-12-12", "russia_official", "MOD1212-50", "C", None, "Russian MoD claim (video post): UAV teams of the Varyag unmanned systems brigade struck a 2S22 Bogdana howitzer and positions on the Orekhov (Orikhiv) direction; no settlement named. No Ukrainian confirmation."))
+S.append(("but1212-79aab", "ua-79aab", None, None, "oleksandrivka", "2026-12-12", "ukraine_milblogger", "BUT1212-79", "C", None, "Butusov relays a video interview with two 79th Air Assault Brigade paratroopers on Operation 'Kyt' on the Oleksandrivka direction, which the channel says retook Komar (reported Dec 9)."))
 SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
 # <<< FRONT-WIDE <<<

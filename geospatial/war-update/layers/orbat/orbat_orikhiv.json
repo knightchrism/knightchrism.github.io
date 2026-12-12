@@ -1,9 +1,9 @@
 {
  "id": "orikhiv",
  "name": "Orikhiv direction (Zaporizhzhia)",
- "as_of": "2026-12-11",
- "newest_allowed": "2026-12-08",
- "newest_shown": "2026-12-07",
+ "as_of": "2026-12-12",
+ "newest_allowed": "2026-12-09",
+ "newest_shown": "2026-12-09",
  "ua_direction": "ua-orikhiv",
  "sector_ids": [
   "ru-dnepr",
@@ -11,8 +11,8 @@
  ],
  "roots": {
   "ru": [
-   "ru-328aar",
-   "ru-vostok"
+   "ru-vostok",
+   "ru-328aar"
   ],
   "ua": [
    "ua-412uasb",
@@ -21,6 +21,54 @@
   ]
  },
  "units": {
+  "ru-1198mrr": {
+   "id": "ru-1198mrr",
+   "name": "1198th Motorized Rifle Regiment",
+   "short": "1198 Rgt",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "1198th MRR"
+   ],
+   "parent": "ru-35caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "vd1209-1198",
+     "date": "2026-12-09",
+     "group": "russia_official",
+     "source": "VD1209",
+     "grade": "C",
+     "claimed_parent": "ru-35caa",
+     "note": "Russian MoD claim: Odarovka taken by assault units of the 1198th MRR of the 35th Army."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.625,
+     47.7
+    ],
+    "precision": "locality",
+    "area": "Odarivka",
+    "basis": "vd1209-1198",
+    "date": "2026-12-09",
+    "pos": [
+     35.68,
+     47.43
+    ],
+    "depth_km": 9.0,
+    "shift_km": 5.6
+   },
+   "last_reported": "2026-12-09",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
   "ru-29caa": {
    "id": "ru-29caa",
    "name": "29th Combined Arms Army",
@@ -88,6 +136,28 @@
     "russia_official"
    ]
   },
+  "ru-35caa": {
+   "id": "ru-35caa",
+   "name": "35th Combined Arms Army",
+   "short": "35 Army",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [
+    "35th CAA"
+   ],
+   "parent": "ru-vostok",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-38smrb",
+    "ru-1198mrr"
+   ],
+   "last_reported": "2026-12-09",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
   "ru-36smrb": {
    "id": "ru-36smrb",
    "name": "36th Guards Separate Motorized Rifle Brigade",
@@ -136,6 +206,54 @@
     "russia_milblogger"
    ]
   },
+  "ru-38smrb": {
+   "id": "ru-38smrb",
+   "name": "38th Guards Separate Motorized Rifle Brigade",
+   "short": "38 Bde",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "38th SMRB"
+   ],
+   "parent": "ru-35caa",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "vd1209-38",
+     "date": "2026-12-09",
+     "group": "russia_official",
+     "source": "VD1209",
+     "grade": "C",
+     "claimed_parent": "ru-35caa",
+     "note": "Russian MoD claim: Blakitnoye taken by the 38th SMRB of the 35th Army."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.625,
+     47.7
+    ],
+    "precision": "locality",
+    "area": "Blakytne",
+    "basis": "vd1209-38",
+    "date": "2026-12-09",
+    "pos": [
+     35.67,
+     47.48
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-09",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
   "ru-vostok": {
    "id": "ru-vostok",
    "name": "Vostok (East) Group of Forces",
@@ -151,9 +269,10 @@
    "direct": false,
    "sightings": [],
    "children": [
-    "ru-29caa"
+    "ru-29caa",
+    "ru-35caa"
    ],
-   "last_reported": "2026-11-20",
+   "last_reported": "2026-12-09",
    "status": "current",
    "grade": null,
    "groups": []
@@ -321,24 +440,24 @@
  "disagreements": [],
  "counts_by_group": {
   "russia_milblogger": 1,
-  "russia_official": 1,
+  "russia_official": 3,
   "ukraine_official": 3
  },
  "counts_by_side": {
-  "ru": 2,
+  "ru": 4,
   "ua": 3
  },
  "counts_by_family": {
   "ru": {
    "ru_milblogger": 1,
-   "ru_official": 1
+   "ru_official": 3
   },
   "ua": {
    "ua_official": 3
   }
  },
  "held": {
-  "ru": 4
+  "ru": 3
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
@@ -379,6 +498,13 @@
    "date": "2026-11-20",
    "url": "https://t.me/voin_dv/22121",
    "claimant": "Voin DV (Russian milblogger)"
+  },
+  "VD1209": {
+   "publisher": "Voennoe Delo",
+   "title": "Russian forces claim two villages on the way to Zaporizhzhia (Blakitnoye, Odarovka)",
+   "date": "2026-12-09",
+   "url": "https://voennoedelo.com/posts/id92910-nastuplenie-nabiraet-oboroty-vs-rossii-osvobodili-dva-sela-na-puti-k-zaporozhju",
+   "claimant": "Russian MoD (via Voennoe Delo)"
   }
  }
 }

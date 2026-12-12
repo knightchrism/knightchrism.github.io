@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-11",
- "newest_allowed": "2026-12-08",
+ "as_of": "2026-12-12",
+ "newest_allowed": "2026-12-09",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
@@ -225,6 +225,7 @@
    "file": "orbat_pokrovsk.json",
    "sector_ids": [
     "ru-tsentr",
+    "ua-kostiantynivka",
     "ua-pokrovsk"
    ],
    "ua_direction": "ua-pokrovsk",
@@ -267,7 +268,7 @@
    },
    "sightings": 37,
    "held": {
-    "ua": 1
+    "ua": 2
    },
    "sightings_by_side": {
     "ru": 26,
@@ -329,27 +330,27 @@
    ],
    "ua_direction": "ua-orikhiv",
    "units": {
-    "ru": 4,
+    "ru": 7,
     "ua": 4
    },
-   "sightings": 5,
+   "sightings": 7,
    "held": {
-    "ru": 4
+    "ru": 3
    },
    "sightings_by_side": {
-    "ru": 2,
+    "ru": 4,
     "ua": 3
    },
    "by_family": {
     "ru": {
      "ru_milblogger": 1,
-     "ru_official": 1
+     "ru_official": 3
     },
     "ua": {
      "ua_official": 3
     }
    },
-   "newest_shown": "2026-12-07"
+   "newest_shown": "2026-12-09"
   },
   {
    "id": "prydniprovske",
@@ -387,7 +388,7 @@
   "lon_step": 0.075
  },
  "method": "methodology.html#orbat",
- "sources_total": 133,
+ "sources_total": 134,
  "placement": {
   "band_km": 40.0,
   "gap_km": 2.5,
@@ -421,9 +422,9 @@
    9.0,
    5.0
   ],
-  "units": 143,
-  "displaced": 109,
-  "max_shift_km": 38.6,
+  "units": 144,
+  "displaced": 108,
+  "max_shift_km": 38.2,
   "crowded": [],
   "tight": []
  },
@@ -431,6 +432,6 @@
  "unlocated_rows": 85,
  "map": {
   "file": "orbat_map.json",
-  "symbols": 143
+  "symbols": 144
  }
 }

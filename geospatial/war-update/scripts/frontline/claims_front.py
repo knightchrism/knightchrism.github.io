@@ -1,9 +1,12 @@
-"""Whole-front claim overrides (text claims only, newest first), as of 2026-12-11.
+"""Whole-front claim overrides (text claims only, newest first), as of 2026-12-12.
 Base layer: the Ukrainian government's official List of territories (Order No. 376 as amended by Order No. 2291 of 24.10.2026,
 in force 13.11.2026): 'temporarily occupied' = Russian-held (the defending side concedes, grade B); 'territory of active hostilities'
 = not conceded, treated as Ukrainian-held, grade C. Claims below override it. No map geometry from anyone is used."""
 ISW = lambda d, m='december': f"https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-{m}-{int(d[-2:])}-2026/"
 SOURCES = {
+ "G8": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Оперативна інформація станом на 22:00 12.12.2026 щодо відбиття російського вторгнення", date="2026-12-12", url="https://t.me/GeneralStaffZSU/43156", claimant="General Staff of the Armed Forces of Ukraine", kind="official_statement"),
+ "RB1": dict(publisher="Rybar (Telegram, rybar)", title="Бои у переправы", date="2026-12-12", url="https://t.me/rybar/85306", claimant="A Russian milblogger (Rybar)", kind="media_report"),
+ "MI1": dict(publisher="Military Informant (Telegram, milinfolive)", title="Так на картах отечественных картографов выглядит освобожденный Орехов", date="2026-12-12", url="https://t.me/milinfolive/184686", claimant="A Russian milblogger (Military Informant)", kind="media_report"),
  "G7": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Оперативна інформація станом на 22:00 11.12.2026 щодо відбиття російського вторгнення", date="2026-12-11", url="https://t.me/GeneralStaffZSU/43147", claimant="General Staff of the Armed Forces of Ukraine", kind="official_statement"),
  "D4": dict(publisher="DeepState (Telegram, DeepStateUA)", title="Мапу оновлено: Ворог просунувся поблизу Козачої Лопані; розширилась сіра зона поблизу Вільного, Кучерева Яру та Красноподілля", date="2026-12-11", url="https://t.me/DeepStateUA/24200", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="media_report"),
  "G6": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Оперативна інформація станом на 22:00 09.12.2026 щодо російського вторгнення", date="2026-12-09", url="https://t.me/GeneralStaffZSU/43124", claimant="General Staff of the Armed Forces of Ukraine", kind="official_statement"),
@@ -165,6 +168,11 @@ CLAIMS = [
  ("Rozkishne", "Donetska", "Kostiantynivka", CT, "D", ["I3"], "2026-12-03", "A Russian milblogger claims Rozkishne was cleared (single claim = contested)."),
  # --- Dobropillia (outside the pilot circle) ---
  ("Vilne", "Donetska", (37.2239, 48.4723), CT, "C", ["G7", "D4"], "2026-12-11", "General Staff says (Dec 11) Russian forces tried to advance in the area of Vilne (fighting at the village); DeepState says the gray zone widened near Vilne. New place, contested."),
+ ("Hulive", "Donetska", (36.9717, 48.3718), UA, "C", ["G8"], "2026-12-12", "General Staff says (Dec 12) Russian forces tried to advance 'toward' Hulive (not held by the attacker). New place."),
+ ("Serhiivka", "Donetska", (36.9254, 48.3127), UA, "C", ["G8"], "2026-12-12", "General Staff says (Dec 12) Russian forces tried to advance 'toward' Serhiivka (not held by the attacker). New place."),
+ ("Virivka", "Donetska", (36.9776, 48.4823), UA, "C", ["G8"], "2026-12-12", "General Staff says (Dec 12) Russian forces tried to advance 'toward' Virivka (not held by the attacker). New place."),
+ ("Novohryshyne", "Donetska", (37.0263, 48.4165), CT, "C", ["G8"], "2026-12-12", "General Staff says (Dec 12) Russian forces tried to advance in the area of Novohryshyne (fighting at the village). New place, contested."),
+ ("Novohryhorivka", "Donetska", (37.4194, 48.5761), CT, "D", ["RB1"], "2026-12-12", "A Russian milblogger (Rybar) claims (Dec 12) Russian assault groups are advancing through Novohryhorivka, west of Kostiantynivka. Single unverified report, so contested. New place."),
  ("Krasnopodillia", "Donetska", (37.0918, 48.4201), CT, "D", ["D4"], "2026-12-11", "DeepState says (Dec 11) the gray zone widened near Krasnopodillia. Single unverified report, so contested; no other source."),
  ("Shylivka", "Donetska", (36.9408, 48.3793), UA, "C", ["G7"], "2026-12-11", "General Staff says (Dec 11) Russian attacks 'toward' Shylivka, so the village is not held by the attacker."),
  ("Bilytske", "Donetska", "Dobropillia", RU, "B", ["D3"], "2026-12-10", "DeepState says (Dec 10) Russian forces occupied Bilytske (a concession by a Ukrainian source); the General Staff did not mention Bilytske in its Dec 10 22:00 report."),
@@ -199,7 +207,7 @@ CLAIMS = [
  ("Nove Zaporizhzhia", "Zaporizka", "Huliaipole", UA, "C", ["G3"], "2026-12-04", "General Staff: attacks 'toward' Nove Zaporizhzhia."),
  ("Rybne", "Zaporizka", "Huliaipole", UA, "C", ["G4"], "2026-12-03", "General Staff: attacks 'toward' Rybne."),
  # --- Orikhiv / Stepnohirsk ---
- ("Orikhiv", "Zaporizka", "Orikhiv", CT, "D", ["R2", "R3", "K4", "G6", "G1", "I8"], "2026-12-09", "The Russian MoD claims (Gerasimov briefing, Dec 9) that Orikhiv was fully taken; acting regional head Semikin says it is not captured and the General Staff says there were no Russian assaults on the Orikhiv axis on Dec 9. Lone capture claim with conflicting sources, so contested. Was UA-held (grade C, General Staff 'toward' Orikhiv) on Dec 8."),
+ ("Orikhiv", "Zaporizka", "Orikhiv", CT, "D", ["R2", "R3", "K4", "G6", "G1", "I8", "MI1"], "2026-12-12", "A Russian milblogger (Military Informant) says (Dec 12) that even optimistic Russian maps showed only northern Orikhiv under Russian control. The Russian MoD claims (Gerasimov briefing, Dec 9) that Orikhiv was fully taken; acting regional head Semikin says it is not captured and the General Staff says there were no Russian assaults on the Orikhiv axis on Dec 9. Lone capture claim with conflicting sources, so contested. Was UA-held (grade C, General Staff 'toward' Orikhiv) on Dec 8."),
  ("Odarivka", "Zaporizka", (35.615, 47.710), CT, "D", ["R3"], "2026-12-09", "The Russian MoD claims Vostok Group units took Odarivka (Dec 9). Single unverified capture claim, so contested; no Ukrainian confirmation."),
  ("Blakytne", "Zaporizka", (35.660, 47.722), CT, "D", ["R3"], "2026-12-09", "The Russian MoD claims its troops took control of Blakytne (Dec 9). Single unverified capture claim, so contested; no Ukrainian confirmation."),
  ("Novoandriivka", "Zaporizka", "Orikhiv", UA, "C", ["G1"], "2026-12-08", "General Staff: attacks 'toward' Novoandriivka."),
