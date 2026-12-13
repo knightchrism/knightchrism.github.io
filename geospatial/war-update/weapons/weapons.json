@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-12",
+ "as_of": "2026-12-13",
  "title": "Daily War Update - Weapons & Capabilities library",
  "note": "Every spec is a reported claim, attributed to its claimant and source. Values from different claimants are kept side by side.",
  "entries": [
@@ -4316,6 +4316,104 @@
    "aliases_case_sensitive": [
     "Onyx"
    ]
+  },
+  {
+   "id": "mq-9-reaper",
+   "name": "MQ-9 Reaper",
+   "aliases": [
+    "MQ-9",
+    "MQ-9 Reaper",
+    "MQ-9A",
+    "Reaper drone"
+   ],
+   "family": "General Atomics Predator family",
+   "category": "drone",
+   "users": [
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    }
+   ],
+   "origin": "United States",
+   "first_combat_use": "2007 (Afghanistan)",
+   "theaters": [
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,850 (about 1,150 miles)",
+      "unit": "km",
+      "claimant_group": "western_official",
+      "claimant": "US Air Force",
+      "source_name": "US Air Force fact sheet: MQ-9 Reaper",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104470/mq-9-reaper/",
+      "date": "2025-01-01",
+      "accessed": "2026-12-13",
+      "confidence": "high",
+      "note": "standard; up to about 2,590 km (1,611 miles) with extended-range kit"
+     }
+    ],
+    "payload": [
+     {
+      "value": "1,701",
+      "unit": "kg",
+      "claimant_group": "western_official",
+      "claimant": "US Air Force",
+      "source_name": "US Air Force fact sheet: MQ-9 Reaper",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104470/mq-9-reaper/",
+      "date": "2025-01-01",
+      "accessed": "2026-12-13",
+      "confidence": "high"
+     }
+    ],
+    "length": [
+     {
+      "value": "11",
+      "unit": "m",
+      "claimant_group": "western_official",
+      "claimant": "US Air Force",
+      "source_name": "US Air Force fact sheet: MQ-9 Reaper",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104470/mq-9-reaper/",
+      "date": "2025-01-01",
+      "accessed": "2026-12-13",
+      "confidence": "high"
+     }
+    ],
+    "wingspan": [
+     {
+      "value": "20.1",
+      "unit": "m",
+      "claimant_group": "western_official",
+      "claimant": "US Air Force",
+      "source_name": "US Air Force fact sheet: MQ-9 Reaper",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104470/mq-9-reaper/",
+      "date": "2025-01-01",
+      "accessed": "2026-12-13",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "name": "MQ-9 ER",
+     "note": "extended-range modification with external fuel tanks, per the US Air Force"
+    }
+   ],
+   "countermeasures": [
+    "Surface-to-air missiles",
+    "Fighter aircraft",
+    "Electronic warfare"
+   ],
+   "summary": "A large US remotely piloted aircraft built by General Atomics, used mainly for intelligence collection and also for precision strikes with Hellfire missiles and guided bombs, according to the US Air Force. Iran's IRGC regularly claims to shoot them down; those claims are logged as claims.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-13-mea-01",
+     "note": "IRGC claims it shot down its 59th MQ-9 over southern Bushehr"
+    }
+   ],
+   "last_updated": "2026-12-13",
+   "images": []
   }
  ]
 }
