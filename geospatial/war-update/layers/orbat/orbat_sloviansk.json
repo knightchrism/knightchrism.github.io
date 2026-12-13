@@ -1,8 +1,8 @@
 {
  "id": "sloviansk",
  "name": "Sloviansk direction (Siversk)",
- "as_of": "2026-12-12",
- "newest_allowed": "2026-12-09",
+ "as_of": "2026-12-13",
+ "newest_allowed": "2026-12-10",
  "newest_shown": "2026-12-06",
  "ua_direction": "ua-sloviansk",
  "sector_ids": [
@@ -227,11 +227,11 @@
     "basis": "mz07-123mrb",
     "date": "2026-11-07",
     "pos": [
-     38.04,
+     38.05,
      48.83
     ],
     "depth_km": 4.5,
-    "shift_km": 1.3
+    "shift_km": 1.9
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -325,7 +325,7 @@
     "basis": "mz07-3a",
     "date": "2026-11-07",
     "pos": [
-     38.36,
+     38.37,
      48.93
     ],
     "depth_km": 30.0,

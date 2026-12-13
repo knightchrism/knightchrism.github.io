@@ -4414,6 +4414,102 @@
    ],
    "last_updated": "2026-12-13",
    "images": []
+  },
+  {
+   "id": "rs-28-sarmat",
+   "name": "RS-28 Sarmat",
+   "aliases": [
+    "Sarmat",
+    "RS-28",
+    "RS-28 Sarmat",
+    "Сармат"
+   ],
+   "family": "Russian silo-based ICBMs",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "none reported",
+   "theaters": [
+    "europe"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "more than 35,000",
+      "unit": "km",
+      "claimant_group": "russia_milblogger",
+      "claimant": "Voenkor Kotenok (Russian milblogger)",
+      "source_name": "Voenkor Kotenok (Telegram), Dec 13 2026",
+      "url": "https://t.me/voenkorKotenok/78851",
+      "date": "2026-12-13",
+      "accessed": "2026-12-13",
+      "confidence": "low",
+      "note": "claimed; unverified"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "silo-based (heavy liquid-fuelled ICBM)",
+      "unit": "",
+      "claimant_group": "russia_official",
+      "claimant": "TASS (Russian state news agency)",
+      "source_name": "TASS, Dec 13 2026",
+      "url": "https://tass.com/defense/2234267",
+      "date": "2026-12-13",
+      "accessed": "2026-12-13",
+      "confidence": "medium",
+      "note": "TASS describes a heavy liquid-fuelled orbital ICBM capable of carrying nuclear warheads, replacing the R-36M2 Voyevoda"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Ballistic missile defence (claimed by Russia to be able to penetrate it)"
+   ],
+   "summary": "A Russian heavy intercontinental ballistic missile. President Putin said in an interview aired Dec 13 2026 that it had been placed on combat duty about two months earlier and can fly over both poles, TASS reported; these are Russian official claims.",
+   "notable_uses": [],
+   "last_updated": "2026-12-13",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "s8000-banderol",
+   "name": "S8000 Banderol",
+   "aliases": [
+    "Banderol",
+    "S8000 Banderol",
+    "S8000",
+    "Бандероль"
+   ],
+   "family": "Russian cruise missiles",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "reported 2026 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {},
+   "variants": [],
+   "countermeasures": [
+    "Surface-to-air missiles",
+    "Fighter aircraft"
+   ],
+   "summary": "A Russian cruise missile that President Putin named on Dec 13 2026 among new battlefield weapons being fielded, TASS reported. It was also named in a Dec 7 2026 event on this map. Specifications have not been sourced here yet.",
+   "notable_uses": [],
+   "last_updated": "2026-12-13",
+   "images": [],
+   "aliases_case_sensitive": []
   }
  ]
 }

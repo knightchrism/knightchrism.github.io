@@ -761,4 +761,21 @@ SOURCES.update({
 S.append(("mod1212-50usb", "ru-50usb", None, None, "orikhiv", "2026-12-12", "russia_official", "MOD1212-50", "C", None, "Russian MoD claim (video post): UAV teams of the Varyag unmanned systems brigade struck a 2S22 Bogdana howitzer and positions on the Orekhov (Orikhiv) direction; no settlement named. No Ukrainian confirmation."))
 S.append(("but1212-79aab", "ua-79aab", None, None, "oleksandrivka", "2026-12-12", "ukraine_milblogger", "BUT1212-79", "C", None, "Butusov relays a video interview with two 79th Air Assault Brigade paratroopers on Operation 'Kyt' on the Oleksandrivka direction, which the channel says retook Komar (reported Dec 9)."))
 SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
+# --- evening routine 2026-12-13 ---
+SOURCES.update({
+  "ISW1212-ORB": dict(publisher="Institute for the Study of War (text)", title="Russian Offensive Campaign Assessment, December 12, 2026 (Order of Battle notes, Orikhiv / western Zaporizhia)", date="2026-12-12", url="https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-12-2026/", claimant="Kostiantyn Mashovets (Ukrainian military observer), as cited by ISW"),
+  "BUT1213-77": dict(publisher="Butusov Plus (Telegram, ButusovPlus)", title="77th Airmobile Brigade 'Rubaka' drone unit footage, Kupiansk direction", date="2026-12-13", url="https://t.me/ButusovPlus/35491", claimant="77th Airmobile Brigade drone unit footage relayed by Yurii Butusov (Ukrainian milblogger)"),
+})
+UNITS.update({
+  "ru-42mrd": dict(name="42nd Guards Motorized Rifle Division", side="ru", echelon="division", type="mot", parent="ru-dnepr", aliases=["42nd Motorized Rifle Division", "42nd MRD"], short="42 MRD"),
+  "ru-19mrd": dict(name="19th Motorized Rifle Division", side="ru", echelon="division", type="mot", parent="ru-dnepr", aliases=["19th MRD"], short="19 MRD"),
+  "ru-1434akh": dict(name="1434th Akhmat-Chechnya Regiment", side="ru", echelon="regiment", type="mot", parent="ru-42mrd", aliases=["1434th Akhmat-Chechnya Regiment"], short="1434 Rgt"),
+  "ru-78akh": dict(name="78th Sever-Akhmat Motorized Spetsnaz Regiment", side="ru", echelon="regiment", type="mot", parent="ru-42mrd", aliases=["78th Sever-Akhmat Regiment"], short="78 Rgt"),
+  "ru-481aamr": dict(name="481st Anti-Aircraft Missile Regiment", side="ru", echelon="regiment", type="combat", parent="ru-19mrd", aliases=["481st AAMR"], short="481 AAMR"),
+})
+S.append(("isw1212-1434", "ru-1434akh", None, None, "orikhiv", "2026-12-12", "ukraine_milblogger", "ISW1212-ORB", "D", "ru-42mrd", "Mashovets (cited by ISW, Dec 12): elements of the 1434th Akhmat-Chechnya Regiment operate in the Orikhiv tactical area under the 42nd Motorized Rifle Division (58th CAA); ISW says elements may be split with northern Sumy Oblast."))
+S.append(("isw1212-78", "ru-78akh", None, None, "orikhiv", "2026-12-12", "ukraine_milblogger", "ISW1212-ORB", "D", "ru-42mrd", "Mashovets (cited by ISW, Dec 12): elements of the 78th Sever-Akhmat Motorized Spetsnaz Regiment operate in the Orikhiv tactical area under the 42nd Motorized Rifle Division; ISW says elements may be split with the Kostiantynivka direction."))
+S.append(("isw1212-481", "ru-481aamr", None, None, "orikhiv", "2026-12-12", "ukraine_milblogger", "ISW1212-ORB", "D", "ru-19mrd", "Mashovets (cited by ISW, Dec 12): elements of the 481st Anti-Aircraft Missile Regiment operate under the 19th Motorized Rifle Division (58th CAA) in western Zaporizhia Oblast; ISW says this is the first evidence it has seen of the unit in Ukraine."))
+S.append(("but1213-77aab", "ua-77aab", None, None, "kupiansk", "2026-12-13", "ukraine_milblogger", "BUT1213-77", "C", None, "Butusov relays footage from the 77th Airmobile Brigade's 'Rubaka' drone unit on the Kupiansk direction (brigade's own footage); no settlement named."))
+SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
 # <<< FRONT-WIDE <<<

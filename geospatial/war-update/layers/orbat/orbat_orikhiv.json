@@ -1,9 +1,9 @@
 {
  "id": "orikhiv",
  "name": "Orikhiv direction (Zaporizhzhia)",
- "as_of": "2026-12-12",
- "newest_allowed": "2026-12-09",
- "newest_shown": "2026-12-09",
+ "as_of": "2026-12-13",
+ "newest_allowed": "2026-12-10",
+ "newest_shown": "2026-12-10",
  "ua_direction": "ua-orikhiv",
  "sector_ids": [
   "ru-dnepr",
@@ -153,7 +153,7 @@
     "ru-38smrb",
     "ru-1198mrr"
    ],
-   "last_reported": "2026-12-09",
+   "last_reported": "2026-12-10",
    "status": "current",
    "grade": null,
    "groups": []
@@ -220,6 +220,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "mod1210-38",
+     "date": "2026-12-10",
+     "group": "russia_official",
+     "source": "MOD1210-38",
+     "grade": "C",
+     "claimed_parent": "ru-35caa",
+     "note": "Russian MoD claim (video post): assault detachments of the 38th SMRB (35th CAA, Vostok) took control of Blakitnoye (Blakytne). No Ukrainian confirmation."
+    },
+    {
      "id": "vd1209-38",
      "date": "2026-12-09",
      "group": "russia_official",
@@ -238,8 +247,8 @@
     ],
     "precision": "locality",
     "area": "Blakytne",
-    "basis": "vd1209-38",
-    "date": "2026-12-09",
+    "basis": "mod1210-38",
+    "date": "2026-12-10",
     "pos": [
      35.67,
      47.48
@@ -247,7 +256,7 @@
     "depth_km": 3.0,
     "shift_km": 0.0
    },
-   "last_reported": "2026-12-09",
+   "last_reported": "2026-12-10",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -272,7 +281,7 @@
     "ru-29caa",
     "ru-35caa"
    ],
-   "last_reported": "2026-12-09",
+   "last_reported": "2026-12-10",
    "status": "current",
    "grade": null,
    "groups": []
@@ -440,30 +449,37 @@
  "disagreements": [],
  "counts_by_group": {
   "russia_milblogger": 1,
-  "russia_official": 3,
+  "russia_official": 4,
   "ukraine_official": 3
  },
  "counts_by_side": {
-  "ru": 4,
+  "ru": 5,
   "ua": 3
  },
  "counts_by_family": {
   "ru": {
    "ru_milblogger": 1,
-   "ru_official": 3
+   "ru_official": 4
   },
   "ua": {
    "ua_official": 3
   }
  },
  "held": {
-  "ru": 3
+  "ru": 5
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
  ],
  "sources": {
+  "MOD1210-38": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "We broke into the defence: details of assaulting Blakitnoye",
+   "date": "2026-12-10",
+   "url": "https://t.me/mod_russia_en/31044",
+   "claimant": "Russian MoD (claim)"
+  },
   "TG-GeneralStaffZSU-42982": {
    "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
    "title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",

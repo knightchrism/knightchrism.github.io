@@ -1,8 +1,8 @@
 {
  "id": "kostiantynivka",
  "name": "Kostiantynivka direction (Toretsk)",
- "as_of": "2026-12-12",
- "newest_allowed": "2026-12-09",
+ "as_of": "2026-12-13",
+ "newest_allowed": "2026-12-10",
  "newest_shown": "2026-12-02",
  "ua_direction": "ua-kostiantynivka",
  "sector_ids": [
@@ -139,8 +139,8 @@
     "basis": "mz07-3ac",
     "date": "2026-11-07",
     "pos": [
-     37.43,
-     48.3
+     37.52,
+     48.29
     ],
     "depth_km": 22.0,
     "shift_km": 0.0
@@ -213,11 +213,11 @@
     "basis": "tg-mod_ru-68810-ru-77mrr",
     "date": "2026-11-06",
     "pos": [
-     37.53,
-     48.44
+     37.54,
+     48.46
     ],
-    "depth_km": 4.5,
-    "shift_km": 1.3
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-06",
    "status": "likely",
@@ -268,7 +268,7 @@
     "basis": "isw1202-84mrd",
     "date": "2026-12-02",
     "pos": [
-     37.48,
+     37.53,
      48.36
     ],
     "depth_km": 14.0,
@@ -359,11 +359,11 @@
     "basis": "gs42921-36nib",
     "date": "2026-11-16",
     "pos": [
-     37.69,
-     48.63
+     37.56,
+     48.56
     ],
-    "depth_km": 3.0,
-    "shift_km": 0.0
+    "depth_km": 6.0,
+    "shift_km": 3.0
    },
    "last_reported": "2026-11-16",
    "status": "current",
@@ -405,11 +405,11 @@
     "basis": "gs42921-93mb",
     "date": "2026-11-16",
     "pos": [
-     37.66,
-     48.68
+     37.52,
+     48.61
     ],
-    "depth_km": 9.0,
-    "shift_km": 6.0
+    "depth_km": 12.0,
+    "shift_km": 8.1
    },
    "last_reported": "2026-11-16",
    "status": "current",
