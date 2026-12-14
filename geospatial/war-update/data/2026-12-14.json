@@ -1,0 +1,664 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T06:30:00-05:00",
+ "briefs": {
+  "ukraine": {
+   "headline": "Russia launches 123 drones overnight; train strike in Dnipro kills one; General Staff counts 157 engagements on Dec 13; Kremlin non-committal on Dec 25 truce",
+   "text": [
+    "Morning update: Ukraine's Air Force said Russia launched 123 Shahed-type drones (99 jet-powered) plus Gerbera and decoy drones overnight into Dec 14 and that 93 were downed or suppressed by 08:30, with hits at 21 locations and the attack continuing. Dnipropetrovsk head Oleksandr Hanzha said a strike on an electric train in Dnipro killed one person and injured four; officials also reported a house destroyed and two injured in Uman, three injured in Zaporizhzhia's Kosmichnyi district, and debris damaging a food plant in Chernivtsi.",
+    "Front: the General Staff counted 157 engagements on Dec 13, the most (47) on the Pokrovsk direction, then Lyman (17) and Kostiantynivka (12), and no active Russian action on the Kramatorsk, Oleksandrivka, Orikhiv and Prydniprovske directions. ISW's Dec 13 assessment said Ukrainian forces recently advanced in north-eastern Kostiantynivka per geolocated footage, that Russian attacks near Lyman, Slovyansk, Dobropillia and west of Hulyaipole did not advance, and that a Russian milblogger image placing troops at Zaporizhzhia's outskirts was likely altered. No front-line refresh in this morning run.",
+    "Diplomacy: Kremlin spokesman Dmitry Peskov said Russia will state its position on a Catholic Christmas ceasefire 'as soon as the Russian side is ready', TASS reported. Russian side: the Russian MoD claimed overnight drone hits on a Nova Poshta logistics centre near Yuvileine and on four dry-cargo ships and a tug south-west of Odesa, claimed 583 drones downed and named no captured settlement; milbloggers WarGonzo claimed advances near Drobysheve and Dibrova (Lyman direction) and Voenkor Kotenok claimed a Geran-4 hit a locomotive near Taromske. Other voices: Butusov relayed a 34th Marine Brigade claim of a drone-assisted evacuation of a civilian from occupied Oleshky."
+   ],
+   "sources": [
+    {
+     "name": "Ukrainian Air Force via General Staff, Dec 14 2026",
+     "url": "https://t.me/GeneralStaffZSU/43175"
+    },
+    {
+     "name": "Ukrainian General Staff 08:00, Dec 14 2026",
+     "url": "https://t.me/GeneralStaffZSU/43173"
+    },
+    {
+     "name": "ZMINA, Dec 14 2026",
+     "url": "https://zmina.info/en/news-en/one-dead-and-at-least-nine-injured-in-overnight-russian-drone-barrage/"
+    },
+    {
+     "name": "Kyiv Post, Dec 14 2026",
+     "url": "https://www.kyivpost.com/post/92885"
+    },
+    {
+     "name": "ISW, Dec 13 2026",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/"
+    },
+    {
+     "name": "TASS, Dec 14 2026",
+     "url": "https://tass.com/politics/2234535"
+    },
+    {
+     "name": "Russian MoD, Dec 14 2026",
+     "url": "https://t.me/mod_russia_en/31099"
+    },
+    {
+     "name": "Russian MoD briefing, Dec 14 2026",
+     "url": "https://t.me/mod_russia_en/31104"
+    },
+    {
+     "name": "WarGonzo, Dec 14 2026",
+     "url": "https://t.me/wargonzo/39011"
+    },
+    {
+     "name": "Voenkor Kotenok, Dec 14 2026",
+     "url": "https://t.me/voenkorKotenok/78859"
+    },
+    {
+     "name": "Butusov Plus, Dec 14 2026",
+     "url": "https://t.me/ButusovPlus/35502"
+    }
+   ]
+  },
+  "middle_east": {
+   "headline": "IRGC claims strike on Kuwait's Ali Al Salem base, Kuwait condemns 'criminal' attacks; Iran's navy claims a fourth mined tanker; Houthis report Hodeidah hospital strike",
+   "text": [
+    "Morning update: the IRGC said it struck a US drone control centre at Kuwait's Ali Al Salem air base early on Dec 14 in retaliation for what it called an 'unsuccessful' US strike on a telecommunications tower on Hengam Island; Kuwait's army said air defences were intercepting drones and its Foreign Ministry condemned 'repeated, criminal Iranian attacks', Al Jazeera reported. Neither Kuwait nor the US confirmed damage, and the US had not commented on Hengam.",
+    "Gulf and Yemen: Iranian navy public relations, via Tasnim, claimed a fourth tanker that day caught fire after hitting a mine east of the Strait of Hormuz. The Houthis said a Saudi strike on a hospital in Hodeidah province killed seven, which Reuters could not verify. No new Israel-Gaza or Lebanon item was logged in this morning window.",
+    "Other voices: Kuwait's Foreign Ministry blamed Iran and called the attack a sovereignty violation (Al Jazeera); the US had not commented. Claims by the IRGC, Iran's navy and the Houthis are logged as unverified belligerent claims."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera, Dec 14 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+    },
+    {
+     "name": "Al Jazeera explainer, Dec 14 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again"
+    },
+    {
+     "name": "Tasnim, Dec 14 2026",
+     "url": "https://t.me/Tasnimnews_en/53144"
+    },
+    {
+     "name": "Reuters via The Straits Times, Dec 14 2026",
+     "url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-say-saudi-strike-on-hodeidah-hospital-kills-seven-people"
+    }
+   ]
+  },
+  "europe": {
+   "headline": "Quiet overnight; ISW notes a surge of Russian heavy transport flights to Kaliningrad",
+   "text": [
+    "Morning update: no new airspace incident was found for Poland or the Baltic states overnight into Dec 14. ISW's Dec 13 assessment said flight-tracking data suggests 20 Russian Il-76/An-124 heavy transport aircraft flew into Kaliningrad Oblast on Dec 9-12, far above the previous daily high, with cargo and purpose unknown, and assessed the Kremlin is using talk of a Kaliningrad buildup to deter European aid to Ukraine."
+   ],
+   "sources": [
+    {
+     "name": "ISW, Dec 13 2026",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/"
+    }
+   ]
+  }
+ },
+ "events": [
+  {
+   "id": "2026-12-14-ukr-01",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 49.0,
+   "lon": 31.5,
+   "location_precision": "country",
+   "place": "Ukraine (nationwide; placeholder marker)",
+   "summary": "Ukraine's Air Force said Russia attacked overnight into Dec 14 (from 18:00 on Dec 13) with 123 Shahed-type strike drones, 99 of them jet-powered, plus Gerbera and 'Parodiya' decoy drones launched from Orel, Millerovo, Shatalovo, Hvardiiske in occupied Crimea and occupied Donetsk. It said 93 drones (73 jet-powered) were shot down or suppressed as of 08:30, with hits recorded at 21 locations and debris at 7, and that the attack was continuing.",
+   "claimed_by": [
+    "Ukrainian Air Force (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian Air Force via General Staff Telegram, Dec 14 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43175",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Kyiv Post, Dec 14 2026",
+     "url": "https://www.kyivpost.com/post/92885"
+    }
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43175",
+     "kind": "photo",
+     "label": "Ukraine's General Staff: Air Force graphic on the overnight Dec 14 drone attack"
+    }
+   ],
+   "elev_m": 224
+  },
+  {
+   "id": "2026-12-14-ukr-02",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.6,
+   "lon": 37.4,
+   "location_precision": "region",
+   "place": "Front-wide (General Staff 08:00 report; placeholder marker in Donetsk Oblast)",
+   "summary": "Ukraine's General Staff said in its 08:00 Dec 14 report that 157 combat engagements took place on Dec 13, with Russian forces carrying out 44 air strikes with 141 guided bombs, using 6,387 kamikaze drones and shelling 1,660 times. It counted the most attacks on the Pokrovsk direction (47, near Hruzke, Vilne, Dobropillia, Vodianske, Novopavlivka and other places), followed by Lyman (17, including near Lyman, Shyikivka and Zelena Dolyna) and Kostiantynivka (12, near Kostiantynivka, Mykolaipillia and Raiske), and said there was no active Russian action on the Kramatorsk, Oleksandrivka, Orikhiv and Prydniprovske directions.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff, 08:00 Dec 14 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43173",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 136
+  },
+  {
+   "id": "2026-12-14-ukr-03",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.4647,
+   "lon": 35.0462,
+   "location_precision": "city",
+   "place": "Dnipro (commuter train; marker at city, exact site not given)",
+   "summary": "Dnipropetrovsk regional head Oleksandr Hanzha said a Russian strike on an electric train in Dnipro on the morning of Dec 14 killed one person and injured four, two women critically, ZMINA reported. Ukrzaliznytsia CEO Oleksandr Pertsovskyi said the train was stopped because of an immediate threat and passengers were evacuated, but not everyone moved to a safe distance, Kyiv Post reported. Hanzha separately said an enterprise, transport infrastructure and a logistics company were damaged in Dnipro overnight. A Russian milblogger claimed a Geran-4 jet drone hit a locomotive at a platform near Taromske (see related).",
+   "claimed_by": [
+    "Dnipropetrovsk regional administration (as reported by ZMINA)",
+    "Ukrzaliznytsia (as reported by Kyiv Post)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "ZMINA, Dec 14 2026",
+   "source_url": "https://zmina.info/en/news-en/one-dead-and-at-least-nine-injured-in-overnight-russian-drone-barrage/",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Kyiv Post, Dec 14 2026",
+     "url": "https://www.kyivpost.com/post/92885"
+    }
+   ],
+   "related": [
+    "2026-12-14-ukr-11"
+   ],
+   "elev_m": 109
+  },
+  {
+   "id": "2026-12-14-ukr-04",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.7484,
+   "lon": 30.2218,
+   "location_precision": "city",
+   "place": "Uman, Cherkasy Oblast (marker at city)",
+   "summary": "Cherkasy regional head Ihor Taburets said a Russian jet-powered drone crashed into a residential area of Uman late on Dec 13, destroying a private house, injuring two elderly residents and damaging about 10 nearby houses and a power line, Kyiv Post reported. He also reported windows broken in homes, a medical post and a cultural centre in the Shpola community.",
+   "claimed_by": [
+    "Cherkasy regional administration (as reported by Kyiv Post)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Post, Dec 14 2026",
+   "source_url": "https://www.kyivpost.com/post/92885",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "ZMINA, Dec 14 2026",
+     "url": "https://zmina.info/en/news-en/one-dead-and-at-least-nine-injured-in-overnight-russian-drone-barrage/"
+    }
+   ],
+   "elev_m": 202
+  },
+  {
+   "id": "2026-12-14-ukr-05",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8388,
+   "lon": 35.1396,
+   "location_precision": "city",
+   "place": "Zaporizhzhia, Kosmichnyi district (marker at city)",
+   "summary": "Acting Zaporizhzhia regional head Mykhailo Semikin said three people were injured in a Russian attack on the Kosmichnyi district of Zaporizhzhia on the evening of Dec 13, damaging a private house and causing a fire, ZMINA reported.",
+   "claimed_by": [
+    "Zaporizhzhia regional administration (as reported by ZMINA)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "ZMINA, Dec 14 2026",
+   "source_url": "https://zmina.info/en/news-en/one-dead-and-at-least-nine-injured-in-overnight-russian-drone-barrage/",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 62
+  },
+  {
+   "id": "2026-12-14-ukr-06",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 48.2915,
+   "lon": 25.9403,
+   "location_precision": "city",
+   "place": "Chernivtsi (marker at city)",
+   "summary": "Chernivtsi regional head Ruslan Osypenko said air defences destroyed a Russian attack drone over Chernivtsi at dawn on Dec 14 and that falling debris damaged a food-industry enterprise, with no casualties reported, Kyiv Post reported.",
+   "claimed_by": [
+    "Chernivtsi regional administration (as reported by Kyiv Post)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Post, Dec 14 2026",
+   "source_url": "https://www.kyivpost.com/post/92885",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 180
+  },
+  {
+   "id": "2026-12-14-ukr-07",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.5277,
+   "lon": 37.705,
+   "location_precision": "town",
+   "place": "Kostiantynivka, Donetsk Oblast (ISW assessment; marker at town)",
+   "summary": "ISW assessed in its Dec 13 report that Ukrainian forces recently advanced in north-eastern Kostiantynivka, based on geolocated footage published on Dec 12, and that Russian forces are concentrating assaults on the town and settlements to its south-west and west, around Dovha Balka and toward Mykolaipillia. ISW said Russian attacks near Lyman, Slovyansk, Dobropillia and west of Hulyaipole on Dec 12-13 did not advance. Russian milblogger project WarGonzo claimed on Dec 14 that 'fierce fighting' continues in central Kostiantynivka.",
+   "claimed_by": [
+    "ISW"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW, Russian Offensive Campaign Assessment, Dec 13 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/",
+   "confidence": "medium",
+   "source_groups": [
+    "independent"
+   ],
+   "extra_sources": [
+    {
+     "name": "WarGonzo morning summary, Dec 14 2026",
+     "url": "https://t.me/wargonzo/39011"
+    }
+   ],
+   "elev_m": 94
+  },
+  {
+   "id": "2026-12-14-ukr-08",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 47.88,
+   "lon": 35.06,
+   "location_precision": "region",
+   "place": "North-western approach to Zaporizhzhia, H-03 highway (ISW assessment; approximate marker)",
+   "summary": "ISW assessed on Dec 13 that an image amplified by Russian milbloggers that day, claiming to show a 45th Spetsnaz Brigade reconnaissance group at the north-western entrance of Zaporizhzhia on the H-03 highway, was likely an older photo with soldiers edited in, noting the spot is about 42 km from the closest assessed Russian infiltration or advance. ISW called it part of a 'cognitive warfare effort' to support Kremlin claims about Zaporizhzhia Oblast.",
+   "claimed_by": [
+    "ISW"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW, Russian Offensive Campaign Assessment, Dec 13 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/",
+   "confidence": "medium",
+   "source_groups": [
+    "independent",
+    "russia_milblogger"
+   ],
+   "elev_m": 74
+  },
+  {
+   "id": "2026-12-14-ukr-09",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.5308,
+   "lon": 35.0828,
+   "location_precision": "town",
+   "place": "Yuvileine (Slobozhanske), Dnipro district (Russian MoD claim; marker at town)",
+   "summary": "Russia's Defence Ministry said its overnight drone strikes into Dec 14 hit a Nova Poshta logistics centre near Yubileynoye (Yuvileine, now Slobozhanske), Dnipropetrovsk region, which it said stored 'dual-use cargo' supplied by Western countries. Dnipropetrovsk regional head Oleksandr Hanzha said separately that a logistics company was among sites damaged in the Dnipro area overnight, without naming it or the location.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD Telegram, Dec 14 2026",
+   "source_url": "https://t.me/mod_russia_en/31099",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-14-ukr-03"
+   ],
+   "elev_m": 61
+  },
+  {
+   "id": "2026-12-14-ukr-10",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "naval",
+   "lat": 46.15,
+   "lon": 30.55,
+   "location_precision": "sea_area",
+   "place": "Black Sea south-west of Odesa (Russian MoD claim; placeholder marker)",
+   "summary": "Russia's Defence Ministry said four dry-cargo ships it said were delivering weapons and military cargo for Ukraine, and a tug escorting them, were hit in the Black Sea south-west of Odesa during overnight drone strikes into Dec 14. It did not name the vessels; no Ukrainian official confirmation was found at the time of writing.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD Telegram, Dec 14 2026",
+   "source_url": "https://t.me/mod_russia_en/31099",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-14-ukr-11",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.4463,
+   "lon": 34.7918,
+   "location_precision": "town",
+   "place": "Taromske, western Dnipro (Russian milblogger claim; marker at neighbourhood)",
+   "summary": "Russian milblogger Voenkor Kotenok claimed on the morning of Dec 14 that a 'Geran-4' jet drone hit a locomotive at the '169 km' railway platform near Taromske, Dnipropetrovsk region, citing monitoring channels that the strike hit the lead car of an electric train and caused a fire. Ukrainian officials said a strike on an electric train in Dnipro killed one person and injured four (see related).",
+   "claimed_by": [
+    "Voenkor Kotenok, Russian milblogger (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Voenkor Kotenok Telegram, Dec 14 2026",
+   "source_url": "https://t.me/voenkorKotenok/78859",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "related": [
+    "2026-12-14-ukr-03"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/voenkorKotenok/78859",
+     "kind": "photo",
+     "label": "Russian milblogger Voenkor Kotenok: photo posted with his Taromske locomotive claim"
+    }
+   ],
+   "elev_m": 160
+  },
+  {
+   "id": "2026-12-14-ukr-12",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.3,
+   "lon": 37.9,
+   "location_precision": "region",
+   "place": "Front-wide (Russian MoD daily briefing; placeholder marker in Donetsk Oblast)",
+   "summary": "Russia's Defence Ministry said in its Dec 14 briefing that its Sever, Zapad, Tsentr and Dnepr groupings 'improved the situation' or took 'more advantageous lines', that the Yuzhnaya grouping carried out 'intensive offensive actions' near Druzhkivka, Mykolaivka and Kramatorsk, and that Vostok 'continued to advance' in Dnipropetrovsk and Zaporizhzhia regions; it named no captured settlement. It claimed strikes in 152 areas and said air defences shot down 583 fixed-wing drones.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD Telegram, Dec 14 2026",
+   "source_url": "https://t.me/mod_russia_en/31104",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD Telegram (part 2), Dec 14 2026",
+     "url": "https://t.me/mod_russia_en/31105"
+    }
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/mod_russia_en/31104",
+     "kind": "photo",
+     "label": "Russian Defence Ministry: graphic with its Dec 14 daily briefing"
+    }
+   ],
+   "elev_m": 160
+  },
+  {
+   "id": "2026-12-14-ukr-13",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 49.0435,
+   "lon": 37.7341,
+   "location_precision": "town",
+   "place": "Drobysheve, Lyman direction (WarGonzo claim; marker at village)",
+   "summary": "Russian milblogger project WarGonzo claimed in its Dec 14 morning summary that Russian forces advanced near Drobysheve and Dibrova on the Lyman direction, that fighting continues near Mykolaivka and along the Piskunivka-Kryva Luka-Rai-Oleksandrivka line on the Siversk sector, and that fighting continues in Kupiansk-Vuzlovyi and south of Nova Kozacha. ISW's Dec 13 assessment said Russian attacks near Lyman did not advance as Ukrainian forces counterattacked south of Lyman.",
+   "claimed_by": [
+    "WarGonzo, Russian milblogger (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "WarGonzo Telegram, Dec 14 2026",
+   "source_url": "https://t.me/wargonzo/39011",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "elev_m": 108
+  },
+  {
+   "id": "2026-12-14-ukr-14",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 46.6261,
+   "lon": 32.722,
+   "location_precision": "town",
+   "place": "Oleshky, occupied Kherson Oblast (Ukrainian unit claim via Butusov; marker at town)",
+   "summary": "Ukrainian journalist Yurii Butusov's channel relayed a statement by the 34th Marine Brigade that its troops evacuated a Ukrainian man, an ATO veteran, from occupied Oleshky across the Dnipro to Kherson with the help of a drone, calling it the brigade's first such operation from the occupied left bank. The date of the operation was not given and the claim could not be independently verified.",
+   "claimed_by": [
+    "34th Marine Brigade via Yurii Butusov (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Butusov Plus Telegram, Dec 14 2026",
+   "source_url": "https://t.me/ButusovPlus/35502",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/ButusovPlus/35502",
+     "kind": "video",
+     "label": "Butusov Plus: video relayed from the 34th Marine Brigade on the Oleshky evacuation"
+    }
+   ],
+   "elev_m": 9
+  },
+  {
+   "id": "2026-12-14-ukr-15",
+   "date": "2026-12-14",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 55.7558,
+   "lon": 37.6173,
+   "location_precision": "city",
+   "place": "Moscow (Kremlin statement; marker at capital)",
+   "summary": "Kremlin spokesman Dmitry Peskov said on Dec 14 that Russia will make a statement on a possible ceasefire for Catholic Christmas (Dec 25) 'as soon as the Russian side is ready', TASS reported. RIA Novosti said Trump had said on Dec 11 that the US proposed a Dec 24-26 ceasefire; Putin earlier proposed truces from Dec 31 to Jan 2 and Jan 6-8 and a prisoner exchange on Dec 15-16.",
+   "claimed_by": [
+    "Kremlin (claim, as reported by TASS)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "TASS, Dec 14 2026",
+   "source_url": "https://tass.com/politics/2234535",
+   "confidence": "medium",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "RIA Novosti, Dec 14 2026",
+     "url": "https://ria.ru/20261214/peskov-2138227737.html"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-14-mea-01",
+   "date": "2026-12-14",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 29.3498,
+   "lon": 47.5202,
+   "location_precision": "exact",
+   "place": "Ali Al Salem Air Base, Kuwait (IRGC claim)",
+   "summary": "The IRGC said, in a statement carried by Iran's IRNA, that its Aerospace Force struck Ali Al Salem air base in Kuwait early on Dec 14 with missiles and drones and 'destroyed' a radio command-and-control centre it said guided US drones 'supporting oil smuggling', calling it retaliation for an 'unsuccessful' US strike on Hengam Island, Al Jazeera reported. Neither Kuwait nor the US confirmed any damage; Kuwait's army said its air defences were intercepting hostile drones (see related).",
+   "claimed_by": [
+    "IRGC (claim, via IRNA as reported by Al Jazeera)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Al Jazeera (AFP/AP), Dec 14 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase",
+   "confidence": "low",
+   "source_groups": [
+    "iran_official"
+   ],
+   "related": [
+    "2026-12-14-mea-02",
+    "2026-12-14-mea-03"
+   ],
+   "elev_m": 140
+  },
+  {
+   "id": "2026-12-14-mea-02",
+   "date": "2026-12-14",
+   "theater": "middle_east",
+   "category": "air_defense",
+   "lat": 29.354,
+   "lon": 47.525,
+   "location_precision": "town",
+   "place": "Ali Al Salem area, Kuwait (Kuwaiti army and Foreign Ministry; marker offset from base)",
+   "summary": "Kuwait's army said early on Dec 14 that its air defences were responding to 'hostile drone attacks' and that any explosions heard were interceptions, and Kuwait's Foreign Ministry condemned 'repeated, criminal Iranian attacks' as a 'flagrant violation' of its sovereignty, reserving the right to self-defence, Al Jazeera reported. Al Jazeera described it as the first Iranian strike on Kuwait since a deadly attack blamed on Iran in November. The IRGC said it hit a US drone control centre at the base (see related).",
+   "claimed_by": [
+    "Kuwaiti army and Foreign Ministry (as reported by Al Jazeera)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al Jazeera, Dec 14 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+   "confidence": "medium",
+   "source_groups": [
+    "other_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Al Jazeera (AFP/AP), Dec 14 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+    }
+   ],
+   "related": [
+    "2026-12-14-mea-01"
+   ],
+   "elev_m": 151
+  },
+  {
+   "id": "2026-12-14-mea-03",
+   "date": "2026-12-14",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 26.6485,
+   "lon": 55.8831,
+   "location_precision": "region",
+   "place": "Hengam Island, Hormozgan, Iran (IRGC claim; marker at island)",
+   "summary": "The IRGC said the US carried out an 'unsuccessful' air strike late on Dec 13 on a telecommunications tower on Iran's Hengam Island, south of Qeshm, violating Iranian airspace, Al Jazeera reported. The US had not publicly commented on any strike at Hengam at the time of reporting.",
+   "claimed_by": [
+    "IRGC (claim, as reported by Al Jazeera)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Al Jazeera, Dec 14 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again",
+   "confidence": "low",
+   "source_groups": [
+    "iran_official"
+   ],
+   "related": [
+    "2026-12-14-mea-01"
+   ],
+   "elev_m": 48
+  },
+  {
+   "id": "2026-12-14-mea-04",
+   "date": "2026-12-14",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.0,
+   "lon": 56.75,
+   "location_precision": "sea_area",
+   "place": "East of the Strait of Hormuz (Iranian navy claim; placeholder marker)",
+   "summary": "Iranian navy public relations said, as carried by Tasnim, that a fourth 'rogue' oil tanker caught fire and stopped after hitting a naval mine in a restricted area east of the Strait of Hormuz on Dec 14 while its tracking systems were off, calling it the fourth such tanker that day, and said that 'despite claims by Centcom' the strait is mined and closed to such vessels. No ship names were given and the claims could not be independently verified.",
+   "claimed_by": [
+    "Iranian navy (claim, via Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Tasnim Telegram, Dec 14 2026",
+   "source_url": "https://t.me/Tasnimnews_en/53144",
+   "confidence": "low",
+   "source_groups": [
+    "iran_official"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/Tasnimnews_en/53144",
+     "kind": "photo",
+     "label": "Tasnim (Iranian state-linked agency): image with navy claim of fourth tanker fire"
+    }
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-14-mea-05",
+   "date": "2026-12-14",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 14.7978,
+   "lon": 42.9545,
+   "location_precision": "region",
+   "place": "Hodeidah Province, Yemen (Houthi claim; marker at Hodeidah city, hospital location not given)",
+   "summary": "Yemen's Houthis said on Dec 14 that a Saudi airstrike on a hospital in Hodeidah province killed seven people and wounded nine, Reuters reported via The Straits Times. There was no immediate Saudi comment and Reuters could not verify the report. The Houthis earlier said Saudi strikes killed at least 55 at a Saada detention facility and have warned they would escalate cross-border attacks.",
+   "claimed_by": [
+    "Houthis (claim, as reported by Reuters)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Reuters via The Straits Times, Dec 14 2026",
+   "source_url": "https://www.straitstimes.com/world/middle-east/yemens-houthis-say-saudi-strike-on-hodeidah-hospital-kills-seven-people",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "elev_m": 11
+  },
+  {
+   "id": "2026-12-14-eur-01",
+   "date": "2026-12-14",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 54.7104,
+   "lon": 20.4522,
+   "location_precision": "city",
+   "place": "Kaliningrad (ISW assessment; marker at city)",
+   "summary": "ISW reported in its Dec 13 assessment that OSINT flight tracking suggests 20 Russian Il-76 and An-124 heavy transport aircraft arrived in Kaliningrad Oblast from Dec 9 to Dec 12, against a previous daily high of three since February 2025, and that NATO scrambled aircraft to escort two Il-76s on Dec 9. ISW said the cargo and purpose were not discernible and assessed the Kremlin is using talk of a Kaliningrad buildup to raise Western threat perceptions and deter aid to Ukraine.",
+   "claimed_by": [
+    "ISW"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW, Russian Offensive Campaign Assessment, Dec 13 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-13-2026/",
+   "confidence": "medium",
+   "source_groups": [
+    "independent"
+   ],
+   "elev_m": 11
+  }
+ ]
+}
