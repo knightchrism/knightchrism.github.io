@@ -1,8 +1,8 @@
 {
  "id": "huliaipole",
  "name": "Huliaipole direction",
- "as_of": "2026-12-13",
- "newest_allowed": "2026-12-10",
+ "as_of": "2026-12-14",
+ "newest_allowed": "2026-12-11",
  "newest_shown": "2026-12-08",
  "ua_direction": "ua-huliaipole",
  "sector_ids": [
@@ -1793,7 +1793,9 @@
    "ua_official": 13
   }
  },
- "held": {},
+ "held": {
+  "ru": 1
+ },
  "gaps": [
   "Only six Ukrainian formations are named; the Zaporizhzhia city award (6 Dec) speaks of ten brigades and regiments under the 7th Corps without naming them.",
   "Russian MoD capture claims for the Vostok group name units only for some villages; Russian milblogger reporting was limited to one war correspondent remark.",

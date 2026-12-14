@@ -778,4 +778,16 @@ S.append(("isw1212-78", "ru-78akh", None, None, "orikhiv", "2026-12-12", "ukrain
 S.append(("isw1212-481", "ru-481aamr", None, None, "orikhiv", "2026-12-12", "ukraine_milblogger", "ISW1212-ORB", "D", "ru-19mrd", "Mashovets (cited by ISW, Dec 12): elements of the 481st Anti-Aircraft Missile Regiment operate under the 19th Motorized Rifle Division (58th CAA) in western Zaporizhia Oblast; ISW says this is the first evidence it has seen of the unit in Ukraine."))
 S.append(("but1213-77aab", "ua-77aab", None, None, "kupiansk", "2026-12-13", "ukraine_milblogger", "BUT1213-77", "C", None, "Butusov relays footage from the 77th Airmobile Brigade's 'Rubaka' drone unit on the Kupiansk direction (brigade's own footage); no settlement named."))
 SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
+# --- evening routine 2026-12-14 ---
+SOURCES.update({
+  "MOD1214-36": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="'We cut their power and they were plunged into chaos' (36th SMRB, Zelenaya Dolina)", date="2026-12-14", url="https://t.me/mod_russia_en/31107", claimant="Russian MoD (claim)"),
+  "MOD1214-75": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="'Krest' and 'Kursk' making waves in Dnepropetrovsk direction (75th MRR)", date="2026-12-14", url="https://t.me/mod_russia_en/31110", claimant="Russian MoD (claim)"),
+  "MOD1214-400": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="Grad turns up the heat (400th SP Artillery Regiment)", date="2026-12-14", url="https://t.me/mod_russia_en/31111", claimant="Russian MoD (claim)"),
+  "DM1214-33": dict(publisher="Two Majors (Telegram, dva_majors)", title="Дружковское направление (33rd MRR drone footage)", date="2026-12-14", url="https://t.me/dva_majors/103427", claimant="A Russian milblogger (Two Majors)"),
+})
+S.append(("mod1214-36smrb", "ru-36smrb", "Zelena Dolyna", None, None, "2026-12-14", "russia_official", "MOD1214-36", "C", "ru-29caa", "Russian MoD claim (video interview): a 36th Guards SMRB (Vostok group) assault soldier describes the 'liberation' of Zelenaya Dolina (Dnipropetrovsk region). Unconfirmed by Ukraine."))
+S.append(("mod1214-75mrr", "ru-75mrr", None, None, "oleksandrivka", "2026-12-14", "russia_official", "MOD1214-75", "C", "ru-tsentr", "Russian MoD claim (video post): assault detachment of the 75th Separate MRR (Tsentr group) advancing in the 'Dnepropetrovsk direction'; no settlement named."))
+S.append(("mod1214-400spar", "ru-400spar", None, None, "oleksandrivka", "2026-12-14", "russia_official", "MOD1214-400", "C", None, "Russian MoD claim (video post): MLRS crews of the 400th Guards SP Artillery Regiment (Tsentr group) struck a Ukrainian stronghold in the 'Dnepropetrovsk direction'."))
+S.append(("dm1214-33mrr", "ru-33mrr", None, None, "kramatorsk", "2026-12-14", "russia_milblogger", "DM1214-33", "D", None, "Two Majors posts drone footage it attributes to the 33rd Guards MRR on the 'Druzhkivka direction'; no settlement named."))
+SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
 # <<< FRONT-WIDE <<<

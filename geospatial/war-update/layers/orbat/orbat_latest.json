@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-13",
- "newest_allowed": "2026-12-10",
+ "as_of": "2026-12-14",
+ "newest_allowed": "2026-12-11",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
@@ -171,24 +171,27 @@
    "ua_direction": "ua-kramatorsk",
    "units": {
     "ru": 13,
-    "ua": 0
-   },
-   "sightings": 10,
-   "held": {
     "ua": 1
+   },
+   "sightings": 11,
+   "held": {
+    "ru": 1
    },
    "sightings_by_side": {
     "ru": 10,
-    "ua": 0
+    "ua": 1
    },
    "by_family": {
     "ru": {
      "ru_milblogger": 1,
      "ru_official": 3,
      "ua_milblogger_osint": 6
+    },
+    "ua": {
+     "ua_milblogger_osint": 1
     }
    },
-   "newest_shown": "2026-11-07"
+   "newest_shown": "2026-12-11"
   },
   {
    "id": "kostiantynivka",
@@ -266,15 +269,16 @@
    "ua_direction": "ua-oleksandrivka",
    "units": {
     "ru": 27,
-    "ua": 11
+    "ua": 12
    },
-   "sightings": 37,
+   "sightings": 38,
    "held": {
-    "ua": 2
+    "ua": 1,
+    "ru": 2
    },
    "sightings_by_side": {
     "ru": 26,
-    "ua": 11
+    "ua": 12
    },
    "by_family": {
     "ru": {
@@ -283,11 +287,11 @@
     },
     "ua": {
      "ru_official": 1,
-     "ua_milblogger_osint": 1,
+     "ua_milblogger_osint": 2,
      "ua_official": 9
     }
    },
-   "newest_shown": "2026-12-07"
+   "newest_shown": "2026-12-11"
   },
   {
    "id": "huliaipole",
@@ -303,7 +307,9 @@
     "ua": 11
    },
    "sightings": 43,
-   "held": {},
+   "held": {
+    "ru": 1
+   },
    "sightings_by_side": {
     "ru": 24,
     "ua": 19
@@ -335,24 +341,24 @@
     "ru": 7,
     "ua": 4
    },
-   "sightings": 8,
+   "sightings": 9,
    "held": {
-    "ru": 5
+    "ru": 4
    },
    "sightings_by_side": {
-    "ru": 5,
+    "ru": 6,
     "ua": 3
    },
    "by_family": {
     "ru": {
      "ru_milblogger": 1,
-     "ru_official": 4
+     "ru_official": 5
     },
     "ua": {
      "ua_official": 3
     }
    },
-   "newest_shown": "2026-12-10"
+   "newest_shown": "2026-12-11"
   },
   {
    "id": "prydniprovske",
@@ -390,7 +396,7 @@
   "lon_step": 0.075
  },
  "method": "methodology.html#orbat",
- "sources_total": 135,
+ "sources_total": 138,
  "placement": {
   "band_km": 40.0,
   "gap_km": 2.5,
@@ -424,16 +430,16 @@
    9.0,
    5.0
   ],
-  "units": 144,
+  "units": 145,
   "displaced": 107,
   "max_shift_km": 38.0,
   "crowded": [],
   "tight": []
  },
  "outside_sectors": 0,
- "unlocated_rows": 85,
+ "unlocated_rows": 86,
  "map": {
   "file": "orbat_map.json",
-  "symbols": 144
+  "symbols": 145
  }
 }

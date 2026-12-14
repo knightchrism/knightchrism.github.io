@@ -1,9 +1,9 @@
 {
  "id": "kramatorsk",
  "name": "Kramatorsk direction (Chasiv Yar)",
- "as_of": "2026-12-13",
- "newest_allowed": "2026-12-10",
- "newest_shown": "2026-11-07",
+ "as_of": "2026-12-14",
+ "newest_allowed": "2026-12-11",
+ "newest_shown": "2026-12-11",
  "ua_direction": "ua-kramatorsk",
  "sector_ids": [
   "ru-yug",
@@ -17,7 +17,9 @@
    "ru-33mrr",
    "ru-dnepr"
   ],
-  "ua": []
+  "ua": [
+   "ua-93mb"
+  ]
  },
  "units": {
   "ru-17tr": {
@@ -516,6 +518,52 @@
    "status": "likely",
    "grade": null,
    "groups": []
+  },
+  "ua-93mb": {
+   "id": "ua-93mb",
+   "name": "93rd Separate Mechanized Brigade \"Kholodnyi Yar\"",
+   "short": "93 OMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "but1211-93mb",
+     "date": "2026-12-11",
+     "group": "ukraine_milblogger",
+     "source": "BUT1211-93",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "93rd Brigade reconnaissance fundraiser relayed by Butusov says its scouts are working on the Kramatorsk direction; no settlement named."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     37.8,
+     48.65
+    ],
+    "precision": "axis",
+    "area": "Kramatorsk direction (Chasiv Yar)",
+    "basis": "but1211-93mb",
+    "date": "2026-12-11",
+    "pos": [
+     37.75,
+     48.68
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-11",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_milblogger"
+   ]
   }
  },
  "disagreements": [
@@ -531,27 +579,37 @@
  "counts_by_group": {
   "russia_milblogger": 1,
   "russia_official": 3,
-  "ukraine_milblogger": 6
+  "ukraine_milblogger": 7
  },
  "counts_by_side": {
   "ru": 10,
-  "ua": 0
+  "ua": 1
  },
  "counts_by_family": {
   "ru": {
    "ru_milblogger": 1,
    "ru_official": 3,
    "ua_milblogger_osint": 6
+  },
+  "ua": {
+   "ua_milblogger_osint": 1
   }
  },
  "held": {
-  "ua": 1
+  "ru": 1
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
  ],
  "sources": {
+  "BUT1211-93": {
+   "publisher": "Butusov Plus (Telegram, ButusovPlus)",
+   "title": "93rd Brigade 'Kholodnyi Yar' reconnaissance fundraiser for the Kramatorsk direction",
+   "date": "2026-12-11",
+   "url": "https://t.me/ButusovPlus/35453",
+   "claimant": "93rd Mechanized Brigade appeal relayed by Yurii Butusov (Ukrainian milblogger)"
+  },
   "MZ1107": {
    "publisher": "Tverezo (Kostiantyn Mashovets)",
    "title": "News from the fronts. 07.11.2026 (Sloviansk / Kostiantynivka-Kramatorsk directions)",

@@ -1,9 +1,9 @@
 {
  "id": "orikhiv",
  "name": "Orikhiv direction (Zaporizhzhia)",
- "as_of": "2026-12-13",
- "newest_allowed": "2026-12-10",
- "newest_shown": "2026-12-10",
+ "as_of": "2026-12-14",
+ "newest_allowed": "2026-12-11",
+ "newest_shown": "2026-12-11",
  "ua_direction": "ua-orikhiv",
  "sector_ids": [
   "ru-dnepr",
@@ -35,6 +35,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "mod1211-1198",
+     "date": "2026-12-11",
+     "group": "russia_official",
+     "source": "MOD1211-1198",
+     "grade": "C",
+     "claimed_parent": "ru-35caa",
+     "note": "Russian MoD claim (video post): servicemen of the 1198th MRR (35th CAA, Vostok) describe the battles for Odarovka (Odarivka) and a link-up with the Dnepr Group. No Ukrainian confirmation."
+    },
+    {
      "id": "vd1209-1198",
      "date": "2026-12-09",
      "group": "russia_official",
@@ -53,8 +62,8 @@
     ],
     "precision": "locality",
     "area": "Odarivka",
-    "basis": "vd1209-1198",
-    "date": "2026-12-09",
+    "basis": "mod1211-1198",
+    "date": "2026-12-11",
     "pos": [
      35.68,
      47.43
@@ -62,7 +71,7 @@
     "depth_km": 9.0,
     "shift_km": 5.6
    },
-   "last_reported": "2026-12-09",
+   "last_reported": "2026-12-11",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -153,7 +162,7 @@
     "ru-38smrb",
     "ru-1198mrr"
    ],
-   "last_reported": "2026-12-10",
+   "last_reported": "2026-12-11",
    "status": "current",
    "grade": null,
    "groups": []
@@ -281,7 +290,7 @@
     "ru-29caa",
     "ru-35caa"
    ],
-   "last_reported": "2026-12-10",
+   "last_reported": "2026-12-11",
    "status": "current",
    "grade": null,
    "groups": []
@@ -449,24 +458,24 @@
  "disagreements": [],
  "counts_by_group": {
   "russia_milblogger": 1,
-  "russia_official": 4,
+  "russia_official": 5,
   "ukraine_official": 3
  },
  "counts_by_side": {
-  "ru": 5,
+  "ru": 6,
   "ua": 3
  },
  "counts_by_family": {
   "ru": {
    "ru_milblogger": 1,
-   "ru_official": 4
+   "ru_official": 5
   },
   "ua": {
    "ua_official": 3
   }
  },
  "held": {
-  "ru": 5
+  "ru": 4
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
@@ -478,6 +487,13 @@
    "title": "We broke into the defence: details of assaulting Blakitnoye",
    "date": "2026-12-10",
    "url": "https://t.me/mod_russia_en/31044",
+   "claimant": "Russian MoD (claim)"
+  },
+  "MOD1211-1198": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "Getting enemy encircled: 1198th MRR on the battles for Odarovka",
+   "date": "2026-12-11",
+   "url": "https://t.me/mod_russia_en/31063",
    "claimant": "Russian MoD (claim)"
   },
   "TG-GeneralStaffZSU-42982": {

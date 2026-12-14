@@ -1,9 +1,11 @@
-"""Whole-front claim overrides (text claims only, newest first), as of 2026-12-13.
+"""Whole-front claim overrides (text claims only, newest first), as of 2026-12-14.
 Base layer: the Ukrainian government's official List of territories (Order No. 376 as amended by Order No. 2291 of 24.10.2026,
 in force 13.11.2026): 'temporarily occupied' = Russian-held (the defending side concedes, grade B); 'territory of active hostilities'
 = not conceded, treated as Ukrainian-held, grade C. Claims below override it. No map geometry from anyone is used."""
 ISW = lambda d, m='december': f"https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-{m}-{int(d[-2:])}-2026/"
 SOURCES = {
+ "G10": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Оперативна інформація станом на 22:00 14.12.2026 щодо відбиття російського вторгнення", date="2026-12-14", url="https://t.me/GeneralStaffZSU/43179", claimant="General Staff of the Armed Forces of Ukraine", kind="official_statement"),
+ "D6": dict(publisher="DeepState (Telegram, DeepStateUA)", title="Мапу оновлено: Ворог просунувся поблизу Кучерового Яру", date="2026-12-14", url="https://t.me/DeepStateUA/24219", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="media_report"),
  "G9": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Оперативна інформація станом на 22:00 13.12.2026 щодо відбиття російського вторгнення", date="2026-12-13", url="https://t.me/GeneralStaffZSU/43171", claimant="General Staff of the Armed Forces of Ukraine", kind="official_statement"),
  "D5": dict(publisher="DeepState (Telegram, DeepStateUA)", title="Мапу оновлено: Ворог просунувся у Костянтинівці", date="2026-12-13", url="https://t.me/DeepStateUA/24211", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="media_report"),
  "I10": dict(publisher="Institute for the Study of War (text)", title="Russian Offensive Campaign Assessment, December 12, 2026", date="2026-12-12", url=ISW("12"), claimant="ISW citing Ukrainian military observer Kostiantyn Mashovets", kind="analysis_text"),
@@ -136,8 +138,8 @@ CLAIMS = [
  ("Kolodiazi", "Donetska", "Lyman", UA, "B", ["UN", "LB"], "2026-12-08", "Reported retaken in the last phase of Operation Vivaldi (Ukrainian 3rd Army Corps, Oct 14); General Staff (Dec 8) reports Russian attacks repelled in its area. No Russian capture claim."),
  ("Ivanivka", "Donetska", (37.947, 49.109), UA, "B", ["AL2", "AL1"], "2026-11-15", "AMK Mapping (Oct 31): Russians pushed out, full Ukrainian control of this stretch of the Zherebets west bank; still held in the Nov 15 update."),
  ("Dibrova", "Donetska", (37.856, 48.918), UA, "C", ["AL1", "AL3"], "2026-11-26", "Russian infiltrators reached its northern outskirts (Nov 15) and were repelled (Nov 26); Ukrainian-held (AMK Mapping)."),
- ("Zarichne", "Donetska", "Lyman", CT, "B", ["AL2", "AL1", "G2", "G3", "LB"], "2026-12-08", "AMK Mapping (Oct 31, Nov 15): Ukrainian groups hold the centre and clear it block by block; General Staff (Dec 8): Russian attacks 'in the area of' Zarichne. Both sides are fighting in the village."),
- ("Yampil", "Donetska", "Siversk", CT, "B", ["AL2", "G1", "G2", "G3", "G4", "LB"], "2026-12-08", "AMK Mapping (Oct 31): Ukraine holds the centre and some eastern streets; General Staff (Dec 8): nine Russian attacks 'in the area of' Yampil."),
+ ("Zarichne", "Donetska", "Lyman", CT, "B", ["G10", "AL2", "AL1", "G2", "G3", "LB"], "2026-12-14", "AMK Mapping (Oct 31, Nov 15): Ukrainian groups hold the centre and clear it block by block; General Staff says (Dec 14, as on Dec 8) Russian attacks 'in the area of' Zarichne. Both sides are fighting in the village."),
+ ("Yampil", "Donetska", "Siversk", CT, "B", ["G10", "AL2", "G1", "G2", "G3", "G4", "LB"], "2026-12-14", "AMK Mapping (Oct 31): Ukraine holds the centre and some eastern streets; General Staff (Dec 8): nine Russian attacks 'in the area of' Yampil; General Staff says (Dec 14) fighting in the area of Yampil continues."),
  ("Torske", "Donetska", (37.956, 49.023), CT, "C", ["AL1"], "2026-11-15", "AMK Mapping (Nov 15): Ukrainian assault groups crossed the Zherebets and entered the centre of Torske; Russian-held otherwise (single mapper)."),
  ("Terny", "Donetska", (37.963, 49.097), CT, "D", ["AL2"], "2026-10-31", "AMK Mapping (Oct 31): small Ukrainian groups crossed the Zherebets and entered Terny. Not confirmed by a second source."),
  ("Novosadove", "Donetska", (37.97, 49.127), CT, "D", ["AL2"], "2026-10-31", "AMK Mapping (Oct 31): small Ukrainian groups crossed the Zherebets and entered Novosadove. Not confirmed by a second source."),
@@ -163,14 +165,14 @@ CLAIMS = [
  ("Oleksiievo-Druzhkivka", "Donetska", "Druzhkivka", INF, "A", ["I3", "I1"], "2026-12-02", "Geolocated strikes on Russian infiltrators south-east of Oleksiievo-Druzhkivka (Dec 2); a Russian milblogger concedes Ukraine still holds it."),
  ("Kindrativka", "Donetska", "Druzhkivka", CT, "D", ["I3"], "2026-12-03", "A Russian milblogger claims Russia seized Kindrativka (single claim = contested)."),
  ("Mykolaipillia", "Donetska", "Kostiantynivka", CT, "C", ["G9", "G2", "G3", "G4"], "2026-12-13", "General Staff says (Dec 13) Ukrainian forces repelled Russian attacks in the area of Mykolaipillia (fighting at the village). Was UA-held (grade C, attacks toward it) on Dec 7."),
- ("Kucheriv Yar", "Donetska", "Dobropillia", CT, "D", ["D4", "G1", "G2", "G3"], "2026-12-11", "DeepState says (Dec 11) the gray zone widened near Kucheriv Yar; was Ukrainian-held (C) on Dec 8 per General Staff attacks 'toward' it. Sources differ, so contested; single unverified report of the change."),
+ ("Kucheriv Yar", "Donetska", "Dobropillia", CT, "D", ["D6", "D4", "G1", "G2", "G3"], "2026-12-14", "DeepState says (Dec 14, text) Russian forces advanced near Kucheriv Yar; a lone advance claim keeps it contested, not captured. Earlier: DeepState says (Dec 11) the gray zone widened near Kucheriv Yar; was Ukrainian-held (C) on Dec 8 per General Staff attacks 'toward' it. Sources differ, so contested; single unverified report of the change."),
  ("Illinivka", "Donetska", "Kostiantynivka", CT, "C", ["G3", "AP"], "2026-12-04", "General Staff: attacks 'toward' Illinivka; Vilne Radio: Russia gained ~1 km2 along the village in November."),
  ("Stepy", "Donetska", "Kostiantynivka", UA, "C", ["G3"], "2026-12-04", "General Staff: attacks 'toward' Stepy."),
  ("Zolotyi Kolodiaz", "Donetska", "Dobropillia", UA, "C", ["G3"], "2026-12-04", "General Staff: attacks 'toward' Zolotyi Kolodiaz."),
  ("Dovha Balka", "Donetska", "Kostiantynivka", CT, "C", ["G4", "I3"], "2026-12-03", "General Staff: fighting 'near' Dovha Balka; a Russian milblogger claims it was cleared."),
  ("Rozkishne", "Donetska", "Kostiantynivka", CT, "D", ["I3"], "2026-12-03", "A Russian milblogger claims Rozkishne was cleared (single claim = contested)."),
  # --- Dobropillia (outside the pilot circle) ---
- ("Vilne", "Donetska", (37.2239, 48.4723), CT, "C", ["G7", "D4"], "2026-12-11", "General Staff says (Dec 11) Russian forces tried to advance in the area of Vilne (fighting at the village); DeepState says the gray zone widened near Vilne. New place, contested."),
+ ("Vilne", "Donetska", (37.2239, 48.4723), CT, "C", ["G10", "G7", "D4"], "2026-12-14", "General Staff says (Dec 14, as on Dec 11) Russian forces tried to advance in the area of Vilne (fighting at the village); DeepState says the gray zone widened near Vilne. New place, contested."),
  ("Hulive", "Donetska", (36.9717, 48.3718), UA, "C", ["G8"], "2026-12-12", "General Staff says (Dec 12) Russian forces tried to advance 'toward' Hulive (not held by the attacker). New place."),
  ("Serhiivka", "Donetska", (36.9254, 48.3127), CT, "C", ["G9", "G8"], "2026-12-13", "General Staff says (Dec 13) Russian forces tried to advance in the area of Serhiivka (fighting at the village). Was UA-held (grade C, 'toward') on Dec 12."),
  ("Virivka", "Donetska", (36.9776, 48.4823), UA, "C", ["G8"], "2026-12-12", "General Staff says (Dec 12) Russian forces tried to advance 'toward' Virivka (not held by the attacker). New place."),
@@ -290,6 +292,6 @@ CLAIMS = [
  # --- phase 3: Pokrovsk refresh (after the pilot's 3-4 Dec cutoff) ---
  ("Dobropillia", "Donetska", "Dobropillia", INF, "B", ["AD", "D1", "G1"], "2026-12-07", "AMK Mapping (Dec 4): most of the city was always Ukrainian-held, now largely cleared with residual Russian DRGs; C-in-C (Dec 7): virtually no Russian troops in it. General Staff (Dec 8): attacks 'towards' Dobropillia."),
  ("Novyi Donbas", "Donetska", "Dobropillia", CT, "B", ["AD", "I7"], "2026-12-04", "AMK Mapping (Dec 4): Ukrainian strongpoints at Novyi Donbas and the Bilytska mine re-reinforced, but a grey zone, not stable control."),
- ("Molodetske", "Donetska", "Dobropillia", CT, "C", ["G9", "G1", "LB"], "2026-12-13", "General Staff says (Dec 13) Russian attempts to advance in the area of Molodetske, as on Dec 8."),
+ ("Molodetske", "Donetska", "Dobropillia", CT, "C", ["G10", "G9", "G1", "LB"], "2026-12-14", "General Staff says (Dec 14) Russian attempts to advance in the area of Molodetske, as on Dec 8 and Dec 13."),
  ("Petrivske", "Donetska", "Dobropillia", CT, "D", ["I8"], "2026-12-08", "The Russian MoD claimed on Dec 8 that it seized Petrivske (south-west of Dobropillia); ISW saw no confirmed advance."),
 ]

@@ -1,6 +1,6 @@
 {
-"as_of": "2026-12-13",
-"newest_allowed": "2026-12-10",
+"as_of": "2026-12-14",
+"newest_allowed": "2026-12-11",
 "hold_hours": 72,
 "grid": {
 "lat_step": 0.05,
@@ -2961,7 +2961,7 @@
 "parent_name": "35th Combined Arms Army",
 "status": "current",
 "grade": "C",
-"last_reported": "2026-12-09",
+"last_reported": "2026-12-11",
 "map": {
 "anchor": [
 35.625,
@@ -2969,8 +2969,8 @@
 ],
 "precision": "locality",
 "area": "Odarivka",
-"basis": "vd1209-1198",
-"date": "2026-12-09",
+"basis": "mod1211-1198",
+"date": "2026-12-11",
 "pos": [
 35.68,
 47.43
@@ -2980,6 +2980,13 @@
 },
 "sightings": [
 {
+"date": "2026-12-11",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1211-1198",
+"note": "Russian MoD claim (video post): servicemen of the 1198th MRR (35th CAA, Vostok) describe the battles for Odarovka (Odarivka) and a link-up with the Dnepr Group. No Ukrainian confirmation."
+},
+{
 "date": "2026-12-09",
 "group": "russia_official",
 "grade": "C",
@@ -2988,6 +2995,12 @@
 }
 ],
 "sources": {
+"MOD1211-1198": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "Getting enemy encircled: 1198th MRR on the battles for Odarovka",
+"date": "2026-12-11",
+"url": "https://t.me/mod_russia_en/31063"
+},
 "VD1209": {
 "publisher": "Voennoe Delo",
 "title": "Russian forces claim two villages on the way to Zaporizhzhia (Blakitnoye, Odarovka)",
@@ -5727,8 +5740,8 @@
 },
 {
 "id": "ua-93mb",
-"sector": "kostiantynivka",
-"sector_name": "Kostiantynivka direction (Toretsk)",
+"sector": "kramatorsk",
+"sector_name": "Kramatorsk direction (Chasiv Yar)",
 "name": "93rd Separate Mechanized Brigade \"Kholodnyi Yar\"",
 "short": "93 OMBr",
 "side": "ua",
@@ -5738,38 +5751,38 @@
 "parent_name": null,
 "status": "current",
 "grade": "C",
-"last_reported": "2026-11-16",
+"last_reported": "2026-12-11",
 "map": {
 "anchor": [
-37.725,
-48.55
+37.8,
+48.65
 ],
-"precision": "locality",
-"area": "Kostiantynivka",
-"basis": "gs42921-93mb",
-"date": "2026-11-16",
+"precision": "axis",
+"area": "Kramatorsk direction (Chasiv Yar)",
+"basis": "but1211-93mb",
+"date": "2026-12-11",
 "pos": [
-37.52,
-48.61
+37.75,
+48.68
 ],
-"depth_km": 12.0,
-"shift_km": 8.1
+"depth_km": 3.0,
+"shift_km": 0.0
 },
 "sightings": [
 {
-"date": "2026-11-16",
-"group": "ukraine_official",
+"date": "2026-12-11",
+"group": "ukraine_milblogger",
 "grade": "C",
-"source": "TG-GeneralStaffZSU-42921",
-"note": "Ukrainian General Staff weekly recognition: the 93rd Separate Mechanized Brigade \"Kholodnyi Yar\" holding west of Kostiantynivka, blocking moves toward Druzhkivka and Kramatorsk."
+"source": "BUT1211-93",
+"note": "93rd Brigade reconnaissance fundraiser relayed by Butusov says its scouts are working on the Kramatorsk direction; no settlement named."
 }
 ],
 "sources": {
-"TG-GeneralStaffZSU-42921": {
-"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
-"title": "Від Костянтинівки до Ростова: Дяка воїнам, чия бойова робота була ефективною",
-"date": "2026-11-16",
-"url": "https://t.me/GeneralStaffZSU/42921"
+"BUT1211-93": {
+"publisher": "Butusov Plus (Telegram, ButusovPlus)",
+"title": "93rd Brigade 'Kholodnyi Yar' reconnaissance fundraiser for the Kramatorsk direction",
+"date": "2026-12-11",
+"url": "https://t.me/ButusovPlus/35453"
 }
 }
 },
@@ -6242,11 +6255,11 @@
 "basis": "gs42921-142mb",
 "date": "2026-11-16",
 "pos": [
-36.76,
-48.01
+36.62,
+48.02
 ],
-"depth_km": 3.0,
-"shift_km": 12.4
+"depth_km": 13.5,
+"shift_km": 15.6
 },
 "sightings": [
 {
@@ -6290,11 +6303,11 @@
 "basis": "gs42982-31ombr",
 "date": "2026-11-23",
 "pos": [
-36.6,
+36.75,
 47.96
 ],
-"depth_km": 13.5,
-"shift_km": 11.7
+"depth_km": 3.0,
+"shift_km": 6.8
 },
 "sightings": [
 {
@@ -6338,11 +6351,11 @@
 "basis": "gs42852-37nib",
 "date": "2026-11-09",
 "pos": [
-36.62,
-48.02
+36.78,
+48.06
 ],
-"depth_km": 13.5,
-"shift_km": 15.6
+"depth_km": 3.0,
+"shift_km": 18.1
 },
 "sightings": [
 {
@@ -6359,6 +6372,54 @@
 "title": "Тиждень, який противник запам'ятає: дякуємо воїнам Сил оборони України",
 "date": "2026-11-09",
 "url": "https://t.me/GeneralStaffZSU/42852"
+}
+}
+},
+{
+"id": "ua-42mb",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "42nd Separate Mechanized Brigade",
+"short": "42 OMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-11",
+"map": {
+"anchor": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "but1211-42mb",
+"date": "2026-12-11",
+"pos": [
+36.73,
+47.9
+],
+"depth_km": 3.0,
+"shift_km": 0.0
+},
+"sightings": [
+{
+"date": "2026-12-11",
+"group": "ukraine_milblogger",
+"grade": "C",
+"source": "BUT1211-42",
+"note": "Butusov relays 42nd Mechanized Brigade aerial-reconnaissance video from the Oleksandrivka direction (brigade's own footage); no settlement named."
+}
+],
+"sources": {
+"BUT1211-42": {
+"publisher": "Butusov Plus (Telegram, ButusovPlus)",
+"title": "42nd Mechanized Brigade aerial reconnaissance on the Oleksandrivka direction (horse-mounted assault)",
+"date": "2026-12-11",
+"url": "https://t.me/ButusovPlus/35452"
 }
 }
 },
@@ -6386,11 +6447,11 @@
 "basis": "gs43036-79aab",
 "date": "2026-11-30",
 "pos": [
-36.59,
-47.91
+36.6,
+47.96
 ],
 "depth_km": 13.5,
-"shift_km": 10.5
+"shift_km": 11.7
 },
 "sightings": [
 {
@@ -6447,11 +6508,11 @@
 "basis": "gs42982-80aab",
 "date": "2026-11-23",
 "pos": [
-36.75,
-47.96
+36.76,
+48.01
 ],
 "depth_km": 3.0,
-"shift_km": 6.8
+"shift_km": 12.4
 },
 "sightings": [
 {
@@ -6495,11 +6556,11 @@
 "basis": "tg-mod_ru-69125-ua-80tr",
 "date": "2026-11-18",
 "pos": [
-36.78,
-48.06
+36.65,
+48.1
 ],
-"depth_km": 3.0,
-"shift_km": 18.1
+"depth_km": 13.5,
+"shift_km": 22.9
 },
 "sightings": [
 {
@@ -6543,11 +6604,11 @@
 "basis": "gs43111-95aab",
 "date": "2026-12-07",
 "pos": [
-36.73,
-47.9
+36.59,
+47.91
 ],
-"depth_km": 3.0,
-"shift_km": 0.0
+"depth_km": 13.5,
+"shift_km": 10.5
 },
 "sightings": [
 {
