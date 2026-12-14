@@ -1,0 +1,25 @@
+/* GeoKnight GIS: open-source stack page (solutions/open-source-stack.html). Loads after brief.css. */
+.subh{margin:2.2rem 0 .8rem;font-size:1.2rem}
+.subh:first-of-type{margin-top:1.6rem}
+.tbl-wrap{overflow-x:auto;background:#fff;border:1px solid #d5dbe5;border-radius:6px;margin:0 0 .9rem}
+.tbl-wrap:focus-visible{outline:3px solid #c9a227;outline-offset:2px}
+.cmp{width:100%;min-width:680px;border-collapse:collapse;font-size:.9rem;line-height:1.45}
+.cmp caption{caption-side:top;text-align:left;padding:12px 14px;font-weight:700;color:#0b1f3a;border-bottom:1px solid #e3e7ee}
+.cmp th,.cmp td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid #e3e7ee}
+.cmp thead th{background:#0b1f3a;color:#fff;font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;border-bottom:3px solid #c9a227;white-space:nowrap}
+.cmp tbody th{font-weight:700;color:#0b1f3a;min-width:9rem}
+.cmp tbody tr:nth-child(even){background:#f5f7fa}
+.cmp tbody tr:last-child th,.cmp tbody tr:last-child td{border-bottom:0}
+.cmp .num{text-align:right;font-variant-numeric:tabular-nums}
+.cmp td.num{white-space:nowrap}
+.cmp tbody tr.tot,.cmp tbody tr.tot:nth-child(even){background:#fbf5df}
+.badge-q{display:inline-block;border:1px solid #c9a227;border-radius:3px;padding:.05em .5em;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0b1f3a;background:#fff}
+.callout{border-left:4px solid #c9a227;background:#f5f7fa;padding:14px 18px;margin:1.2rem 0 0;border-radius:0 6px 6px 0}
+.callout p{margin:0}
+.two{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.two .card.pad{padding:22px}
+.two .ticks{margin:0}
+.lead2.gap{margin-top:1.6rem}
+.sources{padding-left:1.2rem;margin:0}
+.sources li{margin:.4em 0;overflow-wrap:anywhere}
+@media (max-width:760px){.two{grid-template-columns:1fr}}
