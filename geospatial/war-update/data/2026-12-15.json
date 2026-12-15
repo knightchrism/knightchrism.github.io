@@ -1,14 +1,16 @@
 {
  "date": "2026-12-15",
- "generated_at": "2026-12-15T06:40:00-05:00",
+ "generated_at": "2026-12-15T18:45:00-05:00",
  "briefs": {
   "ukraine": {
-   "headline": "Air Force reports 131 drones overnight; Russia claims Zaporizhzhia bridge hit; largest prisoner swap begins on Belarus border",
+   "headline": "Ballistic missiles kill 7 in Kyiv as first 500-for-500 POW swap goes ahead; Dnipro and Zaporizhzhia hit",
    "text": [
     "Ukraine's Air Force said Russia launched 131 Shahed-type drones overnight into Dec 15 and that 113 were shot down or suppressed, with hits at 12 locations. Prime Minister Sergii Koretskyi said ten regions were damaged and 11 people injured, with substations hit in Rivne, Zhytomyr and Volyn regions and port and rail infrastructure in Odesa. Zaporizhzhia officials said glide bombs injured nine people in the city on the evening of Dec 14.",
     "Ukraine's General Staff counted 152 clashes on Dec 14, 38 of them in the Pokrovsk direction, including toward Dobropillia. ISW's Dec 14 assessment said Russian forces advanced in the Hulyaipole and Orikhiv areas, citing Ukrainian observer Kostiantyn Mashovets that Russian forces control Bilohiria and Lobkove, and reported a Ukrainian OSINT claim of a strike on an oil pumping station in Tambov Oblast.",
     "The largest prisoner exchange of the war was scheduled for Dec 15-16 at the Nova Huta / Novi Yarylovychi crossing, Ukrinform reported, citing BELTA and Ukraine's Presidential Office.",
-    "Russian side: Russia's Defence Ministry claimed drone hits on Zaporizhzhia's cable-stayed Dnipro bridge, a locomotive in Zaporizhzhia, substations in Ladyzhyn and Krolevets and a cargo ship north-east of Odesa, and claimed no newly captured settlements in its daily summary. Milbloggers Voenkor Kotenok and Rybar claimed new 'Geran' drones hit the DniproHES dam roadway, and WarGonzo claimed advances near Malokaterynivka. Other voices: Butusov Plus relayed Ukrainian brigade claims from the Pokrovsk direction and a report of a civilian killed by Russian fire near occupied Olenivka."
+    "Evening update: Kyiv Mayor Vitali Klitschko said a Russian ballistic missile attack late on Dec 15 killed at least seven people and injured 12 in the Obolonskyi and Podilskyi districts and damaged a heating pipeline. Dnipropetrovsk governor Oleksandr Hanzha said missiles hit an industrial facility in Dnipro, killing a woman, and Zaporizhzhia officials said guided bombs killed one person and injured 14 in the city. Ukraine and Russia each said 500 prisoners were returned in the first stage of the largest exchange of the war, with a second day due Dec 16.",
+    "Ukraine's General Staff counted 176 clashes on Dec 15, 32 of them in the Pokrovsk direction and 18 in the Kostiantynivka direction, and said a strike on the Nikolskoye oil pumping station in Tambov Oblast and a hit on a P-18 radar in Crimea were confirmed. HUR said it captured Russian GRU special forces about 30 km outside Zaporizhzhia, and 11 settlements of the Komyshuvakha community were put under mandatory evacuation. German Chancellor Friedrich Merz said Ukraine, Europe and the US were ready for structured talks with Russia in the UAE or Switzerland.",
+    "Russian side: Russia's Defence Ministry claimed drone hits on Zaporizhzhia's cable-stayed Dnipro bridge, a locomotive in Zaporizhzhia, substations in Ladyzhyn and Krolevets and a cargo ship north-east of Odesa, and claimed no newly captured settlements in its daily summary. Milbloggers Voenkor Kotenok and Rybar claimed new 'Geran' drones hit the DniproHES dam roadway, and WarGonzo claimed advances near Malokaterynivka. Other voices: Butusov Plus relayed Ukrainian brigade claims from the Pokrovsk direction and a report of a civilian killed by Russian fire near occupied Olenivka. Evening: Russia's MoD claimed a hit on a dry cargo ship in the port of Odesa and FAB-500 strikes on Ukraine's 65th Mechanised Brigade at Tavriiske; Military Informant and Voenkor Kotenok claimed 'Geran-5' hits on Zaporizhzhia's cable-stayed bridge and Iskander hits on the Yuzhmash plant in Dnipro, and Kotenok claimed the Kyiv deaths near Pochaina metro were caused by a stray Ukrainian air-defence missile, which Kyiv officials did not say. DeepState said Ukrainian forces 'liberated' Sotnytskyi Kozachok on the Kharkiv border."
    ],
    "sources": [
     {
@@ -66,15 +68,80 @@
     {
      "name": "Butusov Plus (Olenivka), Dec 15 2026",
      "url": "https://t.me/ButusovPlus/35529"
+    },
+    {
+     "name": "Kyiv Independent (Kyiv attack), Dec 15 2026",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+    },
+    {
+     "name": "Kyiv Independent (POW exchange), Dec 15 2026",
+     "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+    },
+    {
+     "name": "Ukrinform (Dnipro), Dec 15 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4195634-russian-forces-attack-industrial-facility-in-dnipro-with-missiles.html"
+    },
+    {
+     "name": "Ukrinform (Zaporizhzhia), Dec 15 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4195652-russian-attack-on-zaporizhzhia-kills-one-injures-14.html"
+    },
+    {
+     "name": "Ukrainian General Staff 22:00, Dec 15 2026",
+     "url": "https://t.me/GeneralStaffZSU/43197"
+    },
+    {
+     "name": "Ukrainian General Staff (Tambov, Crimea), Dec 15 2026",
+     "url": "https://t.me/GeneralStaffZSU/43186"
+    },
+    {
+     "name": "Kyiv Independent (HUR capture), Dec 15 2026",
+     "url": "https://kyivindependent.com/ukrainian-forces-capture-russian-gru-special-forces-near-zaporizhzhia/"
+    },
+    {
+     "name": "Kyiv Independent (evacuation), Dec 15 2026",
+     "url": "https://kyivindependent.com/ukraine-orders-mandatory-evacuation-of-11-settlements-in-zaporizhzhia-oblast/"
+    },
+    {
+     "name": "Ukrinform (Merz), Dec 15 2026",
+     "url": "https://www.ukrinform.net/rubric-polytics/4195586-ukraine-europe-and-us-ready-for-talks-with-russia-at-any-time-in-uae-or-switzerland-merz.html"
+    },
+    {
+     "name": "Russian MoD (POW exchange), Dec 15 2026",
+     "url": "https://t.me/mod_russia_en/31124"
+    },
+    {
+     "name": "Russian MoD (Odesa port), Dec 15 2026",
+     "url": "https://t.me/mod_russia_en/31125"
+    },
+    {
+     "name": "Russian MoD (Tavriiske), Dec 15 2026",
+     "url": "https://t.me/mod_russia_en/31126"
+    },
+    {
+     "name": "Military Informant, Dec 15 2026",
+     "url": "https://t.me/milinfolive/184820"
+    },
+    {
+     "name": "Voenkor Kotenok (Kyiv claim), Dec 15 2026",
+     "url": "https://t.me/voenkorKotenok/78914"
+    },
+    {
+     "name": "Voenkor Kotenok (Dnipro), Dec 15 2026",
+     "url": "https://t.me/voenkorKotenok/78905"
+    },
+    {
+     "name": "DeepState, Dec 15 2026",
+     "url": "https://t.me/DeepStateUA/24229"
     }
    ]
   },
   "middle_east": {
-   "headline": "Israel strikes Bekaa in first Lebanon raid under Eisenkot; Saudi coalition intercepts Houthi missile and drones; LNG tanker hit in Hormuz",
+   "headline": "Israel strikes Bekaa under Eisenkot; Kallas signals EU-Israel reset; Iran's Rezaei says 'siege-breaking' orders issued",
    "text": [
     "The Israeli military said it struck underground Hezbollah infrastructure in the Bekaa Valley late on Dec 14, the first Lebanon strike approved by the new Eisenkot government, according to Maariv; Lebanon's state news agency reported several strikes in the east with no immediate casualties. In Gaza, medical sources told Anadolu at least three Palestinians were killed by Israeli drone strikes on Dec 14.",
     "The Saudi-led coalition said it intercepted a Houthi ballistic missile aimed at Riyadh and six drones on Dec 15. UKMTO and Qatar's Nakilat said the LNG tanker Al Kharsaah was hit by an unidentified projectile west of Khasab in the Strait of Hormuz on Dec 14, with the crew safe.",
-    "Other voices: Houthi spokesman Yahya Saree claimed 174 Saudi air and missile strikes on Yemen in 24 hours. Iran's SNSC secretary Mohsen Rezaei said Iran would hit any base, in any country, used to launch US or Israeli aircraft against it."
+    "Evening update: EU foreign policy chief Kaja Kallas, visiting Israel, said the new Eisenkot government 'wants change' and relations could be put on a new footing, Al Jazeera reported. In the West Bank, the Palestinian health ministry said Israeli forces killed a man in Balata camp in Nablus, and Al Jazeera said its correspondent was detained for several hours near Tulkarem. No new Israeli strikes on Lebanon or Iran were reported in the sources reviewed this evening.",
+    "Other voices: Houthi spokesman Yahya Saree claimed 174 Saudi air and missile strikes on Yemen in 24 hours. Iran's SNSC secretary Mohsen Rezaei said Iran would hit any base, in any country, used to launch US or Israeli aircraft against it. Evening: Rezaei said 'actions to break the siege' had begun and orders were issued to the armed forces; Saree claimed 134 Saudi air strikes in 24 hours, and the Houthi-run Saba agency said a Saudi strike on a clinic in Al-Mukha killed two (all via Tasnim)."
    ],
    "sources": [
     {
@@ -108,13 +175,34 @@
     {
      "name": "Anadolu (Gaza), Dec 15 2026",
      "url": "https://aa.com.tr/en/middle-east/3-palestinians-killed-in-latest-israeli-attacks-across-gaza/4159231"
+    },
+    {
+     "name": "Al Jazeera (Kallas), Dec 15 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change"
+    },
+    {
+     "name": "Al Jazeera (West Bank), Dec 15 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank"
+    },
+    {
+     "name": "Tasnim (Rezaei), Dec 15 2026",
+     "url": "https://t.me/Tasnimnews_en/53454"
+    },
+    {
+     "name": "Tasnim (Saree), Dec 15 2026",
+     "url": "https://t.me/Tasnimnews_en/53455"
+    },
+    {
+     "name": "Tasnim (Saba, Al-Mukha), Dec 15 2026",
+     "url": "https://t.me/Tasnimnews_en/53458"
     }
    ]
   },
   "europe": {
    "headline": "Bulgaria detains Ukrainian suspect in sabotage probe; Hungary signals no veto on Ukraine's final EU clusters",
    "text": [
-    "Bulgarian authorities detained a 24-year-old Ukrainian national in Burgas on suspicion of preparing arson sabotage against sites including power and telecom infrastructure, BNT reported, citing sources; the case followed a tip from Romanian prosecutors. Hungary told EU partners it would not veto opening the last negotiating clusters for Ukraine, Yevropeiska Pravda reported. No new NATO-territory strikes were reported in the sources reviewed this morning."
+    "Bulgarian authorities detained a 24-year-old Ukrainian national in Burgas on suspicion of preparing arson sabotage against sites including power and telecom infrastructure, BNT reported, citing sources; the case followed a tip from Romanian prosecutors. Hungary told EU partners it would not veto opening the last negotiating clusters for Ukraine, Yevropeiska Pravda reported. No new NATO-territory strikes were reported in the sources reviewed this morning.",
+    "Evening update: NATO's procurement agency awarded the Raytheon-MBDA venture COMLOG a EUR 2.42 billion contract for Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden, to be built in Schrobenhausen. Lithuania's Foreign Ministry handed Russia's embassy a protest note over strikes on civilians in Zaporizhzhia. No strikes or airspace incidents on NATO territory were reported in the sources reviewed this evening."
    ],
    "sources": [
     {
@@ -128,6 +216,14 @@
     {
      "name": "Kyiv Post, Dec 15 2026",
      "url": "https://www.kyivpost.com/post/92995"
+    },
+    {
+     "name": "NATO (NSPA Patriot), Dec 15 2026",
+     "url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/15/four-allies-to-purchase-patriot-interceptors-through-natos-procurement-agency"
+    },
+    {
+     "name": "Ukrinform (Lithuania), Dec 15 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4195546-lithuania-delivers-protest-note-to-russia-over-attack-on-transport-in-zaporizhzhia.html"
     }
    ]
   }
@@ -260,7 +356,8 @@
    ],
    "terrain_note": "Zaporizhzhia's Dnipro crossings link the city's right and left banks via Khortytsia Island and the DniproHES dam; they are the main river crossings behind the southern front.",
    "related": [
-    "2026-12-15-ukr-10"
+    "2026-12-15-ukr-10",
+    "2026-12-15-ukr-28"
    ],
    "elev_m": 47
   },
@@ -468,7 +565,10 @@
     "ukraine_milblogger",
     "independent"
    ],
-   "elev_m": 123
+   "elev_m": 123,
+   "related": [
+    "2026-12-15-ukr-19"
+   ]
   },
   {
    "id": "2026-12-15-ukr-14",
@@ -499,7 +599,8 @@
     }
    ],
    "related": [
-    "2026-12-15-ukr-15"
+    "2026-12-15-ukr-15",
+    "2026-12-15-ukr-21"
    ],
    "elev_m": 125
   },
@@ -679,7 +780,10 @@
    "source_groups": [
     "houthi_official"
    ],
-   "elev_m": 2264
+   "elev_m": 2264,
+   "related": [
+    "2026-12-15-mea-09"
+   ]
   },
   {
    "id": "2026-12-15-mea-05",
@@ -731,7 +835,10 @@
    "source_groups": [
     "iran_official"
    ],
-   "elev_m": 1141
+   "elev_m": 1141,
+   "related": [
+    "2026-12-15-mea-08"
+   ]
   },
   {
    "id": "2026-12-15-mea-07",
@@ -811,6 +918,638 @@
     }
    ],
    "elev_m": 73
+  },
+  {
+   "id": "2026-12-15-ukr-18",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 45.0,
+   "lon": 34.1,
+   "location_precision": "region",
+   "place": "Mysove, occupied Crimea (marker at Crimea centre; two Crimean villages share the name)",
+   "summary": "Ukraine's General Staff said on Dec 15 that a hit on a P-18 radar 'in the area of Mysove' in occupied Crimea was confirmed, saying such radars pass target data to Russian surface-to-air missile systems. It also said a Russian drone control post was hit near Toretsk. Russia has not commented on the radar claim in the sources reviewed.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff Telegram, Dec 15 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43186",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Ukrinform, Dec 15 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4195432-ukrainian-defense-forces-strike-oil-pumping-station-in-russias-tambov-region-and-radar-in-crimea.html"
+    }
+   ],
+   "elev_m": 286
+  },
+  {
+   "id": "2026-12-15-ukr-19",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 52.8326,
+   "lon": 40.4101,
+   "location_precision": "town",
+   "place": "Novonikolskoye, Tambov Oblast, Russia ('Nikolskoye' pumping station; marker offset from ukr-13)",
+   "summary": "Ukraine's General Staff said Ukrainian forces struck the 'Nikolskoye' linear production and dispatch station of Russia's trunk oil pipeline system near Novonikolskoye, Tambov Oblast, on Dec 14 and that a fire was recorded at the site. This confirms the Ukrainian OSINT report relayed by ISW (see related event); Russian officials had not commented in the sources reviewed.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff Telegram, Dec 15 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43186",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-15-ukr-13"
+   ],
+   "extra_sources": [
+    {
+     "name": "Kyiv Independent, Dec 15 2026",
+     "url": "https://kyivindependent.com/ukraine-strikes-oil-facility-in-russias-tambov-oblast-other-military-targets-general-staff-says/"
+    }
+   ],
+   "elev_m": 119
+  },
+  {
+   "id": "2026-12-15-ukr-20",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.4667,
+   "lon": 37.0833,
+   "location_precision": "region",
+   "place": "Front-wide; Pokrovsk direction busiest (marker at Dobropillia)",
+   "summary": "Ukraine's General Staff said in its 22:00 Dec 15 report that 176 combat clashes took place during the day, with 45 Russian air strikes, 151 guided bombs and 2,807 kamikaze drones. It counted 32 Russian attacks in the Pokrovsk direction (near Novyi Donbas, Myrne and toward Hannivka, Dobropillia, Novohryshyne, Hulive, Serhiivka, Novopidhorodne), 18 in the Kostiantynivka direction (near Kostiantynivka, Sofiivka, Vilne), 11 in the Lyman direction (near Bohuslavka, Kopanky, Novoserhiivka, Zelena Dolyna, Zarichne), four toward Yehorivka (Huliaipole direction), two near Stepove and toward Pavlivka (Orikhiv direction) and one near Hlushkivka (Kupiansk direction).",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff 22:00 report, Dec 15 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43197",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 184
+  },
+  {
+   "id": "2026-12-15-ukr-21",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 52.0745,
+   "lon": 30.97,
+   "location_precision": "exact",
+   "place": "Ukraine-Belarus border (marker at Novi Yarylovychi checkpoint, Chernihiv Oblast)",
+   "summary": "Ukraine's General Staff and President Volodymyr Zelensky said 500 Ukrainian service members returned home on Dec 15 in the first stage of the 78th exchange of prisoners of war, which Ukraine's Coordination Headquarters called the largest single exchange of the war. Most had been captured in the Donetsk sector, the General Staff said; a second day was scheduled for Dec 16, the Kyiv Independent reported. Russia's Defence Ministry said 500 Russian servicemen were returned in exchange (see related event).",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)",
+    "Volodymyr Zelensky (as reported by the Kyiv Independent)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff Telegram, Dec 15 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43187",
+   "confidence": "high",
+   "source_groups": [
+    "ukraine_official",
+    "independent"
+   ],
+   "related": [
+    "2026-12-15-ukr-22",
+    "2026-12-15-ukr-14"
+   ],
+   "extra_sources": [
+    {
+     "name": "Kyiv Independent, Dec 15 2026",
+     "url": "https://kyivindependent.com/ukraine-returns-500-pows-on-1st-day-of-largest-exchange-of-this-war-with-russia/"
+    }
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43194",
+     "kind": "video",
+     "label": "Ukraine's General Staff: aerial video of the return of 500 Ukrainian POWs, Dec 15"
+    }
+   ],
+   "elev_m": 125
+  },
+  {
+   "id": "2026-12-15-ukr-22",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 52.079,
+   "lon": 30.9755,
+   "location_precision": "exact",
+   "place": "Ukraine-Belarus border (marker offset from ukr-21)",
+   "summary": "Russia's Defence Ministry said 500 Russian servicemen were returned from Ukrainian-held territory on Dec 15 in exchange for 500 Ukrainian prisoners, that they were in Belarus receiving medical and psychological help, and that the UAE and the United States mediated. Ukraine's General Staff reported the same 500-for-500 first stage (see related event).",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD Telegram (English), Dec 15 2026",
+   "source_url": "https://t.me/mod_russia_en/31124",
+   "confidence": "medium",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-15-ukr-21"
+   ],
+   "elev_m": 144
+  },
+  {
+   "id": "2026-12-15-ukr-23",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.48,
+   "lon": 30.505,
+   "location_precision": "neighborhood",
+   "place": "Kyiv, Obolonskyi and Podilskyi districts",
+   "summary": "Kyiv Mayor Vitali Klitschko said a Russian ballistic missile attack late on Dec 15 killed at least seven people and injured 12, including four children, the Kyiv Independent reported. He said debris fell onto kiosks, cars and a road in the Obolonskyi district, a heating pipeline was damaged after critical infrastructure was targeted, and a non-residential building burned in the Podilskyi district. Kyiv Independent journalists reported explosions from 9:21 p.m. local time after Air Force ballistic warnings. President Zelensky condemned the attack, which came during the prisoner exchange.",
+   "claimed_by": [
+    "Kyiv City Military Administration / Mayor Vitali Klitschko (as reported by the Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent, Dec 15 2026",
+   "source_url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
+   "confidence": "high",
+   "source_groups": [
+    "ukraine_official",
+    "independent"
+   ],
+   "related": [
+    "2026-12-15-ukr-24"
+   ],
+   "extra_sources": [
+    {
+     "name": "Ukrinform, Dec 15 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4195658-russia-attacks-kyiv-with-ballistic-missile-debris-falls-on-roadway-casualties-reported.html"
+    }
+   ],
+   "media": [
+    {
+     "platform": "web",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/",
+     "kind": "photo",
+     "label": "Kyiv Independent (photos by Slava Ratynskyi): aftermath of the Dec 15 missile attack in Kyiv"
+    }
+   ],
+   "elev_m": 97
+  },
+  {
+   "id": "2026-12-15-ukr-24",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 50.4862,
+   "lon": 30.4979,
+   "location_precision": "exact",
+   "place": "Kyiv, near Pochaina metro station (Obolonskyi district)",
+   "summary": "Russian milblogger Voenkor Kotenok claimed that the casualties near Kyiv's Pochaina metro station were caused by a Ukrainian air-defence missile that went off course while engaging a missile strike on an energy facility, posting a photo it said showed an AIM-7 Sparrow fragment. Kyiv's mayor attributed the deaths to Russian ballistic missiles and their debris (see related event). The claim is unverified.",
+   "claimed_by": [
+    "Voenkor Kotenok (Russian milblogger)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Voenkor Kotenok Telegram, Dec 15 2026",
+   "source_url": "https://t.me/voenkorKotenok/78914",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "related": [
+    "2026-12-15-ukr-23"
+   ],
+   "elev_m": 97
+  },
+  {
+   "id": "2026-12-15-ukr-25",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.4647,
+   "lon": 35.0462,
+   "location_precision": "city",
+   "place": "Dnipro (marker at city centre)",
+   "summary": "Dnipropetrovsk Oblast governor Oleksandr Hanzha said Russian missiles hit an industrial facility in Dnipro on the evening of Dec 15, killing a 37-year-old woman, setting a car on fire and damaging an educational institution, a dormitory and a tram, Ukrinform and the Kyiv Independent reported.",
+   "claimed_by": [
+    "Dnipropetrovsk Oblast Military Administration (as reported by Ukrinform)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Ukrinform, Dec 15 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4195634-russian-forces-attack-industrial-facility-in-dnipro-with-missiles.html",
+   "confidence": "high",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-15-ukr-26"
+   ],
+   "extra_sources": [
+    {
+     "name": "Kyiv Independent, Dec 15 2026",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-slam-kyiv-in-massive-attack-as-prisoner-exchange-underway/"
+    }
+   ],
+   "elev_m": 109
+  },
+  {
+   "id": "2026-12-15-ukr-26",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.46,
+   "lon": 35.052,
+   "location_precision": "city",
+   "place": "Dnipro (marker offset from ukr-25)",
+   "summary": "Russian milbloggers Voenkor Kotenok and Military Informant claimed ballistic missiles hit the 'Yuzhmash' (Pivdenmash) plant in Dnipro, with Military Informant saying three to four Iskander-M missiles were used. Ukrainian officials said an industrial facility was hit without naming it (see related event). Unverified.",
+   "claimed_by": [
+    "Voenkor Kotenok (Russian milblogger)",
+    "Military Informant (Russian milblogger)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Voenkor Kotenok Telegram, Dec 15 2026",
+   "source_url": "https://t.me/voenkorKotenok/78905",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "related": [
+    "2026-12-15-ukr-25"
+   ],
+   "extra_sources": [
+    {
+     "name": "Military Informant, Dec 15 2026",
+     "url": "https://t.me/milinfolive/184821"
+    }
+   ],
+   "elev_m": 118
+  },
+  {
+   "id": "2026-12-15-ukr-27",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8388,
+   "lon": 35.1396,
+   "location_precision": "city",
+   "place": "Zaporizhzhia, Khortytskyi, Zavodskyi and Voznesenivskyi districts (marker at city)",
+   "summary": "Zaporizhzhia officials Ivan Fedorov and Mykhailo Semikin said Russian guided aerial bombs struck at least four districts of Zaporizhzhia on Dec 15, killing a 25-year-old woman and damaging high-rise blocks; Semikin later said the number injured in the attack rose to 14, Ukrinform reported.",
+   "claimed_by": [
+    "Zaporizhzhia Oblast Military Administration (as reported by Ukrinform)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Ukrinform, Dec 15 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4195544-russian-strike-on-zaporizhzhia-apartment-block-kills-one-and-injures-eight.html",
+   "confidence": "high",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Ukrinform (14 injured), Dec 15 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4195652-russian-attack-on-zaporizhzhia-kills-one-injures-14.html"
+    }
+   ],
+   "elev_m": 62
+  },
+  {
+   "id": "2026-12-15-ukr-28",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8455,
+   "lon": 35.0905,
+   "location_precision": "exact",
+   "place": "Zaporizhzhia, cable-stayed (Vantovyi) bridge approach (marker offset from ukr-05)",
+   "summary": "Russian milblogger channel Military Informant posted video it said showed the aftermath of a 'Geran-5' drone strike on the road overpass of Zaporizhzhia's cable-stayed bridge, and Voenkor Kotenok claimed a new 'Geran-5' strike near the bridge after dark on Dec 15. The Russian MoD claimed a bridge hit earlier in the day (see related event); Ukrainian officials had not confirmed bridge damage in the sources reviewed.",
+   "claimed_by": [
+    "Military Informant (Russian milblogger)",
+    "Voenkor Kotenok (Russian milblogger)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Military Informant Telegram, Dec 15 2026",
+   "source_url": "https://t.me/milinfolive/184820",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "related": [
+    "2026-12-15-ukr-05"
+   ],
+   "extra_sources": [
+    {
+     "name": "Voenkor Kotenok, Dec 15 2026",
+     "url": "https://t.me/voenkorKotenok/78902"
+    }
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/milinfolive/184820",
+     "kind": "video",
+     "label": "Military Informant (Russian milblogger): claimed aftermath at Zaporizhzhia cable-stayed bridge"
+    }
+   ],
+   "elev_m": 41
+  },
+  {
+   "id": "2026-12-15-ukr-29",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "naval",
+   "lat": 46.495,
+   "lon": 30.74,
+   "location_precision": "exact",
+   "place": "Port of Odesa (approximate marker)",
+   "summary": "Russia's Defence Ministry claimed its drones struck 'ships used in the interests of the AFU' on Dec 15 and hit a dry cargo ship it said was carrying military cargo in the port of Odesa. It gave no ship name; Ukrainian officials had not confirmed a hit in the port in the sources reviewed.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD Telegram (English), Dec 15 2026",
+   "source_url": "https://t.me/mod_russia_en/31125",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "elev_m": 6
+  },
+  {
+   "id": "2026-12-15-ukr-30",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.6657,
+   "lon": 35.7061,
+   "location_precision": "town",
+   "place": "Tavriiske, Zaporizhzhia Oblast (Orikhiv area)",
+   "summary": "Russia's Defence Ministry said Aerospace Forces crews hit temporary deployment areas of Ukraine's 65th Separate Mechanised Brigade in Tavriiske, Zaporizhzhia region, with FAB-500 bombs and posted video. Ukraine did not comment in the sources reviewed.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD Telegram (English), Dec 15 2026",
+   "source_url": "https://t.me/mod_russia_en/31126",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/mod_russia_en/31126",
+     "kind": "video",
+     "label": "Russian MoD (claim): video of FAB-500 strikes near Tavriiske, Zaporizhzhia region"
+    }
+   ],
+   "elev_m": 48
+  },
+  {
+   "id": "2026-12-15-ukr-31",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.8388,
+   "lon": 35.1396,
+   "location_precision": "region",
+   "place": "Zaporizhzhia approaches (marker at city; capture site about 30 km outside not named)",
+   "summary": "Ukraine's military intelligence (HUR) said its special forces captured Russian GRU special forces soldiers about 30 km outside Zaporizhzhia, the Kyiv Independent reported. HUR video showed four handcuffed prisoners at the city entrance monument, one reading a statement addressed to Russia's 10th Special Purpose Brigade; the Kyiv Independent said the video followed a Russian image, which Ukraine's Centre for Countering Disinformation said was AI-generated, purporting to show Russian troops at the city entrance.",
+   "claimed_by": [
+    "HUR, Ukrainian military intelligence (claim, as reported by the Kyiv Independent)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kyiv Independent, Dec 15 2026",
+   "source_url": "https://kyivindependent.com/ukrainian-forces-capture-russian-gru-special-forces-near-zaporizhzhia/",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 62
+  },
+  {
+   "id": "2026-12-15-ukr-32",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 47.7142,
+   "lon": 35.5323,
+   "location_precision": "town",
+   "place": "Komyshuvakha, Zaporizhzhia Oblast",
+   "summary": "The Komyshuvakha settlement council said on Dec 15 that mandatory evacuation was ordered for 11 settlements in the community, including Komyshuvakha, Zarichne, Zhovtenke and Odarivka, under a Dec 14 order by the Zaporizhzhia regional head, the Kyiv Independent reported. Acting governor Ivan Fedorov said Komyshuvakha and Zhovtenke were struck over the past day.",
+   "claimed_by": [
+    "Komyshuvakha settlement council and Zaporizhzhia Oblast Military Administration (as reported by the Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent, Dec 15 2026",
+   "source_url": "https://kyivindependent.com/ukraine-orders-mandatory-evacuation-of-11-settlements-in-zaporizhzhia-oblast/",
+   "confidence": "high",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 41
+  },
+  {
+   "id": "2026-12-15-ukr-33",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 50.4327,
+   "lon": 35.9227,
+   "location_precision": "town",
+   "place": "Sotnytskyi Kozachok, Kharkiv Oblast (border village)",
+   "summary": "Ukrainian monitoring project DeepState said in a text post on Dec 15 that Ukrainian forces had 'liberated' Sotnytskyi Kozachok on the Russian border in Kharkiv Oblast. Not confirmed by Ukraine's General Staff or Russian sources in the sources reviewed.",
+   "claimed_by": [
+    "DeepState (Ukrainian monitoring project, text post)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "DeepState Telegram, Dec 15 2026",
+   "source_url": "https://t.me/DeepStateUA/24229",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "elev_m": 164
+  },
+  {
+   "id": "2026-12-15-mea-08",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "location_precision": "city",
+   "place": "Tehran, Iran (marker at city)",
+   "summary": "Iran's Supreme National Security Council secretary Maj. Gen. Mohsen Rezaei said 'actions to break the siege' had begun and that the necessary orders had been issued to the armed forces, with further steps to be carried out 'at designated times', Tasnim reported. He did not specify the actions.",
+   "claimed_by": [
+    "Mohsen Rezaei, Iran SNSC secretary (claim, as reported by Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Tasnim News (English Telegram), Dec 15 2026",
+   "source_url": "https://t.me/Tasnimnews_en/53454",
+   "confidence": "medium",
+   "source_groups": [
+    "iran_official"
+   ],
+   "related": [
+    "2026-12-15-mea-06"
+   ],
+   "elev_m": 1141
+  },
+  {
+   "id": "2026-12-15-mea-09",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 15.355,
+   "lon": 44.207,
+   "location_precision": "region",
+   "place": "Yemen, ten provinces (marker near Sanaa; offset from mea-04)",
+   "summary": "Houthi military spokesman Yahya Saree said Saudi warplanes carried out 134 air strikes in 24 hours on what he called civilian targets in Sanaa, Taiz, Lahij, Saada, Hudaydah, Al-Bayda, Dhamar, Amran and Al-Jawf, flown by F-15 and Typhoon jets from Khamis Mushait and Taif, causing 'dozens' of casualties, Tasnim reported. The Saudi-led coalition did not comment on the figure in the sources reviewed.",
+   "claimed_by": [
+    "Yahya Saree, Houthi military spokesman (claim, as reported by Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Tasnim News (English Telegram), Dec 15 2026",
+   "source_url": "https://t.me/Tasnimnews_en/53455",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "related": [
+    "2026-12-15-mea-04"
+   ],
+   "elev_m": 2262
+  },
+  {
+   "id": "2026-12-15-mea-10",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 13.3179,
+   "lon": 43.2501,
+   "location_precision": "town",
+   "place": "Al-Mukha (Mocha), Taiz Governorate, Yemen",
+   "summary": "Houthi-run Saba news agency said a Saudi air strike hit the Al-Kuwait Clinic in the coastal city of Al-Mukha, killing a man and his young daughter and injuring eight, Tasnim reported. The Saudi-led coalition did not comment in the sources reviewed.",
+   "claimed_by": [
+    "Saba News Agency (Houthi-run, as reported by Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Tasnim News (English Telegram), Dec 15 2026",
+   "source_url": "https://t.me/Tasnimnews_en/53458",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "elev_m": 4
+  },
+  {
+   "id": "2026-12-15-mea-11",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "location_precision": "city",
+   "place": "Jerusalem (marker at city)",
+   "summary": "EU foreign policy chief Kaja Kallas, on the first foreign visit to Israel since Prime Minister Gadi Eisenkot's government took office, said the new government 'wants change' and that there was an opportunity to put EU-Israel relations 'on a new footing'; Foreign Minister Yair Lapid said the EU 'shares our core values', Al Jazeera reported.",
+   "claimed_by": [
+    "Kaja Kallas, EU High Representative",
+    "Yair Lapid, Israeli Foreign Minister (as reported by Al Jazeera)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Al Jazeera, Dec 15 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change",
+   "confidence": "high",
+   "source_groups": [
+    "western_official",
+    "israel_official"
+   ],
+   "elev_m": 800
+  },
+  {
+   "id": "2026-12-15-mea-12",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "ground",
+   "lat": 32.2055,
+   "lon": 35.2865,
+   "location_precision": "neighborhood",
+   "place": "Balata refugee camp, Nablus, occupied West Bank",
+   "summary": "The Palestinian Ministry of Health said Israeli forces killed Abdul Karim Saqqa during a raid on Balata refugee camp in Nablus in overnight raids across the West Bank, and Al Jazeera said its correspondent Laith Jaar was arrested at his home in Illar near Tulkarem and released hours later, saying he was assaulted in detention. The Israeli military had no immediate comment, Al Jazeera reported.",
+   "claimed_by": [
+    "Palestinian Ministry of Health (as reported by Al Jazeera)",
+    "Al Jazeera"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al Jazeera, Dec 15 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/15/israeli-forces-arrest-al-jazeera-correspondent-in-occupied-west-bank",
+   "confidence": "medium",
+   "source_groups": [
+    "other_official",
+    "independent"
+   ],
+   "elev_m": 555
+  },
+  {
+   "id": "2026-12-15-eur-03",
+   "date": "2026-12-15",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 48.5613,
+   "lon": 11.2654,
+   "location_precision": "town",
+   "place": "Schrobenhausen, Bavaria, Germany (COMLOG production site)",
+   "summary": "NATO said its Support and Procurement Agency (NSPA) awarded COMLOG, the Raytheon-MBDA Deutschland joint venture, a EUR 2.42 billion contract to produce Patriot GEM-T interceptors for Germany, the Netherlands, Spain and Sweden at its new facility in Schrobenhausen, the first award under a new five-year framework. Quantities and delivery dates were not disclosed, Defense News reported.",
+   "claimed_by": [
+    "NATO / NSPA"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "NATO, Dec 15 2026",
+   "source_url": "https://www.nato.int/en/news-and-events/articles/news/2026/12/15/four-allies-to-purchase-patriot-interceptors-through-natos-procurement-agency",
+   "confidence": "high",
+   "source_groups": [
+    "western_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Defense News, Dec 15 2026",
+     "url": "https://www.defensenews.com/global/europe/2026/12/15/four-european-nations-order-patriot-interceptors-worth-2-6-billion-made-in-bavaria/"
+    }
+   ],
+   "elev_m": 428
+  },
+  {
+   "id": "2026-12-15-eur-04",
+   "date": "2026-12-15",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 54.6872,
+   "lon": 25.2797,
+   "location_precision": "city",
+   "place": "Vilnius, Lithuania (marker at city)",
+   "summary": "Lithuania's Foreign Ministry said it handed a protest note to the Russian embassy in Vilnius over Russian attacks on civilians in Ukraine, citing the Dec 11 strikes on a minibus and a coach in Zaporizhzhia that Ukrainian officials say killed 27 people, Ukrinform reported.",
+   "claimed_by": [
+    "Lithuanian Foreign Ministry (as reported by Ukrinform)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Ukrinform, Dec 15 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4195546-lithuania-delivers-protest-note-to-russia-over-attack-on-transport-in-zaporizhzhia.html",
+   "confidence": "high",
+   "source_groups": [
+    "western_official"
+   ],
+   "elev_m": 143
   }
  ]
 }

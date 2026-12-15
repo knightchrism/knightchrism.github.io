@@ -1,8 +1,8 @@
 {
  "id": "n-sloboz",
  "name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
- "as_of": "2026-12-14",
- "newest_allowed": "2026-12-11",
+ "as_of": "2026-12-15",
+ "newest_allowed": "2026-12-12",
  "newest_shown": "2026-12-07",
  "ua_direction": "ua-n-sloboz",
  "sector_ids": [
@@ -62,8 +62,8 @@
     "basis": "tg-mod_ru-68713-ru-41mrr",
     "date": "2026-11-02",
     "pos": [
-     35.18,
-     51.1
+     35.19,
+     51.09
     ],
     "depth_km": 3.0,
     "shift_km": 0.0
@@ -211,7 +211,7 @@
     "date": "2026-11-10",
     "pos": [
      35.44,
-     51.34
+     51.33
     ],
     "depth_km": 36.0,
     "shift_km": 0.0
