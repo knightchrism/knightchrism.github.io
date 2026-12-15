@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-13",
+ "as_of": "2026-12-15",
  "title": "Daily War Update - Weapons & Capabilities library",
  "note": "Every spec is a reported claim, attributed to its claimant and source. Values from different claimants are kept side by side.",
  "entries": [
@@ -435,7 +435,10 @@
     "Герань-5",
     "K5-K",
     "Geran-5 Seeker",
-    "Geran-5K Seeker"
+    "Geran-5K Seeker",
+    "Geran-5K",
+    "Pelargonia",
+    "Пеларгония"
    ],
    "family": "Shahed / Geran one-way attack drones",
    "category": "cruise missile",
@@ -525,6 +528,18 @@
       "accessed": "2026-12-12",
       "confidence": "low",
       "note": "claimed for the camera-equipped 'Geran-5K Seeker' variant; unverified"
+     },
+     {
+      "value": "up to 1,000",
+      "unit": "km/h",
+      "claimant_group": "russia_milblogger",
+      "claimant": "WarGonzo (Russian milblogger)",
+      "source_name": "WarGonzo (Telegram), Dec 15 2026",
+      "url": "https://t.me/wargonzo/39054",
+      "date": "2026-12-15",
+      "accessed": "2026-12-15",
+      "confidence": "low",
+      "note": "claimed for the turbojet base Geran-5; the same post says a modification called 'Pelargonia' with a larger wing was seen over Ukraine, specs undisclosed; unverified"
      }
     ],
     "length": [
@@ -575,7 +590,7 @@
    ],
    "summary": "A jet-powered Russian strike weapon that Ukraine's military intelligence classes as a small cruise missile. Ukrainian prosecutors and Russian milbloggers have both attributed specific strikes in December 2026 to it, and Ukraine's Defence Ministry claimed an AI-guided interceptor drone downed one head-on.",
    "notable_uses": [],
-   "last_updated": "2026-12-12",
+   "last_updated": "2026-12-15",
    "images": [],
    "aliases_case_sensitive": []
   },

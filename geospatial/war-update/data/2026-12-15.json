@@ -1,0 +1,816 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T06:40:00-05:00",
+ "briefs": {
+  "ukraine": {
+   "headline": "Air Force reports 131 drones overnight; Russia claims Zaporizhzhia bridge hit; largest prisoner swap begins on Belarus border",
+   "text": [
+    "Ukraine's Air Force said Russia launched 131 Shahed-type drones overnight into Dec 15 and that 113 were shot down or suppressed, with hits at 12 locations. Prime Minister Sergii Koretskyi said ten regions were damaged and 11 people injured, with substations hit in Rivne, Zhytomyr and Volyn regions and port and rail infrastructure in Odesa. Zaporizhzhia officials said glide bombs injured nine people in the city on the evening of Dec 14.",
+    "Ukraine's General Staff counted 152 clashes on Dec 14, 38 of them in the Pokrovsk direction, including toward Dobropillia. ISW's Dec 14 assessment said Russian forces advanced in the Hulyaipole and Orikhiv areas, citing Ukrainian observer Kostiantyn Mashovets that Russian forces control Bilohiria and Lobkove, and reported a Ukrainian OSINT claim of a strike on an oil pumping station in Tambov Oblast.",
+    "The largest prisoner exchange of the war was scheduled for Dec 15-16 at the Nova Huta / Novi Yarylovychi crossing, Ukrinform reported, citing BELTA and Ukraine's Presidential Office.",
+    "Russian side: Russia's Defence Ministry claimed drone hits on Zaporizhzhia's cable-stayed Dnipro bridge, a locomotive in Zaporizhzhia, substations in Ladyzhyn and Krolevets and a cargo ship north-east of Odesa, and claimed no newly captured settlements in its daily summary. Milbloggers Voenkor Kotenok and Rybar claimed new 'Geran' drones hit the DniproHES dam roadway, and WarGonzo claimed advances near Malokaterynivka. Other voices: Butusov Plus relayed Ukrainian brigade claims from the Pokrovsk direction and a report of a civilian killed by Russian fire near occupied Olenivka."
+   ],
+   "sources": [
+    {
+     "name": "Ukrainian Air Force via General Staff, Dec 15 2026",
+     "url": "https://t.me/GeneralStaffZSU/43184"
+    },
+    {
+     "name": "Ukrainian General Staff 08:00, Dec 15 2026",
+     "url": "https://t.me/GeneralStaffZSU/43182"
+    },
+    {
+     "name": "Ukrinform (Koretskyi), Dec 15 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4195369-ten-regions-targeted-in-russian-attacks-overnight-11-people-injured-koretskyi.html"
+    },
+    {
+     "name": "Kyiv Independent, Dec 15 2026",
+     "url": "https://kyivindependent.com/9-injured-including-child-in-glide-bomb-attack-on-zaporizhzhia/"
+    },
+    {
+     "name": "ISW/CTP, Dec 14 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-14-2026"
+    },
+    {
+     "name": "Ukrinform (prisoner swap), Dec 15 2026",
+     "url": "https://www.ukrinform.net/rubric-polytics/4195364-ukrainerussia-prisoner-swap-to-take-place-on-belarusian-border-on-dec-1516.html"
+    },
+    {
+     "name": "Russian MoD strikes, Dec 15 2026",
+     "url": "https://t.me/mod_russia_en/31115"
+    },
+    {
+     "name": "Russian MoD daily summary, Dec 15 2026",
+     "url": "https://t.me/mod_russia_en/31120"
+    },
+    {
+     "name": "Interfax, Dec 15 2026",
+     "url": "https://www.interfax.ru/world/1135648"
+    },
+    {
+     "name": "Voenkor Kotenok, Dec 15 2026",
+     "url": "https://t.me/voenkorKotenok/78886"
+    },
+    {
+     "name": "Rybar, Dec 15 2026",
+     "url": "https://t.me/rybar/85362"
+    },
+    {
+     "name": "WarGonzo, Dec 15 2026",
+     "url": "https://t.me/wargonzo/39040"
+    },
+    {
+     "name": "Butusov Plus, Dec 15 2026",
+     "url": "https://t.me/ButusovPlus/35528"
+    },
+    {
+     "name": "Butusov Plus (Olenivka), Dec 15 2026",
+     "url": "https://t.me/ButusovPlus/35529"
+    }
+   ]
+  },
+  "middle_east": {
+   "headline": "Israel strikes Bekaa in first Lebanon raid under Eisenkot; Saudi coalition intercepts Houthi missile and drones; LNG tanker hit in Hormuz",
+   "text": [
+    "The Israeli military said it struck underground Hezbollah infrastructure in the Bekaa Valley late on Dec 14, the first Lebanon strike approved by the new Eisenkot government, according to Maariv; Lebanon's state news agency reported several strikes in the east with no immediate casualties. In Gaza, medical sources told Anadolu at least three Palestinians were killed by Israeli drone strikes on Dec 14.",
+    "The Saudi-led coalition said it intercepted a Houthi ballistic missile aimed at Riyadh and six drones on Dec 15. UKMTO and Qatar's Nakilat said the LNG tanker Al Kharsaah was hit by an unidentified projectile west of Khasab in the Strait of Hormuz on Dec 14, with the crew safe.",
+    "Other voices: Houthi spokesman Yahya Saree claimed 174 Saudi air and missile strikes on Yemen in 24 hours. Iran's SNSC secretary Mohsen Rezaei said Iran would hit any base, in any country, used to launch US or Israeli aircraft against it."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera, Dec 15 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government"
+    },
+    {
+     "name": "Anadolu (Saudi coalition), Dec 15 2026",
+     "url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-6-houthi-drones-targeting-saudi-arabia/4159700"
+    },
+    {
+     "name": "AP, Dec 15 2026",
+     "url": "https://apnews.com/article/saudi-arabia-yemen-houthis-strait-hormuz-december-15-2026-eb82c77adf0e1bda46ce251a1779ed60"
+    },
+    {
+     "name": "Reuters via FMT, Dec 15 2026",
+     "url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-2-tankers-struck-naval-mines"
+    },
+    {
+     "name": "Al Jazeera liveblog, Dec 15 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+    },
+    {
+     "name": "Press TV (Saree), Dec 15 2026",
+     "url": "https://www.presstv.co.uk/Detail/2026/12/15/783205/yemen-saudi-arabia-launches-174-attacks-in-24-hours-as-aggression-escalates"
+    },
+    {
+     "name": "Iran International, Dec 14 2026",
+     "url": "https://www.iranintl.com/en/202612149796"
+    },
+    {
+     "name": "Anadolu (Gaza), Dec 15 2026",
+     "url": "https://aa.com.tr/en/middle-east/3-palestinians-killed-in-latest-israeli-attacks-across-gaza/4159231"
+    }
+   ]
+  },
+  "europe": {
+   "headline": "Bulgaria detains Ukrainian suspect in sabotage probe; Hungary signals no veto on Ukraine's final EU clusters",
+   "text": [
+    "Bulgarian authorities detained a 24-year-old Ukrainian national in Burgas on suspicion of preparing arson sabotage against sites including power and telecom infrastructure, BNT reported, citing sources; the case followed a tip from Romanian prosecutors. Hungary told EU partners it would not veto opening the last negotiating clusters for Ukraine, Yevropeiska Pravda reported. No new NATO-territory strikes were reported in the sources reviewed this morning."
+   ],
+   "sources": [
+    {
+     "name": "Fakti.bg (citing BNT), Dec 14 2026",
+     "url": "https://fakti.bg/en/krimi/1111252-24-year-old-ukrainian-detained-for-preparing-sabotage"
+    },
+    {
+     "name": "Yevropeiska Pravda, Dec 15 2026",
+     "url": "https://www.eurointegration.com.ua/news/2026/12/15/7252155/"
+    },
+    {
+     "name": "Kyiv Post, Dec 15 2026",
+     "url": "https://www.kyivpost.com/post/92995"
+    }
+   ]
+  }
+ },
+ "events": [
+  {
+   "id": "2026-12-15-ukr-01",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 49,
+   "lon": 31.5,
+   "location_precision": "country",
+   "place": "Ukraine (nationwide; placeholder marker)",
+   "summary": "Ukraine's Air Force said Russia attacked overnight into Dec 15 (from 18:00 on Dec 14) with 131 Shahed-type strike drones, 102 of them jet-powered, plus Gerbera and 'Parodiya' decoy drones. It said 113 drones (85 jet-powered) were shot down or suppressed as of 07:30, with hits recorded at 12 locations, and that the attack was continuing.",
+   "claimed_by": [
+    "Ukrainian Air Force (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian Air Force via General Staff Telegram, Dec 15 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43184",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43184",
+     "kind": "photo",
+     "label": "Ukraine's General Staff: Air Force graphic on the overnight Dec 15 drone attack"
+    }
+   ],
+   "elev_m": 224
+  },
+  {
+   "id": "2026-12-15-ukr-02",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49,
+   "lon": 31.5,
+   "location_precision": "country",
+   "place": "Ukraine, ten regions (placeholder marker)",
+   "summary": "Ukrainian Prime Minister Sergii Koretskyi said the overnight Dec 15 attack caused damage in ten regions and injured 11 people, including a child. He said substations were hit in Rivne, Zhytomyr and Volyn regions, a power line in Poltava region, port and railway infrastructure in Odesa, and homes in Vinnytsia, Dnipropetrovsk and Volyn regions, and that aerial bombs damaged houses and a school in Zaporizhzhia.",
+   "claimed_by": [
+    "Ukrainian Prime Minister Sergii Koretskyi (as reported by Ukrinform)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform, Dec 15 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4195369-ten-regions-targeted-in-russian-attacks-overnight-11-people-injured-koretskyi.html",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-15-ukr-08"
+   ],
+   "elev_m": 224
+  },
+  {
+   "id": "2026-12-15-ukr-03",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8388,
+   "lon": 35.1396,
+   "location_precision": "city",
+   "place": "Zaporizhzhia, Shevchenkivskyi and Kosmichnyi districts (marker at city)",
+   "summary": "Zaporizhzhia regional head Mykhailo Semikin said Russian glide bombs hit a residential building and homes in the city's Shevchenkivskyi and Kosmichnyi districts on the evening of Dec 14, injuring nine people, including a 13-year-old girl, the Kyiv Independent reported.",
+   "claimed_by": [
+    "Zaporizhzhia Oblast Military Administration (as reported by the Kyiv Independent)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kyiv Independent, Dec 15 2026",
+   "source_url": "https://kyivindependent.com/9-injured-including-child-in-glide-bomb-attack-on-zaporizhzhia/",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 62
+  },
+  {
+   "id": "2026-12-15-ukr-04",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.4667,
+   "lon": 37.0833,
+   "location_precision": "region",
+   "place": "Pokrovsk direction (marker at Dobropillia; front-wide report)",
+   "summary": "Ukraine's General Staff said 152 combat clashes took place on Dec 14, with 38 Russian attacks repelled in the Pokrovsk direction, including near Vilne, Chernihivka, Vodianske and Molodetske and toward Dobropillia, Hruzke, Zolotyi Kolodiaz and Novopavlivka. It reported nine attacks in the Lyman direction, five near Kostiantynivka and Mykolaipillia, and six in the Hulyaipole direction, and said Russia carried out 21 air strikes with 65 guided bombs.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff 08:00 report, Dec 15 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43182",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 184
+  },
+  {
+   "id": "2026-12-15-ukr-05",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8425,
+   "lon": 35.0852,
+   "location_precision": "exact",
+   "place": "Zaporizhzhia, cable-stayed (Vantovyi) bridge over the Dnipro",
+   "summary": "Russia's Defence Ministry said its drones overnight hit the cable-stayed bridge across the Dnipro in Zaporizhzhia, which it said carried weapons for Ukrainian forces in Donbas, and a railway locomotive in Zaporizhzhia. Interfax relayed the statement. In the sources reviewed, Ukrainian officials did not name the bridge; a Russian milblogger separately claimed hits on the DniproHES dam roadway.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 15 2026",
+   "source_url": "https://t.me/mod_russia_en/31115",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Interfax, Dec 15 2026",
+     "url": "https://www.interfax.ru/world/1135648"
+    }
+   ],
+   "terrain_note": "Zaporizhzhia's Dnipro crossings link the city's right and left banks via Khortytsia Island and the DniproHES dam; they are the main river crossings behind the southern front.",
+   "related": [
+    "2026-12-15-ukr-10"
+   ],
+   "elev_m": 47
+  },
+  {
+   "id": "2026-12-15-ukr-06",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.6811,
+   "lon": 29.2568,
+   "location_precision": "town",
+   "place": "Ladyzhyn, Vinnytsia Oblast",
+   "summary": "Russia's Defence Ministry claimed its drones hit a 330 kV electrical substation in Ladyzhyn overnight, saying it supported Ukrainian military enterprises. Ukraine's prime minister separately reported homes destroyed in Vinnytsia region, without naming Ladyzhyn in the report reviewed.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 15 2026",
+   "source_url": "https://t.me/mod_russia_en/31115",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "elev_m": 170
+  },
+  {
+   "id": "2026-12-15-ukr-07",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 51.5549,
+   "lon": 33.3876,
+   "location_precision": "town",
+   "place": "Krolevets, Sumy Oblast",
+   "summary": "Russia's Defence Ministry claimed its drones hit a 110 kV electrical substation in Krolevets overnight.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 15 2026",
+   "source_url": "https://t.me/mod_russia_en/31115",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "elev_m": 154
+  },
+  {
+   "id": "2026-12-15-ukr-08",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "naval",
+   "lat": 46.62,
+   "lon": 30.95,
+   "location_precision": "sea_area",
+   "place": "Black Sea north-east of Odesa (placeholder marker)",
+   "summary": "Russia's Defence Ministry claimed it hit a dry cargo ship carrying military cargo in the Black Sea north-east of Odesa overnight. Ukraine's prime minister said port and railway infrastructure in Odesa came under attack, without mentioning a ship in the report reviewed.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 15 2026",
+   "source_url": "https://t.me/mod_russia_en/31115",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-15-ukr-02"
+   ],
+   "elev_m": 37
+  },
+  {
+   "id": "2026-12-15-ukr-09",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.0159,
+   "lon": 37.8028,
+   "location_precision": "region",
+   "place": "Front-wide (Russian MoD summary; placeholder marker)",
+   "summary": "Russia's Defence Ministry said in its Dec 15 summary that its Sever, Zapad, Tsentr and Dnepr groups 'improved' positions and that Vostok forces advanced 'into the depth' of Ukrainian defences, without claiming any newly captured settlement. It claimed air defences shot down 234 fixed-wing drones and that strikes hit targets in 142 areas.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD daily summary, Dec 15 2026",
+   "source_url": "https://t.me/mod_russia_en/31120",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD daily summary part 2, Dec 15 2026",
+     "url": "https://t.me/mod_russia_en/31121"
+    }
+   ],
+   "elev_m": 204
+  },
+  {
+   "id": "2026-12-15-ukr-10",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8697,
+   "lon": 35.0867,
+   "location_precision": "exact",
+   "place": "Zaporizhzhia, DniproHES dam roadway (Russian milblogger claim)",
+   "summary": "Russian milblogger Voenkor Kotenok posted video he said showed at least two hits by a new 'Geran-5K' drone on the DniproHES dam overpass in Zaporizhzhia; Rybar said the dam roadway had been effectively closed for several days. Russia's Defence Ministry claimed a hit on the city's cable-stayed bridge. The claims are unverified.",
+   "claimed_by": [
+    "Voenkor Kotenok (Russian milblogger)",
+    "Rybar (Russian milblogger)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Voenkor Kotenok (Telegram), Dec 15 2026",
+   "source_url": "https://t.me/voenkorKotenok/78886",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "Rybar (Telegram), Dec 15 2026",
+     "url": "https://t.me/rybar/85362"
+    }
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/voenkorKotenok/78886",
+     "kind": "video",
+     "label": "Voenkor Kotenok (Russian milblogger): video claimed to show hits on the DniproHES overpass"
+    }
+   ],
+   "related": [
+    "2026-12-15-ukr-05"
+   ],
+   "elev_m": 34
+  },
+  {
+   "id": "2026-12-15-ukr-11",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.656,
+   "lon": 35.2573,
+   "location_precision": "town",
+   "place": "Malokaterynivka, Zaporizhzhia Oblast (Russian milblogger claim)",
+   "summary": "Russian milblogger channel WarGonzo claimed on Dec 15 that Russian forces were advancing near Malokaterynivka and Richne, that fighting continued along the Stepnohirsk-Prymorske-Plavni line, and that Russian troops were 'clearing' Orikhiv. The claim is unverified.",
+   "claimed_by": [
+    "WarGonzo (Russian milblogger)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "WarGonzo (Telegram), Dec 15 2026",
+   "source_url": "https://t.me/wargonzo/39040",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "elev_m": 43
+  },
+  {
+   "id": "2026-12-15-ukr-12",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.5251,
+   "lon": 35.9952,
+   "location_precision": "town",
+   "place": "Bilohiria, Zaporizhzhia Oblast (Ukrainian observer claim via ISW)",
+   "summary": "ISW assessed in its Dec 14 report that Russian forces advanced in the Hulyaipole and Orikhiv areas. It cited Ukrainian military observer Kostiantyn Mashovets as saying Russian forces control Bilohiria (southwest of Hulyaipole) and Lobkove (southwest of Orikhiv), and a Ukrainian brigade spokesperson as describing frequent Russian infiltration along the Dnipro bank between Prymorske and Stepnohirsk.",
+   "claimed_by": [
+    "Kostiantyn Mashovets (Ukrainian military observer)",
+    "ISW (assessment)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW/CTP Russian Offensive Campaign Assessment, Dec 14 2026",
+   "source_url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-14-2026",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger",
+    "independent"
+   ],
+   "elev_m": 65
+  },
+  {
+   "id": "2026-12-15-ukr-13",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 52.8286,
+   "lon": 40.4051,
+   "location_precision": "town",
+   "place": "Novonikolskoye, Tambov Oblast, Russia (marker at village)",
+   "summary": "ISW reported that Ukrainian OSINT sources said Ukrainian forces struck the Nikolskoye oil pumping and control station (LPDS) in Novonikolskoye, Tambov Oblast, roughly 340 km from the border, overnight on Dec 13-14. Neither side's officials confirmed it in the report reviewed. The Michurinsk-district Novonikolskoye was used for the marker; the village name is shared by another place in the oblast.",
+   "claimed_by": [
+    "Ukrainian OSINT sources (as reported by ISW)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW/CTP Russian Offensive Campaign Assessment, Dec 14 2026",
+   "source_url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-14-2026",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger",
+    "independent"
+   ],
+   "elev_m": 123
+  },
+  {
+   "id": "2026-12-15-ukr-14",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 52.0745,
+   "lon": 30.97,
+   "location_precision": "exact",
+   "place": "Novi Yarylovychi checkpoint, Chernihiv Oblast (Ukraine-Belarus border)",
+   "summary": "The largest Ukraine-Russia prisoner exchange to date was scheduled for Dec 15-16 at the Nova Huta / Novi Yarylovychi crossing on the Belarusian border, Ukrinform reported, citing Belarus's BELTA agency and confirmation from Ukraine's Presidential Office. Iryna Vereshchuk leads Ukraine's delegation and Russia's human rights commissioner Yana Lantratova Russia's.",
+   "claimed_by": [
+    "Ukrainian Presidential Office (as reported by Ukrinform)",
+    "BELTA (Belarus state news agency)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Ukrinform, Dec 15 2026",
+   "source_url": "https://www.ukrinform.net/rubric-polytics/4195364-ukrainerussia-prisoner-swap-to-take-place-on-belarusian-border-on-dec-1516.html",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official",
+    "other_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Euronews, Dec 15 2026",
+     "url": "https://www.euronews.com/2026/12/15/large-russia-ukraine-prisoner-swap-set-for-tuesday-and-wednesday-belarus-says"
+    }
+   ],
+   "related": [
+    "2026-12-15-ukr-15"
+   ],
+   "elev_m": 125
+  },
+  {
+   "id": "2026-12-15-ukr-15",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 52.5265,
+   "lon": 31.0178,
+   "location_precision": "exact",
+   "place": "Gomel airport, Belarus",
+   "summary": "Russian milblogger Voenkor Kotenok said three planes carrying Ukrainian prisoners of war had landed in Gomel ahead of the first stage of the exchange, and that the prisoners would be taken by bus to the Nova Huta crossing. The claim is unverified.",
+   "claimed_by": [
+    "Voenkor Kotenok (Russian milblogger)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Voenkor Kotenok (Telegram), Dec 15 2026",
+   "source_url": "https://t.me/voenkorKotenok/78888",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "related": [
+    "2026-12-15-ukr-14"
+   ],
+   "elev_m": 135
+  },
+  {
+   "id": "2026-12-15-ukr-16",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.8294,
+   "lon": 37.6487,
+   "location_precision": "town",
+   "place": "Olenivka, occupied Donetsk Oblast (Ukrainian journalist relay)",
+   "summary": "Ukrainian journalist Yurii Butusov's channel said a Russian machine-gunner trying to shoot down a drone near Olenivka on the Donetsk-Mariupol highway fired on a civilian car, killing the driver, whom it named as an officer of the Russian-installed Mariupol police. The claim is unverified.",
+   "claimed_by": [
+    "Butusov Plus (Ukrainian journalist's channel)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Butusov Plus (Telegram), Dec 15 2026",
+   "source_url": "https://t.me/ButusovPlus/35529",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "elev_m": 225
+  },
+  {
+   "id": "2026-12-15-ukr-17",
+   "date": "2026-12-15",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.33,
+   "lon": 37.2,
+   "location_precision": "region",
+   "place": "Pokrovsk direction (Ukrainian brigade claim; approximate marker)",
+   "summary": "Butusov Plus relayed a report that Ukraine's National Guard 'Spartan' brigade repelled a Russian breakthrough attempt on MT-LB armoured vehicles and motorcycles in the Pokrovsk direction, claiming 14 Russian soldiers killed, two armoured vehicles and two motorcycles destroyed and one soldier captured in a day. The claim is unverified.",
+   "claimed_by": [
+    "Spartan brigade, National Guard of Ukraine (claim, relayed by Butusov Plus)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Butusov Plus (Telegram), Dec 15 2026",
+   "source_url": "https://t.me/ButusovPlus/35528",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_official",
+    "ukraine_milblogger"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/ButusovPlus/35528",
+     "kind": "video",
+     "label": "Butusov Plus: video relayed from Ukraine's Spartan brigade, Pokrovsk direction"
+    }
+   ],
+   "elev_m": 203
+  },
+  {
+   "id": "2026-12-15-mea-01",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 34.0097,
+   "lon": 36.2117,
+   "location_precision": "region",
+   "place": "Bekaa Valley, eastern Lebanon (marker at Baalbek)",
+   "summary": "The Israeli military said it struck underground Hezbollah infrastructure in Lebanon's Bekaa Valley late on Dec 14, including a site it said was previously used for missile production, to prevent the group rebuilding weapons production. Maariv reported it was the first Lebanon strike approved by Prime Minister Gadi Eisenkot. No evacuation warnings or casualties were reported; Hezbollah did not immediately comment.",
+   "claimed_by": [
+    "IDF (claim, as reported by Al Jazeera)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Al Jazeera, Dec 15 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
+   "confidence": "medium",
+   "source_groups": [
+    "israel_official"
+   ],
+   "related": [
+    "2026-12-15-mea-02"
+   ],
+   "elev_m": 1204
+  },
+  {
+   "id": "2026-12-15-mea-02",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 34.015,
+   "lon": 36.218,
+   "location_precision": "region",
+   "place": "Eastern Lebanon (Lebanese state media; marker offset near Baalbek)",
+   "summary": "Lebanon's official National News Agency said late on Dec 14 that several strikes hit the east of the country, with no immediate reports of casualties, Al Jazeera reported. The Israeli military described them as strikes on Hezbollah infrastructure.",
+   "claimed_by": [
+    "Lebanon's National News Agency (as reported by Al Jazeera)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al Jazeera, Dec 15 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/15/israel-strikes-lebanon-in-first-attack-under-new-eisenkot-government",
+   "confidence": "medium",
+   "source_groups": [
+    "other_official"
+   ],
+   "related": [
+    "2026-12-15-mea-01"
+   ],
+   "elev_m": 1384
+  },
+  {
+   "id": "2026-12-15-mea-03",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "air_defense",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "location_precision": "city",
+   "place": "Riyadh, Saudi Arabia (marker at city)",
+   "summary": "Saudi-led coalition spokesman Maj. Gen. Turki al-Malki said air defences intercepted a Houthi ballistic missile fired toward Riyadh early on Dec 15, and later six drones, three heading for the Riyadh region and three for western Saudi Arabia. Saudi Civil Defense briefly issued threat alerts for Riyadh and the Eastern Province.",
+   "claimed_by": [
+    "Saudi-led coalition (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Anadolu Agency, Dec 15 2026",
+   "source_url": "https://www.aa.com.tr/en/middle-east/saudi-led-coalition-says-it-intercepted-6-houthi-drones-targeting-saudi-arabia/4159700",
+   "confidence": "medium",
+   "source_groups": [
+    "other_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "AP, Dec 15 2026",
+     "url": "https://apnews.com/article/saudi-arabia-yemen-houthis-strait-hormuz-december-15-2026-eb82c77adf0e1bda46ce251a1779ed60"
+    }
+   ],
+   "elev_m": 616
+  },
+  {
+   "id": "2026-12-15-mea-04",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 15.3694,
+   "lon": 44.191,
+   "location_precision": "region",
+   "place": "Yemen, ten provinces (marker at Sanaa)",
+   "summary": "Houthi military spokesman Yahya Saree said Saudi Arabia carried out 174 air and missile strikes on Yemen in the 24 hours to Dec 14, across ten provinces including Sanaa, Hodeidah, Saada and Marib, bringing the total since the latest escalation to 7,793. The figures are unverified.",
+   "claimed_by": [
+    "Yahya Saree, Houthi military spokesman (claim, as reported by Press TV)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Press TV, Dec 15 2026",
+   "source_url": "https://www.presstv.co.uk/Detail/2026/12/15/783205/yemen-saudi-arabia-launches-174-attacks-in-24-hours-as-aggression-escalates",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "elev_m": 2264
+  },
+  {
+   "id": "2026-12-15-mea-05",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.18,
+   "lon": 56.04,
+   "location_precision": "sea_area",
+   "place": "Strait of Hormuz, about 11 nm west of Khasab, Oman (approximate marker)",
+   "summary": "UKMTO said an outbound LNG tanker was struck by an unidentified projectile 11 nautical miles west of Khasab on Dec 14, causing an engine-room fire, with all crew safe. Qatar Gas Transport Company (Nakilat) said its vessel Al Kharsaah was hit by an unidentified object while transiting the strait. UKMTO separately reported another tanker struck with no significant damage. No one claimed the attack in the report reviewed.",
+   "claimed_by": [
+    "UKMTO",
+    "Nakilat (Qatar Gas Transport Company)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Reuters via Free Malaysia Today, Dec 15 2026",
+   "source_url": "https://www.freemalaysiatoday.com/category/world/2026/12/15/lng-tanker-hit-in-strait-of-hormuz-iran-says-2-tankers-struck-naval-mines",
+   "confidence": "high",
+   "source_groups": [
+    "western_official",
+    "other_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Al Jazeera liveblog, Dec 15 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/15/iran-war-live-rezaei-threatens-to-hit-any-location-used-for-us-attacks"
+    }
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-15-mea-06",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 35.6892,
+   "lon": 51.389,
+   "location_precision": "city",
+   "place": "Tehran (marker at city)",
+   "summary": "Iran's Supreme National Security Council secretary Mohsen Rezaei told state television on Dec 14 that Iran would immediately target any base, 'in any country, whether near or far', from which US or Israeli aircraft took off to strike Iran.",
+   "claimed_by": [
+    "Mohsen Rezaei, Iran SNSC secretary (as reported by Iran International)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Iran International, Dec 14 2026",
+   "source_url": "https://www.iranintl.com/en/202612149796",
+   "confidence": "medium",
+   "source_groups": [
+    "iran_official"
+   ],
+   "elev_m": 1141
+  },
+  {
+   "id": "2026-12-15-mea-07",
+   "date": "2026-12-15",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 31.5069,
+   "lon": 34.4567,
+   "location_precision": "city",
+   "place": "Gaza City and southern Gaza (marker at Gaza City)",
+   "summary": "Medical sources told Anadolu that at least three Palestinians, including a girl, were killed on Dec 14 by Israeli drone strikes on gatherings in central Gaza City and in Al-Mawasi near Rafah, and that seven were injured in a strike on a tent near Khan Younis, despite the ceasefire in place since Oct 10, 2025. The Israeli military did not comment in the report reviewed.",
+   "claimed_by": [
+    "Gaza medical sources (as reported by Anadolu Agency)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Anadolu Agency, Dec 15 2026",
+   "source_url": "https://aa.com.tr/en/middle-east/3-palestinians-killed-in-latest-israeli-attacks-across-gaza/4159231",
+   "confidence": "medium",
+   "source_groups": [
+    "other_official"
+   ],
+   "elev_m": 34
+  },
+  {
+   "id": "2026-12-15-eur-01",
+   "date": "2026-12-15",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 42.4937,
+   "lon": 27.4721,
+   "location_precision": "city",
+   "place": "Burgas, Bulgaria (marker at city)",
+   "summary": "Bulgaria's Interior Ministry and State Agency for National Security detained a 24-year-old Ukrainian national in Burgas suspected of preparing sabotage, BNT reported on Dec 14, citing sources. It said he had surveyed sites, some critical to the power grid and telecoms, for arson, and that the case began with a tip from Romanian prosecutors. Russian milblogger channel Two Majors also relayed the arrest.",
+   "claimed_by": [
+    "Bulgarian authorities (via sources, as reported by BNT)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Fakti.bg (citing BNT), Dec 14 2026",
+   "source_url": "https://fakti.bg/en/krimi/1111252-24-year-old-ukrainian-detained-for-preparing-sabotage",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Two Majors (Telegram), Dec 15 2026",
+     "url": "https://t.me/dva_majors/103443"
+    }
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-15-eur-02",
+   "date": "2026-12-15",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "location_precision": "city",
+   "place": "Brussels (EU enlargement working group; marker at city)",
+   "summary": "Hungary told EU partners it would not veto opening the last negotiating clusters for Ukraine's EU accession, Yevropeiska Pravda reported, citing two sources; EU members' enlargement working group (COELA) was due to meet on Dec 15.",
+   "claimed_by": [
+    "Unnamed EU sources (as reported by Yevropeiska Pravda)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Yevropeiska Pravda, Dec 15 2026",
+   "source_url": "https://www.eurointegration.com.ua/news/2026/12/15/7252155/",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official",
+    "independent"
+   ],
+   "extra_sources": [
+    {
+     "name": "Kyiv Post, Dec 15 2026",
+     "url": "https://www.kyivpost.com/post/92995"
+    }
+   ],
+   "elev_m": 73
+  }
+ ]
+}
