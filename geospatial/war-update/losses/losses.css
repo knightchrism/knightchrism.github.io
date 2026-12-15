@@ -35,3 +35,15 @@
 .lerr{background:#fdecea;border:1px solid #e6b3ad;padding:.6rem .8rem;border-radius:6px}
 #claims-totals li{margin:.3rem 0}
 @media (max-width:640px){.cbox{height:360px}.cbox.short{height:320px}.lchart{padding:12px}.kcard b{font-size:1.5rem}.srctable{font-size:.8rem}}
+
+.swatch{display:inline-block;width:.8em;height:.8em;border-radius:2px;vertical-align:-.05em}
+.swatch.ru{background:#a63d32}.swatch.ua{background:#2a64a8}
+.vsh{margin:20px 0 8px}
+.vstable{width:100%;border-collapse:collapse;background:#fff;font-size:.92rem;border:1px solid var(--line)}
+.vstable th,.vstable td{border-bottom:1px solid var(--line);padding:.55rem .65rem;text-align:left;vertical-align:top}
+.vstable thead th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--navy2)}
+.vstable thead th:nth-child(2){color:#2a64a8}.vstable thead th:nth-child(3){color:#a63d32}
+.vstable td b{font:700 1.15rem/1.2 var(--display,"Space Grotesk",sans-serif);color:var(--navy)}
+.vstable tbody th{font-weight:600;width:38%}
+@media (max-width:640px){.vstable{font-size:.82rem}.vstable td b{font-size:1rem}}
+.vstable+p,.tscroll+p{margin-top:.6rem}

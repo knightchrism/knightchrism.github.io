@@ -74,6 +74,48 @@ function pointsChart(id,groups,opts){var c=mk(id);if(!c)return;var o=base();o.to
       encode:{x:0,y:[1,2]},data:rng.map(function(d){return {value:[d.date,d.low,d.high],pt:d};}),z:2,tooltip:{show:true}});
   });
   c.setOption(o,true);}
+
+/* ---------- Primary: side-by-side monthly claims, 2026 ---------- */
+function sbs(D){var c=mk("c-sbs");if(!c)return;var yr="2026";
+  var gm={};D.genstaff.monthly.forEach(function(m){if(m.month.slice(0,4)===yr)gm[m.month]=m;});
+  var mm={};D.mod.monthly.forEach(function(m){if(m.month.slice(0,4)===yr)mm[m.month]=m;});
+  var months=[];for(var i=1;i<=12;i++){months.push(yr+"-"+(i<10?"0":"")+i);}
+  var anyP=function(k){return (gm[k]&&gm[k].partial)||(mm[k]&&mm[k].partial);};
+  var o=base();o.grid.top=40;
+  o.legend={top:0,left:"center",itemWidth:12,itemHeight:10,textStyle:{fontSize:narrow()?10:12,color:C.ink},
+    data:["Russian casualties claimed by Ukraine's General Staff","Ukrainian casualties claimed by Russia's MoD"]};
+  if(narrow()){o.grid.top=58;o.legend.width="95%";}
+  o.xAxis={type:"category",data:months.map(function(k){var p=k.split("-");return MON[+p[1]-1]+(anyP(k)?"*":"");}),axisLabel:{color:C.mu,interval:0,fontSize:narrow()?10:12,rotate:narrow()?50:0}};
+  o.yAxis=axisNum;o.grid.bottom=narrow()?52:40;
+  o.tooltip.formatter=function(p){var k=months[p[0].dataIndex];var g=gm[k],m=mm[k];var s="<b>"+mlabel(k)+"</b>";
+    s+="<br><span style='color:"+C.ru+"'>&#9632;</span> Russian casualties claimed by Ukraine&#39;s General Staff: <b>"+(g?fmt(g.value):"no data")+"</b>";
+    if(g)s+="<br><span style='color:#5b6678'>"+(g.partial?"Partial: ":"")+g.days+" of "+new Date(Date.UTC(+k.slice(0,4),+k.slice(5),0)).getUTCDate()+" days covered (to "+dlabel(g.to)+")</span>";
+    s+="<br><span style='color:"+C.ua+"'>&#9632;</span> Ukrainian casualties claimed by Russia&#39;s MoD: <b>"+(m&&m.weeks_found?fmt(m.value):"no data")+"</b>";
+    if(m)s+="<br><span style='color:#5b6678'>"+(m.partial?"Partial: ":"")+m.weeks_found+" of "+m.weeks_expected+" weekly reports"+(m.current?" (month in progress)":m.partial?" (missing weeks are left out, not filled)":"")+"</span>";
+    return s+"<br><span style='color:#5b6678'>Each side&#39;s claim about the enemy, killed + wounded, unverified.</span>";};
+  var bar=function(v,partial,col,colL){return v==null?null:{value:v,itemStyle:{color:partial?colL:col,borderColor:partial?col:null,borderType:"dashed",borderWidth:partial?1:0}};};
+  o.series=[
+    {name:"Russian casualties claimed by Ukraine's General Staff",type:"bar",barGap:"8%",barMaxWidth:24,itemStyle:{color:C.ru},
+     data:months.map(function(k){var g=gm[k];return g?bar(g.value,g.partial,C.ru,C.ruL):null;})},
+    {name:"Ukrainian casualties claimed by Russia's MoD",type:"bar",barMaxWidth:24,itemStyle:{color:C.ua},
+     data:months.map(function(k){var m=mm[k];return m&&m.weeks_found?bar(m.value,m.partial,C.ua,C.uaL):null;})}];
+  c.setOption(o,true);
+  var pl=months.filter(anyP).map(function(k){var g=gm[k],m=mm[k],bits=[];
+    if(g&&g.partial)bits.push("General Staff "+g.days+" days");
+    if(m&&m.partial)bits.push("MoD "+m.weeks_found+"/"+m.weeks_expected+" weeks");
+    return MON[+k.slice(5)-1]+" ("+bits.join(", ")+")";});
+  setText("sbs-partial","* Partial months: "+pl.join("; ")+".");
+}
+function vsTable(P){var tb=document.getElementById("vs-rows");if(!tb)return;
+  var g=function(id){return P.filter(function(d){return d.id===id;})[0];};
+  var val=function(d){return d?(d.low!=null?fmt(d.low)+"–"+fmt(d.high):fmt(d.value)):"–";};
+  var cell=function(d){return d?"<b>"+esc(val(d))+"</b><br><span class='muted small'>"+esc(dlabel(d.date))+" · <a href='"+esc(d.url)+"' rel='noopener' target='_blank'>"+esc(d.source.split(" (")[0])+"</a></span>":"<span class='muted small'>No comparable figure</span>";};
+  var rows=[["Named military dead (confirmed minimum)","Killed",g("ual-2026-12"),g("mz-2026-12")],
+    ["CSIS estimate (to June 2026)","Killed",g("csis-2026-06-uk"),g("csis-2026-06-rk")],
+    ["Own government's stated total","Killed",g("zel-2026-02"),null],
+    ["CSIS estimate (to June 2026)","Casualties (killed + wounded + missing)",g("csis-2026-06-uc"),g("csis-2026-06-rc")]];
+  rows.forEach(function(r){var tr=document.createElement("tr");tr.innerHTML="<th scope='row'>"+esc(r[0])+"<br><span class='muted small'>"+esc(r[1])+"</span></th><td>"+cell(r[2])+"</td><td>"+cell(r[3])+"</td>";tb.appendChild(tr);});
+}
 function setText(id,t){var el=document.getElementById(id);if(el)el.textContent=t;}
 function by(P,f){return P.filter(f).sort(function(a,b){return a.date<b.date?-1:1;});}
 
@@ -87,6 +129,7 @@ function sources(P){var tb=document.getElementById("src-rows");if(!tb)return;var
 fetch("data/manpower.json",{cache:"no-cache"}).then(function(r){return r.json();}).then(function(D){
   var P=D.points;
   setText("gen",(D.generated||"").replace("T"," "));
+  sbs(D);vsTable(P);
   gs(D);mod(D);
   pointsChart("c-floor",[
     {name:"Russia – named dead (Mediazona/BBC)",color:C.ru,pts:by(P,function(d){return d.tier==="floor"&&d.side==="RU";}),deltas:true,labels:true},
