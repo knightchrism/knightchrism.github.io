@@ -1,0 +1,37 @@
+/* Daily War Update - Manpower losses (loads after /styles.css and /assets/css/brief.css) */
+.lpage .pagehead .eyebrow a{color:inherit;text-decoration:underline;text-decoration-color:#c9a227}
+.lpage .band{padding:28px 0}
+.lpage .band.alt{background:var(--alt)}
+.lpage h2{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:clamp(1.25rem,2.4vw,1.6rem);margin:0 0 .5rem}
+.lpage h3{font-size:1.05rem;margin:0}
+.ktier{display:inline-block;font:700 .7rem/1 var(--ui,Inter,sans-serif);letter-spacing:.08em;text-transform:uppercase;padding:.4em .6em;border-radius:4px;background:#e9edf3;color:var(--navy)}
+.ktier.t1{background:#e7f0e3;color:#2f5a24}
+.ktier.t2{background:#fbeede;color:#7a4a0c}
+.ktier.t3{background:#e6ecf6;color:#22406e}
+.kcards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.kcard{border:1px solid var(--line);border-radius:8px;background:#fff;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
+.kcard b{font:700 1.8rem/1.1 var(--display,"Space Grotesk",sans-serif);color:var(--navy)}
+.kcard span:not(.ktier){font-size:.92rem}
+.kcard small{color:var(--mu)}
+.kcard .ktier{align-self:flex-start}
+.lchart{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px;margin:18px 0}
+.lchart>header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
+.measure{font-size:.9rem;border-left:3px solid #c9a227;padding:.2rem .7rem;margin:.4rem 0 .8rem;color:var(--ink)}
+.cbox{width:100%;height:400px}
+.cbox.short{height:340px}
+.seg{display:inline-flex;border:1px solid #c5ccd8;border-radius:999px;overflow:hidden}
+.seg button{font:inherit;font-size:.85rem;padding:.4em .9em;border:0;background:#fff;color:var(--navy);cursor:pointer}
+.seg button+button{border-left:1px solid #c5ccd8}
+.seg button.on{background:var(--navy);color:#fff}
+.seg button:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+.methods{border:1px solid var(--line);border-left:4px solid #c9a227;border-radius:8px;background:#fff;padding:18px 20px}
+.methods ul{margin:.4rem 0 0;padding-left:1.1rem}
+.methods li{margin:.45rem 0}
+.tscroll{overflow-x:auto}
+.srctable{width:100%;border-collapse:collapse;font-size:.88rem;background:#fff}
+.srctable th,.srctable td{border-bottom:1px solid var(--line);padding:.45rem .5rem;text-align:left;vertical-align:top}
+.srctable td.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.srctable th{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--navy2)}
+.lerr{background:#fdecea;border:1px solid #e6b3ad;padding:.6rem .8rem;border-radius:6px}
+#claims-totals li{margin:.3rem 0}
+@media (max-width:640px){.cbox{height:360px}.cbox.short{height:320px}.lchart{padding:12px}.kcard b{font-size:1.5rem}.srctable{font-size:.8rem}}
