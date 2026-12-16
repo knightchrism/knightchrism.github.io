@@ -1,0 +1,182 @@
+---
+layout: null
+permalink: /geospatial/war-update/analysis/drones/
+title: "Drone production – Daily War Update | GeoKnight GIS"
+description: "Drone production in Ukraine and Russia, year by year: FPV, long-range strike and interceptor drones, with official claims, targets, capacity figures, independent estimates and Shahed launch counts kept apart. Source-transparent, by GeoKnight GIS."
+image: /geospatial/war-update/og/war-globe-og.png
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.geoknightgis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'self'; connect-src 'self' https://stats.geoknightgis.com">
+<meta name="theme-color" content="#0b1f3a">
+{% include head-meta.html %}
+<meta property="og:type" content="article">
+<meta name="robots" content="noindex">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<link rel="stylesheet" href="/styles.css?v=20261208cat">
+<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">
+<link rel="stylesheet" href="/geospatial/war-update/analysis/losses/losses.css?v=20261215c"><link rel="stylesheet" href="/geospatial/war-update/analysis/drones/drones.css?v=20261215d">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/integrations.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M10 7H7a4 4 0 1 0 0 8h3M14 7h3a4 4 0 1 1 0 8h-3M8 12h8"/></svg><span class="navdd-txt"><b>Full-Stack Integration</b><span>Connect maps and data to the systems you already use.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main" class="lpage"><section class="band pagehead"><div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="/geospatial/war-update/">Daily War Update</a> <span aria-hidden="true">&rsaquo;</span> <a href="/geospatial/war-update/analysis/">Analysis</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">Drone production</span></nav><h1>Drone production: Ukraine and Russia</h1><p class="lead">How many drones each side says it builds, year by year and, where a source gives it, month by month. Neither government publishes a regular production series, so this page gathers <b>dated statements</b> and keeps them apart by <b>what kind of figure</b> each one is: <b>output or deliveries</b> reported as achieved, <b>targets and plans</b>, <b>capacity</b> (what could be built), and <b>independent estimates</b>. A further series, <b>Shahed-type drones launched per month</b>, is a proxy for Russia&rsquo;s long-range campaign. It counts launches, <b>not</b> production.</p><p class="small muted">Source-transparent: every number names who said it, when, and links to where it was published. Data built <span id="gen"></span> ET. <a href="#methods">Methods &amp; caveats</a> &middot; <a href="#sources">All sources</a></p>
+<p id="loaderr" class="lerr" hidden>The chart data could not be loaded. Try reloading the page.</p>
+</div></section>
+
+<section class="band alt" id="side-by-side"><div class="wrap">
+<h2>Ukraine and Russia side by side, year by year (2022&ndash;2026)</h2>
+<p>Each bar is one published figure, placed on the year it describes and labelled with what it measures. Where officials gave different numbers for the same year, the chart shows each of them rather than picking one. A missing bar means no figure was found, not zero.</p>
+<div class="kcards">
+<div class="kcard"><span class="ktier t2">Ukraine · official</span><b id="k-ua24">&ndash;</b><span>FPV drones assembled in 2024 (Strategic Industries Minister Smetanin)</span><small id="k-ua24-d"></small></div>
+<div class="kcard"><span class="ktier t2">Ukraine · official</span><b id="k-ua25">&ndash;</b><span>FPV drones the Armed Forces were expected to receive in 2025 (Defence Minister Shmyhal)</span><small id="k-ua25-d"></small></div>
+<div class="kcard"><span class="ktier t2">Russia · official</span><b id="k-ru24">&ndash;</b><span>Drones of all types delivered to Russian troops in 2024 (President Putin)</span><small id="k-ru24-d"></small></div>
+<div class="kcard"><span class="ktier t3">Launches · proxy</span><b id="k-launch">&ndash;</b><span>Shahed/Geran-type drones launched at Ukraine in the latest full month</span><small id="k-launch-d"></small></div>
+</div>
+
+<article class="lchart">
+<header><h3>All drones and FPV drones: reported output, deliveries, estimates and targets per year</h3></header>
+<p class="measure"><b>Measures:</b> <span class="swatch ua"></span> Ukraine and <span class="swatch ru"></span> Russia. Solid bars are <b>achieved output or deliveries</b> as stated by officials (tier A). Bars with a dark outline are <b>independent or media estimates</b> (tier B). White bars with a dashed outline are <b>targets, plans or procurement goals</b>. Capacity and annual-rate statements are left off this chart and shown in the next one.</p>
+<div id="c-year" class="cbox tall" role="img" aria-label="Yearly bars 2022 to 2026 of Ukrainian and Russian drone output, deliveries, estimates and targets"></div>
+<p class="small muted">Figures count different things: &ldquo;FPV drones assembled&rdquo;, &ldquo;drones manufactured&rdquo;, &ldquo;drones delivered to the troops&rdquo; and &ldquo;FPV drones received by the Armed Forces&rdquo;. Read each bar&rsquo;s tooltip. No yearly Russian total was found for 2022, 2023, 2025 or 2026; in December 2025 First Deputy PM Manturov said only that Russia produces &ldquo;millions&rdquo;.</p>
+</article>
+
+<article class="lchart">
+<header><h3>Capacity and annual rates, as stated</h3></header>
+<p class="measure"><b>Measures:</b> how many drones a side <b>could</b> make in a year, or the yearly pace it says it has reached. These are not counts of drones built in that year, so they sit in their own chart.</p>
+<div id="c-cap" class="cbox short" role="img" aria-label="Capacity and annual-rate statements for Ukrainian drone production"></div>
+<p class="small muted">No Russian capacity figure for all drones was found. For October 2026, Ukraine&rsquo;s Defence Intelligence estimated Russian output of all UAVs, including strike, reconnaissance and decoy drones, at about 10,000 a month (see the long-range section).</p>
+</article>
+
+<h3 class="vsh">Ukraine vs Russia: headline figures by category</h3>
+<div class="tscroll"><table class="vstable"><thead><tr><th>Category</th><th>Ukraine</th><th>Russia</th></tr></thead><tbody id="vs-rows"></tbody></table></div>
+<p class="small muted">Each cell gives the figure, what kind of figure it is, the date and the source. &ldquo;No figure found&rdquo; means we could not find a published number; it does not mean zero.</p>
+</div></section>
+
+<section class="band" id="fpv"><div class="wrap">
+<h2><span class="ktier t2">Tier A · official</span> <span class="ktier t3">Tier B · independent</span> FPV and short-range drones</h2>
+<p>FPV drones are the small, cheap attack drones that dominate the front line, and they make up most of the totals above. Neither side publishes monthly production. The charts show every dated statement we found, placed on the period it refers to. In the yearly chart, hover or tap a point to see its value and source. <b>Daily or monthly rates</b> are kept apart from <b>yearly totals</b> because they cannot share an axis.</p>
+<article class="lchart">
+<header><h3>Yearly totals, targets and plans</h3></header>
+<div id="c-fpv-year" class="cbox short" role="img" aria-label="Dated yearly figures for FPV and all-drone production, Ukraine and Russia"></div>
+</article>
+<article class="lchart">
+<header><h3>Monthly and daily rates</h3></header>
+<div id="c-fpv-rate" class="cbox short" role="img" aria-label="Dated monthly or daily production and delivery rates for FPV drones"></div>
+<p class="small muted">Rates are not multiplied out into yearly totals on this page. A daily rate is left off this per-month chart: in July 2024 Russian Defence Minister Belousov said about 4,000 FPV drones were delivered to the troops every day (<a href="https://lenta.ru/news/2024/07/30/belousov-ozvuchil-dannye-o-ezhednevnyh-postavkah-fpv-dronov-v-voyska/" rel="noopener" target="_blank">Lenta.ru, citing TASS</a>). Points sit on the period the figure refers to.</p>
+</article>
+</div></section>
+
+<section class="band alt" id="long-range"><div class="wrap">
+<h2>Long-range strike drones and decoys</h2>
+<p>Russia&rsquo;s long-range drones are the Shahed-136, built in Russia as the Geran-2, the jet-powered Geran-3/4/5, and decoys such as the Gerbera and Parodiya. Ukraine&rsquo;s include the Liutyi and Fire Point&rsquo;s FP-1 and FP-2. Most production figures here are <b>monthly rates</b> estimated by Ukraine&rsquo;s Defence Intelligence or by independent researchers (tier B), plus <b>plans</b> for a year. Plans are drawn hollow.</p>
+<article class="lchart">
+<header><h3>Monthly production rates: Russia, and one Ukrainian manufacturer</h3></header>
+<p class="measure"><b>Measures:</b> drones per month. Russia: Geran-2, jet Gerans and decoys. Ukraine: Fire Point&rsquo;s FP-1/FP-2 only, which is not a national total. No national monthly figure for Ukrainian long-range drones was found.</p>
+<div id="c-lr-rate" class="cbox" role="img" aria-label="Monthly production rates of long-range drones and decoys, Russia and Fire Point"></div>
+</article>
+<article class="lchart">
+<header><h3>Yearly plans for long-range drones</h3></header>
+<div id="c-lr-plan" class="cbox short" role="img" aria-label="Yearly plans for long-range drone production, Ukraine and Russia"></div>
+<p class="small muted" id="lr-growth"></p>
+</article>
+</div></section>
+
+<section class="band" id="proxy"><div class="wrap">
+<h2><span class="ktier t3">Tier C · proxy</span> Shahed-type drones launched at Ukraine, per month</h2>
+<p>Ukraine&rsquo;s Air Force reports every day how many Shahed-type drones Russia launched. Summed by month, this shows how Russia&rsquo;s long-range drone campaign grew. It is <b>launches, not production</b>: drones can be stockpiled before launch, some launches are not detected, and from autumn 2024 the Air Force&rsquo;s Shahed-type count includes decoys such as the Gerbera.</p>
+<article class="lchart">
+<header><h3>Launches per month (proxy), September 2022 &ndash; November 2026</h3></header>
+<p class="measure"><b>Measures:</b> Shahed/Geran-type drones reported launched, per month, from the UA AirDefense Tracker (Petro Ivaniuk), which aggregates Air Force daily reports. The line is the Institute for Science and International Security&rsquo;s (ISIS) monthly count from the same Air Force reports, as a cross-check. A lighter bar with a dashed outline and a * is a partial month.</p>
+<div id="c-launch" class="cbox" role="img" aria-label="Monthly Shahed-type drone launches reported by Ukraine's Air Force"></div>
+<p class="small" id="launch-note"></p>
+</article>
+<article class="lchart">
+<header><h3>Launches per year (proxy)</h3></header>
+<div id="c-launch-year" class="cbox short" role="img" aria-label="Yearly totals of Shahed-type drone launches"></div>
+<p class="small muted" id="launch-year-note"></p>
+</article>
+</div></section>
+
+<section class="band alt" id="interceptors"><div class="wrap">
+<h2>Interceptor drones</h2>
+<p>Interceptor drones are built to shoot down other drones. Ukraine scaled them up from 2025 against Shahed attacks; Russia produces interceptors such as the Yolka and Sokol-I against Ukrainian drones.</p>
+<article class="lchart">
+<header><h3>Interceptor drones: output, deliveries, targets and capacity</h3></header>
+<div class="tscroll"><table class="srctable" id="int-table"><thead><tr><th>Date</th><th>Side</th><th>Kind</th><th>Figure</th><th>Who said it</th><th>Source</th></tr></thead><tbody id="int-rows"></tbody></table></div>
+<p class="small muted" id="int-note">Russia has published no count of interceptor drones produced. The only number found is a capability: Ukraine&rsquo;s HUR said in July 2026 that Russia can make up to 60,000 Sokol-I interceptors a month.</p>
+</article>
+</div></section>
+
+<section class="band" id="recon"><div class="wrap">
+<h2>Reconnaissance drones</h2>
+<p>No production figures for reconnaissance drones were found for either side. Russia&rsquo;s Supercam maker said in February 2026 that its production rose about 20% in 2025, and that exact delivery numbers are not public (<a href="https://tass.com/defense/2085023" rel="noopener" target="_blank">TASS</a>). This section stays without numbers until a sourced figure is found.</p>
+</div></section>
+
+<section class="band alt" id="methods"><div class="wrap"><div class="methods">
+<h2>Methods &amp; caveats</h2>
+<ul>
+<li><b>Why the figures diverge: counting definitions.</b> Officials count different things. Some figures are drones <i>produced or assembled</i>, others drones <i>delivered</i> to the army or <i>received</i> by it, and others drones <i>contracted</i> or <i>procured</i>. For Ukraine in 2024, officials gave over 1 million (Shmyhal, &ldquo;manufactured&rdquo;), over 1.5 million FPV (Umerov) and 2.2 million FPV (Smetanin). All are shown.</li>
+<li><b>Capacity versus output.</b> &ldquo;Can produce&rdquo; or &ldquo;production capacity&rdquo; is what factories could build if fully funded and supplied. Ukraine&rsquo;s capacity was put at 4 million for 2024 and 10 million or more a year in 2025&ndash;2026, while reported output was lower. In August 2026 an industry council relayed an estimate that only up to 25% of the defence industry&rsquo;s capacity was under contract (<a href="https://euromaidanpress.com/2026/12/15/ukraine-can-make-well-over-10-million-drones-a-year-ministry-says-but-2027-output-depends-on-funding/" rel="noopener" target="_blank">Euromaidan Press, 15 Dec 2026</a>). Capacity figures are kept in their own chart.</li>
+<li><b>Targets and plans are not results.</b> Plans, such as Ukraine&rsquo;s 7 million drones for 2026 or Russia&rsquo;s 79,000 Shahed-type drones for 2025, are drawn as outlined or hollow markers and never counted as output.</li>
+<li><b>Assembly versus component production.</b> Many &ldquo;produced&rdquo; drones are assembled from imported parts, largely from China. Localisation figures (for example Smetanin&rsquo;s 50% in April 2025) describe components, not the number of finished drones, and are not plotted.</li>
+<li><b>Annual rates are not yearly totals.</b> Zelensky&rsquo;s July 2026 statement that Ukraine is &ldquo;producing ten million drones a year&rdquo; is a pace at that moment. The 2026 total will only be known after the year ends.</li>
+<li><b>Enemy intelligence estimates.</b> Most figures for Russian production come from Ukrainian intelligence (DIU, HUR, SZRU), which has its own perspective and does not publish its methods. They are tier B and labelled.</li>
+<li><b>Launches are not production.</b> The launch series is a proxy for how many long-range drones Russia used. ISIS notes that the Air Force reports the drones it detects, and that decoys are included in Shahed-type counts.</li>
+<li><b>Gaps.</b> Where no figure was found, the page says so and leaves the gap. Nothing is estimated or filled in.</li>
+<li><b>Licences.</b> Numbers are facts, compiled by us from the linked publications. The launch series comes from the UA AirDefense Tracker by Petro Ivaniuk, licensed under the Open Data Commons Attribution License (ODC-By 1.0); we store daily and monthly sums only. The Kaggle copy of the same missile-attack dataset is CC BY-NC-SA 4.0 and is not used. MoD Ukraine content is CC BY 4.0. No third-party images are copied. Chart library: Apache ECharts (Apache-2.0), hosted on this site.</li>
+<li><b>Corrections.</b> Email <a href="mailto:info@geoknightgis.com">info@geoknightgis.com</a>. See also <a href="/geospatial/war-update/methodology.html">how the Daily War Update sources claims</a>.</li>
+</ul></div></div></section>
+
+<section class="band" id="sources"><div class="wrap">
+<h2>All figures and their sources</h2>
+<div class="tscroll"><table class="srctable"><thead><tr><th>Applies to</th><th>Side</th><th>Category</th><th>Kind</th><th>Value</th><th>Tier</th><th>Who said it</th><th>Source</th></tr></thead><tbody id="src-rows"></tbody></table></div>
+<p class="small muted">Launch counts: UA AirDefense Tracker (<a href="https://ua-air-defense-tracker.org/" rel="noopener" target="_blank">ua-air-defense-tracker.org</a>), from Ukrainian Air Force daily reports; ISIS monthly cross-check (<a href="https://isis-online.org/isis-reports/monthly-analysis-of-russian-shahed-136-deployment-against-ukraine-updated" rel="noopener" target="_blank">ISIS, 10 Nov 2026</a>).</p>
+</div></section>
+</main><footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/integrations.html">Full-Stack Integration</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+<script src="/geospatial/war-update/vendor/echarts-5.6.0/echarts.min.js" defer></script>
+<script src="/geospatial/war-update/analysis/drones/drones.js?v=20261215d" defer></script>
+</body>
+</html>
