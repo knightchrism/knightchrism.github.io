@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-15",
+ "as_of": "2026-12-16",
  "title": "Daily War Update - Weapons & Capabilities library",
  "note": "Every spec is a reported claim, attributed to its claimant and source. Values from different claimants are kept side by side.",
  "entries": [
@@ -4527,6 +4527,88 @@
    "last_updated": "2026-12-13",
    "images": [],
    "aliases_case_sensitive": []
+  },
+  {
+   "id": "pantsir",
+   "name": "Pantsir-S1 / SA-22 Greyhound",
+   "aliases": [
+    "Pantsir-S1",
+    "Pantsir S-1",
+    "Pantsir-SM",
+    "Pantsir-S1M",
+    "Pantsyr",
+    "SA-22",
+    "SA-22 Greyhound",
+    "Панцирь",
+    "Панцир"
+   ],
+   "family": "Short-range air defence (gun-missile)",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (KBP Instrument Design Bureau)",
+   "first_combat_use": "reported in service since 2003 (CSIS)",
+   "theaters": [
+    "ukraine",
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "20 (Pantsir-S1), 30 (S1M), 40 (SM)",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Pantsir S-1",
+      "url": "https://missilethreat.csis.org/defsys/pantsir/",
+      "date": "2021-07-06",
+      "accessed": "2026-12-16",
+      "confidence": "medium",
+      "note": "CSIS: missile engagement range by variant"
+     }
+    ],
+    "guidance": [
+     {
+      "value": "Radio-command guided 57E6 missiles plus two 30 mm 2A38M cannons; up to 12 missiles, up to four targets at once",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Pantsir S-1",
+      "url": "https://missilethreat.csis.org/defsys/pantsir/",
+      "date": "2021-07-06",
+      "accessed": "2026-12-16",
+      "confidence": "medium",
+      "note": "CSIS description of the baseline system"
+     }
+    ],
+    "payload": [
+     {
+      "value": "20",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Pantsir S-1",
+      "url": "https://missilethreat.csis.org/defsys/pantsir/",
+      "date": "2021-07-06",
+      "accessed": "2026-12-16",
+      "confidence": "medium",
+      "note": "CSIS: high-explosive fragmentation warhead of the 57E6 missile"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "Russian self-propelled gun-and-missile air-defence system for short-range protection of troops and of longer-range systems such as the S-300/S-400, reported against aircraft, guided munitions and drones. Ukraine's General Staff said on Dec 16, 2026 that the Perm Gunpowder Plant makes engines for Pantsir interceptors.",
+   "notable_uses": [],
+   "last_updated": "2026-12-16",
+   "images": [],
+   "aliases_case_sensitive": [
+    "Pantsir"
+   ]
   }
  ]
 }

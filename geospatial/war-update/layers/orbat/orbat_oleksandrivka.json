@@ -1,8 +1,8 @@
 {
  "id": "oleksandrivka",
  "name": "Oleksandrivka direction (Velyka Novosilka)",
- "as_of": "2026-12-15",
- "newest_allowed": "2026-12-12",
+ "as_of": "2026-12-16",
+ "newest_allowed": "2026-12-13",
  "newest_shown": "2026-12-12",
  "ua_direction": "ua-oleksandrivka",
  "sector_ids": [
@@ -267,7 +267,7 @@
     "date": "2026-10-12",
     "pos": [
      37.17,
-     47.85
+     47.83
     ],
     "depth_km": 30.0,
     "shift_km": 0.0
@@ -366,11 +366,11 @@
     "basis": "mz12-39mrb",
     "date": "2026-10-12",
     "pos": [
-     36.88,
+     36.85,
      47.78
     ],
-    "depth_km": 12.0,
-    "shift_km": 13.2
+    "depth_km": 10.5,
+    "shift_km": 12.5
    },
    "last_reported": "2026-10-12",
    "status": "likely",
@@ -430,11 +430,11 @@
     "basis": "tg-mod_ru-68798-ru-400spar",
     "date": "2026-11-06",
     "pos": [
-     36.82,
-     47.73
+     36.84,
+     47.97
     ],
-    "depth_km": 13.5,
-    "shift_km": 17.7
+    "depth_km": 3.0,
+    "shift_km": 9.1
    },
    "last_reported": "2026-11-06",
    "status": "likely",
@@ -500,11 +500,11 @@
     "basis": "mz12-428mrr",
     "date": "2026-10-12",
     "pos": [
-     36.69,
-     47.75
+     36.64,
+     47.82
     ],
-    "depth_km": 9.0,
-    "shift_km": 17.9
+    "depth_km": 4.5,
+    "shift_km": 14.8
    },
    "last_reported": "2026-10-12",
    "status": "likely",
@@ -546,11 +546,11 @@
     "basis": "mz12-430mrr",
     "date": "2026-10-12",
     "pos": [
-     36.69,
-     47.7
+     36.97,
+     47.98
     ],
-    "depth_km": 15.0,
-    "shift_km": 22.8
+    "depth_km": 12.0,
+    "shift_km": 15.5
    },
    "last_reported": "2026-10-12",
    "status": "likely",
@@ -592,11 +592,11 @@
     "basis": "tg-mod_ru-69519-ru-439mrr",
     "date": "2026-12-01",
     "pos": [
-     36.82,
-     47.94
+     36.95,
+     47.91
     ],
-    "depth_km": 3.0,
-    "shift_km": 5.6
+    "depth_km": 12.0,
+    "shift_km": 10.7
    },
    "last_reported": "2026-12-01",
    "status": "current",
@@ -908,11 +908,11 @@
     "basis": "tg-mod_ru-69285-ru-74smrb",
     "date": "2026-11-24",
     "pos": [
-     36.8,
+     36.78,
      47.83
     ],
-    "depth_km": 4.5,
-    "shift_km": 6.7
+    "depth_km": 3.0,
+    "shift_km": 7.0
    },
    "last_reported": "2026-11-24",
    "status": "current",
@@ -981,11 +981,11 @@
     "basis": "tg-mod_ru-69115-ru-80tr",
     "date": "2026-11-18",
     "pos": [
-     36.96,
-     47.92
+     36.79,
+     47.72
     ],
     "depth_km": 13.5,
-    "shift_km": 11.7
+    "shift_km": 18.9
    },
    "last_reported": "2026-11-18",
    "status": "current",
@@ -1065,7 +1065,7 @@
     "date": "2026-12-03",
     "pos": [
      36.96,
-     47.87
+     47.86
     ],
     "depth_km": 14.0,
     "shift_km": 0.0
@@ -1193,11 +1193,11 @@
     "basis": "gs42921-142mb",
     "date": "2026-11-16",
     "pos": [
-     36.76,
-     48.01
+     36.69,
+     48.07
     ],
-    "depth_km": 3.0,
-    "shift_km": 12.4
+    "depth_km": 10.5,
+    "shift_km": 19.0
    },
    "last_reported": "2026-11-16",
    "status": "current",
@@ -1241,11 +1241,11 @@
     "basis": "gs42982-31ombr",
     "date": "2026-11-23",
     "pos": [
-     36.58,
-     47.96
+     36.74,
+     47.97
     ],
-    "depth_km": 15.0,
-    "shift_km": 13.0
+    "depth_km": 4.5,
+    "shift_km": 7.8
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -1287,11 +1287,11 @@
     "basis": "gs42852-37nib",
     "date": "2026-11-09",
     "pos": [
-     36.65,
-     48.06
+     36.52,
+     47.87
     ],
-    "depth_km": 12.0,
-    "shift_km": 18.7
+    "depth_km": 3.0,
+    "shift_km": 16.0
    },
    "last_reported": "2026-11-09",
    "status": "likely",
@@ -1365,11 +1365,11 @@
     "basis": "but1211-42mb",
     "date": "2026-12-11",
     "pos": [
-     36.59,
-     47.91
+     36.6,
+     47.92
     ],
     "depth_km": 13.5,
-    "shift_km": 10.5
+    "shift_km": 9.9
    },
    "last_reported": "2026-12-11",
    "status": "current",
@@ -1476,11 +1476,11 @@
     "basis": "gs42982-80aab",
     "date": "2026-11-23",
     "pos": [
-     36.59,
-     48.01
+     36.71,
+     48.02
     ],
-    "depth_km": 15.0,
-    "shift_km": 16.0
+    "depth_km": 7.5,
+    "shift_km": 13.4
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -1522,11 +1522,11 @@
     "basis": "tg-mod_ru-69125-ua-80tr",
     "date": "2026-11-18",
     "pos": [
-     36.78,
-     48.06
+     36.42,
+     47.92
     ],
-    "depth_km": 3.0,
-    "shift_km": 18.1
+    "depth_km": 12.0,
+    "shift_km": 23.2
    },
    "last_reported": "2026-11-18",
    "status": "current",
@@ -1609,11 +1609,11 @@
     "basis": "gs43111-95aab",
     "date": "2026-12-07",
     "pos": [
-     36.72,
-     47.95
+     36.59,
+     47.97
     ],
-    "depth_km": 4.5,
-    "shift_km": 5.6
+    "depth_km": 15.0,
+    "shift_km": 13.0
    },
    "last_reported": "2026-12-07",
    "status": "current",

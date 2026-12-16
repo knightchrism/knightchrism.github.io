@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-15",
- "newest_allowed": "2026-12-12",
+ "as_of": "2026-12-16",
+ "newest_allowed": "2026-12-13",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
@@ -18,7 +18,9 @@
     "ua": 3
    },
    "sightings": 8,
-   "held": {},
+   "held": {
+    "ru": 1
+   },
    "sightings_by_side": {
     "ru": 5,
     "ua": 3
@@ -77,13 +79,11 @@
     "ru": 15,
     "ua": 3
    },
-   "sightings": 17,
-   "held": {
-    "ua": 1
-   },
+   "sightings": 18,
+   "held": {},
    "sightings_by_side": {
     "ru": 14,
-    "ua": 3
+    "ua": 4
    },
    "by_family": {
     "ru": {
@@ -91,10 +91,11 @@
      "ua_milblogger_osint": 13
     },
     "ua": {
+     "ua_milblogger_osint": 1,
      "ua_official": 3
     }
    },
-   "newest_shown": "2026-12-07"
+   "newest_shown": "2026-12-13"
   },
   {
    "id": "lyman",
@@ -110,7 +111,9 @@
     "ua": 3
    },
    "sightings": 6,
-   "held": {},
+   "held": {
+    "ru": 1
+   },
    "sightings_by_side": {
     "ru": 2,
     "ua": 4
@@ -199,7 +202,8 @@
    "file": "orbat_kostiantynivka.json",
    "sector_ids": [
     "ru-yug",
-    "ua-kostiantynivka"
+    "ua-kostiantynivka",
+    "ua-pokrovsk"
    ],
    "ua_direction": "ua-kostiantynivka",
    "units": {
@@ -207,7 +211,9 @@
     "ua": 2
    },
    "sightings": 9,
-   "held": {},
+   "held": {
+    "ua": 1
+   },
    "sightings_by_side": {
     "ru": 7,
     "ua": 2
@@ -341,8 +347,8 @@
    },
    "sightings": 13,
    "held": {
-    "ua": 1,
-    "ru": 2
+    "ua": 2,
+    "ru": 3
    },
    "sightings_by_side": {
     "ru": 10,
@@ -396,7 +402,7 @@
   "lon_step": 0.075
  },
  "method": "methodology.html#orbat",
- "sources_total": 141,
+ "sources_total": 142,
  "placement": {
   "band_km": 40.0,
   "gap_km": 2.5,
@@ -432,7 +438,7 @@
   ],
   "units": 148,
   "displaced": 112,
-  "max_shift_km": 42.0,
+  "max_shift_km": 43.3,
   "crowded": [],
   "tight": []
  },

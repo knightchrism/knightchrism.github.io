@@ -1,13 +1,14 @@
 {
  "id": "kostiantynivka",
  "name": "Kostiantynivka direction (Toretsk)",
- "as_of": "2026-12-15",
- "newest_allowed": "2026-12-12",
+ "as_of": "2026-12-16",
+ "newest_allowed": "2026-12-13",
  "newest_shown": "2026-12-02",
  "ua_direction": "ua-kostiantynivka",
  "sector_ids": [
   "ru-yug",
-  "ua-kostiantynivka"
+  "ua-kostiantynivka",
+  "ua-pokrovsk"
  ],
  "roots": {
   "ru": [
@@ -139,7 +140,7 @@
     "basis": "mz07-3ac",
     "date": "2026-11-07",
     "pos": [
-     37.64,
+     37.63,
      48.3
     ],
     "depth_km": 22.0,
@@ -213,7 +214,7 @@
     "basis": "tg-mod_ru-68810-ru-77mrr",
     "date": "2026-11-06",
     "pos": [
-     37.57,
+     37.56,
      48.46
     ],
     "depth_km": 3.0,
@@ -268,7 +269,7 @@
     "basis": "isw1202-84mrd",
     "date": "2026-12-02",
     "pos": [
-     37.61,
+     37.6,
      48.37
     ],
     "depth_km": 14.0,
@@ -424,7 +425,9 @@
    "ua_official": 2
   }
  },
- "held": {},
+ "held": {
+  "ua": 1
+ },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."

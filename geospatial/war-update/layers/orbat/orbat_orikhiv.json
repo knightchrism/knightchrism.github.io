@@ -1,8 +1,8 @@
 {
  "id": "orikhiv",
  "name": "Orikhiv direction (Zaporizhzhia)",
- "as_of": "2026-12-15",
- "newest_allowed": "2026-12-12",
+ "as_of": "2026-12-16",
+ "newest_allowed": "2026-12-13",
  "newest_shown": "2026-12-12",
  "ua_direction": "ua-orikhiv",
  "sector_ids": [
@@ -66,11 +66,11 @@
     "basis": "mod1211-1198",
     "date": "2026-12-11",
     "pos": [
-     35.64,
+     35.66,
      47.44
     ],
     "depth_km": 9.0,
-    "shift_km": 6.6
+    "shift_km": 5.6
    },
    "last_reported": "2026-12-11",
    "status": "current",
@@ -107,18 +107,18 @@
    "map": {
     "anchor": [
      35.475,
-     47.5
+     47.55
     ],
     "precision": "axis",
     "area": "Orikhiv direction (Zaporizhzhia)",
     "basis": "isw1212-1434",
     "date": "2026-12-12",
     "pos": [
-     35.47,
-     47.39
+     35.46,
+     47.4
     ],
     "depth_km": 15.0,
-    "shift_km": 11.1
+    "shift_km": 13.3
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -202,11 +202,11 @@
     "basis": "tg-mod_ru-68404-ru-328aar",
     "date": "2026-10-21",
     "pos": [
-     35.18,
+     35.28,
      47.52
     ],
-    "depth_km": 7.5,
-    "shift_km": 4.5
+    "depth_km": 3.0,
+    "shift_km": 12.7
    },
    "last_reported": "2026-10-21",
    "status": "likely",
@@ -265,18 +265,18 @@
    "map": {
     "anchor": [
      35.475,
-     47.5
+     47.55
     ],
     "precision": "axis",
     "area": "Orikhiv direction (Zaporizhzhia)",
     "basis": "tg-voin_d-22121-ru-36smrb",
     "date": "2026-11-20",
     "pos": [
-     35.47,
-     47.44
+     35.44,
+     47.45
     ],
-    "depth_km": 9.0,
-    "shift_km": 5.5
+    "depth_km": 10.5,
+    "shift_km": 7.9
    },
    "last_reported": "2026-11-20",
    "status": "current",
@@ -329,11 +329,11 @@
     "basis": "mod1210-38",
     "date": "2026-12-10",
     "pos": [
-     35.64,
+     35.65,
      47.49
     ],
-    "depth_km": 4.5,
-    "shift_km": 1.1
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-12-10",
    "status": "current",
@@ -393,7 +393,7 @@
    "map": {
     "anchor": [
      35.475,
-     47.5
+     47.55
     ],
     "precision": "axis",
     "area": "Orikhiv direction (Zaporizhzhia)",
@@ -401,10 +401,10 @@
     "date": "2026-12-12",
     "pos": [
      35.31,
-     47.5
+     47.46
     ],
-    "depth_km": 3.0,
-    "shift_km": 12.0
+    "depth_km": 7.5,
+    "shift_km": 13.0
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -441,18 +441,18 @@
    "map": {
     "anchor": [
      35.475,
-     47.5
+     47.55
     ],
     "precision": "axis",
     "area": "Orikhiv direction (Zaporizhzhia)",
     "basis": "mod1212-50usb",
     "date": "2026-12-12",
     "pos": [
-     35.47,
-     47.49
+     35.45,
+     47.5
     ],
-    "depth_km": 3.0,
-    "shift_km": 0.0
+    "depth_km": 4.5,
+    "shift_km": 2.3
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -489,18 +489,18 @@
    "map": {
     "anchor": [
      35.475,
-     47.5
+     47.55
     ],
     "precision": "axis",
     "area": "Orikhiv direction (Zaporizhzhia)",
     "basis": "isw1212-78",
     "date": "2026-12-12",
     "pos": [
-     35.28,
-     47.45
+     35.29,
+     47.4
     ],
-    "depth_km": 9.0,
-    "shift_km": 14.8
+    "depth_km": 13.5,
+    "shift_km": 18.3
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -634,11 +634,11 @@
     "basis": "gs43050-128asb",
     "date": "2026-12-02",
     "pos": [
-     35.4,
-     47.56
+     35.42,
+     47.58
     ],
     "depth_km": 4.5,
-    "shift_km": 1.1
+    "shift_km": 1.3
    },
    "last_reported": "2026-12-02",
    "status": "current",
@@ -673,18 +673,18 @@
    "map": {
     "anchor": [
      35.475,
-     47.5
+     47.55
     ],
     "precision": "axis",
     "area": "Orikhiv direction (Zaporizhzhia)",
     "basis": "gs42982-412uasb",
     "date": "2026-11-23",
     "pos": [
-     35.46,
-     47.62
+     35.49,
+     47.64
     ],
     "depth_km": 10.5,
-    "shift_km": 7.7
+    "shift_km": 7.9
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -737,8 +737,8 @@
   }
  },
  "held": {
-  "ua": 1,
-  "ru": 2
+  "ua": 2,
+  "ru": 3
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",

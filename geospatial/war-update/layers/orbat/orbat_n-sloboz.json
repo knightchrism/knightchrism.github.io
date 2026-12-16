@@ -1,8 +1,8 @@
 {
  "id": "n-sloboz",
  "name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
- "as_of": "2026-12-15",
- "newest_allowed": "2026-12-12",
+ "as_of": "2026-12-16",
+ "newest_allowed": "2026-12-13",
  "newest_shown": "2026-12-07",
  "ua_direction": "ua-n-sloboz",
  "sector_ids": [
@@ -211,7 +211,7 @@
     "date": "2026-11-10",
     "pos": [
      35.44,
-     51.33
+     51.34
     ],
     "depth_km": 36.0,
     "shift_km": 0.0
@@ -388,7 +388,9 @@
    "ua_official": 3
   }
  },
- "held": {},
+ "held": {
+  "ru": 1
+ },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."

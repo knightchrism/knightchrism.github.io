@@ -1,8 +1,8 @@
 {
  "id": "kramatorsk",
  "name": "Kramatorsk direction (Chasiv Yar)",
- "as_of": "2026-12-15",
- "newest_allowed": "2026-12-12",
+ "as_of": "2026-12-16",
+ "newest_allowed": "2026-12-13",
  "newest_shown": "2026-12-11",
  "ua_direction": "ua-kramatorsk",
  "sector_ids": [
@@ -55,7 +55,7 @@
     "basis": "mz07-17tr",
     "date": "2026-11-07",
     "pos": [
-     37.8,
+     37.79,
      48.6
     ],
     "depth_km": 3.0,
@@ -120,7 +120,7 @@
     "basis": "mz07-24mrr",
     "date": "2026-11-07",
     "pos": [
-     37.77,
+     37.76,
      48.55
     ],
     "depth_km": 7.5,
@@ -166,11 +166,11 @@
     "basis": "mz07-26mrr",
     "date": "2026-11-07",
     "pos": [
-     37.93,
-     48.61
+     37.8,
+     48.48
     ],
-    "depth_km": 12.0,
-    "shift_km": 9.7
+    "depth_km": 15.0,
+    "shift_km": 13.3
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -212,11 +212,11 @@
     "basis": "mz07-28mrr",
     "date": "2026-11-07",
     "pos": [
-     37.76,
-     48.5
+     37.93,
+     48.61
     ],
     "depth_km": 12.0,
-    "shift_km": 11.5
+    "shift_km": 10.5
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -258,11 +258,11 @@
     "basis": "tg-dva_ma-101582-ru-33mrr",
     "date": "2026-11-05",
     "pos": [
-     38.07,
-     48.6
+     38.06,
+     48.59
     ],
     "depth_km": 22.0,
-    "shift_km": 19.1
+    "shift_km": 18.8
    },
    "last_reported": "2026-11-05",
    "status": "likely",
@@ -464,7 +464,7 @@
     "basis": "mz07-81spar",
     "date": "2026-11-07",
     "pos": [
-     37.98,
+     37.97,
      48.48
     ],
     "depth_km": 22.0,
