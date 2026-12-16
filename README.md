@@ -15,7 +15,7 @@ Quoted before work begins. GeoKnight GIS keeps its code; the client receives the
 | Service | Quote |
 |---|---|
 | Custom maps & dashboards | By project |
-| Data preparation & automation | By project. Integrations with existing systems are quoted with this work. |
+| Data preparation & automation | By project. |
 | Managed hosting & maintenance | Custom quote, based on scope |
 
 ## Work samples

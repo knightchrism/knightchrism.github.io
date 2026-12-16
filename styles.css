@@ -1216,3 +1216,19 @@ a.btn-call:hover {
 @media (max-width:759.98px){
   .blog-list{grid-template-columns:1fr}
 }
+
+/* Five solution cards: 3 on top, 2 centered below (desktop/tablet) */
+@media (min-width:701px){
+.sol-grid-5up{grid-template-columns:repeat(6,1fr)}
+.sol-grid-5up>*{grid-column:span 2}
+.sol-grid-5up>:nth-child(4){grid-column:2/span 2}
+}
+/* Five offering cards on About: 3 on top, 2 centered below */
+@media (min-width:901px){
+.grid3.grid-5up{grid-template-columns:repeat(6,1fr)}
+.grid3.grid-5up>*{grid-column:span 2}
+.grid3.grid-5up>:nth-child(4){grid-column:2/span 2}
+}
+@media (min-width:641px) and (max-width:900px){
+.grid3.grid-5up>:nth-child(5){grid-column:1/-1;justify-self:center;width:calc(50% - 10px)}
+}
