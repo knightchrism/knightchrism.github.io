@@ -1,0 +1,160 @@
+---
+layout: null
+permalink: /geospatial/war-update/analysis/losses/
+title: "Manpower losses – Daily War Update | GeoKnight GIS"
+description: "Russian and Ukrainian military personnel losses, month by month, with every number labelled by evidence type: named confirmed deaths, official claims, own-side statements and independent estimates. Source-transparent, by GeoKnight GIS."
+image: /geospatial/war-update/og/war-globe-og.png
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.geoknightgis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'self'; connect-src 'self' https://stats.geoknightgis.com">
+<meta name="theme-color" content="#0b1f3a">
+{% include head-meta.html %}
+<meta property="og:type" content="article">
+<meta name="robots" content="noindex">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<link rel="stylesheet" href="/styles.css?v=20261208cat">
+<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">
+<link rel="stylesheet" href="/geospatial/war-update/analysis/losses/losses.css?v=20261215c">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/integrations.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M10 7H7a4 4 0 1 0 0 8h3M14 7h3a4 4 0 1 1 0 8h-3M8 12h8"/></svg><span class="navdd-txt"><b>Full-Stack Integration</b><span>Connect maps and data to the systems you already use.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main" class="lpage"><section class="band pagehead"><div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="/geospatial/war-update/">Daily War Update</a> <span aria-hidden="true">&rsaquo;</span> <a href="/geospatial/war-update/analysis/">Analysis</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">Manpower losses</span></nav><h1>Manpower losses: Russia and Ukraine</h1><p class="lead">Personnel losses on both sides, month by month, split by <b>what kind of evidence</b> each number is. Named, confirmed deaths are minimums. Each side&rsquo;s figures for the <i>other</i> side are unverified claims, so they get their own charts and never share an axis with confirmed counts. <b>Killed</b> and <b>casualties</b> (killed + wounded, sometimes + missing or captured) are kept apart everywhere.</p><p class="small muted">Source-transparent: every number links to where it was published. Data built <span id="gen"></span> ET. <a href="#methods">Methods &amp; caveats</a> &middot; <a href="#sources">All sources</a></p>
+<p id="loaderr" class="lerr" hidden>The chart data could not be loaded. Try reloading the page.</p>
+</div></section>
+
+<section class="band alt" id="side-by-side"><div class="wrap">
+<h2><span class="ktier t2">Claims · unverified</span> Ukraine and Russia side by side, month by month (2026)</h2>
+<article class="lchart">
+<header><h3>What each side claims it inflicted on the other, per month</h3></header>
+<p class="measure"><b>Measures:</b> <span class="swatch ru"></span> Russian casualties <b>as claimed by Ukraine&rsquo;s General Staff</b> and <span class="swatch ua"></span> Ukrainian casualties <b>as claimed by Russia&rsquo;s Ministry of Defence</b>. Both are each side&rsquo;s claims about the <i>enemy</i>, killed and wounded combined, and neither is verified.</p>
+<div id="c-sbs" class="cbox" role="img" aria-label="Grouped monthly bars for 2026: Russian casualties claimed by Ukraine's General Staff next to Ukrainian casualties claimed by Russia's Defence Ministry"></div>
+<p class="small">These figures come from opposing militaries using different, unpublished methods, so the two bars are not directly comparable, and neither is a count of deaths. General Staff months are the change in its running total. MoD months add up the weekly claims that end in that month. Missing weeks are left out, never filled with zeros or estimates.</p>
+<p class="small muted" id="sbs-partial"></p>
+</article>
+<h3 class="vsh">Ukraine vs Russia: dated figures (killed unless marked)</h3>
+<div class="tscroll"><table class="vstable"><thead><tr><th>Figure</th><th>Ukraine</th><th>Russia</th></tr></thead><tbody id="vs-rows"></tbody></table></div>
+<p class="small muted">Russia has published no total for its own dead since September 2022 (5,937). Details and more estimates are below.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="kcards">
+<div class="kcard"><span class="ktier t1">Named dead · floor</span><b id="k-mz">–</b><span>Russian soldiers named as killed (Mediazona + BBC Russian)</span><small id="k-mz-d"></small></div>
+<div class="kcard"><span class="ktier t1">Named dead · floor</span><b id="k-ul">–</b><span>Ukrainian soldiers named as killed (UALosses)</span><small id="k-ul-d"></small></div>
+<div class="kcard"><span class="ktier t2">Claim · unverified</span><b id="k-gs">–</b><span>Russian casualties claimed by Ukraine&rsquo;s General Staff (cumulative)</span><small id="k-gs-d"></small></div>
+<div class="kcard"><span class="ktier t2">Claim · unverified</span><b id="k-mod">–</b><span>Ukrainian casualties claimed by Russia&rsquo;s MoD (latest week)</span><small id="k-mod-d"></small></div>
+</div>
+<p class="small muted">These four numbers measure different things and are not comparable with each other. Read the label on each one.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2><span class="ktier t2">Tier 2</span> Each side&rsquo;s claims about the other side</h2>
+<p>Official figures each government publishes about its enemy&rsquo;s losses. Neither side explains its method, and neither can be checked independently. They are shown as reported, with a link to the report, and are <b>not</b> evidence of how many people were actually killed.</p>
+
+<article class="lchart">
+<header><h3>Ukraine&rsquo;s General Staff claim: Russian casualties per month</h3>
+<div class="seg" data-seg="gs" role="group" aria-label="General Staff view"><button type="button" class="on" aria-pressed="true" data-mode="monthly">Monthly</button><button type="button" aria-pressed="false" data-mode="cumulative">Cumulative</button><button type="button" aria-pressed="false" data-mode="rolling">7-day average</button></div></header>
+<p class="measure"><b>Measures:</b> Russian personnel &ldquo;losses&rdquo; as the General Staff reports them every morning. This is a <b>casualty</b> figure (killed + wounded, the General Staff does not split them), not deaths. Monthly bar = change in the running total over the month.</p>
+<div id="c-gs" class="cbox" role="img" aria-label="Bar chart of the Ukrainian General Staff's claimed Russian casualties per month since February 2022"></div>
+<p class="small"><span id="gs-latest"></span> <a id="gs-src" hidden rel="noopener" target="_blank">Today&rsquo;s General Staff post</a>. * = partial month (lighter bar with dashed outline), including the current month.</p>
+</article>
+
+<article class="lchart">
+<header><h3>Russia&rsquo;s Defence Ministry claim: Ukrainian casualties per month</h3>
+<div class="seg" data-seg="mod" role="group" aria-label="MoD view"><button type="button" class="on" aria-pressed="true" data-mode="monthly">Monthly</button><button type="button" aria-pressed="false" data-mode="weekly">Weekly</button></div></header>
+<p class="measure"><b>Measures:</b> the MoD&rsquo;s weekly claim of Ukrainian losses &ldquo;killed and wounded&rdquo;, summed for the weeks that end in each month (weeks run Saturday to Friday). Months with a missing weekly report are marked partial; a gap is not a zero. Shown for 2026 so far.</p>
+<div id="c-mod" class="cbox" role="img" aria-label="Bar chart of the Russian Defence Ministry's claimed Ukrainian casualties per month in 2026"></div>
+<p class="small"><span id="mod-latest"></span> <a id="mod-src" hidden rel="noopener" target="_blank">Latest weekly report (via AiF)</a>. * = partial month.</p>
+<p class="small"><b>Occasional Russian totals</b> (dated, not monthly):</p><ul id="claims-totals" class="small"></ul>
+</article>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2><span class="ktier t1">Tier 1</span> Confirmed named deaths (floors)</h2>
+<p>Volunteer and newsroom projects that list soldiers by name from obituaries, local reports, relatives&rsquo; posts and cemeteries. Every entry is a real, identified person, so these are the most solid numbers here. They are also <b>minimums</b>: many deaths are never reported publicly. These projects publish totals now and then, not monthly, so they are shown as <b>dated points</b>. The gap between two points is a change in what has been found, not a count of deaths in that period.</p>
+<article class="lchart">
+<header><h3>Named military dead, with the Russian statistical estimate</h3></header>
+<p class="measure"><b>Measures:</b> <b>killed</b> only. Diamonds are Mediazona/Meduza&rsquo;s estimate of all Russian military deaths from Russian civil-registry records; the bar spans registered deaths (490,000) to their estimate including missing men (about 720,000 or more).</p>
+<div id="c-floor" class="cbox" role="img" aria-label="Dated points: Russian and Ukrainian named military dead, and the Mediazona/Meduza estimate range"></div>
+</article>
+</div></section>
+
+<section class="band alt"><div class="wrap">
+<h2><span class="ktier t3">Tiers 3 &amp; 4</span> Own-side statements and independent estimates</h2>
+<p>Governments rarely state their own losses. Squares are those rare official statements about a side&rsquo;s <i>own</i> dead. Triangles are estimates by Western governments and think tanks, often given as rounded totals or ranges (error bars). Methods are not public, so treat these as informed estimates.</p>
+<article class="lchart">
+<header><h3>Killed (deaths only)</h3></header>
+<div id="c-killed" class="cbox" role="img" aria-label="Dated points: statements and estimates of soldiers killed, both sides"></div>
+</article>
+<article class="lchart">
+<header><h3>Casualties (killed + wounded, some include missing)</h3></header>
+<p class="measure">A casualty total is always larger than a death total. These are never mixed with the killed chart above.</p>
+<div id="c-cas" class="cbox short" role="img" aria-label="Dated points: estimates of total casualties, both sides"></div>
+</article>
+</div></section>
+
+<section class="band" id="methods"><div class="wrap"><div class="methods">
+<h2>Methods &amp; caveats</h2>
+<ul>
+<li><b>Why the numbers differ so much.</b> They measure different things: names found in public records (floors), statistical estimates, rounded intelligence estimates, and figures one side publishes about the other. Killed and casualties differ by a factor of three or more.</li>
+<li><b>Floors undercount.</b> Mediazona and UALosses only count deaths someone reported publicly. Reporting is patchy in big cities and occupied or front-line areas, and the most recent months always fill in later. UALosses lists missing soldiers and prisoners separately; they are not added to its killed total here.</li>
+<li><b>Claims are unverified.</b> Ukraine&rsquo;s General Staff and Russia&rsquo;s MoD both publish figures for the other side&rsquo;s losses without methods. Wartime governments have reasons to inflate enemy losses. We chart them because they are what each side says, and we label them as claims.</li>
+<li><b>Monthly values.</b> General Staff months are the change in its running total between month ends; the first bar (Feb 2022) covers 24&ndash;28 Feb. MoD months add up the weekly claims whose week ends in that month. Months not fully covered, including the current one, are marked partial. Where a source only gives occasional totals we show dated points and do not make up monthly numbers.</li>
+<li><b>Dates.</b> Points sit on the date the figure applies to; the tooltip also shows the publication date when it differs.</li>
+<li><b>Licences.</b> Numbers are facts, and we compiled them ourselves from the linked publications. We do not copy or rehost any third-party database or image. Mediazona material is CC BY-SA 4.0; Kremlin.ru is CC BY 4.0; UK government material is under the Open Government Licence v3.0. Chart library: Apache ECharts (Apache-2.0), hosted on this site.</li>
+<li><b>Corrections.</b> Email <a href="mailto:info@geoknightgis.com">info@geoknightgis.com</a>. See also <a href="/geospatial/war-update/methodology.html">how the Daily War Update sources claims</a>.</li>
+</ul></div></div></section>
+
+<section class="band alt" id="sources"><div class="wrap">
+<h2>All sources for the dated points</h2>
+<div class="tscroll"><table class="srctable"><thead><tr><th>Date</th><th>Losses of</th><th>Measures</th><th>Value</th><th>Type</th><th>Source</th></tr></thead><tbody id="src-rows"></tbody></table></div>
+<p class="small muted">General Staff daily figures are read from the russianwarship.rip API, which links each day to the official General Staff post. Weekly Russian MoD figures are read from Argumenty i Fakty&rsquo;s weekly reports of the MoD summary.</p>
+</div></section>
+</main><footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/integrations.html">Full-Stack Integration</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+<script src="/geospatial/war-update/vendor/echarts-5.6.0/echarts.min.js" defer></script>
+<script src="/geospatial/war-update/analysis/losses/losses.js?v=20261215c" defer></script>
+</body>
+</html>
