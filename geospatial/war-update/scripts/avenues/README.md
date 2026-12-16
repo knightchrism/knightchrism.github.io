@@ -33,3 +33,4 @@ Page: `analysis/avenues-orikhiv/a2/` (data `a2/data/a2.json`, images `a2/img/`).
 3. `fetch_a2_tci.py OUT.npy ITEM_IDS...`: Sentinel-2 true-colour basemap, 40 m.
 4. GLO-30 (dem40.npy, tiles N47E034 + N47E035), OSM place nodes (places.json, Overpass) and the AMS NL 36-3 scan (ams_nl36-3.jpg, UT Austin PCL) go in the cache.
 5. `build_a2.py --cache CACHE --site SITE --evidence a2_evidence.json` writes everything. Terrain analysis only; no unit positions.
+6. build_a2_reported.py --evidence ../research/a2_evidence.json --site SITE adds the reported-activity markers (reported block in a2/data/a2.json).

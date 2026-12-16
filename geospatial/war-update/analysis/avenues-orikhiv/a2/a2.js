@@ -33,9 +33,28 @@ Promise.all([J("data/a2.json"),J("data/bed.geojson"),J("data/rings.geojson")]).t
   buildMap(R[1],R[2]); vegChart(); waterChart(); calendar(); scoreChart(); monthChart(); tables();
 }).catch(function(e){console.error(e);var el=document.getElementById("loaderr");if(el)el.hidden=false;});
 
+
+function iconSVG(type,conf,id){
+  var fill={official:"#1b5e20",social:"#1565c0",news:"#ef6c00",analyst:"#6a1b9a"}[type]||"#555";
+  var st={"c-high":'stroke="#ffffff" stroke-width="2.5"',"c-med":'stroke="#ffffff" stroke-width="2" stroke-dasharray="4 2"',"c-claim":'stroke="#ffeb3b" stroke-width="2.5" stroke-dasharray="2 2"'}[conf]||'stroke="#fff" stroke-width="2"';
+  var glyph={
+    official:'<path d="M15 6.5l6 2.2v4.6c0 4-2.6 7.3-6 8.7-3.4-1.4-6-4.7-6-8.7V8.7z" fill="#fff"/><rect x="13" y="11" width="4" height="3" rx="1" fill="'+fill+'"/>',
+    social:'<path d="M8 9.5h14a1.5 1.5 0 0 1 1.5 1.5v6a1.5 1.5 0 0 1-1.5 1.5h-7l-4 3.2v-3.2H8A1.5 1.5 0 0 1 6.5 17v-6A1.5 1.5 0 0 1 8 9.5z" fill="#fff"/>',
+    news:'<rect x="8" y="8.5" width="14" height="13" rx="1" fill="#fff"/><rect x="10" y="10.5" width="6" height="4" fill="'+fill+'"/><rect x="17.5" y="10.5" width="2.8" height="1.2" fill="'+fill+'"/><rect x="17.5" y="13" width="2.8" height="1.2" fill="'+fill+'"/><rect x="10" y="16.2" width="10.3" height="1.2" fill="'+fill+'"/><rect x="10" y="18.6" width="10.3" height="1.2" fill="'+fill+'"/>',
+    analyst:'<path d="M15 6.5l8.5 8.5-8.5 8.5-8.5-8.5z" fill="#fff"/><text x="15" y="18.6" text-anchor="middle" font-size="10" font-weight="700" fill="'+fill+'">?</text>'}[type]||"";
+  return '<svg class="rep-svg '+conf+'" viewBox="0 0 30 30" width="30" height="30" aria-hidden="true" focusable="false"><circle cx="15" cy="15" r="13" fill="'+fill+'" '+st+'/>'+glyph+"</svg>";
+}
+function popupHTML(it){
+  return '<div class="repop"><b>'+esc(it.id)+" · "+esc(fmtDate(it.date))+'</b><br><span class="reptype t-'+esc(it.type)+'">'+esc(it.type_label)+"</span>"+
+    "<p>"+esc(it.summary)+"</p>"+
+    "<small><b>Placed at:</b> "+esc(it.anchor_name)+" · dashed ring ≈ "+it.ring_km+" km (approximate area, not an event location)</small><br>"+
+    "<small><b>Confidence:</b> "+esc(it.conf_label)+"; source opened and quote checked</small><br>"+
+    '<a href="'+esc(it.url)+'" rel="noopener" target="_blank">Original source: '+esc(it.publisher)+"</a>"+(it.alt_url?' · <a href="'+esc(it.alt_url)+'" rel="noopener" target="_blank">alt.</a>':"")+
+    (it.basis==="a2_evidence"?' · <a href="#ev-'+esc(it.id)+'">table</a>':"")+"</div>";
+}
 function buildMap(bed,rings){
   var a=D.meta.aoi, bb=L.latLngBounds([a.S,a.W],[a.N,a.E]);
-  MAP=L.map("a2map",{zoomSnap:0.25,minZoom:9,maxZoom:14,maxBounds:bb.pad(0.15),attributionControl:true,scrollWheelZoom:!narrow()});
+  MAP=L.map("a2map",{zoomSnap:0.25,minZoom:9,maxZoom:14,attributionControl:true,scrollWheelZoom:!narrow()});
   MAP.attributionControl.setPrefix('<a href="https://leafletjs.com" rel="noopener" target="_blank">Leaflet</a>');
   MAP.fitBounds(bb);
   var base={terrain:L.imageOverlay("img/base_terrain.jpg",bb,{attribution:"Copernicus DEM GLO-30"}),s2:L.imageOverlay("img/base_s2_2026-08.jpg",bb,{attribution:"Contains modified Copernicus Sentinel data 2026"})};
@@ -59,11 +78,37 @@ function buildMap(bed,rings){
   LY.cross=L.layerGroup(cx);
   LY.ev=L.layerGroup(D.evidence.places.map(function(p){return L.circleMarker([p.lonlat[1],p.lonlat[0]],{radius:7,color:"#111",weight:1.5,fillColor:C.gold,fillOpacity:.95})
     .bindPopup("<b>"+esc(p.name)+"</b><br>Named in "+p.items.map(function(i){return '<a href="#ev-'+i+'">'+i+"</a>";}).join(", ")+"<br><small>Place named in the source text. No source gives coordinates, so nothing here is a geolocated event.</small>");}));
+  // reported activity: one marker per evidence item, placed at the village/area it names (approximate; dashed ring)
+  var REP=D.reported||{items:[]};
+  var ringsG=[], marksG=[];
+  // symbols are drawn with a fixed pixel offset around the named place so they never overlap at any zoom; the ring stays on the place
+  var grp={};REP.items.forEach(function(it){(grp[it.anchor_name]=grp[it.anchor_name]||[]).push(it);});
+  var OFF={};Object.keys(grp).forEach(function(g){var n=grp[g].length;grp[g].forEach(function(it,k){if(n<2){OFF[it.id]=[0,0];return;}var a=(90-360*k/n)*Math.PI/180,R=n<=4?26:34;OFF[it.id]=[Math.round(R*Math.cos(a)),Math.round(-R*Math.sin(a))];});});
+  var leaders=[];
+  function drawLeaders(){leaders.forEach(function(l){MAP.removeLayer(l);});leaders=[];if(!MAP.hasLayer(LY.reported))return;
+    REP.items.forEach(function(it){var o=OFF[it.id];if(!o[0]&&!o[1])return;var p0=MAP.latLngToLayerPoint([it.anchor_lonlat[1],it.anchor_lonlat[0]]);var p1=L.point(p0.x+o[0],p0.y+o[1]);
+      leaders.push(L.polyline([p0,p1].map(function(q){return MAP.layerPointToLatLng(q);}),{color:"#263238",weight:1.2,opacity:.8,interactive:false}).addTo(MAP));});}
+  REP.items.forEach(function(it){
+    var ll=[it.anchor_lonlat[1],it.anchor_lonlat[0]], o=OFF[it.id];
+    ringsG.push(L.circle(ll,{radius:it.ring_km*1000,color:"#263238",weight:1.6,dashArray:"6 5",opacity:.85,fill:true,fillColor:"#263238",fillOpacity:.05,interactive:false,className:"rep-ring "+it.conf_class}));
+    var m=L.marker(ll,{icon:L.divIcon({className:"rep-ico",html:iconSVG(it.type,it.conf_class,it.id),iconSize:[30,30],iconAnchor:[15-o[0],15-o[1]],popupAnchor:[o[0],o[1]-14]}),title:it.id+" · "+it.type_label,alt:it.id+" "+it.type_label,keyboard:true,riseOnHover:true,zIndexOffset:500});
+    m.bindPopup(popupHTML(it),{maxHeight:narrow()?190:300,maxWidth:narrow()?240:320,minWidth:narrow()?210:260,autoPanPaddingTopLeft:[8,8],autoPanPaddingBottomRight:[16,8]});
+    m.bindTooltip(esc(it.id)+" · "+esc(fmtDate(it.date)),{direction:"top",offset:[0,-14]});
+    m.on("add",function(){var el=m.getElement();if(el){el.setAttribute("data-rep",it.id);el.setAttribute("aria-label",it.id+" "+it.type_label);}});
+    marksG.push(m);
+  });
+  LY.reported=L.layerGroup(ringsG.concat(marksG));
+  MAP.on("zoomend moveend",drawLeaders); LY.reported.on("add remove",function(){setTimeout(drawLeaders,0);});
+  LY.repleg=L.control({position:"bottomleft"});
+  LY.repleg.onAdd=function(){var d=L.DomUtil.create("div","repleg");d.setAttribute("aria-label","Reported activity legend");
+    d.innerHTML='<b>Reported activity</b>'+[["official","Official (HUR)"],["social","Social media (X, Telegram)"],["news","News report"],["analyst","Analyst / claim only"]].map(function(t){return '<span><i class="lgico">'+iconSVG(t[0],"c-med","")+"</i>"+t[1]+"</span>";}).join("")+
+      '<span class="conf"><i class="sw c-high"></i>official statement</span><span class="conf"><i class="sw c-med"></i>media / OSINT</span><span class="conf"><i class="sw c-claim"></i>analyst / claim</span><small>Dashed ring = approximate area, not an event location</small>';
+    L.DomEvent.disableClickPropagation(d);return d;};
   LY.front=L.layerGroup([L.geoJSON(D.front,{style:{color:"#111",weight:4}}),L.geoJSON(D.front,{style:{color:"#ffd400",weight:2,dashArray:"6 4"}})]);
-  var on=["veg","bed","route","cross","ev","front"];
+  var on=["veg","bed","route","cross","reported","repleg","front"];
   on.forEach(function(k){LY[k].addTo(MAP);});
-  document.querySelectorAll("#a2layers input[data-l]").forEach(function(cb){cb.addEventListener("change",function(){var l=LY[cb.getAttribute("data-l")];if(!l)return;if(cb.checked)l.addTo(MAP);else MAP.removeLayer(l);order();});});
-  function order(){["route","cross","ev","front"].forEach(function(k){if(MAP.hasLayer(LY[k])){MAP.removeLayer(LY[k]);LY[k].addTo(MAP);}});}
+  document.querySelectorAll("#a2layers input[data-l]").forEach(function(cb){cb.addEventListener("change",function(){var l=LY[cb.getAttribute("data-l")];if(!l)return;if(cb.checked)l.addTo(MAP);else MAP.removeLayer(l);if(cb.getAttribute("data-l")==="reported"){if(cb.checked)LY.repleg.addTo(MAP);else MAP.removeControl(LY.repleg);}order();});});
+  function order(){["route","cross","ev","reported","front"].forEach(function(k){if(MAP.hasLayer(LY[k])){MAP.removeLayer(LY[k]);LY[k].addTo(MAP);}});}
   document.querySelectorAll("[data-base]").forEach(function(b){b.addEventListener("click",function(){var k=b.getAttribute("data-base");Object.keys(base).forEach(function(x){MAP.removeLayer(base[x]);});base[k].addTo(MAP);base[k].bringToBack();document.querySelectorAll("[data-base]").forEach(function(o){o.classList.toggle("on",o===b);});});});
   var vs=document.getElementById("vegdate");
   if(vs){vs.innerHTML=D.vegetation.series.map(function(r){return '<button type="button" data-veg="'+r.key+'"'+(r.key==="2026-08"?' class="on"':"")+">"+esc(r.label.replace(/ \(.*\)/,""))+"</button>";}).join("");

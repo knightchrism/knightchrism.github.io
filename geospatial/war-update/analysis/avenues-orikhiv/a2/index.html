@@ -19,7 +19,7 @@ image: /geospatial/war-update/og/war-globe-og.png
 <meta name="twitter:site" content="@GeoKnightGIS">
 <link rel="stylesheet" href="/styles.css?v=20261208cat">
 <link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">
-<link rel="stylesheet" href="/geospatial/war-update/analysis/losses/losses.css?v=20261215c"><link rel="stylesheet" href="/geospatial/war-update/vendor/leaflet-1.9.4/leaflet.css"><link rel="stylesheet" href="/geospatial/war-update/analysis/avenues-orikhiv/avenues.css?v=20261216b"><link rel="stylesheet" href="/geospatial/war-update/analysis/avenues-orikhiv/a2/a2.css?v=20261216b">
+<link rel="stylesheet" href="/geospatial/war-update/analysis/losses/losses.css?v=20261215c"><link rel="stylesheet" href="/geospatial/war-update/vendor/leaflet-1.9.4/leaflet.css"><link rel="stylesheet" href="/geospatial/war-update/analysis/avenues-orikhiv/avenues.css?v=20261216b"><link rel="stylesheet" href="/geospatial/war-update/analysis/avenues-orikhiv/a2/a2.css?v=20261216c">
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 </head>
 <body>
@@ -61,7 +61,8 @@ image: /geospatial/war-update/og/war-globe-og.png
 <label><input type="checkbox" data-l="owfoot"> 4. Seen from the banks: person under canopy</label>
 <label><input type="checkbox" data-l="owveh"> 4. Seen from the banks: vehicle</label>
 <label><input type="checkbox" data-l="rings"> 4. 10 km and 20 km from each held shore</label>
-<label><input type="checkbox" data-l="ev" checked> 5. Places named in reports</label>
+<label><input type="checkbox" data-l="reported" checked> 5. Reported activity (symbols, one per report)</label>
+<label><input type="checkbox" data-l="ev"> Places named in reports</label>
 <label><input type="checkbox" data-l="route" checked> 6. A2 route</label>
 <label><input type="checkbox" data-l="cross" checked> A2 channel and wet points</label>
 <label><input type="checkbox" data-l="bed" checked> Former reservoir footprint (Sep 2021)</label>
@@ -71,6 +72,7 @@ image: /geospatial/war-update/og/war-globe-og.png
 <b>Water</b><span><i style="background:#90caf9"></i>1&ndash;5 months</span><span><i style="background:#42a5f5"></i>6&ndash;11</span><span><i style="background:#0d47a1"></i>&ge; 12 (persistent)</span><span><i style="background:#ffb74d"></i>wet ground</span>
 <b>1950s</b><span><i style="background:#0d47a1"></i>channels, lakes</span><span><i style="background:#80deea"></i>marsh</span>
 <b>Seen from</b><span><i style="background:#1e88e5"></i>UA banks only</span><span><i style="background:#e53935"></i>RU bank only</span><span><i style="background:#8e24aa"></i>both</span><span><i style="background:#9e9e9e"></i>neither</span></div>
+<div class="a2leg replegend2" aria-hidden="true"><b>Reported activity</b><span>Official (HUR): green shield</span><span>Social media (X, Telegram): blue speech bubble</span><span>News report: orange newspaper</span><span>Analyst / claim only: purple diamond</span><span>Outline: solid = official statement; dashed = media / OSINT; dotted yellow = analyst / claim</span><span>Dashed circle = approximate area</span></div>
 <p class="small muted">Area 34.40&ndash;35.45&deg;E, 47.38&ndash;47.78&deg;N. This is wider than the main page so that it takes in the right bank (Nikopol&ndash;Marhanets). Front line: GeoKnight Daily War Update, <span id="asof"></span>. Built <span id="gen"></span>. Contains modified Copernicus Sentinel data 2021&ndash;2026; Copernicus DEM GLO-30; U.S. Army Map Service sheet NL 36-3 (public domain; scan from UT Austin PCL); place names &copy; OpenStreetMap contributors (ODbL).</p>
 </div></section>
 
@@ -117,7 +119,7 @@ image: /geospatial/war-update/og/war-globe-og.png
 
 <section class="band" id="evidence"><div class="wrap">
 <h2>5. What open reporting says</h2>
-<p>Every item below was opened and its quote checked against the source text. None gives coordinates; the most precise locations are village names (Prymorske, Plavni, Stepnohirsk, Kamianske, Malokaterynivka, Balabyne), which are marked on the map as &ldquo;places named&rdquo;, not as events. Video and photos are linked, never re-hosted. DeepState and ISW appear only as text claims; their maps are not used.</p>
+<p>Every item below was opened and its quote checked against the source text. None gives coordinates; the most precise locations are village names (Prymorske, Plavni, Stepnohirsk, Kamianske, Malokaterynivka, Balabyne), which are marked on the map as &ldquo;places named&rdquo;, not as events. The map&rsquo;s <b>reported activity</b> layer puts one symbol per report at the village or area the report names, grouped by source type: official military or government (HUR), social media post (X, Telegram), news report, and analyst or claim only (ISW, Mashovets). The outline shows the confidence tier. A dashed ring, with a radius of about 2.5&ndash;6 km depending on how vague the report is, shows that the position is approximate. Symbols that share a village are offset so they do not overlap. None of these symbols is an event location. Video and photos are linked, never re-hosted. DeepState and ISW appear only as text claims; their maps are not used.</p>
 <div class="tscroll"><table class="vstable srctable evtable"><thead><tr><th>ID</th><th>Type</th><th>Date</th><th>Source</th><th>Quote</th><th>What it reports</th><th>Check</th></tr></thead><tbody id="ev-rows"></tbody></table></div>
 <p><b>Reading across the sources.</b> Ukrainian official, media and independent sources agree on the core. Small Russian infantry and sabotage groups use the overgrown bed to get around defences towards Prymorske, Stepnohirsk, Malokaterynivka and the approaches to Zaporizhzhia, and Ukrainian units hunt them there (E1, E2b, E3&ndash;E5, E7). One 128th Brigade account says infiltrators get 15&ndash;20 km on average. That is a distance travelled, not the depth of planned raids (E7b). E2a describes the reverse: a Ukrainian HUR raid across the reservoir area. Suspilne reports that heavy armour cannot enter because of sand and swamp, so supplies and wounded move mostly on foot. It also says daytime aerial reconnaissance is &ldquo;almost ineffective&rdquo; under the canopy (E8). ISW&rsquo;s view that Russia uses the bed to reinforce infantry on the eastern bank is shown as a claim (E6).</p>
 </div></section>
@@ -196,6 +198,6 @@ image: /geospatial/war-update/og/war-globe-og.png
 <script src="/assets/js/nav.js?v=20261208cat" defer></script>
 <script src="/geospatial/war-update/vendor/echarts-5.6.0/echarts.min.js" defer></script>
 <script src="/geospatial/war-update/vendor/leaflet-1.9.4/leaflet.js" defer></script>
-<script src="/geospatial/war-update/analysis/avenues-orikhiv/a2/a2.js?v=20261216b" defer></script>
+<script src="/geospatial/war-update/analysis/avenues-orikhiv/a2/a2.js?v=20261216c" defer></script>
 </body>
 </html>
