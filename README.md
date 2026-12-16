@@ -40,6 +40,7 @@ The home hero is the 3D night globe restored from the live site (MapLibre GL 5.2
 
 ## Change log
 
+- 2026-12-16: Blog post, which Jacksonville hexes have the most buildings in flood zones, with H3. AI-assisted; no secrets.
 - 2026-12-16: Blog post, which Duval County buildings sit in a FEMA flood zone, with DuckDB spatial. AI-assisted; no secrets.
 - 2026-12-10: Rewrote the opening of the TorchGeo NAIP roads post so it says why a GIS reader would run it. AI-assisted; no secrets.
 - 2026-12-10: Blog post, Mark roads on a NAIP tile with TorchGeo (Arlington Hills, Jacksonville). AI-assisted; no secrets.
