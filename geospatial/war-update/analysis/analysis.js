@@ -19,4 +19,11 @@ fetch("drones/data/drones.json",{cache:"no-cache"}).then(function(r){return r.js
   var lm=((D.launches&&D.launches.monthly)||[]).filter(function(m){return !m.partial;}).pop();
   if(lm){var e=document.getElementById("d-launch");if(e){e.textContent=Math.round(lm.value).toLocaleString("en-US");e.title=MON[+lm.month.slice(5)-1]+" "+lm.month.slice(0,4);}}
 }).catch(function(e){console.error(e);});
+fetch("avenues-orikhiv/data/avenues.json",{cache:"no-cache"}).then(function(r){return r.json();}).then(function(D){
+  var av=D.avenues||[];var ns=av.filter(function(a){return a.axis==="ns";});
+  var best=function(k){return ns.slice().sort(function(a,b){return a.summary[k]-b.summary[k];})[0];};
+  set("v-n",String(av.length));var b1=best("de_n2s"),b2=best("de_s2n");
+  if(b1)set("v-n2s",b1.id+" \u00b7 "+b1.summary.de_n2s);if(b2)set("v-s2n",b2.id+" \u00b7 "+b2.summary.de_s2n);
+  var a2=av.filter(function(a){return a.id==="A2";})[0];if(a2)set("v-bed",Math.round((1-a2.summary.open_share)*100)+"%");
+}).catch(function(e){console.error(e);});
 })();

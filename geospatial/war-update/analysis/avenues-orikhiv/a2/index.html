@@ -1,0 +1,203 @@
+---
+layout: null
+permalink: /geospatial/war-update/analysis/avenues-orikhiv/a2/
+title: "A2 deep dive: the former Kakhovka reservoir bed – Daily War Update | GeoKnight GIS"
+description: "The former Kakhovka reservoir bed, drained since June 2023, as an avenue of approach: Sentinel-2 thicket growth, Sentinel-1 seasonal water, the pre-1956 Dnipro channels from a U.S. Army Map Service sheet, bank line of sight and drone reach, open reporting, and separate dismounted and mounted scores. Source-transparent, by GeoKnight GIS."
+image: /geospatial/war-update/og/war-globe-og.png
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.geoknightgis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'self'; connect-src 'self' https://stats.geoknightgis.com">
+<meta name="theme-color" content="#0b1f3a">
+{% include head-meta.html %}
+<meta property="og:type" content="article">
+<meta name="robots" content="noindex">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<link rel="stylesheet" href="/styles.css?v=20261208cat">
+<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">
+<link rel="stylesheet" href="/geospatial/war-update/analysis/losses/losses.css?v=20261215c"><link rel="stylesheet" href="/geospatial/war-update/vendor/leaflet-1.9.4/leaflet.css"><link rel="stylesheet" href="/geospatial/war-update/analysis/avenues-orikhiv/avenues.css?v=20261216b"><link rel="stylesheet" href="/geospatial/war-update/analysis/avenues-orikhiv/a2/a2.css?v=20261216c">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/integrations.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M10 7H7a4 4 0 1 0 0 8h3M14 7h3a4 4 0 1 1 0 8h-3M8 12h8"/></svg><span class="navdd-txt"><b>Full-Stack Integration</b><span>Connect maps and data to the systems you already use.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main" class="lpage"><section class="band pagehead"><div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="/geospatial/war-update/">Daily War Update</a> <span aria-hidden="true">&rsaquo;</span> <a href="/geospatial/war-update/analysis/">Analysis</a> <span aria-hidden="true">&rsaquo;</span> <a href="/geospatial/war-update/analysis/avenues-orikhiv/">Avenues of approach: Orikhiv</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">A2: former reservoir bed</span></nav>
+<h1>A2 deep dive: the former Kakhovka reservoir bed</h1>
+<p class="lead">Avenue A2 runs about 26 km through the former reservoir bed, drained since June 2023, from Vasylivka towards Malokaterynivka and Balabyne. This page looks at it layer by layer: how the vegetation grew, when the bed is wetter or drier, where the pre-1956 Dnipro and Konka channels ran, what each bank can see, and what open reporting says. It ends with two new scores, one for infantry on foot and one for vehicles. Every layer is built from open data on this page. It is source-transparent: the scores come from our model and are not measurements, and reports from each side are labelled as claims.</p>
+<p class="avnote"><b>What this is not.</b> This is terrain analysis of a roughly 1,050 km&sup2; area. It shows no unit positions and gives no strike or weapon-employment advice. No open report gives coordinates for events on the bed, so nothing here is presented as a geolocated event. The front line is our own coarse line; across the bed it is interpolated (confidence D).</p>
+<p id="loaderr" class="lerr" hidden>The map or chart data could not be loaded. Try reloading the page.</p>
+<div class="kcards">
+<div class="kcard"><span class="ktier t2">Sentinel-2</span><b id="k-veg">&ndash;</b><span id="k-veg-d">of the former reservoir footprint was dense green cover in August 2026</span><small>NDVI &ge; 0.5, Copernicus Sentinel-2 L2A</small></div>
+<div class="kcard"><span class="ktier t2">Sentinel-1</span><b id="k-pass">&ndash;</b><span>months scored &ldquo;drier&rdquo;, out of 18 single-scene months (Jul 2025&ndash;Dec 2026). July to October was drier in both years. January 2026 was the wettest month, and December, March and April were mixed. This is an indicator only.</span><small>Water and wet extent only; see the calendar</small></div>
+<div class="kcard"><span class="ktier t3">Model &middot; line of sight</span><b id="k-ow">&ndash;</b><span id="k-ow-d"></span><small>Bank high points, 12 km range; drones overhead see far more</small></div>
+<div class="kcard"><span class="ktier t3">Model &middot; rescored A2</span><b id="k-sc">&ndash;</b><span id="k-sc-d"></span><small>0&ndash;100, higher = more exposed</small></div>
+</div>
+</div></section>
+
+<section class="band alt" id="map-sec"><div class="wrap">
+<h2>Map: six layers over the former bed</h2>
+<p>Switch layers with the panel. The vegetation layer can show any of the five dates. Click markers for details. Everything on the map is drawn from data hosted on this site; no outside map tiles are loaded.</p>
+<div class="avctl">
+<div class="seg" role="group" aria-label="Background"><button type="button" data-base="s2" class="on">Sentinel-2, Aug 2026</button><button type="button" data-base="terrain">Terrain (GLO-30)</button></div>
+<div class="seg" role="group" aria-label="Vegetation date" id="vegdate"></div>
+</div>
+<div class="avmapwrap"><div id="a2map" class="avmap" role="region" aria-label="Map of the former Kakhovka reservoir bed with vegetation, water, old channels, line of sight and evidence layers"></div>
+<fieldset class="avlayers" id="a2layers"><legend>Layers</legend>
+<label><input type="checkbox" data-l="veg" checked> 1. Vegetation class (Sentinel-2 NDVI)</label>
+<label><input type="checkbox" data-l="wfreq"> 2. Water frequency, 18 months (Sentinel-1)</label>
+<label><input type="checkbox" data-l="s1apr"> 2. Water and wet ground, Apr 2026</label>
+<label><input type="checkbox" data-l="s1aug"> 2. Water and wet ground, Aug 2026</label>
+<label><input type="checkbox" data-l="ams"> 3. Pre-1956 channels and marsh (AMS sheet)</label>
+<label><input type="checkbox" data-l="wnow"> 3. Open water today (Sentinel-2, 1 Dec 2026)</label>
+<label><input type="checkbox" data-l="owfoot"> 4. Seen from the banks: person under canopy</label>
+<label><input type="checkbox" data-l="owveh"> 4. Seen from the banks: vehicle</label>
+<label><input type="checkbox" data-l="rings"> 4. 10 km and 20 km from each held shore</label>
+<label><input type="checkbox" data-l="reported" checked> 5. Reported activity (symbols, one per report)</label>
+<label><input type="checkbox" data-l="ev"> Places named in reports</label>
+<label><input type="checkbox" data-l="route" checked> 6. A2 route</label>
+<label><input type="checkbox" data-l="cross" checked> A2 channel and wet points</label>
+<label><input type="checkbox" data-l="bed" checked> Former reservoir footprint (Sep 2021)</label>
+<label><input type="checkbox" data-l="front" checked> Front line (GeoKnight)</label>
+</fieldset></div>
+<div class="a2leg" aria-hidden="true"><b>Vegetation</b><span><i style="background:#2b6cb0"></i>water</span><span><i style="background:#d9c79e"></i>bare</span><span><i style="background:#9ccc65"></i>sparse</span><span><i style="background:#1b5e20"></i>dense</span>
+<b>Water</b><span><i style="background:#90caf9"></i>1&ndash;5 months</span><span><i style="background:#42a5f5"></i>6&ndash;11</span><span><i style="background:#0d47a1"></i>&ge; 12 (persistent)</span><span><i style="background:#ffb74d"></i>wet ground</span>
+<b>1950s</b><span><i style="background:#0d47a1"></i>channels, lakes</span><span><i style="background:#80deea"></i>marsh</span>
+<b>Seen from</b><span><i style="background:#1e88e5"></i>UA banks only</span><span><i style="background:#e53935"></i>RU bank only</span><span><i style="background:#8e24aa"></i>both</span><span><i style="background:#9e9e9e"></i>neither</span></div>
+<div class="a2leg replegend2" aria-hidden="true"><b>Reported activity</b><span>Official (HUR): green shield</span><span>Social media (X, Telegram): blue speech bubble</span><span>News report: orange newspaper</span><span>Analyst / claim only: purple diamond</span><span>Outline: solid = official statement; dashed = media / OSINT; dotted yellow = analyst / claim</span><span>Dashed circle = approximate area</span></div>
+<p class="small muted">Area 34.40&ndash;35.45&deg;E, 47.38&ndash;47.78&deg;N. This is wider than the main page so that it takes in the right bank (Nikopol&ndash;Marhanets). Front line: GeoKnight Daily War Update, <span id="asof"></span>. Built <span id="gen"></span>. Contains modified Copernicus Sentinel data 2021&ndash;2026; Copernicus DEM GLO-30; U.S. Army Map Service sheet NL 36-3 (public domain; scan from UT Austin PCL); place names &copy; OpenStreetMap contributors (ODbL).</p>
+</div></section>
+
+<section class="band" id="veg"><div class="wrap">
+<h2>1. Vegetation and cover: from mud flat to thicket</h2>
+<p>Four peak-season Sentinel-2 scenes (and the latest clear one) were classified inside the September 2021 water footprint: 1,052 km&sup2; inside this area. Two weeks after the breach, in June 2023, almost none of it was green. Dense green cover (NDVI &ge; 0.5) covered <b>54%</b> of the footprint by August 2024, <b>62%</b> by August 2025 and <b>70%</b> by August 2026, when it reached 741 km&sup2;. Within 2 km of the A2 line the share went from 0.5% to <b>68%</b>. The botanical record matches: willow and poplar thickets, marsh, and sand and shell flats, with willows averaging about 3 m tall by May 2024 <a class="sref" href="#d-R36">[R36]</a>.</p>
+<p>The 1 December 2026 scene is leaf-off, so dense green cover drops to about 1 km&sup2;. Leafless willow still breaks up a line of sight, but winter cover is thinner than the August figures suggest, especially against thermal sensors. NDVI cannot tell willow from tall reed, so &ldquo;dense&rdquo; means green and thick, not necessarily woody.</p>
+<article class="lchart"><header><h3>Area by vegetation class, km&sup2;</h3></header>
+<p class="measure"><b>Measures:</b> km&sup2; of the former reservoir footprint in each Sentinel-2 NDVI class on each date (20 m pixels).</p>
+<div id="c-veg" class="cbox tall" role="img" aria-label="Stacked bars of area by vegetation class for June 2023, August 2024, 2025, 2026 and December 2026"></div></article>
+<div class="tscroll"><table class="vstable"><thead><tr><th>Date</th><th>Water</th><th>Bare</th><th>Sparse</th><th>Dense (share)</th><th>Dense within 2 km of A2</th><th>Scenes</th></tr></thead><tbody id="veg-rows"></tbody></table></div>
+</div></section>
+
+<section class="band alt" id="water"><div class="wrap">
+<h2>2. Water and mud by season</h2>
+<p>For each month from July 2025 to December 2026 we took one Sentinel-1 radar scene (VV backscatter, terrain-corrected). Inside the footprint, VV below &minus;18 dB is counted as open water, and &minus;18 to &minus;15 dB as wet or very smooth ground. Cells that are water in at least 12 of the 18 months count as today&rsquo;s persistent channels; they cover 30 km&sup2;. The indicator is the seasonal open water plus half the wet share, both outside the persistent channels. Below 4% we call a month &ldquo;drier&rdquo;, from 4% to 10% &ldquo;mixed&rdquo;, and above 10% &ldquo;wetter&rdquo;.</p>
+<p>This is an indicator of when the bed is easier or harder to cross on foot. It measures water and wet extent only, not a trafficability measurement. Radar has known blind spots here. Wind roughens water and hides it. Ice and frozen ground change backscatter: the &ldquo;drier&rdquo; February 2026 scene may be frozen. Wet snow looks like water: January 2026 had the highest wet share. Water under dense reed or willow often shows up bright instead of dark. One scene per month also misses short floods.</p>
+<article class="lchart"><header><h3>Seasonal water and wet ground in the former bed, by month</h3></header>
+<p class="measure"><b>Measures:</b> % of the footprint that is open water (outside the persistent channels) or wet ground on each month&rsquo;s Sentinel-1 scene; the line is the indicator, and dashed lines mark the 4% and 10% thresholds.</p>
+<div id="c-water" class="cbox" role="img" aria-label="Monthly seasonal water and wet ground share of the former reservoir bed"></div></article>
+<h3 class="vsh">Passability indicator calendar (on foot)</h3>
+<div class="tscroll"><table class="vstable caltable"><thead><tr><th>Month</th><th>2025</th><th>2026</th></tr></thead><tbody id="cal-rows"></tbody></table></div>
+<p class="small muted">Each cell: class, indicator for the whole footprint, and the share of the A2 line that is water or wet ground. One Sentinel-1 RTC scene per month (relative orbits 116 and 167 alternate, so incidence angle differs slightly between months).</p>
+<details><summary>Scene list</summary><div class="tscroll"><table class="vstable"><thead><tr><th>Month</th><th>Scene date</th><th>Orbit</th><th>All water</th><th>Seasonal water</th><th>Wet</th><th>Indicator</th><th>A2 line wet or water</th></tr></thead><tbody id="s1-rows"></tbody></table></div></details>
+</div></section>
+
+<section class="band" id="channels"><div class="wrap">
+<h2>3. The old river underneath</h2>
+<p>We digitised the Dnipro, the Konka (Kinska) and their side channels, lakes and marsh from a U.S. Army Map Service sheet made before the reservoir was filled in 1955&ndash;1956: <i>Eastern Europe 1:250,000, Series N501, sheet NL 36-3 &ldquo;Zaporozh&rsquo;ye&rdquo;, Edition 3-AMS</i>. It was compiled in 1947 and printed in 1958, before the reservoir appeared on maps. The scan is from the <a href="https://maps.lib.utexas.edu/maps/ams/eastern_europe/" rel="noopener" target="_blank">Perry-Casta&ntilde;eda Library, UT Austin</a>. The sheet carries the UTM zone 36 grid, so we georeferenced it from its four corners with an affine fit (largest residual 21 m). The sheet&rsquo;s datum differs from WGS84, so expect offsets of about 100&ndash;300 m. Blue water symbols were extracted by colour. In the Velykyi Luh marsh some rows of the marsh symbol merged into the extracted channels.</p>
+<p>The old river is coming back. On 1 December 2026, <b>89%</b> of the open water in the footprint (63 km&sup2;) lay within 200 m of a channel on the 1950s sheet, and <b>95%</b> within 500 m. The sheet shows 121 km&sup2; of channels and lakes and 414 km&sup2; of marsh (the Velykyi Luh plavni) inside today&rsquo;s footprint. Today&rsquo;s main channel has a median width of <b id="w-main"></b>. Other channels have a median width of <b id="w-other"></b>. These are the main water obstacles inside the bed. They separate the right-bank and left-bank halves of the bed, and the front line follows the main channel west of 35.1&deg;E.</p>
+<p>A2 itself stays on the left-bank side of the main channel. No open-water channel wide enough to resolve with 20 m pixels crosses it, so the obstacles on A2 are narrow streams and channel mouths (8 on OpenStreetMap), old channel lines and patches of often-wet ground:</p>
+<div class="tscroll"><table class="vstable"><thead><tr><th>Where on A2</th><th>What</th><th>Lat, lon</th><th>Status</th></tr></thead><tbody id="x-rows"></tbody></table></div>
+<p class="small muted">Widths are twice the largest distance to the bank on the channel centre line, from 20 m pixels; channels narrower than about 40 m are not resolved. We do not list narrow points of the main channel along the line of contact.</p>
+</div></section>
+
+<section class="band alt" id="overwatch"><div class="wrap">
+<h2>4. Who can see the bed: overwatch from both banks</h2>
+<p>Each side&rsquo;s generic observation points are the highest bank cells within 3 km of the old shoreline, at least 3 km apart. There are 23 on the right bank (Nikopol&ndash;Marhanets), 15 on the Ukrainian-held left bank north of the line, and 25 on the Russian-held left bank (Kamianka-Dniprovska&ndash;Vasylivka). These are terrain points, not known positions. Each has a 5 m eye height and a 12 km range. The Copernicus GLO-30 elevation model records the old reservoir surface as a flat plane (median 14.5 m inside the footprint). We therefore set the bed flat at <b>5 m a.s.l.</b> as an assumed current low level, and re-ran it at 12 m to check sensitivity. For people, dense August 2026 cover is raised by 3 m and blocks sight; a person inside it is treated as hidden.</p>
+<div class="tscroll"><table class="vstable"><thead><tr><th>Share of the former bed in line of sight</th><th>From UA-held banks</th><th>From the RU-held bank</th><th>From both</th><th>From neither</th></tr></thead><tbody id="ow-rows"></tbody></table></div>
+<p>The difference is the canopy. On bare ground a vehicle would be in line of sight over 97% of the bed (sensitivity with the bed at 12 m: 79% from UA-held banks, 88% from the RU-held bank). A person in the thicket is out of sight from every bank on 78% of it. In practice drones fill that gap. Almost all of the bed is within FPV reach of a held shore:</p>
+<div class="tscroll"><table class="vstable"><thead><tr><th>Distance from the shore of&hellip;</th><th>&le; 10 km (radio FPV)</th><th>10&ndash;20 km (fibre-optic FPV, heavy multicopters)</th><th>&gt; 20 km</th></tr></thead><tbody id="ring-rows"></tbody></table></div>
+<p class="small muted">Ranges follow the reach bands of the main page: about 10 km for radio FPV and about 20 km for fibre-optic FPV. They are distances from the old shoreline, not from any known launch point. Rings are drawn on the map for the UA-held and RU-held shores.</p>
+</div></section>
+
+<section class="band" id="evidence"><div class="wrap">
+<h2>5. What open reporting says</h2>
+<p>Every item below was opened and its quote checked against the source text. None gives coordinates; the most precise locations are village names (Prymorske, Plavni, Stepnohirsk, Kamianske, Malokaterynivka, Balabyne), which are marked on the map as &ldquo;places named&rdquo;, not as events. The map&rsquo;s <b>reported activity</b> layer puts one symbol per report at the village or area the report names, grouped by source type: official military or government (HUR), social media post (X, Telegram), news report, and analyst or claim only (ISW, Mashovets). The outline shows the confidence tier. A dashed ring, with a radius of about 2.5&ndash;6 km depending on how vague the report is, shows that the position is approximate. Symbols that share a village are offset so they do not overlap. None of these symbols is an event location. Video and photos are linked, never re-hosted. DeepState and ISW appear only as text claims; their maps are not used.</p>
+<div class="tscroll"><table class="vstable srctable evtable"><thead><tr><th>ID</th><th>Type</th><th>Date</th><th>Source</th><th>Quote</th><th>What it reports</th><th>Check</th></tr></thead><tbody id="ev-rows"></tbody></table></div>
+<p><b>Reading across the sources.</b> Ukrainian official, media and independent sources agree on the core. Small Russian infantry and sabotage groups use the overgrown bed to get around defences towards Prymorske, Stepnohirsk, Malokaterynivka and the approaches to Zaporizhzhia, and Ukrainian units hunt them there (E1, E2b, E3&ndash;E5, E7). One 128th Brigade account says infiltrators get 15&ndash;20 km on average. That is a distance travelled, not the depth of planned raids (E7b). E2a describes the reverse: a Ukrainian HUR raid across the reservoir area. Suspilne reports that heavy armour cannot enter because of sand and swamp, so supplies and wounded move mostly on foot. It also says daytime aerial reconnaissance is &ldquo;almost ineffective&rdquo; under the canopy (E8). ISW&rsquo;s view that Russia uses the bed to reinforce infantry on the eastern bank is shown as a claim (E6).</p>
+</div></section>
+
+<section class="band alt" id="rescore"><div class="wrap">
+<h2>6. A2 rescored: on foot and in vehicles</h2>
+<p>The main page gives A2 one score, which it treats as an upper bound because its elevation model shows the bed as flat open water. Here the same 0.4 / 0.4 / 0.2 weights and drone-reach bands are applied separately to people on foot and to vehicles, using the layers above. Each 1 km segment is scored as <code>100 &times; (0.4 &middot; Ground + 0.4 &middot; Seen + 0.2 &middot; Crossing) &times; B(d)</code>, where Ground, Seen and Crossing are defined below. All of A2 lies within 10 km of the line, so B(d) = 1 throughout.</p>
+<ul>
+<li><b>Dismounted.</b> <i>Ground</i> = share of the segment not under dense August 2026 cover (open ground). <i>Seen</i> = share in line of sight from the other side&rsquo;s bank points, with the 3 m canopy blocking and hiding people (2 m target). <i>Crossing</i> = 1 if an open-water channel visible on Sentinel-2 crosses the segment.</li>
+<li><b>Mounted.</b> <i>Ground</i> = share of the segment that is hard going for vehicles: dense cover, ground that is water or wet in at least 6 of 18 months, or open water. <i>Seen</i> = bare-ground line of sight to a 3 m target, because vehicles cannot use the thicket as cover without breaking through it. <i>Crossing</i> = 1 if an open-water channel or a pre-1956 channel line crosses the segment, as either would need a bridge or a prepared crossing.</li>
+</ul>
+<div class="seg" role="group" aria-label="Direction of movement"><button type="button" data-dir="s2n" class="on">South &rarr; North (Vasylivka towards Zaporizhzhia; serves Russia)</button><button type="button" data-dir="n2s">North &rarr; South (serves Ukraine)</button></div>
+<article class="lchart"><header><h3>Per-kilometre exposure on A2: dismounted vs mounted</h3></header>
+<p class="measure"><b>Measures:</b> analytical exposure index per 1 km segment (0&ndash;100; higher = more exposed), for the chosen direction.</p>
+<div id="c-score" class="cbox" role="img" aria-label="Per-kilometre dismounted and mounted exposure along A2"></div></article>
+<article class="lchart"><header><h3>Mounted score by month (south to north)</h3></header>
+<p class="measure"><b>Measures:</b> the mounted index when the &ldquo;hard going&rdquo; term uses that month&rsquo;s Sentinel-1 water and wet ground instead of the 18-month frequency.</p>
+<div id="c-month" class="cbox" role="img" aria-label="Mounted A2 score by month"></div></article>
+<p><b>Result.</b> On foot, A2 scores <b>26.8</b> south to north and <b>23.4</b> north to south, lower than any single index on the main page (41.9&ndash;62.7). The other avenues were not split this way, so treat that comparison as indicative. In vehicles it scores <b>62.0</b> and <b>57.4</b>, close to the old single index (56.5 / 58.3). The scores match the reporting: the bed is an infantry avenue, not an armour one. The monthly mounted score ranges from 60.5 to 65.8, worst in January and March 2026. In winter, after leaf fall, the dismounted advantage is likely smaller than the August cover implies.</p>
+</div></section>
+
+<section class="band" id="methods"><div class="wrap"><div class="methods">
+<h2>Methods, sources &amp; caveats</h2>
+<ul>
+<li><b>Footprint.</b> Sentinel-2 L2A NDWI &ge; 0 on 8&ndash;13 Sep 2021, largest connected water body inside the area, small holes filled. The bed continues west of 34.40&deg;E; it is outside this page.</li>
+<li><b>Sentinel-2.</b> Earth Search STAC (Element 84) on AWS, L2A, cloud &lt; 10%, clipped windows at 20 m (UTM 36N), cloud, shadow and snow masked with the scene classification. Scenes are listed in the table. The June 2023 scene is two weeks after the breach (6 June 2023) and is not peak season.</li>
+<li><b>Sentinel-1.</b> Microsoft Planetary Computer <code>sentinel-1-rtc</code> (radiometrically terrain-corrected, from Copernicus Sentinel-1 GRD), VV, averaged to 40 m, one date per month nearest mid-month. Thresholds are fixed, not tuned per scene.</li>
+<li><b>Old channels.</b> AMS NL 36-3 (see section 3). Extraction: blue-dominant pixels, small gaps closed, components under 400 pixels dropped (removes most marsh dashes and lettering); marsh = density of blue marks over about 650 m. Limited to the footprint plus 1 km.</li>
+<li><b>Line of sight.</b> Copernicus DEM GLO-30 at 40 m, bed flattened as stated, 1,440 rays per observer, Earth curvature with standard refraction. A surface model: trees and buildings from about 2011&ndash;2015 are partly included outside the bed.</li>
+<li><b>Not modelled.</b> Soil bearing strength, sand, mines, obstacles, jamming, current positions. Ice thickness and river stage are not modelled either. No ERA5 or other weather data were needed for the indicator; it is radar extent only.</li>
+<li><b>Reproduce.</b> <code>scripts/avenues/fetch_a2_s2.py</code>, <code>fetch_a2_s1.py</code>, <code>fetch_a2_tci.py</code>, then <code>build_a2.py</code>; output <code>a2/data/a2.json</code>.</li>
+</ul>
+<div class="tscroll"><table class="vstable srctable"><thead><tr><th>ID</th><th>Used for</th><th>Source</th><th>Licence / terms</th></tr></thead><tbody>
+<tr id="d-S2"><td>D-S2</td><td>Vegetation, footprint, today&rsquo;s water, basemap</td><td><a href="https://registry.opendata.aws/sentinel-2-l2a-cogs/" rel="noopener" target="_blank">Copernicus Sentinel-2 L2A, Earth Search (Element 84) on AWS</a></td><td>Copernicus open licence; &ldquo;contains modified Copernicus Sentinel data&rdquo;</td></tr>
+<tr id="d-S1"><td>D-S1</td><td>Monthly water and wet ground</td><td><a href="https://planetarycomputer.microsoft.com/dataset/sentinel-1-rtc" rel="noopener" target="_blank">Sentinel-1 RTC, Microsoft Planetary Computer</a></td><td>Copernicus Sentinel data; RTC product CC BY 4.0 (Microsoft)</td></tr>
+<tr id="d-DEM"><td>D-DEM</td><td>Line of sight, terrain basemap</td><td><a href="https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model" rel="noopener" target="_blank">Copernicus DEM GLO-30</a></td><td>Copernicus DEM licence, free incl. commercial use with attribution</td></tr>
+<tr id="d-AMS"><td>D-AMS</td><td>Pre-1956 channels and marsh</td><td><a href="https://maps.lib.utexas.edu/maps/ams/eastern_europe/txu-oclc-6519747-nl36-3.jpg" rel="noopener" target="_blank">U.S. Army Map Service, NL 36-3 Zaporozh&rsquo;ye, 1:250,000 (UT Austin PCL)</a></td><td>U.S. government work, public domain</td></tr>
+<tr id="d-OSM"><td>D-OSM</td><td>Place names and positions</td><td><a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap contributors via Overpass API</a></td><td>ODbL 1.0</td></tr>
+<tr id="d-FL"><td>D-FL</td><td>Front line, sides</td><td><a href="/geospatial/war-update/">GeoKnight Daily War Update front line</a></td><td>Our own coarse line; confidence D across the bed</td></tr>
+<tr id="d-R36"><td>R36</td><td>Thicket types and willow height</td><td><a href="https://ukrbotj.co.ua/pdf/82/5/ukrbotj-2025-82-5-488.pdf" rel="noopener" target="_blank">Kuzemko A.A. et al., Ukrainian Botanical Journal 82(5): 488&ndash;501 (2025)</a></td><td>Cited, not reproduced</td></tr>
+</tbody></table></div>
+<p><a href="/geospatial/war-update/analysis/avenues-orikhiv/#av-A2">&lsaquo; Back to all six avenues</a></p>
+</div></div></section>
+</main><footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/integrations.html">Full-Stack Integration</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+<script src="/geospatial/war-update/vendor/echarts-5.6.0/echarts.min.js" defer></script>
+<script src="/geospatial/war-update/vendor/leaflet-1.9.4/leaflet.js" defer></script>
+<script src="/geospatial/war-update/analysis/avenues-orikhiv/a2/a2.js?v=20261216c" defer></script>
+</body>
+</html>

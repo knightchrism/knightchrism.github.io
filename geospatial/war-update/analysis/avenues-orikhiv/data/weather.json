@@ -1,0 +1,200 @@
+{
+ "station": {
+  "name": "Zaporizhzhia International (UKDE)",
+  "wmo": "34601",
+  "ncei_id": "34601099999",
+  "lat": 47.867,
+  "lon": 35.316,
+  "years": [
+   "2012",
+   "2013",
+   "2014",
+   "2015",
+   "2016",
+   "2017",
+   "2018",
+   "2019",
+   "2020",
+   "2021"
+  ],
+  "note": "Airport station about 30-35 km north of the sector centre; reports stop after Feb 2022. Fog = share of 3-hourly SYNOP reports with visibility under 1 km; low ceiling = share of all reports with cloud ceiling under 300 m (reports without a ceiling counted as not low)."
+ },
+ "power": {
+  "point": [
+   35.55,
+   47.55
+  ],
+  "period": "25-year Meteorological and Solar Monthly & Annual Climatologies (January 2001 - December 2025)",
+  "sources": [
+   "MERRA2",
+   "SYN1DEG",
+   "POWER"
+  ],
+  "api": {
+   "version": "v2.10.2",
+   "name": "POWER Climatology API"
+  }
+ },
+ "night": {
+  "definition": "Civil dusk to civil dawn (sun more than 6 degrees below the horizon), 15th of each month, computed for 47.55N 35.55E."
+ },
+ "months": [
+  {
+   "month": 1,
+   "name": "Jan",
+   "night_h": 14.0,
+   "fog_pct": 11.3,
+   "low_ceiling_pct": 32.0,
+   "n_reports": 1792,
+   "cloud_pct": 78.28,
+   "wind_ms": 4.83,
+   "precip_mm_day": 1.59,
+   "rh_pct": 91.12,
+   "t2m_c": -3.8
+  },
+  {
+   "month": 2,
+   "name": "Feb",
+   "night_h": 12.8,
+   "fog_pct": 8.8,
+   "low_ceiling_pct": 23.2,
+   "n_reports": 1631,
+   "cloud_pct": 75.65,
+   "wind_ms": 5.18,
+   "precip_mm_day": 1.3,
+   "rh_pct": 86.99,
+   "t2m_c": -2.35
+  },
+  {
+   "month": 3,
+   "name": "Mar",
+   "night_h": 11.2,
+   "fog_pct": 2.4,
+   "low_ceiling_pct": 9.2,
+   "n_reports": 1852,
+   "cloud_pct": 66.62,
+   "wind_ms": 5.24,
+   "precip_mm_day": 1.26,
+   "rh_pct": 76.65,
+   "t2m_c": 3.29
+  },
+  {
+   "month": 4,
+   "name": "Apr",
+   "night_h": 9.4,
+   "fog_pct": 1.3,
+   "low_ceiling_pct": 3.9,
+   "n_reports": 1809,
+   "cloud_pct": 55.92,
+   "wind_ms": 4.44,
+   "precip_mm_day": 1.17,
+   "rh_pct": 68.53,
+   "t2m_c": 10.14
+  },
+  {
+   "month": 5,
+   "name": "May",
+   "night_h": 7.7,
+   "fog_pct": 0.8,
+   "low_ceiling_pct": 1.7,
+   "n_reports": 2127,
+   "cloud_pct": 52.28,
+   "wind_ms": 3.94,
+   "precip_mm_day": 1.58,
+   "rh_pct": 64.25,
+   "t2m_c": 17.23
+  },
+  {
+   "month": 6,
+   "name": "Jun",
+   "night_h": 6.7,
+   "fog_pct": 0.4,
+   "low_ceiling_pct": 2.0,
+   "n_reports": 2034,
+   "cloud_pct": 50.31,
+   "wind_ms": 3.89,
+   "precip_mm_day": 1.91,
+   "rh_pct": 59.18,
+   "t2m_c": 21.71
+  },
+  {
+   "month": 7,
+   "name": "Jul",
+   "night_h": 7.1,
+   "fog_pct": 0.1,
+   "low_ceiling_pct": 0.2,
+   "n_reports": 2152,
+   "cloud_pct": 43.76,
+   "wind_ms": 3.8,
+   "precip_mm_day": 1.37,
+   "rh_pct": 52.84,
+   "t2m_c": 24.65
+  },
+  {
+   "month": 8,
+   "name": "Aug",
+   "night_h": 8.6,
+   "fog_pct": 0.1,
+   "low_ceiling_pct": 0.4,
+   "n_reports": 2179,
+   "cloud_pct": 35.87,
+   "wind_ms": 4.02,
+   "precip_mm_day": 1.13,
+   "rh_pct": 48.61,
+   "t2m_c": 24.22
+  },
+  {
+   "month": 9,
+   "name": "Sep",
+   "night_h": 10.5,
+   "fog_pct": 0.8,
+   "low_ceiling_pct": 1.6,
+   "n_reports": 2068,
+   "cloud_pct": 45.3,
+   "wind_ms": 4.32,
+   "precip_mm_day": 1.25,
+   "rh_pct": 58.16,
+   "t2m_c": 17.8
+  },
+  {
+   "month": 10,
+   "name": "Oct",
+   "night_h": 12.2,
+   "fog_pct": 6.8,
+   "low_ceiling_pct": 11.1,
+   "n_reports": 2145,
+   "cloud_pct": 57.76,
+   "wind_ms": 4.37,
+   "precip_mm_day": 1.13,
+   "rh_pct": 71.51,
+   "t2m_c": 10.12
+  },
+  {
+   "month": 11,
+   "name": "Nov",
+   "night_h": 13.7,
+   "fog_pct": 5.3,
+   "low_ceiling_pct": 18.9,
+   "n_reports": 2037,
+   "cloud_pct": 69.66,
+   "wind_ms": 4.58,
+   "precip_mm_day": 1.37,
+   "rh_pct": 83.68,
+   "t2m_c": 3.51
+  },
+  {
+   "month": 12,
+   "name": "Dec",
+   "night_h": 14.3,
+   "fog_pct": 10.1,
+   "low_ceiling_pct": 34.1,
+   "n_reports": 2024,
+   "cloud_pct": 79.43,
+   "wind_ms": 4.88,
+   "precip_mm_day": 1.39,
+   "rh_pct": 89.12,
+   "t2m_c": -1.4
+  }
+ ],
+ "generated": "2026-12-16"
+}

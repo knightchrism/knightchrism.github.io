@@ -1,0 +1,36 @@
+/* A2 deep dive (extends losses.css + avenues.css) */
+.pchip{display:inline-block;border-radius:4px;padding:0 .45em;font-size:.82rem;font-weight:700;color:#fff}
+.pchip.drier{background:#2f9e44}.pchip.mixed{background:#f08c00}.pchip.wetter{background:#1565c0}
+.a2leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8rem;margin:.5rem 0;color:var(--mu)}
+.a2leg i{display:inline-block;width:14px;height:12px;border-radius:2px;margin-right:5px;vertical-align:middle;border:1px solid rgba(0,0,0,.15)}
+.a2leg b{color:#1b2433;font-weight:700;margin-right:4px}
+#vegdate{margin:.2rem 0 .5rem}
+.avlayers small{display:block;color:var(--mu);font-size:.78rem}
+.cbox.tall{height:380px}
+.evtable td{vertical-align:top;font-size:.86rem;white-space:normal}
+.evtable td.q{min-width:200px}
+.caltable td{white-space:nowrap}
+.ktier.t4{background:#f3e5f5;color:#5b1f6a}
+.evtable{min-width:960px}
+
+/* reported-activity markers */
+.rep-ico{background:none;border:0}
+.rep-svg{display:block;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
+.rep-ring{pointer-events:none}
+path.rep-ring.c-claim{stroke:#6a1b9a}
+.repleg{background:rgba(255,255,255,.94);border:1px solid var(--line);border-radius:6px;padding:6px 8px;font-size:.76rem;line-height:1.25;max-width:210px;color:#1b2433}
+.repleg b{display:block;margin-bottom:3px}
+.repleg span{display:flex;align-items:center;gap:5px;margin:2px 0}
+.repleg .lgico{display:inline-block;width:20px;height:20px;flex:0 0 20px}
+.repleg .lgico svg{width:20px;height:20px}
+.repleg .sw{display:inline-block;width:16px;height:16px;border-radius:50%;background:#607d8b;flex:0 0 16px}
+.repleg .sw.c-high{border:2.5px solid #fff;box-shadow:0 0 0 1px #333}
+.repleg .sw.c-med{border:2px dashed #fff;box-shadow:0 0 0 1px #333}
+.repleg .sw.c-claim{border:2.5px dotted #ffeb3b;box-shadow:0 0 0 1px #333}
+.repleg small{display:block;color:var(--mu);margin-top:3px}
+.repop{font-size:.86rem;line-height:1.35}
+.repop p{margin:.35rem 0}
+.reptype{display:inline-block;border-radius:4px;padding:0 .4em;font-size:.78rem;font-weight:700;color:#fff;margin:.2rem 0}
+.reptype.t-official{background:#1b5e20}.reptype.t-social{background:#1565c0}.reptype.t-news{background:#ef6c00}.reptype.t-analyst{background:#6a1b9a}
+.replegend2{margin:.4rem 0 .2rem}
+@media (max-width:640px){.repleg{max-width:150px;font-size:.68rem;padding:4px 6px}.repleg .lgico,.repleg .lgico svg{width:16px;height:16px;flex-basis:16px}.leaflet-popup-content{margin:10px 12px}}
