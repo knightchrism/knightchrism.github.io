@@ -130,6 +130,7 @@
     mTags.textContent = Array.isArray(p.tags) ? p.tags.join("  ") : "";
     mDate.textContent = fmtDate(p.date);
     if (p.link) { mView.hidden = false; mView.href = p.link; } else { mView.hidden = true; }
+    zoomBtn.hidden = !(p.link || p.zoom);
     prevBtn.hidden = view.length < 2;
     nextBtn.hidden = view.length < 2;
     mStatus.textContent = "";
@@ -160,6 +161,21 @@
     showPost((index + d + view.length) % view.length);
   };
 
+  // Deep-zoom viewer: "View map", the "Zoom in" button, or a click on the post image
+  const zoomBtn = document.getElementById("ig-zoom-open");
+  const openZoom = () => {
+    const p = view[index];
+    if (!p || !window.GKZoom) return false;
+    window.GKZoom.open(p);
+    return true;
+  };
+  zoomBtn.addEventListener("click", openZoom);
+  mImg.addEventListener("click", openZoom);
+  mView.addEventListener("click", (e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey || e.button === 1) return; // keep open-in-new-tab
+    if (openZoom()) e.preventDefault();
+  });
+
   document.getElementById("ig-close").addEventListener("click", closePost);
   modal.querySelector("[data-close]").addEventListener("click", closePost);
   prevBtn.addEventListener("click", () => step(-1));
@@ -167,6 +183,7 @@
 
   document.addEventListener("keydown", (e) => {
     if (modal.hidden) return;
+    if (window.GKZoom && window.GKZoom.isOpen()) return;
     if (e.key === "Escape") { e.preventDefault(); closePost(); }
     else if (e.key === "ArrowLeft") { e.preventDefault(); step(-1); }
     else if (e.key === "ArrowRight") { e.preventDefault(); step(1); }
@@ -240,7 +257,7 @@
     return list.filter((p) => p && p.id && p.title && p.image).map((p) => ({
       id: slug(p.id), title: String(p.title), series: p.series ? String(p.series) : "",
       caption: p.caption ? String(p.caption) : "", tags: Array.isArray(p.tags) ? p.tags.map(String) : [],
-      image: String(p.image), link: p.link ? String(p.link) : "", date: p.date ? String(p.date) : ""
+      image: String(p.image), link: p.link ? String(p.link) : "", zoom: p.zoom ? String(p.zoom) : "", date: p.date ? String(p.date) : ""
     }));
   };
 
