@@ -114,6 +114,10 @@ body.ig-lock{overflow:hidden}
 .gk-zoom-stage{position:relative;flex:1;min-height:0;overflow:hidden;touch-action:none;cursor:grab;background:#0b1f3a;user-select:none;-webkit-user-select:none}
 .gk-zoom-stage.is-drag{cursor:grabbing}
 .gk-zoom-low,.gk-zoom-tiles{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none}
+/* The site sets img{max-width:100%}; without this the low-res image was squeezed to the stage width and drawn too small (worst on phones). */
+.gk-zoom-low{max-width:none;max-height:none}
+/* Once full-res tiles are showing, hide the stretched 1600 image underneath so it cannot show through gaps or failed tiles. */
+.gk-zoom-low.is-covered{visibility:hidden}
 .gk-zoom-tiles{width:0;height:0}
 .gk-zoom-tile{position:absolute;display:block;max-width:none;opacity:0;transition:opacity .15s ease}
 .gk-zoom-tile.is-loaded{opacity:1}

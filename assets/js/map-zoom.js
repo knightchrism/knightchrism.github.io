@@ -6,9 +6,10 @@ window.GKZoom = (() => {
   let opener = null, onCloseCb = null;
   const view = { w: 0, h: 0 };            // image size in full-resolution pixels
   const st = { s: 1, x: 0, y: 0 };        // scale (screen px per image px), top-left of image in stage px
+  const MAX_MAG = 3;      // max magnification: 3 screen px per full-res image px (well past 1 image px per device px)
   let fit = 1, maxS = 1, dzi = null, level = 0, maxLevel = 0, tileSize = 512, tilesUrl = "";
   const cache = new Map();               // key -> img element
-  let raf = 0, loadToken = 0;
+  let raf = 0, loadToken = 0, loadedLevel = -1;
 
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 
@@ -47,7 +48,7 @@ window.GKZoom = (() => {
     window.addEventListener("resize", () => { if (!root.hidden) { const c = center(); measure(); keepCenter(c); clamp(); draw(); } });
   };
 
-  const measure = () => { view.w = stage.clientWidth; view.h = stage.clientHeight; fit = Math.min(view.w / img.w, view.h / img.h); maxS = dzi ? Math.max(1, fit * 2) : Math.max(fit * 4, 1.5); };
+  const measure = () => { view.w = stage.clientWidth; view.h = stage.clientHeight; fit = Math.min(view.w / img.w, view.h / img.h); maxS = dzi ? Math.max(MAX_MAG, fit * 2) : Math.max(fit * 4, 1.5, Math.min(MAX_MAG, 2)); };
   const img = { w: 1, h: 1 };
 
   const reset = () => {
@@ -115,7 +116,11 @@ window.GKZoom = (() => {
       im.style.top = (r * tileSize * f) + "px";
       im.style.width = (tw * f + 0.5) + "px";
       im.style.height = (th * f + 0.5) + "px";
-      im.addEventListener("load", () => im.classList.add("is-loaded"));
+      im.addEventListener("load", () => { im.classList.add("is-loaded"); if (loadedLevel !== L) { loadedLevel = L; lowImg.classList.add("is-covered"); } });
+      im.addEventListener("error", () => {
+        const n = Number(im.dataset.retry || 0);
+        if (n < 3) { im.dataset.retry = String(n + 1); const u = tilesUrl + key + ".webp"; setTimeout(() => { im.src = u + (u.includes("?") ? "&" : "?") + "retry=" + (n + 1); }, 600 * (n + 1)); }
+      });
       im.src = tilesUrl + key + ".webp";
       im.dataset.k = key;
       cache.set(key, im);
@@ -220,7 +225,8 @@ window.GKZoom = (() => {
     opener = document.activeElement;
     onCloseCb = opts && opts.onClose;
     const token = ++loadToken;
-    cache.clear(); tilesBox.innerHTML = ""; dzi = null; level = -1;
+    cache.clear(); tilesBox.innerHTML = ""; dzi = null; level = -1; loadedLevel = -1;
+    lowImg.classList.remove("is-covered");
     titleEl.textContent = post.title || "";
     noteEl.textContent = "";
     lowImg.src = post.link || post.image;
@@ -231,6 +237,7 @@ window.GKZoom = (() => {
       if (token !== loadToken) return;
       img.w = w; img.h = h;
       lowImg.style.width = w + "px"; lowImg.style.height = h + "px";
+      
       measure(); reset();
     };
     const fallback = () => {
