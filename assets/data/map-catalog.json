@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "id": "florida-at-night",
+      "title": "Florida at Night",
+      "series": "",
+      "caption": "Built in Rust (GeoRust, tiny-skia) from NASA Black Marble 2025 nighttime lights (VNP46A4).",
+      "tags": [
+        "#florida",
+        "#nightlights",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/florida-at-night-thumb-800.webp",
+      "link": "/assets/img/map-catalog/florida-at-night-1600.webp",
+      "date": ""
+    },
+    {
       "id": "ice-age-florida",
       "title": "Ice Age Florida",
       "series": "",
