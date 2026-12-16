@@ -1,13 +1,13 @@
 # Manpower losses page: sources, licensing, refresh
 
-Page: /geospatial/war-update/losses/ (index.html, losses.css, losses.js, data/manpower.json)
+Page: /geospatial/war-update/analysis/losses/ (under the Analysis hub /geospatial/war-update/analysis/) (index.html, losses.css, losses.js, data/manpower.json)
 Build: geospatial/war-update/scripts/losses/build_manpower.py (stdlib Python + curl). Research date: 2026-12-15.
 
 ## Refresh (for the daily-war-update-globe-data routine later; routine NOT edited)
 From geospatial/war-update/scripts/losses/:
 
-    python3 build_manpower.py --out ../../losses/data              # daily: General Staff series + rebuild
-    python3 build_manpower.py --out ../../losses/data --refresh-mod  # Fridays/Saturdays: also scan new weekly MoD claims
+    python3 build_manpower.py --out ../../analysis/losses/data              # daily: General Staff series + rebuild
+    python3 build_manpower.py --out ../../analysis/losses/data --refresh-mod  # Fridays/Saturdays: also scan new weekly MoD claims
 
 It exits non-zero and writes nothing if the General Staff fetch fails. Dated points (named-death totals, statements,
 estimates) live in curated_points.json and are edited by hand when a source publishes a new total (open the source,

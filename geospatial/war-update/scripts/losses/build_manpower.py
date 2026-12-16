@@ -3,8 +3,8 @@
 
 Writes <out>/manpower.json. Sources and licences: see LOSSES_NOTES.md.
 
-  python3 build_manpower.py --out ../../losses/data            # refresh General Staff daily series + rebuild
-  python3 build_manpower.py --out ../../losses/data --refresh-mod   # also re-scan weekly Russian MoD claims
+  python3 build_manpower.py --out ../../analysis/losses/data            # refresh General Staff daily series + rebuild
+  python3 build_manpower.py --out ../../analysis/losses/data --refresh-mod   # also re-scan weekly Russian MoD claims
 
 Monthly totals are the primary view. A month is flagged "partial" when the series does not cover every
 day (General Staff) or every weekly report (MoD) in it, which always includes the current month.

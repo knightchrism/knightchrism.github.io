@@ -47,3 +47,8 @@
 .vstable tbody th{font-weight:600;width:38%}
 @media (max-width:640px){.vstable{font-size:.82rem}.vstable td b{font-size:1rem}}
 .vstable+p,.tscroll+p{margin-top:.6rem}
+
+/* Breadcrumb */
+.crumb{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--mu);margin:0 0 .6rem}
+.crumb a{color:inherit;text-decoration:underline;text-decoration-color:#c9a227}
+.crumb [aria-current]{color:#e6c35c;text-decoration:none}
