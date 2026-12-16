@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which Jacksonville hexes have the most buildings in flood zones | GeoKnight GIS</title>
+<meta name="description" content="Equal-size H3 hexes for Duval County, so a count of flood-zone buildings is not just a count of how big the neighborhood is. Built from the DuckDB flood-zone list.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Which Jacksonville hexes have the most buildings in flood zones | GeoKnight GIS">
+<meta property="og:description" content="Equal-size H3 hexes for Duval County, so a count of flood-zone buildings is not just a count of how big the neighborhood is. Built from the DuckDB flood-zone list.">
+<meta property="og:url" content="https://geoknightgis.com/blog/flood-zone-buildings-by-hex/">
+<meta property="og:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GeoKnight GIS logo over a night-lights map.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="Which Jacksonville hexes have the most buildings in flood zones | GeoKnight GIS">
+<meta name="twitter:description" content="Equal-size H3 hexes for Duval County, so a count of flood-zone buildings is not just a count of how big the neighborhood is. Built from the DuckDB flood-zone list.">
+<meta name="twitter:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<link rel="canonical" href="https://geoknightgis.com/blog/flood-zone-buildings-by-hex/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261216h3">
+<link rel="stylesheet" href="post.css">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/integrations.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M10 7H7a4 4 0 1 0 0 8h3M14 7h3a4 4 0 1 1 0 8h-3M8 12h8"/></svg><span class="navdd-txt"><b>Full-Stack Integration</b><span>Connect maps and data to the systems you already use.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap">
+<p class="eyebrow gold">Tutorial</p>
+<h1>Which Jacksonville hexes have the most buildings in flood zones</h1>
+<p class="lead">A ZIP code and a census tract change size from one neighborhood to the next, so a count of flood-zone buildings is partly a count of how big the area is. A hex grid holds the area still. I bin the Duval footprints into equal hexes and see where the high-risk buildings cluster.</p>
+<p class="muted">Christopher Michael Knight, GeoKnight GIS · <time datetime="2026-12-16">16 December 2026</time></p>
+</div></section>
+<section class="band"><div class="wrap tut prose">
+<p>I use this when an emergency manager asks where to send people before a storm. The last post produced a list of buildings. This one says which equal-size patch of the county has the most of them in a high-risk flood zone, so the outreach, the pump check, and the door-knocking can start there. The list is still a screen. A person still has to go look.</p>
+<p>ZIP codes and census tracts cannot make that comparison fairly, because a large tract wins a raw count by being large. Each hex here is about the same size. I also keep the share of each hex's buildings that sit in a high-risk zone, so a busy hex does not win only because it has more roofs.</p>
+<p>The same cell rolls up. Resolution 8 is the neighborhood view. Its parent at resolution 7 is seven of those hexes, and that is the wider view. I can go the other way, to resolution 9, when I want something closer to a block. The index does not change. Only the resolution does.</p>
+<p>I ran it on the same laptop, on the same free data, from the tables in <a href="/blog/flood-zone-buildings-with-duckdb/">the DuckDB flood-zone post</a>. I re-counted before I binned. The county still has 361,363 footprints, and 15,325 of them still touch a high-risk zone. Nothing in the source files had moved.</p>
+<p>A footprint is not a parcel and it is not a household. The centroid puts the whole building in one hex, so a building that straddles a hex line is counted on one side only. Twenty-one centroids fall outside the county polygon even though the footprint touches it, and five of those are in a high-risk zone. This is not a flood determination.</p>
+
+<h2>What you need</h2>
+<ul>
+<li>The DuckDB 2.0.1 command-line tool from the last post, with the spatial extension loaded and <code>geometry_always_xy</code> set.</li>
+<li>The <code>buildings</code> and <code>flag</code> tables from that post. <code>buildings.geometry</code> is in EPSG:26917. <code>flag.in_sfha</code> is true when the footprint touches a high-risk zone.</li>
+<li>The H3 community extension. <code>INSTALL h3 FROM community;</code> then <code>LOAD h3;</code>. On this machine that installed extension version v2.0.1, and <code>h3_version()</code> printed <code>4.6.0</code>.</li>
+</ul>
+
+<h2>Why resolution 8</h2>
+<p>H3's published average area at resolution 8 is 0.737 km². The 2,318 cells that hold at least one Duval footprint average 0.675 km² in this run, because hex area changes with latitude. That is a neighborhood, not a block and not a ZIP code. Resolution 7, the next step up, puts the same centroids in 443 cells, and H3's published average there is 5.16 km². That map is coarser and it mixes several neighborhoods into one number. I stayed at 8 for the map and the ranking, and I use the parents only when I want the wider view.</p>
+
+<h2>What came back</h2>
+<p>Of those 2,318 hexes, 1,011 contain at least one building in a high-risk zone. The rest of the developed county is pale on the map. Hexes with no footprints are not drawn. The county line is the Census outline, so the gaps are water, marsh, and the rural west.</p>
+<table>
+<thead>
+<tr><th>Place at the cell center</th><th>Cell</th><th class="num">Buildings</th><th class="num">In a high-risk zone</th><th class="num">Share</th></tr>
+</thead>
+<tbody>
+<tr><td>South Jacksonville, River Road, 32207</td><td><code>8844f0082dfffff</code></td><td class="num">468</td><td class="num">295</td><td class="num">63.0%</td></tr>
+<tr><td>The Sanctuary, Jacksonville Beach</td><td><code>8844f04037fffff</code></td><td class="num">313</td><td class="num">284</td><td class="num">90.7%</td></tr>
+<tr><td>Pablo Beach South, 5th Avenue South</td><td><code>8844f0418bfffff</code></td><td class="num">507</td><td class="num">271</td><td class="num">53.5%</td></tr>
+<tr><td>Tamaya, Izola Court, 32224</td><td><code>8844f04727fffff</code></td><td class="num">412</td><td class="num">215</td><td class="num">52.2%</td></tr>
+<tr><td>Pablo Beach South, 1st Street South</td><td><code>8844f04189fffff</code></td><td class="num">229</td><td class="num">178</td><td class="num">77.7%</td></tr>
+<tr><td>Indian Springs, Aztec Drive West, 32224</td><td><code>8844f0454dfffff</code></td><td class="num">367</td><td class="num">162</td><td class="num">44.1%</td></tr>
+<tr><td>Atlantic Shores, Ocean Drive South</td><td><code>8844f041c7fffff</code></td><td class="num">170</td><td class="num">157</td><td class="num">92.4%</td></tr>
+<tr><td>Waxleaf Drive South, Jacksonville, 32221</td><td><code>8844f000edfffff</code></td><td class="num">170</td><td class="num">157</td><td class="num">92.4%</td></tr>
+</tbody>
+</table>
+<p>The place names are OpenStreetMap, from a reverse geocode of the cell center. South Jacksonville leads the count, at 295 of 468 buildings. The Sanctuary is close on the count and much higher on the share, 284 of 313. Atlantic Shores is 157 of 170. OSM did not return a neighborhood for the cell at Waxleaf Drive South, only the street and ZIP 32221. I am not going to invent one.</p>
+<p>Rolling the resolution 8 cells up to their parents changes the lead. The resolution 7 cell centered on Jacksonville Beach, <code>8744f0403ffffff</code>, holds 475 high-risk buildings and 653 buildings in all. The parent of the South Jacksonville cell, <code>8744f0082ffffff</code>, holds 319 high-risk buildings, and 295 of those are in that one child. Several beach hexes sit inside one coarser cell, so the beach leads when the hexes get bigger. That is the reason to keep both resolutions.</p>
+
+<figure>
+<img src="duval-flood-hexes.png" width="1215" height="990" alt="A map of Duval County covered in hexes. Most hexes are pale yellow. Dark brown hexes cluster at Jacksonville Beach on the right, at South Jacksonville near the river, and in a few inland spots. The county outline is a dark line.">
+<figcaption>Duval County. Each hex is an H3 cell at resolution 8. Color is the number of footprints whose centroid falls in the cell and that touch a high-risk flood zone. Pale cells have buildings and no high-risk hits. Cells with no footprints are left off. The darkest cell is South Jacksonville, 295 buildings.</figcaption>
+</figure>
+
+<ol>
+<li>
+<h2>Load H3 next to the spatial extension</h2>
+<pre><code>INSTALL h3 FROM community;
+LOAD h3;
+LOAD spatial;
+SET geometry_always_xy = true;</code></pre>
+<p><code>h3_version()</code> printed <code>4.6.0</code>. The buildings are still in EPSG:26917 from the last post. H3 wants latitude and longitude in degrees, so the centroid has to be transformed before the index call.</p>
+</li>
+<li>
+<h2>Put each building in one cell</h2>
+<p>The cell id comes from the centroid, not from the whole footprint. <code>h3_latlng_to_cell_string</code> takes latitude first, then longitude, then the resolution. I checked a downtown point, 30.332 N, 81.655 W, and the cell center came back at 30.329 N, 81.655 W. Swapping the two numbers would drop the county in the ocean.</p>
+<pre><code>CREATE TABLE bldg_cell AS
+SELECT
+  b.id,
+  coalesce(f.in_sfha, false) AS in_sfha,
+  ST_Y(c.ll) AS lat,
+  ST_X(c.ll) AS lng,
+  h3_latlng_to_cell_string(ST_Y(c.ll), ST_X(c.ll), 8) AS cell
+FROM buildings b
+LEFT JOIN flag f ON f.id = b.id
+CROSS JOIN LATERAL (
+  SELECT ST_Transform(ST_Centroid(b.geometry), 'EPSG:4326', true) AS ll
+) c;</code></pre>
+<p>That table has 361,363 rows and 15,325 with <code>in_sfha</code>. Same two numbers as the last post. It uses 2,318 distinct cells.</p>
+</li>
+<li>
+<h2>Count the cell, and the share</h2>
+<pre><code>SELECT
+  cell,
+  count(*) AS buildings,
+  count(*) FILTER (WHERE in_sfha) AS flood,
+  round(100.0 * count(*) FILTER (WHERE in_sfha) / count(*), 1) AS flood_pct,
+  h3_cell_to_lat(h3_string_to_h3(cell)) AS lat,
+  h3_cell_to_lng(h3_string_to_h3(cell)) AS lng
+FROM bldg_cell
+GROUP BY cell
+ORDER BY flood DESC
+LIMIT 8;</code></pre>
+<p>The first row is cell <code>8844f0082dfffff</code>, 468 buildings, 295 in a high-risk zone, 63.0 percent. That is the South Jacksonville row in the table above. The latitude and longitude are the cell center, which is what I sent to the geocoder.</p>
+</li>
+<li>
+<h2>Roll the same cells up</h2>
+<p>Do not call <code>h3_latlng_to_cell</code> a second time at resolution 7. Take the parent of the cell you already have. A second call on the same coordinate disagreed with the parent for 25,707 of the 361,363 buildings. The parent function nests. The second guess does not.</p>
+<pre><code>SELECT
+  h3_h3_to_string(h3_cell_to_parent(h3_string_to_h3(cell), 7)) AS parent,
+  count(*) AS buildings,
+  count(*) FILTER (WHERE in_sfha) AS flood
+FROM bldg_cell
+GROUP BY parent
+ORDER BY flood DESC
+LIMIT 5;</code></pre>
+<p>The first parent is <code>8744f0403ffffff</code>, 653 buildings, 475 in a high-risk zone. OpenStreetMap calls the center of that cell Jacksonville Beach, ZIP 32250. There are 443 distinct parents, from the 2,318 resolution 8 cells.</p>
+</li>
+<li>
+<h2>Draw the cells</h2>
+<p><code>h3_cell_to_boundary_wkt</code> returns the hex as longitude and latitude. I joined that to the counts and drew every cell that holds a footprint, on top of the county outline. The figure is that drawing. A cell on the county line hangs outside the outline. That is the hex, not a claim that the county extends there.</p>
+</li>
+</ol>
+
+<h2>When the hex looks wrong</h2>
+<h3>Latitude and longitude</h3>
+<p>The function is latitude, then longitude. Longitude in Duval is about -81. Latitude is about 30. If the cell center comes back near 81 N, the arguments are swapped. I checked one known point before I trusted the county.</p>
+<h3>Resolution</h3>
+<p>Resolution 8 is the map on this page. Resolution 7 changes the winner, from South Jacksonville to Jacksonville Beach, because several beach hexes collapse into one parent. Pick the resolution for the decision you are making. A pump crew wants 8. A regional briefing can live with 7.</p>
+<h3>The extension</h3>
+<p><code>INSTALL h3 FROM community;</code> is the line that worked on DuckDB 2.0.1. <code>LOAD h3;</code> has to run in the same session as the query. The spatial extension stays loaded too, because the centroid and the transform are spatial functions, not H3 functions.</p>
+<h3>CRS</h3>
+<p>H3 does not read a projected coordinate. I take the centroid in EPSG:26917, where the footprint lives, then <code>ST_Transform</code> to EPSG:4326 with <code>geometry_always_xy</code> on, and only then read <code>ST_Y</code> as latitude and <code>ST_X</code> as longitude. Skip the transform and the index is in meters, which H3 will treat as degrees.</p>
+<h3>Edges</h3>
+<p>Twenty-one centroids fall outside the county polygon. Five of them are in a high-risk zone. They still get a cell. A building that crosses a hex line is counted in one cell, the one that holds the centroid. I would not use a single edge cell as a boundary survey.</p>
+
+<h2>Credits</h2>
+<ul>
+<li><a href="https://h3geo.org/">H3</a> 4.6.0, through the DuckDB community extension v2.0.1. Source: <a href="https://github.com/uber/h3">uber/h3</a>, Apache-2.0. Docs: <a href="https://h3geo.org/docs">h3geo.org/docs</a>, including the <a href="https://h3geo.org/docs/core-library/restable">resolution table</a>. I did not write H3.</li>
+<li><a href="https://duckdb.org/">DuckDB</a> 2.0.1 and the spatial extension, as in the <a href="/blog/flood-zone-buildings-with-duckdb/">flood-zone post</a>.</li>
+<li>Buildings: Overture Maps release 2026-11-18.0, ODbL. Flood zones: FEMA NFHL Duval <code>12031C_20260611</code>, layer <code>S_FLD_HAZ_AR</code>. County line: Census TIGER/Line 2025, GEOID 12031. The sources and the licenses are written out on that post.</li>
+<li>Place names: OpenStreetMap, reverse geocode of each cell center, via Nominatim. © OpenStreetMap contributors, ODbL.</li>
+</ul>
+<p>H3 is in the <a href="/open-source-gis/?cat=spatial-db">Open-Source GIS feed</a>. The counts, the place names, and the map are the run from 16 December 2026.</p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/integrations.html">Full-Stack Integration</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>
