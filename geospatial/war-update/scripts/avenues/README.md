@@ -23,3 +23,13 @@ Not part of the daily routine. Rebuild by hand when the front line in this secto
 TE = 100 × (0.4·Open + 0.4·Seen + 0.2·Crossing); DE = TE × B(distance to front). Bands 0–10 km ×1.0, 10–20 ×0.75, 20–40 ×0.5, >40 ×0.25.
 Seen = line of sight from generic terrain high points 1.5–10 km behind the other side's line (≤30 per side, ≥3 km apart, eye 5 m, target 3 m, 12 km).
 Analytical model, not a measurement. Sources for drone ranges and the narrative are in data/sources.json.
+
+## A2 deep dive (former Kakhovka reservoir bed)
+
+Page: `analysis/avenues-orikhiv/a2/` (data `a2/data/a2.json`, images `a2/img/`). Area 34.40–35.45°E, 47.38–47.78°N.
+
+1. `fetch_a2_s2.py CACHE LABEL START/END [ndvi|ndwi]`: Sentinel-2 L2A NDVI/NDWI, 20 m UTM 36N, from Earth Search (no key). Used: 2021-09 (ndwi), 2023-06, 2024-08, 2025-08, 2026-08, latest.
+2. `fetch_a2_s1.py CACHE YYYY-MM ...`: one Sentinel-1 RTC VV scene per month, 40 m, Microsoft Planetary Computer (free signed URLs, no key).
+3. `fetch_a2_tci.py OUT.npy ITEM_IDS...`: Sentinel-2 true-colour basemap, 40 m.
+4. GLO-30 (dem40.npy, tiles N47E034 + N47E035), OSM place nodes (places.json, Overpass) and the AMS NL 36-3 scan (ams_nl36-3.jpg, UT Austin PCL) go in the cache.
+5. `build_a2.py --cache CACHE --site SITE --evidence a2_evidence.json` writes everything. Terrain analysis only; no unit positions.

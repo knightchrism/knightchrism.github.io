@@ -1,0 +1,14 @@
+/* A2 deep dive (extends losses.css + avenues.css) */
+.pchip{display:inline-block;border-radius:4px;padding:0 .45em;font-size:.82rem;font-weight:700;color:#fff}
+.pchip.drier{background:#2f9e44}.pchip.mixed{background:#f08c00}.pchip.wetter{background:#1565c0}
+.a2leg{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8rem;margin:.5rem 0;color:var(--mu)}
+.a2leg i{display:inline-block;width:14px;height:12px;border-radius:2px;margin-right:5px;vertical-align:middle;border:1px solid rgba(0,0,0,.15)}
+.a2leg b{color:#1b2433;font-weight:700;margin-right:4px}
+#vegdate{margin:.2rem 0 .5rem}
+.avlayers small{display:block;color:var(--mu);font-size:.78rem}
+.cbox.tall{height:380px}
+.evtable td{vertical-align:top;font-size:.86rem;white-space:normal}
+.evtable td.q{min-width:200px}
+.caltable td{white-space:nowrap}
+.ktier.t4{background:#f3e5f5;color:#5b1f6a}
+.evtable{min-width:960px}

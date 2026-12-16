@@ -42,12 +42,20 @@ Promise.all([J("data/avenues.json"),J("data/sources.json"),J("data/weather.json"
     el.innerHTML="<b>"+s.length_km+" km</b>"+(roads?" on "+esc(roads):a.mode==="free"?" cross-country":"")+" · open ground "+pct(s.open_share)+" · seen from S "+pct(s.seen_from_south)+", from N "+pct(s.seen_from_north)+" · "+s.crossings+" crossings · elevation "+s.z_min+"–"+s.z_max+" m · <b>index N→S "+s.de_n2s+", S→N "+s.de_s2n+"</b>"+(a.axis==="ew"?" (lateral)":"");
   });
   // table
-  setHTML("av-rows",A.avenues.map(function(a){var s=a.summary;return "<tr><th><span class=\"avdot\" style=\"background:"+AVC[a.id]+"\"></span>"+a.id+" "+esc(a.short)+"</th><td>"+s.length_km+" km</td><td>"+pct(s.open_share)+"</td><td>"+pct(s.seen_from_south)+"</td><td>"+pct(s.seen_from_north)+"</td><td>"+s.crossings+"</td><td>"+pct(s.low_ground_share)+"</td><td>"+s.z_min+"–"+s.z_max+" m</td><td><b>"+s.de_n2s+"</b></td><td><b>"+s.de_s2n+"</b></td></tr>";}).join(""));
+  setHTML("av-rows",A.avenues.map(function(a){var s=a.summary;return "<tr><th><span class=\"avdot\" style=\"background:"+AVC[a.id]+"\"></span>"+a.id+" "+esc(a.short)+"</th><td>"+s.length_km+" km</td><td>"+pct(s.open_share)+"</td><td>"+pct(s.seen_from_south)+"</td><td>"+pct(s.seen_from_north)+"</td><td>"+s.crossings+"</td><td>"+pct(s.low_ground_share)+"</td><td>"+s.z_min+"–"+s.z_max+" m</td><td><b>"+s.de_n2s+"</b>"+(a.id==="A2"?"<br><small id=\"a2-n2s\"></small>":"")+"</td><td><b>"+s.de_s2n+"</b>"+(a.id==="A2"?"<br><small id=\"a2-s2n\"></small>":"")+"</td></tr>";}).join(""));
+  a2Rescore();
   // sources
   setHTML("data-rows",S.data.map(function(d){return "<tr id=\"src-"+d.id+"\"><td>"+esc(d.claim)+"</td><td><a href=\""+esc(d.url)+"\" rel=\"noopener\" target=\"_blank\">"+esc(d.publisher)+"</a></td><td>"+esc(d.licence||"")+"</td></tr>";}).join(""));
   setHTML("src-rows",S.research.map(function(d){return "<tr id=\"src-"+d.id+"\"><td>"+d.id+"</td><td>"+esc(d.topic)+"</td><td>"+esc(d.claim)+"</td><td>"+esc(d.type)+"</td><td><a href=\""+esc(d.url)+"\" rel=\"noopener\" target=\"_blank\">"+esc(d.publisher)+"</a>"+(d.author?", "+esc(d.author):"")+(d.date?", "+fmtDate(d.date):"")+"</td><td class=\"q\">&ldquo;"+esc(d.quote)+"&rdquo;</td></tr>";}).join(""));
   buildMap(G,m); expChart(); buildPicker(); profChart(); wxChart(W); s2Grid(X);
 }).catch(function(e){console.error(e);var el=document.getElementById("loaderr");if(el)el.hidden=false;});
+
+function a2Rescore(){
+  J("a2/data/a2.json").then(function(X){var r={};Object.keys(X.rescore).forEach(function(k){var v=X.rescore[k];r[k]=typeof v==="number"?v.toFixed(1):v;});
+    setText("a2-n2s","on foot "+r.foot_n2s+" · vehicles "+r.veh_n2s); setText("a2-s2n","on foot "+r.foot_s2n+" · vehicles "+r.veh_s2n);
+    setText("a2-rescore","Dismounted (infantry under thicket cover): "+r.foot_n2s+" north to south, "+r.foot_s2n+" south to north. Mounted (vehicles): "+r.veh_n2s+" and "+r.veh_s2n+". The single index above treats the bed as open water seen from both shores.");
+  }).catch(function(e){console.error(e);});
+}
 
 function buildMap(G,m){
   var b=m.bounds, bb=L.latLngBounds([b.south,b.west],[b.north,b.east]);
