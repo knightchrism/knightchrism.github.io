@@ -2176,7 +2176,9 @@
     "PAC-3",
     "PAC-3 MSE",
     "PAC-2",
-    "MIM-104"
+    "MIM-104",
+    "GEM-T",
+    "PAC-2 GEM-T"
    ],
    "family": "Long-range air defence",
    "category": "air defense",
@@ -2220,7 +2222,7 @@
    "countermeasures": [],
    "summary": "The US-made long-range air- and missile-defence system that is Ukraine's main defence against ballistic missiles. Supplies of PAC-3 interceptors are a recurring issue in the reports; Sweden's first Patriot mission abroad now protects NATO's Rzeszów hub in Poland.",
    "notable_uses": [],
-   "last_updated": "2026-12-09",
+   "last_updated": "2026-12-15",
    "images": [
     {
      "src": "img/patriot.webp",

@@ -1,8 +1,8 @@
 {
  "id": "kramatorsk",
  "name": "Kramatorsk direction (Chasiv Yar)",
- "as_of": "2026-12-14",
- "newest_allowed": "2026-12-11",
+ "as_of": "2026-12-15",
+ "newest_allowed": "2026-12-12",
  "newest_shown": "2026-12-11",
  "ua_direction": "ua-kramatorsk",
  "sector_ids": [
@@ -258,11 +258,11 @@
     "basis": "tg-dva_ma-101582-ru-33mrr",
     "date": "2026-11-05",
     "pos": [
-     38.06,
-     48.59
+     38.07,
+     48.6
     ],
     "depth_km": 22.0,
-    "shift_km": 18.8
+    "shift_km": 19.1
    },
    "last_reported": "2026-11-05",
    "status": "likely",

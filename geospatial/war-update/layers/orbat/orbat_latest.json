@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-14",
- "newest_allowed": "2026-12-11",
+ "as_of": "2026-12-15",
+ "newest_allowed": "2026-12-12",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
@@ -230,7 +230,6 @@
    "file": "orbat_pokrovsk.json",
    "sector_ids": [
     "ru-tsentr",
-    "ua-kostiantynivka",
     "ua-pokrovsk"
    ],
    "ua_direction": "ua-pokrovsk",
@@ -271,14 +270,13 @@
     "ru": 27,
     "ua": 12
    },
-   "sightings": 38,
+   "sightings": 39,
    "held": {
-    "ua": 1,
     "ru": 2
    },
    "sightings_by_side": {
     "ru": 26,
-    "ua": 12
+    "ua": 13
    },
    "by_family": {
     "ru": {
@@ -287,11 +285,11 @@
     },
     "ua": {
      "ru_official": 1,
-     "ua_milblogger_osint": 2,
+     "ua_milblogger_osint": 3,
      "ua_official": 9
     }
    },
-   "newest_shown": "2026-12-11"
+   "newest_shown": "2026-12-12"
   },
   {
    "id": "huliaipole",
@@ -338,27 +336,29 @@
    ],
    "ua_direction": "ua-orikhiv",
    "units": {
-    "ru": 7,
+    "ru": 14,
     "ua": 4
    },
-   "sightings": 9,
+   "sightings": 13,
    "held": {
-    "ru": 4
+    "ua": 1,
+    "ru": 2
    },
    "sightings_by_side": {
-    "ru": 6,
+    "ru": 10,
     "ua": 3
    },
    "by_family": {
     "ru": {
      "ru_milblogger": 1,
-     "ru_official": 5
+     "ru_official": 6,
+     "ua_milblogger_osint": 3
     },
     "ua": {
      "ua_official": 3
     }
    },
-   "newest_shown": "2026-12-11"
+   "newest_shown": "2026-12-12"
   },
   {
    "id": "prydniprovske",
@@ -396,7 +396,7 @@
   "lon_step": 0.075
  },
  "method": "methodology.html#orbat",
- "sources_total": 138,
+ "sources_total": 141,
  "placement": {
   "band_km": 40.0,
   "gap_km": 2.5,
@@ -430,9 +430,9 @@
    9.0,
    5.0
   ],
-  "units": 145,
-  "displaced": 107,
-  "max_shift_km": 38.0,
+  "units": 148,
+  "displaced": 112,
+  "max_shift_km": 42.0,
   "crowded": [],
   "tight": []
  },
@@ -440,6 +440,6 @@
  "unlocated_rows": 86,
  "map": {
   "file": "orbat_map.json",
-  "symbols": 145
+  "symbols": 148
  }
 }

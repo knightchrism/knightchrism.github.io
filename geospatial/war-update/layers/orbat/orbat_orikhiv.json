@@ -1,9 +1,9 @@
 {
  "id": "orikhiv",
  "name": "Orikhiv direction (Zaporizhzhia)",
- "as_of": "2026-12-14",
- "newest_allowed": "2026-12-11",
- "newest_shown": "2026-12-11",
+ "as_of": "2026-12-15",
+ "newest_allowed": "2026-12-12",
+ "newest_shown": "2026-12-12",
  "ua_direction": "ua-orikhiv",
  "sector_ids": [
   "ru-dnepr",
@@ -12,7 +12,8 @@
  "roots": {
   "ru": [
    "ru-vostok",
-   "ru-328aar"
+   "ru-328aar",
+   "ru-dnepr"
   ],
   "ua": [
    "ua-412uasb",
@@ -65,11 +66,11 @@
     "basis": "mod1211-1198",
     "date": "2026-12-11",
     "pos": [
-     35.68,
-     47.43
+     35.64,
+     47.44
     ],
     "depth_km": 9.0,
-    "shift_km": 5.6
+    "shift_km": 6.6
    },
    "last_reported": "2026-12-11",
    "status": "current",
@@ -77,6 +78,75 @@
    "groups": [
     "russia_official"
    ]
+  },
+  "ru-1434akh": {
+   "id": "ru-1434akh",
+   "name": "1434th Akhmat-Chechnya Regiment",
+   "short": "1434 Rgt",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "1434th Akhmat-Chechnya Regiment"
+   ],
+   "parent": "ru-42mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "isw1212-1434",
+     "date": "2026-12-12",
+     "group": "ukraine_milblogger",
+     "source": "ISW1212-ORB",
+     "grade": "D",
+     "claimed_parent": "ru-42mrd",
+     "note": "Mashovets (cited by ISW, Dec 12): elements of the 1434th Akhmat-Chechnya Regiment operate in the Orikhiv tactical area under the 42nd Motorized Rifle Division (58th CAA); ISW says elements may be split with northern Sumy Oblast."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.475,
+     47.5
+    ],
+    "precision": "axis",
+    "area": "Orikhiv direction (Zaporizhzhia)",
+    "basis": "isw1212-1434",
+    "date": "2026-12-12",
+    "pos": [
+     35.47,
+     47.39
+    ],
+    "depth_km": 15.0,
+    "shift_km": 11.1
+   },
+   "last_reported": "2026-12-12",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-19mrd": {
+   "id": "ru-19mrd",
+   "name": "19th Motorized Rifle Division",
+   "short": "19 MRD",
+   "side": "ru",
+   "echelon": "division",
+   "type": "mot",
+   "aliases": [
+    "19th MRD"
+   ],
+   "parent": "ru-dnepr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-481aamr"
+   ],
+   "last_reported": "2026-12-12",
+   "status": "current",
+   "grade": null,
+   "groups": []
   },
   "ru-29caa": {
    "id": "ru-29caa",
@@ -132,7 +202,7 @@
     "basis": "tg-mod_ru-68404-ru-328aar",
     "date": "2026-10-21",
     "pos": [
-     35.17,
+     35.18,
      47.52
     ],
     "depth_km": 7.5,
@@ -202,11 +272,11 @@
     "basis": "tg-voin_d-22121-ru-36smrb",
     "date": "2026-11-20",
     "pos": [
-     35.46,
-     47.47
+     35.47,
+     47.44
     ],
-    "depth_km": 3.0,
-    "shift_km": 0.0
+    "depth_km": 9.0,
+    "shift_km": 5.5
    },
    "last_reported": "2026-11-20",
    "status": "current",
@@ -259,11 +329,11 @@
     "basis": "mod1210-38",
     "date": "2026-12-10",
     "pos": [
-     35.67,
-     47.48
+     35.64,
+     47.49
     ],
-    "depth_km": 3.0,
-    "shift_km": 0.0
+    "depth_km": 4.5,
+    "shift_km": 1.1
    },
    "last_reported": "2026-12-10",
    "status": "current",
@@ -271,6 +341,195 @@
    "groups": [
     "russia_official"
    ]
+  },
+  "ru-42mrd": {
+   "id": "ru-42mrd",
+   "name": "42nd Guards Motorized Rifle Division",
+   "short": "42 MRD",
+   "side": "ru",
+   "echelon": "division",
+   "type": "mot",
+   "aliases": [
+    "42nd Motorized Rifle Division",
+    "42nd MRD"
+   ],
+   "parent": "ru-dnepr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-1434akh",
+    "ru-78akh"
+   ],
+   "last_reported": "2026-12-12",
+   "status": "current",
+   "grade": null,
+   "groups": []
+  },
+  "ru-481aamr": {
+   "id": "ru-481aamr",
+   "name": "481st Anti-Aircraft Missile Regiment",
+   "short": "481 AAMR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "combat",
+   "aliases": [
+    "481st AAMR"
+   ],
+   "parent": "ru-19mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "isw1212-481",
+     "date": "2026-12-12",
+     "group": "ukraine_milblogger",
+     "source": "ISW1212-ORB",
+     "grade": "D",
+     "claimed_parent": "ru-19mrd",
+     "note": "Mashovets (cited by ISW, Dec 12): elements of the 481st Anti-Aircraft Missile Regiment operate under the 19th Motorized Rifle Division (58th CAA) in western Zaporizhia Oblast; ISW says this is the first evidence it has seen of the unit in Ukraine."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.475,
+     47.5
+    ],
+    "precision": "axis",
+    "area": "Orikhiv direction (Zaporizhzhia)",
+    "basis": "isw1212-481",
+    "date": "2026-12-12",
+    "pos": [
+     35.31,
+     47.5
+    ],
+    "depth_km": 3.0,
+    "shift_km": 12.0
+   },
+   "last_reported": "2026-12-12",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-50usb": {
+   "id": "ru-50usb",
+   "name": "50th Separate Unmanned Systems Brigade \"Varyag\"",
+   "short": "50 Bde",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "uav",
+   "aliases": [
+    "50th USB"
+   ],
+   "parent": "ru-vostok",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mod1212-50usb",
+     "date": "2026-12-12",
+     "group": "russia_official",
+     "source": "MOD1212-50",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim (video post): UAV teams of the Varyag unmanned systems brigade struck a 2S22 Bogdana howitzer and positions on the Orekhov (Orikhiv) direction; no settlement named. No Ukrainian confirmation."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.475,
+     47.5
+    ],
+    "precision": "axis",
+    "area": "Orikhiv direction (Zaporizhzhia)",
+    "basis": "mod1212-50usb",
+    "date": "2026-12-12",
+    "pos": [
+     35.47,
+     47.49
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-12",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-78akh": {
+   "id": "ru-78akh",
+   "name": "78th Sever-Akhmat Motorized Spetsnaz Regiment",
+   "short": "78 Rgt",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [
+    "78th Sever-Akhmat Regiment"
+   ],
+   "parent": "ru-42mrd",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "isw1212-78",
+     "date": "2026-12-12",
+     "group": "ukraine_milblogger",
+     "source": "ISW1212-ORB",
+     "grade": "D",
+     "claimed_parent": "ru-42mrd",
+     "note": "Mashovets (cited by ISW, Dec 12): elements of the 78th Sever-Akhmat Motorized Spetsnaz Regiment operate in the Orikhiv tactical area under the 42nd Motorized Rifle Division; ISW says elements may be split with the Kostiantynivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.475,
+     47.5
+    ],
+    "precision": "axis",
+    "area": "Orikhiv direction (Zaporizhzhia)",
+    "basis": "isw1212-78",
+    "date": "2026-12-12",
+    "pos": [
+     35.28,
+     47.45
+    ],
+    "depth_km": 9.0,
+    "shift_km": 14.8
+   },
+   "last_reported": "2026-12-12",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ru-dnepr": {
+   "id": "ru-dnepr",
+   "name": "Dnepr Group of Forces",
+   "short": "Dnepr",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "Dnepr"
+   ],
+   "parent": null,
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-19mrd",
+    "ru-42mrd"
+   ],
+   "last_reported": "2026-12-12",
+   "status": "current",
+   "grade": null,
+   "groups": []
   },
   "ru-vostok": {
    "id": "ru-vostok",
@@ -288,9 +547,10 @@
    "sightings": [],
    "children": [
     "ru-29caa",
-    "ru-35caa"
+    "ru-35caa",
+    "ru-50usb"
    ],
-   "last_reported": "2026-12-11",
+   "last_reported": "2026-12-12",
    "status": "current",
    "grade": null,
    "groups": []
@@ -374,11 +634,11 @@
     "basis": "gs43050-128asb",
     "date": "2026-12-02",
     "pos": [
-     35.38,
-     47.54
+     35.4,
+     47.56
     ],
-    "depth_km": 3.0,
-    "shift_km": 0.0
+    "depth_km": 4.5,
+    "shift_km": 1.1
    },
    "last_reported": "2026-12-02",
    "status": "current",
@@ -420,11 +680,11 @@
     "basis": "gs42982-412uasb",
     "date": "2026-11-23",
     "pos": [
-     35.48,
-     47.59
+     35.46,
+     47.62
     ],
     "depth_km": 10.5,
-    "shift_km": 7.8
+    "shift_km": 7.7
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -458,30 +718,40 @@
  "disagreements": [],
  "counts_by_group": {
   "russia_milblogger": 1,
-  "russia_official": 5,
+  "russia_official": 6,
+  "ukraine_milblogger": 3,
   "ukraine_official": 3
  },
  "counts_by_side": {
-  "ru": 6,
+  "ru": 10,
   "ua": 3
  },
  "counts_by_family": {
   "ru": {
    "ru_milblogger": 1,
-   "ru_official": 5
+   "ru_official": 6,
+   "ua_milblogger_osint": 3
   },
   "ua": {
    "ua_official": 3
   }
  },
  "held": {
-  "ru": 4
+  "ua": 1,
+  "ru": 2
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
  ],
  "sources": {
+  "ISW1212-ORB": {
+   "publisher": "Institute for the Study of War (text)",
+   "title": "Russian Offensive Campaign Assessment, December 12, 2026 (Order of Battle notes, Orikhiv / western Zaporizhia)",
+   "date": "2026-12-12",
+   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-12-2026/",
+   "claimant": "Kostiantyn Mashovets (Ukrainian military observer), as cited by ISW"
+  },
   "MOD1210-38": {
    "publisher": "Russian MoD (Telegram, mod_russia_en)",
    "title": "We broke into the defence: details of assaulting Blakitnoye",
@@ -494,6 +764,13 @@
    "title": "Getting enemy encircled: 1198th MRR on the battles for Odarovka",
    "date": "2026-12-11",
    "url": "https://t.me/mod_russia_en/31063",
+   "claimant": "Russian MoD (claim)"
+  },
+  "MOD1212-50": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "Clean work: Varyag drones never leave AFU missing",
+   "date": "2026-12-12",
+   "url": "https://t.me/mod_russia_en/31077",
    "claimant": "Russian MoD (claim)"
   },
   "TG-GeneralStaffZSU-42982": {

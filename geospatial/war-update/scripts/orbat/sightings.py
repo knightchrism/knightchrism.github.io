@@ -790,4 +790,19 @@ S.append(("mod1214-75mrr", "ru-75mrr", None, None, "oleksandrivka", "2026-12-14"
 S.append(("mod1214-400spar", "ru-400spar", None, None, "oleksandrivka", "2026-12-14", "russia_official", "MOD1214-400", "C", None, "Russian MoD claim (video post): MLRS crews of the 400th Guards SP Artillery Regiment (Tsentr group) struck a Ukrainian stronghold in the 'Dnepropetrovsk direction'."))
 S.append(("dm1214-33mrr", "ru-33mrr", None, None, "kramatorsk", "2026-12-14", "russia_milblogger", "DM1214-33", "D", None, "Two Majors posts drone footage it attributes to the 33rd Guards MRR on the 'Druzhkivka direction'; no settlement named."))
 SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
+# --- evening routine 2026-12-15 ---
+SOURCES.update({
+  "MOD1215-65": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="FABs wipe out enemy positions (AFU 65th Separate Mechanised Brigade, Tavriyskoye)", date="2026-12-15", url="https://t.me/mod_russia_en/31126", claimant="Russian MoD (claim)"),
+  "KI1215-GRU": dict(publisher="The Kyiv Independent", title="Ukrainian forces capture Russian GRU special forces near Zaporizhzhia", date="2026-12-15", url="https://kyivindependent.com/ukrainian-forces-capture-russian-gru-special-forces-near-zaporizhzhia/", claimant="HUR, Ukrainian military intelligence (claim)"),
+  "DM1215-392": dict(publisher="Two Majors (Telegram, dva_majors)", title="Запорожское направление (drone unit 'Fobiya', 392nd Regiment, 58th CAA)", date="2026-12-15", url="https://t.me/dva_majors/103461", claimant="A Russian milblogger (Two Majors)"),
+})
+UNITS.update({
+  "ua-65ombr": dict(name="65th Separate Mechanized Brigade", side="ua", echelon="brigade", type="mech", parent=None, aliases=["65th OMBr", "65th Mech"], short="65 OMBr"),
+  "ru-10sof": dict(name="10th Separate Special Purpose (Spetsnaz) Brigade (GRU)", side="ru", echelon="brigade", type="sof", parent=None, aliases=["10th SSPB", "10th Spetsnaz Brigade"], short="10 SSPB"),
+  "ru-392r": dict(name="392nd Regiment (58th Combined Arms Army, as reported)", side="ru", echelon="regiment", type="combat", parent="ru-58a", aliases=["392nd Regiment"], short="392 Rgt"),
+})
+S.append(("mod1215-65ombr", "ua-65ombr", "Tavriiske", None, None, "2026-12-15", "russia_official", "MOD1215-65", "C", None, "Russian MoD claim (video post): FAB-500 strikes on temporary deployment areas of Ukraine's 65th Separate Mechanised Brigade in Tavriiske (Zaporizhzhia region). Not confirmed by Ukraine."))
+S.append(("ki1215-10sof", "ru-10sof", None, None, "orikhiv", "2026-12-15", "ukraine_official", "KI1215-GRU", "C", None, "HUR claim (via Kyiv Independent): its special forces captured Russian GRU special forces soldiers about 30 km outside Zaporizhzhia; a prisoner's statement on video addresses the 10th Special Purpose Brigade. Exact capture site not named; direction assigned as Orikhiv/Zaporizhzhia."))
+S.append(("dm1215-392r", "ru-392r", None, None, "orikhiv", "2026-12-15", "russia_milblogger", "DM1215-392", "D", "ru-58a", "Two Majors posts drone footage it attributes to the 'Fobiya' detachment of the 392nd Regiment, 58th CAA, on the 'Zaporozhye direction'; no settlement named."))
+SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
 # <<< FRONT-WIDE <<<

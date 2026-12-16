@@ -1,9 +1,11 @@
-"""Whole-front claim overrides (text claims only, newest first), as of 2026-12-14.
+"""Whole-front claim overrides (text claims only, newest first), as of 2026-12-15.
 Base layer: the Ukrainian government's official List of territories (Order No. 376 as amended by Order No. 2291 of 24.10.2026,
 in force 13.11.2026): 'temporarily occupied' = Russian-held (the defending side concedes, grade B); 'territory of active hostilities'
 = not conceded, treated as Ukrainian-held, grade C. Claims below override it. No map geometry from anyone is used."""
 ISW = lambda d, m='december': f"https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-{m}-{int(d[-2:])}-2026/"
 SOURCES = {
+ "G11": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Оперативна інформація станом на 22:00 15.12.2026 щодо відбиття російського вторгнення", date="2026-12-15", url="https://t.me/GeneralStaffZSU/43197", claimant="General Staff of the Armed Forces of Ukraine", kind="official_statement"),
+ "D7": dict(publisher="DeepState (Telegram, DeepStateUA)", title="Мапу оновлено: Сили Оборони України звільнили Сотницький Козачок", date="2026-12-15", url="https://t.me/DeepStateUA/24229", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="media_report"),
  "G10": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Оперативна інформація станом на 22:00 14.12.2026 щодо відбиття російського вторгнення", date="2026-12-14", url="https://t.me/GeneralStaffZSU/43179", claimant="General Staff of the Armed Forces of Ukraine", kind="official_statement"),
  "D6": dict(publisher="DeepState (Telegram, DeepStateUA)", title="Мапу оновлено: Ворог просунувся поблизу Кучерового Яру", date="2026-12-14", url="https://t.me/DeepStateUA/24219", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="media_report"),
  "G9": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Оперативна інформація станом на 22:00 13.12.2026 щодо відбиття російського вторгнення", date="2026-12-13", url="https://t.me/GeneralStaffZSU/43171", claimant="General Staff of the Armed Forces of Ukraine", kind="official_statement"),
@@ -95,6 +97,7 @@ CLAIMS = [
  ("Vysoke", "Sumska", "Krasnopillia", CT, "D", ["K1"], "2026-11-06", "Kordon.Media lists Russian troops in Vysoke."),
  ("Popivka", "Sumska", "Krasnopillia", CT, "D", ["K1"], "2026-11-06", "Kordon.Media lists Russian troops in Popivka."),
  # --- Kharkiv north / Velykyi Burluk ---
+ ("Sotnytskyi Kozachok", "Kharkivska", (35.9227, 50.4327), CT, "D", ["D7"], "2026-12-15", "DeepState says (Dec 15, text post) Ukrainian forces 'liberated' Sotnytskyi Kozachok. Single unverified report, so contested, not UA-held. New place."),
  ("Kozacha Lopan", "Kharkivska", "Kharkiv", INF, "B", ["I7", "D4"], "2026-12-11", "DeepState says (Dec 11) Russian forces advanced near Kozacha Lopan; ISW (Dec 7): Ukraine keeps positions and a Russian source claims fire control over half the village. Status unchanged (infiltrated)."),
  ("Nova Kozacha", "Kharkivska", "Kharkiv", INF, "A", ["I8"], "2026-12-07", "Geolocated strike on a Russian position in southern Nova Kozacha after an infiltration (ISW)."),
  ("Vovchansk", "Kharkivska", "Vovchansk", CT, "A", ["I6"], "2026-12-06", "Ukraine keeps positions in eastern and parts of western Vovchansk and south/south-west of it while Russian infiltration continues (ISW)."),
@@ -121,6 +124,10 @@ CLAIMS = [
  ("Artilne", "Kharkivska", "Velykyi Burluk", RU, "B", ["I20"], "2026-11-20", "The Ukrainian regiment's map shows it still Russian-held (a concession)."),
  ("Rublene", "Kharkivska", "Velykyi Burluk", RU, "B", ["I20"], "2026-11-20", "The Ukrainian regiment's map shows it still Russian-held (a concession)."),
  # --- Kupiansk / Oskil / Borova ---
+ ("Hlushkivka", "Kharkivska", (37.7089, 49.5891), CT, "C", ["G11"], "2026-12-15", "General Staff says (Dec 15) Russian forces attacked in the area of Hlushkivka (fighting at the village). New place."),
+ ("Bohuslavka", "Kharkivska", (37.6833, 49.4712), CT, "C", ["G11"], "2026-12-15", "General Staff says (Dec 15) Russian attacks in the area of Bohuslavka (Lyman direction; fighting at the village). New place."),
+ ("Kopanky", "Kharkivska", (37.8518, 49.3702), CT, "C", ["G11"], "2026-12-15", "General Staff says (Dec 15) Russian attacks in the area of Kopanky (Lyman direction; fighting at the village). New place."),
+ ("Novoserhiivka", "Kharkivska", (37.8530, 49.3370), CT, "C", ["G11"], "2026-12-15", "General Staff says (Dec 15) Russian attacks in the area of Novoserhiivka (Lyman direction; fighting at the village). New place."),
  ("Kupiansk", "Kharkivska", "Kupiansk", INF, "B", ["D1", "A1"], "2026-12-07", "C-in-C Drapatyi: Kupiansk not fully cleared, 100+ Russian troops remain but none entered in two weeks. AMK Mapping: fighting for central and south-western parts."),
  ("Myrove", "Kharkivska", "Kupiansk", INF, "A", ["I1", "A1"], "2026-12-08", "Ukrainian positions in northern and eastern Myrove (geolocated, ISW); AMK Mapping reports continuing Russian infiltration."),
  ("Sobolivka", "Kharkivska", "Kupiansk", UA, "A", ["I1"], "2026-12-01", "Ukrainian positions in Sobolivka (geolocated, ISW)."),
@@ -156,6 +163,7 @@ CLAIMS = [
  ("Mykolaivka", "Donetska", "Sloviansk", UA, "C", ["I3"], "2026-12-03", "Russian infantry tried to infiltrate through Mykolaivka toward Sloviansk (ISW); Ukrainian-held."),
  ("Malynivka", "Donetska", "Kramatorsk", INF, "A", ["I7"], "2026-12-06", "Geolocated strike on a Russian position north-east of Malynivka after an infiltration (ISW)."),
  # --- Chasiv Yar / Kostiantynivka / Druzhkivka ---
+ ("Sofiivka", "Donetska", (37.3789, 48.4957), CT, "C", ["G11"], "2026-12-15", "General Staff says (Dec 15) combat clashes in the area of Sofiivka (Kostiantynivka direction; fighting at the village). New place."),
  ("Klynove", "Donetska", "Chasiv Yar", UA, "C", ["I8"], "2026-12-08", "Ukrainian military source: Klynove is a Russian tactical objective (so Ukrainian-held)."),
  ("Virolubivka", "Donetska", "Kostiantynivka", CT, "C", ["I8", "I4", "U1"], "2026-12-08", "Fighting in Virolubivka; Russia attacks Ukrainian logistics into it (ISW, Ukrainskyi Pohliad)."),
  ("Bezimiane", "Donetska", "Chasiv Yar", CT, "A", ["I8", "U1"], "2026-12-07", "Geolocated strike on a Russian position south-west of Bezimenne after an infiltration (ISW); Ukrainskyi Pohliad says Russia holds Bezimenne."),
@@ -212,6 +220,7 @@ CLAIMS = [
  ("Nove Zaporizhzhia", "Zaporizka", "Huliaipole", UA, "C", ["G3"], "2026-12-04", "General Staff: attacks 'toward' Nove Zaporizhzhia."),
  ("Rybne", "Zaporizka", "Huliaipole", UA, "C", ["G4"], "2026-12-03", "General Staff: attacks 'toward' Rybne."),
  # --- Orikhiv / Stepnohirsk ---
+ ("Stepove", "Zaporizka", (35.4741, 47.5429), CT, "C", ["G11"], "2026-12-15", "General Staff says (Dec 15) Russian forces tried to advance in the area of Stepove (Orikhiv direction; fighting at the village). New place."),
  ("Orikhiv", "Zaporizka", "Orikhiv", CT, "D", ["I10", "G9", "R2", "R3", "K4", "G6", "G1", "I8", "MI1"], "2026-12-12", "ISW assesses (Dec 12) that Russian forces do not maintain any positions in Orikhiv, and Mashovets says Ukrainian forces cleared all infiltrated Russian infantry groups; General Staff says there were no Russian offensive actions on the Orikhiv direction on Dec 13. A Russian milblogger (Military Informant) says (Dec 12) that even optimistic Russian maps showed only northern Orikhiv under Russian control. The Russian MoD claims (Gerasimov briefing, Dec 9) that Orikhiv was fully taken. Conflicting sources, so still contested pending a concession or geolocation. Was UA-held (grade C) on Dec 8."),
  ("Odarivka", "Zaporizka", (35.615, 47.710), CT, "D", ["R3"], "2026-12-09", "The Russian MoD claims Vostok Group units took Odarivka (Dec 9). Single unverified capture claim, so contested; no Ukrainian confirmation."),
  ("Blakytne", "Zaporizka", (35.660, 47.722), CT, "D", ["R3"], "2026-12-09", "The Russian MoD claims its troops took control of Blakytne (Dec 9). Single unverified capture claim, so contested; no Ukrainian confirmation."),
