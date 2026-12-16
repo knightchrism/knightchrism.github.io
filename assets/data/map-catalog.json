@@ -4,15 +4,16 @@
       "id": "wrecks-of-the-florida-coast",
       "title": "Wrecks of the Florida Coast",
       "series": "",
-      "caption": "Built in Rust (tiny-skia) from NOAA ENC Direct to GIS chart data and NOAA NCEI and USGS 3DEP elevation.",
+      "caption": "Built in Rust (tiny-skia) from NOAA ENC Direct to GIS chart data, USGS NHDPlus HR hydrography, and NOAA NCEI and USGS 3DEP elevation.",
       "tags": [
         "#florida",
         "#shipwrecks",
         "#custommaps"
       ],
-      "image": "/assets/img/map-catalog/wrecks-of-the-florida-coast-thumb-800.webp",
-      "link": "/assets/img/map-catalog/wrecks-of-the-florida-coast-1600.webp",
-      "date": ""
+      "image": "/assets/img/map-catalog/wrecks-of-the-florida-coast-thumb-800.webp?v=2",
+      "link": "/assets/img/map-catalog/wrecks-of-the-florida-coast-1600.webp?v=2",
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/wrecks-of-the-florida-coast.dzi"
     },
     {
       "id": "florida-at-night",
