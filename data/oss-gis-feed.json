@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-10",
+  "updated": "2026-12-16",
   "categories": [
     {
       "key": "desktop",
@@ -311,7 +311,8 @@
       "description": "A DuckDB extension that adds a GEOMETRY type and spatial functions for querying spatial data in process. The repository still describes the extension as early-stage.",
       "links": [
         {"label": "Source", "url": "https://github.com/duckdb/duckdb-spatial"},
-        {"label": "Docs", "url": "https://duckdb.org/docs/stable/core_extensions/spatial/overview.html"}
+        {"label": "Docs", "url": "https://duckdb.org/docs/stable/core_extensions/spatial/overview.html"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/flood-zone-buildings-with-duckdb/"}
       ],
       "credit": {"maintainer": "DuckDB contributors", "license": "MIT"},
       "added": "2026-12-08"
