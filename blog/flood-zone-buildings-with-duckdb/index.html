@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which buildings sit in a flood zone | GeoKnight GIS</title>
+<meta name="description" content="Which Duval County buildings sit in a FEMA flood zone. One DuckDB spatial query, public Overture footprints and the NFHL, no database server.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Which buildings sit in a flood zone | GeoKnight GIS">
+<meta property="og:description" content="Which Duval County buildings sit in a FEMA flood zone. One DuckDB spatial query, public Overture footprints and the NFHL, no database server.">
+<meta property="og:url" content="https://geoknightgis.com/blog/flood-zone-buildings-with-duckdb/">
+<meta property="og:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GeoKnight GIS logo over a night-lights map.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="Which buildings sit in a flood zone | GeoKnight GIS">
+<meta name="twitter:description" content="Which Duval County buildings sit in a FEMA flood zone. One DuckDB spatial query, public Overture footprints and the NFHL, no database server.">
+<meta name="twitter:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<link rel="canonical" href="https://geoknightgis.com/blog/flood-zone-buildings-with-duckdb/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261216db">
+<link rel="stylesheet" href="post.css">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/integrations.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M10 7H7a4 4 0 1 0 0 8h3M14 7h3a4 4 0 1 1 0 8h-3M8 12h8"/></svg><span class="navdd-txt"><b>Full-Stack Integration</b><span>Connect maps and data to the systems you already use.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap">
+<p class="eyebrow gold">Tutorial</p>
+<h1>Which buildings sit in a flood zone</h1>
+<p class="lead">A flood zone is a map layer. A building footprint is a map layer. The question is which buildings sit inside the zone. I answer it for Duval County with one spatial SQL query, public data, and no database server.</p>
+<p class="muted">Christopher Michael Knight, GeoKnight GIS · <time datetime="2026-12-16">16 December 2026</time></p>
+</div></section>
+<section class="band"><div class="wrap tut prose">
+<p>I use this when someone asks which buildings on a list sit in a FEMA flood zone. An insurer or a real-estate screen wants that answer before a site visit. An emergency manager wants a count of structures in the high-risk zone before a hurricane. A planner or a nonprofit wants the same count, by neighborhood, to see where the exposure sits. The output is a list and a count. A person still has to read it.</p>
+<p>The job used to mean a PostGIS server or an ArcGIS license, and both layers copied onto that machine. DuckDB reads the buildings from a public cloud file and the flood layer from a county download, then runs the intersect in process. On this laptop the cloud read for the county box finished in about 9 seconds. The intersect across all of Duval took about half a minute.</p>
+<p>The same two-layer pattern is the next question of the same shape. Schools inside an evacuation zone. Homes within a set distance of a sinkhole. I swap the two inputs and keep the join.</p>
+<p>A footprint is not a parcel, and this list is not a flood-insurance determination. The county flood file I used carries source citations with effective dates from 1 January 2008 through 12 June 2026, so one polygon is not the same vintage as the next. I count a building when its footprint touches a zone, including a touch that is only a corner. I would hand the list to a person. I would not hand it to a lender as the determination.</p>
+
+<h2>What you need</h2>
+<ul>
+<li>The DuckDB command-line tool. I used 2.0.1.</li>
+<li><code>curl</code> and <code>unzip</code>.</li>
+<li>A laptop. I set DuckDB's memory limit to 6 GB and the county join finished. No GPU, and no database server.</li>
+</ul>
+<pre><code>curl -fsSL -o duckdb.tgz \
+  https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-linux-amd64.tar.gz
+tar -xzf duckdb.tgz
+./duckdb --version</code></pre>
+<p>That printed <code>v2.0.1 (Cyanoptera) 8d78114e90</code>. The spatial extension I loaded with it reports extension version <code>37bff11aea</code> from <code>duckdb_extensions()</code>.</p>
+
+<h2>The two layers</h2>
+<p>Buildings are Overture Maps, release <code>2026-11-18.0</code>, theme <code>buildings</code>, type <code>building</code>, read from <code>s3://overturemaps-us-west-2</code>. The <a href="https://docs.overturemaps.org/attribution/">Overture attribution page</a> says the buildings theme is under the Open Database License. In the Duval extract, 318,960 footprints list a Microsoft ML Buildings source and 192,893 list an OpenStreetMap source. Every source row I unnested carried the license <code>ODbL-1.0</code>. A footprint can list both, and every footprint listed at least one. Overture's geometry is tagged <code>OGC:CRS84</code>, which is longitude and latitude.</p>
+<p>Flood zones are the FEMA National Flood Hazard Layer for Duval County, DFIRM <code>12031C</code>, product file <code>12031C_20260611.zip</code> (the shapefile date stamp is 11 June 2026). The layer is <code>S_FLD_HAZ_AR</code>, 10,207 polygons, native CRS NAD83, EPSG:4269. I downloaded it from <a href="https://hazards.fema.gov/nfhlv2/output/County/12031C_20260611.zip">hazards.fema.gov</a>. FEMA publishes this layer as a work of the U.S. government. The high-risk zones in this file, the ones with <code>SFHA_TF = 'T'</code>, are A, AE, AH, AO, and VE. The 0.2 percent annual-chance zone is the X polygons whose subtype starts with <code>0.2 PCT</code>. The rest of the X polygons are the minimal-hazard area. I keep those out of both counts.</p>
+<p>The county outline is the Census Bureau TIGER/Line 2025 county file, GEOID <code>12031</code>, Duval County. The shapefile in the zip I downloaded is dated 15 September 2025.</p>
+
+<h2>What came back</h2>
+<table>
+<thead><tr><th>Buildings in Duval County</th><th class="num">Count</th></tr></thead>
+<tbody>
+<tr><td>Footprints inside the county</td><td class="num">361,363</td></tr>
+<tr><td>Touch a high-risk zone (A, AE, AH, AO, or VE)</td><td class="num">15,325</td></tr>
+<tr><td>Touch the 0.2% zone, and not a high-risk zone</td><td class="num">15,954</td></tr>
+<tr><td>Outside both</td><td class="num">330,084</td></tr>
+</tbody>
+</table>
+<p>15,325 is 4.2 percent of the footprints. Another 4.4 percent touch only the 0.2 percent zone. Of the 15,325 in a high-risk zone, 4,849 also touch the 0.2 percent zone. I count those with the high-risk set.</p>
+<table>
+<thead><tr><th>High-risk zone code</th><th class="num">Buildings that touch it</th></tr></thead>
+<tbody>
+<tr><td>AE</td><td class="num">14,284</td></tr>
+<tr><td>AO</td><td class="num">583</td></tr>
+<tr><td>A</td><td class="num">359</td></tr>
+<tr><td>VE</td><td class="num">145</td></tr>
+<tr><td>AH</td><td class="num">47</td></tr>
+</tbody>
+</table>
+<p>Those five rows add to 15,418, which is more than 15,325. Eighty-five buildings touch more than one of these codes, so they are counted in more than one row. The 15,325 is the number of distinct footprints.</p>
+
+<figure>
+<img src="san-marco-flood-buildings.png" width="1241" height="1185" alt="A map of San Marco in Jacksonville. Blue areas are high-risk flood zones, tan areas are the 0.2 percent zone, gold footprints sit in a high-risk zone, pale footprints sit only in the 0.2 percent zone, and white footprints sit outside both.">
+<figcaption>San Marco, on the St. Johns River. Box from 30.302 N to 30.316 N and 81.662 W to 81.646 W. In this window: 1,371 footprints, 333 in a high-risk zone, 344 in the 0.2 percent zone only, 694 outside both. The county rate is lower. This neighborhood is the picture, not the county total.</figcaption>
+</figure>
+
+<ol>
+<li>
+<h2>Install DuckDB</h2>
+<p>The commands above unpack the 2.0.1 command-line tool. I ran the rest of this page as SQL in that shell, with <code>./duckdb</code>.</p>
+</li>
+<li>
+<h2>Turn on spatial, cloud reading, and longitude-latitude order</h2>
+<pre><code>INSTALL httpfs;
+INSTALL spatial;
+LOAD httpfs;
+LOAD spatial;
+SET s3_region = 'us-west-2';
+SET geometry_always_xy = true;</code></pre>
+<p>DuckDB printed a warning that <code>s3_region</code> is deprecated and will be removed in a future release. The read still worked on 2.0.1. <code>geometry_always_xy</code> tells DuckDB that coordinates are longitude then latitude. Without it, a transform of an EPSG:4326 or EPSG:4269 geometry assumes the axis order written in the CRS, which is latitude then longitude, and the county jumps off the map.</p>
+</li>
+<li>
+<h2>Download the flood zones and the county outline</h2>
+<pre><code>curl -fL -o 12031C_20260611.zip \
+  "https://hazards.fema.gov/nfhlv2/output/County/12031C_20260611.zip"
+unzip -o 12031C_20260611.zip "S_FLD_HAZ_AR.*"
+
+curl -fL -o tl_2025_us_county.zip \
+  "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip"
+unzip -o tl_2025_us_county.zip</code></pre>
+<p>The flood zip is about 150 MB. The county zip is about 80 MB. The flood layer has 10,207 polygons. Five of them failed <code>ST_IsValid</code>. <code>ST_MakeValid</code> cleared all five.</p>
+<pre><code>CREATE TABLE county AS
+SELECT ST_Transform(geom, 'EPSG:26917', true) AS geometry
+FROM ST_Read('tl_2025_us_county.shp')
+WHERE GEOID = '12031';
+
+CREATE TABLE zones AS
+SELECT
+  FLD_ZONE,
+  ZONE_SUBTY,
+  SFHA_TF,
+  CASE
+    WHEN SFHA_TF = 'T' THEN 'sfha'
+    WHEN FLD_ZONE = 'X' AND ZONE_SUBTY ILIKE '0.2 PCT%' THEN 'x02'
+    ELSE 'other'
+  END AS bucket,
+  ST_Transform(ST_MakeValid(geom), 'EPSG:26917', true) AS geometry
+FROM ST_Read('S_FLD_HAZ_AR.shp');</code></pre>
+<p>EPSG:26917 is NAD83 / UTM zone 17N, meters. The flood shapefile is NAD83 degrees. Overture is longitude and latitude. I put all three in the same projected CRS before the intersect. <code>sfha</code> is the high-risk set. <code>x02</code> is the 0.2 percent zone. <code>other</code> is the minimal-hazard X and a handful of open-water polygons, and I leave those out of the join.</p>
+</li>
+<li>
+<h2>Read the buildings for the county box</h2>
+<p>The release is 512 Parquet files and about 278 GB if you read all of it. The <code>bbox</code> column lets DuckDB skip row groups that miss the county. This filter returned 460,950 footprints and wrote a 49 MB local Parquet in about 9 seconds.</p>
+<pre><code>COPY (
+  SELECT id, sources, geometry
+  FROM read_parquet(
+    's3://overturemaps-us-west-2/release/2026-11-18.0/theme=buildings/type=building/*.parquet',
+    hive_partitioning = true
+  )
+  WHERE bbox.xmax &gt;= -82.06
+    AND bbox.xmin &lt;= -81.30
+    AND bbox.ymax &gt;= 30.09
+    AND bbox.ymin &lt;= 30.60
+) TO 'buildings-bbox.parquet' (FORMAT parquet);</code></pre>
+<p>The box is padded past the county line, so the next step throws out the footprints that fall in Nassau, Baker, Clay, or St. Johns.</p>
+</li>
+<li>
+<h2>Keep Duval, then intersect</h2>
+<pre><code>CREATE TABLE buildings AS
+SELECT
+  id,
+  ST_Transform(geometry, 'EPSG:26917', true) AS geometry
+FROM read_parquet('buildings-bbox.parquet')
+WHERE ST_Intersects(
+  ST_Transform(geometry, 'EPSG:26917', true),
+  (SELECT geometry FROM county)
+);
+
+CREATE TABLE hit AS
+SELECT b.id, z.bucket, z.FLD_ZONE
+FROM buildings b
+JOIN zones z
+  ON z.bucket IN ('sfha', 'x02')
+ AND ST_Intersects(b.geometry, z.geometry);</code></pre>
+<p>The county filter left 361,363 footprints. None were marked underground, and none failed <code>ST_IsValid</code>. The intersect took about 33 seconds. A building can hit more than one polygon, so <code>hit</code> has more rows than buildings.</p>
+<pre><code>CREATE TABLE flag AS
+SELECT
+  id,
+  bool_or(bucket = 'sfha') AS in_sfha,
+  bool_or(bucket = 'x02') AS in_x02
+FROM hit
+GROUP BY id;
+
+SELECT
+  (SELECT count(*) FROM buildings) AS buildings,
+  (SELECT count(*) FROM flag WHERE in_sfha) AS in_sfha,
+  (SELECT count(*) FROM flag WHERE NOT in_sfha AND in_x02) AS in_x02_only,
+  (SELECT count(*) FROM buildings)
+    - (SELECT count(*) FROM flag WHERE in_sfha OR in_x02) AS outside_both;</code></pre>
+<p>That select returned 361,363, 15,325, 15,954, and 330,084.</p>
+</li>
+<li>
+<h2>Export a file QGIS can open</h2>
+<p>A GeoJSON of all 361,363 footprints is a large file. For a look in QGIS I export one neighborhood, the same box as the figure, and a CSV of the county counts.</p>
+<pre><code>COPY (
+  SELECT
+    CASE
+      WHEN f.in_sfha THEN 'sfha'
+      WHEN f.in_x02 THEN 'x02'
+      ELSE 'out'
+    END AS status,
+    ST_AsGeoJSON(ST_Transform(b.geometry, 'EPSG:4326', true)) AS geometry
+  FROM buildings b
+  LEFT JOIN flag f ON f.id = b.id
+  WHERE ST_Intersects(
+    b.geometry,
+    ST_Transform(
+      ST_MakeEnvelope(-81.662, 30.302, -81.646, 30.316),
+      'OGC:CRS84', 'EPSG:26917', true
+    )
+  )
+) TO 'san-marco-buildings.csv' (HEADER, DELIMITER ',');
+
+COPY (
+  SELECT 'buildings' AS metric, count(*) AS n FROM buildings
+  UNION ALL
+  SELECT 'in_sfha', count(*) FROM flag WHERE in_sfha
+  UNION ALL
+  SELECT 'in_x02_only', count(*) FROM flag WHERE NOT in_sfha AND in_x02
+  UNION ALL
+  SELECT 'outside_both',
+    (SELECT count(*) FROM buildings)
+    - (SELECT count(*) FROM flag WHERE in_sfha OR in_x02)
+) TO 'duval-flood-counts.csv' (HEADER, DELIMITER ',');</code></pre>
+<p>In QGIS I load the flood shapefile, set the project to EPSG:26917 or 4326, and style <code>SFHA_TF = 'T'</code> apart from the 0.2 percent X. The CSV of footprints is longitude and latitude in the <code>geometry</code> column as GeoJSON text. The figure on this page is that San Marco window: 1,371 footprints, 333 in a high-risk zone, 344 in the 0.2 percent zone only, 694 outside both.</p>
+</li>
+</ol>
+
+<h2>When the join looks wrong</h2>
+<h3>CRS and axis order</h3>
+<p>My first intersect failed with <code>Cannot call function ST_Intersects with geometries of different coordinate reference systems</code>. Overture is <code>OGC:CRS84</code>. A county file read as EPSG:4326 is not accepted as the same CRS, even though both are degrees. The flood shapefile is EPSG:4269. I transform all three to EPSG:26917 and turn on <code>geometry_always_xy</code>. Skipping the setting is the other failure I hit: <code>ST_Transform</code> stopped and told me EPSG:4326 expects latitude then longitude unless that setting is on. The shapefile stores longitude then latitude. With the setting off, Florida is not in Florida.</p>
+<h3>Invalid flood polygons</h3>
+<p><code>ST_IsValid</code> failed on 5 of the 10,207 flood polygons. <code>ST_MakeValid</code> before the transform left zero invalid polygons. A join against the raw shapefile can drop or throw on those five.</p>
+<h3>Remote read and the bbox</h3>
+<p>The <code>WHERE</code> on <code>bbox.xmin</code>, <code>bbox.xmax</code>, <code>bbox.ymin</code>, and <code>bbox.ymax</code> is what makes the cloud read a county instead of the whole release. Use an overlap test, not "the footprint's box is entirely inside the county." A building that straddles the edge has a box that sticks out. I padded the box past the county, then clipped with the county polygon. The padded read was 460,950 footprints. The county clip was 361,363.</p>
+<h3>Memory</h3>
+<p>I set <code>memory_limit</code> to 6 GB. The intersect of 361,363 footprints against the flood polygons finished in about half a minute. Reading the release with no bbox filter is the step that will not finish on a laptop. The release listing I counted is 512 files and 277,595,949,092 bytes.</p>
+
+<h2>Where to go from here</h2>
+<p>The next useful file is the same query with a neighborhood name attached, or with the county centerline and address point you already trust, so the list is something a person can check. The San Marco picture is one box. The county table is the number I would quote.</p>
+<p>For evacuation zones or sinkholes I keep this shape: load the hazard, read the buildings for the box, clip to the county, and <code>ST_Intersects</code>. The flood codes and the Overture release are the parts that change. The list is still a screen. It is not the determination.</p>
+
+<h2>Credits</h2>
+<ul>
+<li><a href="https://duckdb.org/">DuckDB</a> 2.0.1, and the <a href="https://duckdb.org/docs/stable/core_extensions/spatial/overview.html">spatial extension</a>. Source: <a href="https://github.com/duckdb/duckdb-spatial">duckdb-spatial</a>, MIT. I did not write DuckDB.</li>
+<li>Buildings: <a href="https://overturemaps.org/">Overture Maps</a> release 2026-11-18.0. The buildings theme is under the <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License</a>. Attribution notes: <a href="https://docs.overturemaps.org/attribution/">Overture attribution</a>. In this county the source rows are Microsoft ML Buildings and OpenStreetMap, both ODbL-1.0.</li>
+<li>Flood zones: FEMA National Flood Hazard Layer, Duval County DFIRM 12031C, file <code>12031C_20260611.zip</code>, layer <code>S_FLD_HAZ_AR</code>. U.S. government work.</li>
+<li>County outline: U.S. Census Bureau, TIGER/Line 2025 counties, GEOID 12031. Public-domain U.S. government work. <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html">TIGER/Line Shapefiles</a>.</li>
+</ul>
+<p>DuckDB Spatial is in the <a href="/open-source-gis/?cat=spatial-db">Open-Source GIS feed</a>. The counts and the San Marco figure are the run from 16 December 2026.</p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/integrations.html">Full-Stack Integration</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>
