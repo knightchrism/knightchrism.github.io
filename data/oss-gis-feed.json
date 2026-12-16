@@ -340,7 +340,8 @@
       "links": [
         {"label": "Homepage", "url": "https://h3geo.org"},
         {"label": "Source", "url": "https://github.com/uber/h3"},
-        {"label": "Docs", "url": "https://h3geo.org/docs"}
+        {"label": "Docs", "url": "https://h3geo.org/docs"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/flood-zone-buildings-by-hex/"}
       ],
       "credit": {"maintainer": "Uber Technologies", "license": "Apache-2.0"},
       "added": "2026-12-08"
