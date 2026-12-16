@@ -26,7 +26,8 @@
       ],
       "image": "/assets/img/map-catalog/florida-at-night-thumb-800.webp",
       "link": "/assets/img/map-catalog/florida-at-night-1600.webp",
-      "date": ""
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/florida-at-night.dzi"
     },
     {
       "id": "ice-age-florida",
@@ -40,7 +41,8 @@
       ],
       "image": "/assets/img/map-catalog/ice-age-florida-thumb-800.webp",
       "link": "/assets/img/map-catalog/ice-age-florida-1600.webp",
-      "date": ""
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/ice-age-florida.dzi"
     },
     {
       "id": "the-waters-of-florida",
@@ -54,7 +56,8 @@
       ],
       "image": "/assets/img/map-catalog/the-waters-of-florida-thumb-800.webp",
       "link": "/assets/img/map-catalog/the-waters-of-florida-1600.webp",
-      "date": ""
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/the-waters-of-florida.dzi"
     },
     {
       "id": "every-hurricane-since-1851",
@@ -68,7 +71,8 @@
       ],
       "image": "/assets/img/map-catalog/every-hurricane-since-1851-thumb-800.webp",
       "link": "/assets/img/map-catalog/every-hurricane-since-1851-1600.webp",
-      "date": ""
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/every-hurricane-since-1851.dzi"
     }
   ]
 }

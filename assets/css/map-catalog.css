@@ -100,3 +100,30 @@ body.ig-lock{overflow:hidden}
 .ig-profile .wrap,.ig-highlights .wrap,.ig-feed .wrap{max-width:980px!important;margin-left:auto!important;margin-right:auto!important}
 /* Respect the hidden attribute on modal controls and buttons */
 .ig-modal [hidden],.ig-view[hidden]{display:none!important}
+
+/* Deep-zoom viewer (review/catalog-deep-zoom). Controls: navy #0b1f3a, gold #c9a227. Maps are not recolored. */
+.gk-zoom{position:fixed;inset:0;z-index:80;display:flex;flex-direction:column;background:#0b1f3a}
+.gk-zoom[hidden]{display:none}
+.gk-zoom-bar{flex:none;display:flex;align-items:center;gap:12px;padding:8px 12px;background:#0b1f3a;border-bottom:2px solid #c9a227;color:#fff}
+.gk-zoom-title{margin:0;flex:1;min-width:0;font-family:var(--serif);font-weight:700;font-size:1.05rem;color:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.gk-zoom-ctrls{display:flex;gap:8px}
+.gk-zoom-btn{min-width:44px;height:44px;padding:0 12px;border-radius:6px;border:2px solid #c9a227;background:#0b1f3a;color:#c9a227;font:inherit;font-weight:700;font-size:1.2rem;line-height:1;cursor:pointer}
+.gk-zoom-btn:hover{background:#c9a227;color:#0b1f3a}
+.gk-zoom-btn:focus-visible,.gk-zoom-stage:focus-visible{outline:3px solid #c9a227;outline-offset:2px}
+.gk-zoom-close{font-size:1.7rem;color:#fff}
+.gk-zoom-stage{position:relative;flex:1;min-height:0;overflow:hidden;touch-action:none;cursor:grab;background:#0b1f3a;user-select:none;-webkit-user-select:none}
+.gk-zoom-stage.is-drag{cursor:grabbing}
+.gk-zoom-low,.gk-zoom-tiles{position:absolute;left:0;top:0;transform-origin:0 0;pointer-events:none}
+.gk-zoom-tiles{width:0;height:0}
+.gk-zoom-tile{position:absolute;display:block;max-width:none;opacity:0;transition:opacity .15s ease}
+.gk-zoom-tile.is-loaded{opacity:1}
+.gk-zoom-note{position:absolute;left:12px;bottom:10px;margin:0;color:#fff;font-size:.8rem;opacity:.8;pointer-events:none}
+.gk-zoom-note:empty{display:none}
+body.gk-zoom-open{overflow:hidden}
+.ig-zoom-open{position:absolute;right:10px;bottom:10px;z-index:3;display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 14px;border-radius:6px;border:2px solid #c9a227;background:#0b1f3a;color:#c9a227;font:inherit;font-weight:700;font-size:.9rem;cursor:pointer}
+.ig-zoom-open:hover{background:#c9a227;color:#0b1f3a}
+.ig-zoom-open:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.ig-post-media{position:relative}
+.ig-post-media img{cursor:zoom-in}
+@media (max-width:760px){.gk-zoom-title{font-size:.95rem}.gk-zoom-btn{min-width:40px;height:40px;padding:0 10px}.ig-zoom-open{right:8px;bottom:8px}}
+@media (prefers-reduced-motion:reduce){.gk-zoom-tile{transition:none}}
