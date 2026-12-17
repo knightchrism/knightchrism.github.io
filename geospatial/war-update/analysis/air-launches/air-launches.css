@@ -1,6 +1,5 @@
 /* Daily War Update - Daily drone & missile launches (loads after losses.css) */
 .alpage .pagehead .lead+p{margin-top:1rem}
-.alpage .apreview{display:inline-block;background:#fbeede;color:#7a4a0c;border:1px solid #efd2a8;border-radius:6px;padding:.35rem .7rem;margin:.4rem 0 0}
 .ktier.tua{background:#f6e3e0;color:#7c2a22}
 .ktier.tru{background:#e3ecf7;color:#1f4f87}
 .ktier.tboth{background:#eef0f4;color:#2b3547}
