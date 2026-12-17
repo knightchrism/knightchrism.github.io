@@ -1,0 +1,37 @@
+/* Drone concealment analysis page (extends losses.css and the analysis breadcrumb) */
+.crumb{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--mu);margin:0 0 .6rem}
+.crumb a{color:inherit;text-decoration:underline;text-decoration-color:#c9a227}
+.crumb [aria-current]{color:#e6c35c;text-decoration:none}
+.dcnote{background:#fff8e1;border-left:4px solid #c9a227;padding:.7rem .9rem;font-size:.92rem;margin:.8rem 0;color:#1b2433}
+.dcsteps{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.86rem;margin:.6rem 0 0;padding:0;list-style:none}
+.dcsteps a{color:inherit;text-decoration:underline;text-decoration-color:#c9a227}
+.dcframe{border:1px solid var(--line);border-radius:8px;overflow:hidden;background:#fff;margin:.8rem 0 .4rem}
+.dcframe iframe{display:block;width:100%;height:790px;border:0}
+.dcopen{font-size:.86rem}
+figure.dcfig{margin:1rem 0;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px}
+figure.dcfig img{display:block;width:100%;height:auto;border-radius:4px}
+figure.dcfig figcaption{font-size:.88rem;color:var(--mu);margin:.5rem .2rem 0}
+figure.dcfig a{display:block}
+.dcchart{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:1rem 0}
+.dcchart h3{margin:0 0 .2rem}
+.dcchart svg{display:block;width:100%;height:auto;max-width:760px}
+.dcchart figcaption{font-size:.86rem;color:var(--mu);margin-top:.4rem}
+.dclegend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.84rem;margin:.3rem 0 .4rem}
+.dclegend i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:6px;vertical-align:-1px}
+.dcfind{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin:1rem 0}
+.dcfind article{background:#fff;border:1px solid var(--line);border-top:4px solid #2f9e44;border-radius:8px;padding:14px 16px;font-size:.93rem}
+.dcfind h3{margin:.3rem 0 .3rem;font-size:1.02rem}
+.dcfind p{margin:.3rem 0}
+.dclead{display:inline-block;font:700 .7rem/1 var(--ui,Inter,sans-serif);letter-spacing:.08em;text-transform:uppercase;padding:.4em .6em;border-radius:4px;background:#e7f0e3;color:#2f5a24}
+.dcbars{background:#fff;border:1px solid var(--line);border-radius:8px;padding:14px 16px;margin:1rem 0}
+.dcbar{display:grid;grid-template-columns:minmax(150px,260px) 1fr 58px;gap:10px;align-items:center;margin:.45rem 0;font-size:.9rem}
+.dcbar .trk{background:#eef1f5;border-radius:4px;height:18px;overflow:hidden}
+.dcbar .trk span{display:block;height:100%;border-radius:4px}
+.dcbar b{text-align:right;font-variant-numeric:tabular-nums;color:var(--navy)}
+.dcbar small{display:block;color:var(--mu);font-size:.78rem;line-height:1.25}
+.dccallout{background:#fff8e1;border:1px solid #e6d28a;border-left:5px solid #c9a227;border-radius:8px;padding:14px 18px;margin:1rem 0}
+.dccallout p:last-child{margin-bottom:0}
+.dcmiss td:first-child{font-weight:600;min-width:200px}
+.dcmiss td{min-width:180px}
+@media (max-width:760px){.dcframe iframe{height:2760px}}
+@media (max-width:640px){.dcbar{grid-template-columns:1fr 52px;gap:4px 8px}.dcbar .lbl{grid-column:1 / -1}.dcframe iframe{height:2760px}figure.dcfig{padding:6px}}
