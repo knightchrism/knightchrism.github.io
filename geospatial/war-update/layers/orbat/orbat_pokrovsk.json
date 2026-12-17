@@ -1675,11 +1675,11 @@
     "basis": "vv1110-12",
     "date": "2026-11-10",
     "pos": [
-     36.91,
-     48.27
+     36.9,
+     48.3
     ],
-    "depth_km": 3.0,
-    "shift_km": 10.3
+    "depth_km": 6.0,
+    "shift_km": 8.1
    },
    "last_reported": "2026-11-10",
    "status": "likely",
@@ -1722,11 +1722,11 @@
     "basis": "gs42982-14ngu",
     "date": "2026-11-23",
     "pos": [
-     36.86,
-     48.39
+     36.89,
+     48.42
     ],
-    "depth_km": 13.5,
-    "shift_km": 10.9
+    "depth_km": 10.5,
+    "shift_km": 10.5
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -1978,11 +1978,11 @@
     "basis": "gs42921-414uasb",
     "date": "2026-11-16",
     "pos": [
-     36.86,
-     48.34
+     36.81,
+     48.36
     ],
-    "depth_km": 10.5,
-    "shift_km": 10.7
+    "depth_km": 15.0,
+    "shift_km": 14.2
    },
    "last_reported": "2026-11-16",
    "status": "likely",
@@ -2128,11 +2128,11 @@
     "basis": "gs43036-8ab",
     "date": "2026-11-30",
     "pos": [
-     37.0,
-     48.36
+     36.94,
+     48.37
     ],
-    "depth_km": 3.0,
-    "shift_km": 0.0
+    "depth_km": 7.5,
+    "shift_km": 4.6
    },
    "last_reported": "2026-11-30",
    "status": "current",

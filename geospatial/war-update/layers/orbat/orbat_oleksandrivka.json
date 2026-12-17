@@ -555,11 +555,11 @@
     "basis": "mz12-430mrr",
     "date": "2026-10-12",
     "pos": [
-     36.87,
-     48.04
+     36.92,
+     48.03
     ],
-    "depth_km": 3.0,
-    "shift_km": 17.2
+    "depth_km": 7.5,
+    "shift_km": 17.5
    },
    "last_reported": "2026-10-12",
    "status": "likely",

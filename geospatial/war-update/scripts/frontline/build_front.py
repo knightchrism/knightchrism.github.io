@@ -16,7 +16,7 @@ from scipy.ndimage import gaussian_filter
 from pyproj import Transformer
 import shapely
 from shapely.geometry import shape, Point, LineString, MultiLineString, mapping, Polygon
-from shapely.ops import unary_union, linemerge, substring
+from shapely.ops import unary_union, linemerge, substring, nearest_points
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
 
 import os
@@ -315,6 +315,10 @@ for n, (k, s, m) in enumerate(merged):
 print('front km', round(tot_km), {k: round(v) for k, v in km_by.items()})
 
 # ---------- gray zone ----------
+# Land contact line (exclude Dnipro river + former Kakhovka reservoir join so
+# contested pockets never bridge across open water)
+land_segs = [s for k, s, _ in merged if k >= 0]
+landline = unary_union(land_segs) if land_segs else unary_union([s for _, s, _ in merged])
 allline = unary_union([s for _, s, _ in merged])
 band = (np.abs(Zs) < BAND) & valid
 two = valid & (dua < TWO) & (dru < TWO)      # no gray band where the line is only interpolated
@@ -323,13 +327,57 @@ polys = []
 for path in cs2.get_paths():
     for poly in path.to_polygons():
         if len(poly) >= 4: polys.append(Polygon(poly))
-gz = unary_union([p.buffer(0) for p in polys]) if polys else Polygon()
-extra = [Point(xy(v['lon'], v['lat'])).buffer(1.5 if v['status'] == 'contested' else 1.0) for v in pts.values() if v['status'] in ('contested', 'infiltrated')]
-gz = unary_union([gz.intersection(allline.buffer(4.0))] + [e for e in extra if e.distance(allline) < 6.0]).simplify(0.1)
-gz = gz.buffer(0)
-gz = gz.simplify(0.15); gzll = unproj_geom(gz); gzll = shapely.set_precision(gzll, 1e-4)
+gz_base = unary_union([p.buffer(0) for p in polys]) if polys else Polygon()
+gz_base = gz_base.intersection(landline.buffer(4.0)).buffer(0)
+if gz_base.geom_type == 'MultiPolygon':
+    gz_base = unary_union([p for p in gz_base.geoms if p.distance(landline) < 0.05])
+elif not gz_base.is_empty and gz_base.distance(landline) >= 0.05:
+    gz_base = Polygon()
+
+cands = []
+for v in pts.values():
+    if v['status'] in ('contested', 'infiltrated'):
+        p = Point(xy(v['lon'], v['lat']))
+        r = 1.5 if v['status'] == 'contested' else 1.0
+        if p.distance(allline) < 6.0 + r:
+            cands.append((p, r))
+
+# Connect every qualifying contested/infiltrated settlement continuously back to
+# the land front line (nearest-anchor chaining so adjacent contested villages
+# bridge on land rather than floating as detached circles or crossing water)
+lobes = [gz_base] if not gz_base.is_empty else []
+connected_pts = []
+remaining = list(cands)
+while remaining:
+    best_i, best_d, best_q, best_rb = None, 1e9, None, None
+    for i, (p, r) in enumerate(remaining):
+        _, q_line = nearest_points(p, landline)
+        d_line = p.distance(q_line)
+        cand_d, cand_q, cand_rb = d_line, q_line, min(r * 1.35, 2.0)
+        for cp, cr in connected_pts:
+            dc = p.distance(cp)
+            if dc < cand_d * 0.85:
+                cand_d, cand_q, cand_rb = dc, cp, cr
+        if cand_d < best_d:
+            best_i, best_d, best_q, best_rb = i, cand_d, cand_q, cand_rb
+    p, r = remaining.pop(best_i)
+    lobe = unary_union([p.buffer(r, quad_segs=12), best_q.buffer(best_rb, quad_segs=12)]).convex_hull
+    lobes.append(lobe)
+    connected_pts.append((p, r))
+
+for i in range(len(connected_pts)):
+    pi, ri = connected_pts[i]
+    for j in range(i + 1, len(connected_pts)):
+        pj, rj = connected_pts[j]
+        if pi.distance(pj) <= 4.5 and not LineString([pi, pj]).intersects(landline):
+            lobes.append(unary_union([pi.buffer(ri, quad_segs=12), pj.buffer(rj, quad_segs=12)]).convex_hull)
+
+gz = unary_union(lobes).buffer(0)
+gz = gz.buffer(0.5, quad_segs=12).buffer(-0.5, quad_segs=12).buffer(0)
+gz = gz.simplify(0.06, preserve_topology=True).buffer(0)
+gzll = unproj_geom(gz); gzll = shapely.set_precision(gzll, 1e-4)
 feats.append(dict(type='Feature', geometry=mapping(gzll), properties=dict(id='gray', kind='gray_zone', as_of=AS_OF,
-    note='Where our score is near zero (|score| < 0.25) plus 1.5 km around contested and 1 km around infiltrated settlements.')))
+    note='Continuous contested ground: near-zero score band (|score| < 0.25) bridged smoothly to contested (1.5 km) and infiltrated (1.0 km) settlements within 6 km of the front line.')))
 
 # ---------- settlements to publish: everything within 15 km of the line, plus all claims ----------
 pubs = []; cnt = collections.Counter(); oldest = None
