@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-16",
+  "updated": "2026-12-17",
   "categories": [
     {
       "key": "desktop",
@@ -326,7 +326,8 @@
       "links": [
         {"label": "Homepage", "url": "https://sedona.apache.org/"},
         {"label": "Source", "url": "https://github.com/apache/sedona"},
-        {"label": "Docs", "url": "https://sedona.apache.org/latest/"}
+        {"label": "Docs", "url": "https://sedona.apache.org/latest/"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/nearest-hospital-with-sedona/"}
       ],
       "credit": {"maintainer": "Apache Software Foundation", "license": "Apache-2.0"},
       "added": "2026-12-08"

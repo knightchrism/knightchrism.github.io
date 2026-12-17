@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How far is the nearest hospital, in a straight line | GeoKnight GIS</title>
+<meta name="description" content="Straight-line distance from each Duval census tract to the nearest hospital, run as a Spark job in Apache Sedona. A screen, not a drive time.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="How far is the nearest hospital, in a straight line | GeoKnight GIS">
+<meta property="og:description" content="Straight-line distance from each Duval census tract to the nearest hospital, run as a Spark job in Apache Sedona. A screen, not a drive time.">
+<meta property="og:url" content="https://geoknightgis.com/blog/nearest-hospital-with-sedona/">
+<meta property="og:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GeoKnight GIS logo over a night-lights map.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="How far is the nearest hospital, in a straight line | GeoKnight GIS">
+<meta name="twitter:description" content="Straight-line distance from each Duval census tract to the nearest hospital, run as a Spark job in Apache Sedona. A screen, not a drive time.">
+<meta name="twitter:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<link rel="canonical" href="https://geoknightgis.com/blog/nearest-hospital-with-sedona/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="post.css">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap">
+<p class="eyebrow gold">Tutorial</p>
+<h1>How far is the nearest hospital, in a straight line</h1>
+<p class="lead">Before I ask how long the drive is, I want to know which parts of the county are simply far from a hospital. A straight line is not a route. It is the first screen, and it is a Spark job I can read on a laptop before I point it at a cluster.</p>
+<p class="muted">Christopher Michael Knight, GeoKnight GIS · <time datetime="2026-12-17">17 December 2026</time></p>
+</div></section>
+<section class="band"><div class="wrap tut prose">
+<p>An emergency manager already knows a closed bridge changes a drive. What they want first is the tracts where the gap is large even with the roads open. A planner comparing neighborhoods wants the same number, measured the same way, so a big rural tract is not "worse" only because the tract is big. The number I want is the straight-line distance from the census point inside the tract to the nearest hospital that can take an emergency patient.</p>
+<p>Duval County does not need a cluster for this. There are 219 tracts and 10 hospitals in the set I used, and the join finished in about 4 seconds. I still wrote it in Apache Sedona, on Spark, in local mode. The SQL is the job I would submit when the table is every tract in Florida, or every building, and I want the same distance rule without rewriting it for one machine. The <a href="/blog/flood-zone-buildings-with-duckdb/">DuckDB post</a> answered a different question, which footprints sit inside a flood polygon. This one is a distance, and it is written as a distributed query.</p>
+<p>This site already has a <a href="https://geoknightgis.com/nearest-hospital-demo/">nearest-hospital demo</a> that ranks hospitals by drive time. I am not replacing that. A straight line ignores the river, the bridge, and the speed limit. I would not hand this map to a dispatcher as a route.</p>
+
+<h2>What you need</h2>
+<ul>
+<li>Python 3.12 and a JDK. This machine was OpenJDK 21.0.13.</li>
+<li><code>apache-sedona[spark]==1.9.1</code> and <code>pandas</code>. That pull installed PySpark 4.1.4.</li>
+<li>The Sedona jar that matches that Spark line: <code>org.apache.sedona:sedona-spark-shaded-4.1_2.13:1.9.1</code>. Without it, Sedona 1.9.1 on Spark 4.1 failed before the first query, looking for <code>org.apache.sedona.core.serde.SedonaKryoRegistrator</code>.</li>
+</ul>
+<pre><code>python3 -m venv .venv
+source .venv/bin/activate
+pip install 'apache-sedona[spark]==1.9.1' pandas</code></pre>
+
+<h2>The two layers</h2>
+<p>Tracts are the Census Bureau TIGER/Line 2025 Florida tract file, <code>tl_2025_12_tract</code>, shapefile dated 12 September 2025. I kept GEOID starting with <code>12031</code>, Duval County. That is 219 tracts. The distance is measured from the Census internal point, <code>INTPTLAT</code> and <code>INTPTLON</code>, not from a corner of the tract and not from a house.</p>
+<p>Hospitals are the public ArcGIS item <a href="https://www.arcgis.com/home/item.html?id=5c6c48d75a1b4fea86d3972f4c4da497">Hospitals - HIFLD</a>, owner ArcGIScomNationalMaps_fedmaps. The item says it uses Homeland Infrastructure Foundation-Level Data. The license field on that item was empty when I read it on 17 December 2026, so I am not going to invent a license line. The query <code>COUNTYFIPS = '12031'</code> returned 14 open hospitals. I kept general acute care and the children's hospital, 10 places. I left out Naval Hospital Jacksonville, Brooks Rehabilitation Hospital, River Point Behavioral Health, and Wekiva Springs. A military hospital, a rehab hospital, and a psychiatric hospital are not the emergency department I am measuring. Wekiva Springs stores beds as <code>-999</code>, which I read as a missing value, not a negative bed count.</p>
+
+<h2>What came back</h2>
+<table>
+<thead><tr><th></th><th class="num">Kilometers</th></tr></thead>
+<tbody>
+<tr><td>Closest tract</td><td class="num">0.55</td></tr>
+<tr><td>Median tract</td><td class="num">5.89</td></tr>
+<tr><td>Mean tract</td><td class="num">6.78</td></tr>
+<tr><td>Farthest tract</td><td class="num">24.25</td></tr>
+</tbody>
+</table>
+<p>Those are straight-line kilometers from <code>ST_DistanceSphere</code>, for all 219 tracts. Census Tract 16, which OpenStreetMap calls College Park, is 0.55 km from UF Health Jacksonville. Census Tract 8, San Marco, is 0.59 km from Wolfson Children's Hospital. The far end is Census Tract 173. Its internal point is 30.274 N, 81.940 W, and the nearest hospital in this set is St. Vincent's Medical Center Riverside, 24.25 km away. OpenStreetMap's reverse geocode of that point returned Jacksonville and no finer name. I am not going to supply one.</p>
+<table>
+<thead><tr><th>Tract</th><th>Internal point</th><th>Nearest hospital</th><th class="num">km</th></tr></thead>
+<tbody>
+<tr><td>173</td><td>30.274 N, 81.940 W</td><td>St. Vincent's Medical Center Riverside</td><td class="num">24.25</td></tr>
+<tr><td>101.07</td><td>30.481 N, 81.506 W</td><td>UF Health Jacksonville</td><td class="num">21.16</td></tr>
+<tr><td>101.05</td><td>30.452 N, 81.444 W</td><td>Baptist Medical Center - Beaches</td><td class="num">20.33</td></tr>
+<tr><td>106.02</td><td>30.379 N, 81.874 W</td><td>St. Vincent's Medical Center Riverside</td><td class="num">19.33</td></tr>
+</tbody>
+</table>
+<p>St. Vincent's Riverside is the nearest hospital for 53 tracts. UF Health Jacksonville, the Level I trauma center, is the nearest for 51. Baptist Medical Center Jacksonville has 844 beds in this file and is the nearest for 1 tract. Nearest is not biggest. UF Health, Wolfson, and St. Vincent's Riverside sit close together, so they take the tracts around them. Specialty Hospital Jacksonville is typed general acute care, 62 beds, and it is the nearest for 8 tracts. I left it in because that is how the file types it.</p>
+
+<figure>
+<img src="duval-nearest-hospital.png" width="1215" height="1000" alt="A map of Duval County census tracts. Tracts near the center are pale yellow, close to a hospital. The southwest corner and the north of the county are dark red, farther away. Navy dots mark the hospitals.">
+<figcaption>Straight-line kilometers from each tract's Census internal point to the nearest general acute-care or children's hospital. Dots are those 10 hospitals. The dark tracts are the far ones. This is not drive time.</figcaption>
+</figure>
+
+<ol>
+<li>
+<h2>Start Sedona on one machine</h2>
+<pre><code>from sedona.spark import SedonaContext
+
+spark = SedonaContext.create(
+    SedonaContext.builder()
+    .master("local[*]")
+    .appName("duval-nearest-hospital")
+    .config(
+        "spark.jars.packages",
+        "org.apache.sedona:sedona-spark-shaded-4.1_2.13:1.9.1",
+    )
+    .getOrCreate()
+)</code></pre>
+<p><code>spark.version</code> printed <code>4.1.4</code>. The session was up in about 6.5 seconds. <code>defaultParallelism</code> was 4, which is this machine's local cores, not a cluster. Sedona also warned that GeoTools was not on the classpath, so raster functions were not available. This page does not use them.</p>
+</li>
+<li>
+<h2>Load the tracts and the hospitals</h2>
+<p>I read the tract shapefile with GDAL into GeoJSON, <code>ogr2ogr -t_srs EPSG:4326 -where "substr(GEOID,1,5)='12031'"</code>, and I pulled the 14 Duval hospitals from the feature service as GeoJSON. Shapely turned each tract geometry into WKT. Spark held the rows. Sedona turned the WKT and the hospital longitude and latitude into points.</p>
+<pre><code>spark.sql("""
+CREATE OR REPLACE TEMP VIEW hospitals AS
+SELECT name, type, beds,
+       ST_SetSRID(ST_Point(lon, lat), 4326) AS geom
+FROM hosp_raw
+WHERE status = 'OPEN'
+  AND type IN ('GENERAL ACUTE CARE', 'CHILDREN')
+""")</code></pre>
+<p>That view has 10 rows. The tract view has 219, with <code>ST_Point(lon, lat)</code> on the Census internal point and the tract polygon kept for the map.</p>
+</li>
+<li>
+<h2>Take the nearest hospital for each tract</h2>
+<pre><code>SELECT geoid, tract, hospital, meters
+FROM (
+  SELECT
+    t.geoid,
+    t.name AS tract,
+    h.name AS hospital,
+    ST_DistanceSphere(t.center, h.geom) AS meters,
+    row_number() OVER (
+      PARTITION BY t.geoid
+      ORDER BY ST_DistanceSphere(t.center, h.geom)
+    ) AS rk
+  FROM tracts t
+  JOIN hospitals h
+) s
+WHERE rk = 1</code></pre>
+<p><code>ST_DistanceSphere</code> returns meters on the sphere. <code>ST_Distance</code> on longitude and latitude would return degrees, which is the wrong unit for this question. The query returned 219 rows in about 3.9 seconds. The minimum was 0.55 km, the median 5.89, the mean 6.78, and the maximum 24.25.</p>
+</li>
+<li>
+<h2>Read it before you color the map</h2>
+<p>I grouped the 219 winners by hospital name before I drew anything. That is where Baptist Jacksonville showed up once, and where Specialty Hospital Jacksonville showed up eight times. The map colors each tract by its kilometers. The dots are the 10 hospitals. The dark southwest tract is Tract 173.</p>
+</li>
+</ol>
+
+<h2>When the distance looks wrong</h2>
+<h3>The jar and the classpath</h3>
+<p>The first launch died in Kryo with <code>ClassNotFoundException: org.apache.sedona.core.serde.SedonaKryoRegistrator</code>. Sedona's Python package does not put the Spark 4.1 jar on the classpath by itself. <code>spark.jars.packages</code> set to <code>sedona-spark-shaded-4.1_2.13:1.9.1</code> is the line that fixed it. A 3.5 jar on Spark 4.1 would be the wrong Scala and Spark line.</p>
+<h3>Degrees and meters</h3>
+<p>Both layers are EPSG:4326. <code>ST_DistanceSphere</code> is the meter function I used. If a column comes back near 0.2, it is probably degrees. Tract 173 at 0.2 degrees would be a bug. At 24.25 km it matches a point in the southwest of the county and a hospital near the river.</p>
+<h3>Which hospital counts</h3>
+<p>The file has 14 open hospitals in Duval. Four are not emergency departments for this question. Leaving them in would pull some tracts toward a psychiatric hospital or a rehab hospital. I would rather say who I dropped. Specialty Hospital Jacksonville stayed in, and it won 8 tracts. If that facility is not an emergency department, those 8 tracts need a second pass. I did not reclassify it on a hunch.</p>
+<h3>A straight line</h3>
+<p>The St. Johns River sits between some of these tracts and the dot the query picked. Drive time can be much longer than 24 km of air. This map is the list of tracts worth a drive-time check. It is not the drive.</p>
+
+<h2>Credits</h2>
+<ul>
+<li><a href="https://sedona.apache.org/">Apache Sedona</a> 1.9.1, Apache-2.0. Source: <a href="https://github.com/apache/sedona">apache/sedona</a>. I ran it on Apache Spark 4.1.4 through PySpark. I did not write Sedona.</li>
+<li>Tracts: U.S. Census Bureau, TIGER/Line 2025, <code>tl_2025_12_tract</code>, GEOID prefix 12031. Public-domain U.S. government work.</li>
+<li>Hospitals: ArcGIS item <a href="https://www.arcgis.com/home/item.html?id=5c6c48d75a1b4fea86d3972f4c4da497">Hospitals - HIFLD</a>, queried 17 December 2026, <code>COUNTYFIPS = '12031'</code>. The item's license field was empty.</li>
+<li>Place names for Tract 16 and Tract 8: OpenStreetMap via Nominatim. © OpenStreetMap contributors, ODbL.</li>
+</ul>
+<p>Apache Sedona is in the <a href="/open-source-gis/?cat=spatial-db">Open-Source GIS feed</a>. The distances, the hospital counts, and the map are the run from 17 December 2026.</p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>
