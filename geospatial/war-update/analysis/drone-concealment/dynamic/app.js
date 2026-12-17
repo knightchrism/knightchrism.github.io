@@ -96,13 +96,31 @@ function mChart(){
   svgEl("path",{d:dn,fill:"none",stroke:"#1f2a52","stroke-width":2},s);svgEl("path",{d:dw,fill:"none",stroke:"#d9480f","stroke-width":2},s);
   [["#b8c4d3","low ceiling"],["#5f7590","fog"],["#1f2a52","night h"],["#d9480f","wind ≥8"]].forEach(function(l,j){svgEl("rect",{x:X0+4+j*76,y:2,width:9,height:8,fill:l[0]},s);txt(s,X0+16+j*76,10,l[1]);});
 }
-document.getElementById("mon").addEventListener("input",function(e){st.m=+e.target.value;update();});
-document.getElementById("hr").addEventListener("input",function(e){st.h=+e.target.value;update();});
+document.getElementById("mon").addEventListener("input",function(e){st.m=+e.target.value;if(e.isTrusted)stopPlay();update();});
+document.getElementById("hr").addEventListener("input",function(e){st.h=+e.target.value;if(e.isTrusted)stopPlay();update();});
+["pointerdown","keydown"].forEach(function(ev){["mon","hr"].forEach(function(id){document.getElementById(id).addEventListener(ev,function(){stopPlay();});});});
 document.querySelectorAll("input[name=cov]").forEach(function(r){r.addEventListener("change",function(e){st.cov=e.target.value;update();});});
 document.querySelectorAll(".tg input[type=checkbox]").forEach(function(c){c.addEventListener("change",function(){setLayers();update();});});
-var timers={};document.querySelectorAll("button.play").forEach(function(b){b.addEventListener("click",function(){var k=b.dataset.k,el=document.getElementById(k);
-  if(timers[k]){clearInterval(timers[k]);timers[k]=null;b.textContent="▶";return;}b.textContent="❚❚";
-  timers[k]=setInterval(function(){el.value=(+el.value+1)%(+el.max+1);el.dispatchEvent(new Event("input"));},900);});});
+// Playback: "all" steps through the 3-hourly slots and moves to the next month after 21 UTC;
+// "mon" cycles months at the chosen hour; "hr" cycles hours within the chosen month.
+var playMode=null,playTimer=null,STEP_MS=900;
+function syncPlayUI(){
+  var ab=document.getElementById("autoplay"),on=!!playMode;
+  ab.textContent=on?"\u275a\u275a Pause":"\u25b6 Play (auto)";
+  ab.setAttribute("aria-pressed",on?"true":"false");
+  ab.classList.toggle("on",on);
+  document.querySelectorAll("button.play").forEach(function(b){var k=b.dataset.k;b.textContent=(playMode===k)?"\u275a\u275a":"\u25b6";b.setAttribute("aria-pressed",playMode===k?"true":"false");});
+}
+function stopPlay(){if(playTimer){clearInterval(playTimer);playTimer=null;}playMode=null;syncPlayUI();}
+function stepPlay(){
+  if(playMode==="all"){if(st.h>=7){st.h=0;st.m=(st.m+1)%12;}else st.h=st.h+1;}
+  else if(playMode==="mon"){st.m=(st.m+1)%12;}
+  else if(playMode==="hr"){st.h=(st.h+1)%8;}
+  document.getElementById("mon").value=st.m;document.getElementById("hr").value=st.h;update();
+}
+function startPlay(mode){if(playTimer)clearInterval(playTimer);playMode=mode;syncPlayUI();playTimer=setInterval(stepPlay,STEP_MS);}
+document.querySelectorAll("button.play").forEach(function(b){b.addEventListener("click",function(){var k=b.dataset.k;if(playMode===k)stopPlay();else startPlay(k);});});
+document.getElementById("autoplay").addEventListener("click",function(){if(playMode)stopPlay();else startPlay("all");});
 // Narrow screens: hide lower-priority permanent labels that would overlap, so no labels collide.
 var LPRI={"Orikhiv":1,"Prymorske":2,"Kamianske":3,"Mala Tokmachka":4,"Robotyne":5,"Stepnohirsk":6,"Mahdalynivka":7};
 function declutter(){
@@ -121,5 +139,8 @@ function declutter(){
 }
 map.on("zoomend moveend",declutter);
 setLayers();update();declutter();
+// Auto-play on load (default on); ?autoplay=0 turns the automatic start off.
+syncPlayUI();
+if(q.get("autoplay")!=="0")startPlay("all");
 window.addEventListener("resize",function(){setTimeout(declutter,150);});
 })();
