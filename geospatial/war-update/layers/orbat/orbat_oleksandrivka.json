@@ -1,9 +1,9 @@
 {
  "id": "oleksandrivka",
  "name": "Oleksandrivka direction (Velyka Novosilka)",
- "as_of": "2026-12-16",
- "newest_allowed": "2026-12-13",
- "newest_shown": "2026-12-12",
+ "as_of": "2026-12-17",
+ "newest_allowed": "2026-12-14",
+ "newest_shown": "2026-12-14",
  "ua_direction": "ua-oleksandrivka",
  "sector_ids": [
   "ru-tsentr",
@@ -391,6 +391,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "mod1214-400spar",
+     "date": "2026-12-14",
+     "group": "russia_official",
+     "source": "MOD1214-400",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim (video post): MLRS crews of the 400th Guards SP Artillery Regiment (Tsentr group) struck a Ukrainian stronghold in the 'Dnepropetrovsk direction'."
+    },
+    {
      "id": "tg-mod_ru-68798-ru-400spar",
      "date": "2026-11-06",
      "group": "russia_official",
@@ -427,17 +436,17 @@
     ],
     "precision": "axis",
     "area": "Oleksandrivka direction (Velyka Novosilka)",
-    "basis": "tg-mod_ru-68798-ru-400spar",
-    "date": "2026-11-06",
+    "basis": "mod1214-400spar",
+    "date": "2026-12-14",
     "pos": [
-     36.84,
-     47.97
+     36.95,
+     47.91
     ],
-    "depth_km": 3.0,
-    "shift_km": 9.1
+    "depth_km": 12.0,
+    "shift_km": 10.7
    },
-   "last_reported": "2026-11-06",
-   "status": "likely",
+   "last_reported": "2026-12-14",
+   "status": "current",
    "grade": "B",
    "groups": [
     "russia_official",
@@ -500,11 +509,11 @@
     "basis": "mz12-428mrr",
     "date": "2026-10-12",
     "pos": [
-     36.64,
-     47.82
+     36.97,
+     47.98
     ],
-    "depth_km": 4.5,
-    "shift_km": 14.8
+    "depth_km": 12.0,
+    "shift_km": 15.5
    },
    "last_reported": "2026-10-12",
    "status": "likely",
@@ -546,11 +555,11 @@
     "basis": "mz12-430mrr",
     "date": "2026-10-12",
     "pos": [
-     36.97,
-     47.98
+     36.87,
+     48.04
     ],
-    "depth_km": 12.0,
-    "shift_km": 15.5
+    "depth_km": 3.0,
+    "shift_km": 17.2
    },
    "last_reported": "2026-10-12",
    "status": "likely",
@@ -592,11 +601,11 @@
     "basis": "tg-mod_ru-69519-ru-439mrr",
     "date": "2026-12-01",
     "pos": [
-     36.95,
-     47.91
+     36.84,
+     47.97
     ],
-    "depth_km": 12.0,
-    "shift_km": 10.7
+    "depth_km": 3.0,
+    "shift_km": 9.1
    },
    "last_reported": "2026-12-01",
    "status": "current",
@@ -921,6 +930,61 @@
     "russia_official"
    ]
   },
+  "ru-75mrr": {
+   "id": "ru-75mrr",
+   "name": "75th Separate Motorized Rifle Regiment",
+   "short": "75 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-tsentr",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mod1214-75mrr",
+     "date": "2026-12-14",
+     "group": "russia_official",
+     "source": "MOD1214-75",
+     "grade": "C",
+     "claimed_parent": "ru-tsentr",
+     "note": "Russian MoD claim (video post): assault detachment of the 75th Separate MRR (Tsentr group) advancing in the 'Dnepropetrovsk direction'; no settlement named."
+    }
+   ],
+   "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-68672-ru-75mrr",
+     "date": "2026-10-31",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68672",
+     "grade": "C",
+     "note": "Russian MoD post names the 75th Separate Motorized Rifle Regiment (Tsentr grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "anchor": [
+     36.75,
+     47.9
+    ],
+    "precision": "axis",
+    "area": "Oleksandrivka direction (Velyka Novosilka)",
+    "basis": "mod1214-75mrr",
+    "date": "2026-12-14",
+    "pos": [
+     36.79,
+     47.72
+    ],
+    "depth_km": 13.5,
+    "shift_km": 18.9
+   },
+   "last_reported": "2026-12-14",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
   "ru-80tr": {
    "id": "ru-80tr",
    "name": "80th Guards Tank Regiment",
@@ -981,11 +1045,11 @@
     "basis": "tg-mod_ru-69115-ru-80tr",
     "date": "2026-11-18",
     "pos": [
-     36.79,
-     47.72
+     36.64,
+     47.82
     ],
-    "depth_km": 13.5,
-    "shift_km": 18.9
+    "depth_km": 4.5,
+    "shift_km": 14.8
    },
    "last_reported": "2026-11-18",
    "status": "current",
@@ -1070,7 +1134,7 @@
     "depth_km": 14.0,
     "shift_km": 0.0
    },
-   "last_reported": "2026-12-03",
+   "last_reported": "2026-12-14",
    "status": "current",
    "grade": "B",
    "groups": [
@@ -1130,9 +1194,10 @@
     "ru-51caa",
     "ru-90td",
     "ru-61nib",
-    "ru-177nir"
+    "ru-177nir",
+    "ru-75mrr"
    ],
-   "last_reported": "2026-12-03",
+   "last_reported": "2026-12-14",
    "status": "current",
    "grade": null,
    "groups": []
@@ -1200,7 +1265,7 @@
     "shift_km": 19.0
    },
    "last_reported": "2026-11-16",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_official"
@@ -1561,7 +1626,7 @@
    "children": [],
    "unlocated": [],
    "last_reported": "2026-11-16",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_official"
@@ -1703,17 +1768,17 @@
   }
  ],
  "counts_by_group": {
-  "russia_official": 16,
+  "russia_official": 18,
   "ukraine_milblogger": 14,
   "ukraine_official": 9
  },
  "counts_by_side": {
-  "ru": 26,
+  "ru": 28,
   "ua": 13
  },
  "counts_by_family": {
   "ru": {
-   "ru_official": 15,
+   "ru_official": 17,
    "ua_milblogger_osint": 11
   },
   "ua": {
@@ -1722,9 +1787,7 @@
    "ua_official": 9
   }
  },
- "held": {
-  "ru": 2
- },
+ "held": {},
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
@@ -1743,6 +1806,20 @@
    "date": "2026-12-12",
    "url": "https://t.me/ButusovPlus/35472",
    "claimant": "79th Air Assault Brigade servicemen relayed by Yurii Butusov (Ukrainian milblogger)"
+  },
+  "MOD1214-400": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "Grad turns up the heat (400th SP Artillery Regiment)",
+   "date": "2026-12-14",
+   "url": "https://t.me/mod_russia_en/31111",
+   "claimant": "Russian MoD (claim)"
+  },
+  "MOD1214-75": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "'Krest' and 'Kursk' making waves in Dnepropetrovsk direction (75th MRR)",
+   "date": "2026-12-14",
+   "url": "https://t.me/mod_russia_en/31110",
+   "claimant": "Russian MoD (claim)"
   },
   "MZ1012": {
    "publisher": "Tverezo (Kostiantyn Mashovets)",
@@ -1868,6 +1945,13 @@
    "title": "Точечная ликвидация",
    "date": "2026-10-31",
    "url": "https://t.me/mod_russia/68669",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68672": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Закаляем снаряжение, прогреваем стволы",
+   "date": "2026-10-31",
+   "url": "https://t.me/mod_russia/68672",
    "claimant": "Russian Ministry of Defence"
   },
   "TG-mod_russia-68740": {

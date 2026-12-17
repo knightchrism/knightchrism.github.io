@@ -1,8 +1,8 @@
 {
  "id": "pokrovsk",
  "name": "Pokrovsk direction (incl. Dobropillia)",
- "as_of": "2026-12-16",
- "newest_allowed": "2026-12-13",
+ "as_of": "2026-12-17",
+ "newest_allowed": "2026-12-14",
  "newest_shown": "2026-12-08",
  "ua_direction": "ua-pokrovsk",
  "sector_ids": [
@@ -1985,7 +1985,7 @@
     "shift_km": 10.7
    },
    "last_reported": "2026-11-16",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_official"
@@ -2232,7 +2232,9 @@
    "ua_official": 12
   }
  },
- "held": {},
+ "held": {
+  "ru": 1
+ },
  "gaps": [
   "Ukrainian brigades of the 1st NGU Corps beyond the 12th (e.g. National Guard units the 1st OShP commander says held the defence) are not named in the sources opened.",
   "Russian MoD briefings in the window name villages for the Tsentr group but rarely the credited unit; only the 1437th MRR claim (Petrivske) was found with a unit and place.",

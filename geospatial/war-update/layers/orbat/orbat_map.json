@@ -1,6 +1,6 @@
 {
-"as_of": "2026-12-16",
-"newest_allowed": "2026-12-13",
+"as_of": "2026-12-17",
+"newest_allowed": "2026-12-14",
 "hold_hours": 72,
 "grid": {
 "lat_step": 0.05,
@@ -32,11 +32,11 @@
 "basis": "mz30-ru-104aar",
 "date": "2026-11-29",
 "pos": [
-36.69,
-47.66
+36.54,
+47.71
 ],
-"depth_km": 15.0,
-"shift_km": 37.8
+"depth_km": 3.0,
+"shift_km": 26.1
 },
 "sightings": [
 {
@@ -80,11 +80,11 @@
 "basis": "mz30-ru-114mrr",
 "date": "2026-11-29",
 "pos": [
-36.12,
-47.56
+36.06,
+47.53
 ],
 "depth_km": 4.5,
-"shift_km": 18.4
+"shift_km": 23.1
 },
 "sightings": [
 {
@@ -176,11 +176,11 @@
 "basis": "mz30-ru-143mrr",
 "date": "2026-11-29",
 "pos": [
-36.54,
-47.71
+36.1,
+47.48
 ],
-"depth_km": 3.0,
-"shift_km": 26.1
+"depth_km": 10.5,
+"shift_km": 27.4
 },
 "sightings": [
 {
@@ -224,11 +224,11 @@
 "basis": "mz30-ru-14sof",
 "date": "2026-11-29",
 "pos": [
-36.19,
-47.72
+36.15,
+47.69
 ],
-"depth_km": 3.0,
-"shift_km": 0.0
+"depth_km": 7.5,
+"shift_km": 4.5
 },
 "sightings": [
 {
@@ -272,11 +272,11 @@
 "basis": "mz30-ru-165ab",
 "date": "2026-11-29",
 "pos": [
-36.12,
-47.67
+36.21,
+47.63
 ],
-"depth_km": 10.5,
-"shift_km": 7.6
+"depth_km": 15.0,
+"shift_km": 10.1
 },
 "sightings": [
 {
@@ -320,11 +320,11 @@
 "basis": "mz30-ru-218tr",
 "date": "2026-11-29",
 "pos": [
-36.08,
-47.5
+36.67,
+47.71
 ],
-"depth_km": 7.5,
-"shift_km": 25.7
+"depth_km": 12.0,
+"shift_km": 35.8
 },
 "sightings": [
 {
@@ -368,11 +368,11 @@
 "basis": "mz30-ru-234aar",
 "date": "2026-11-29",
 "pos": [
-36.11,
-47.45
+36.07,
+47.43
 ],
-"depth_km": 13.5,
-"shift_km": 30.4
+"depth_km": 15.0,
+"shift_km": 33.3
 },
 "sightings": [
 {
@@ -416,11 +416,11 @@
 "basis": "mz30-ru-305ab",
 "date": "2026-11-29",
 "pos": [
-36.27,
-47.67
+36.18,
+47.58
 ],
-"depth_km": 3.0,
-"shift_km": 8.1
+"depth_km": 15.0,
+"shift_km": 15.5
 },
 "sightings": [
 {
@@ -464,11 +464,11 @@
 "basis": "mz30-ru-338rab",
 "date": "2026-11-29",
 "pos": [
-36.2,
-47.62
+36.37,
+47.63
 ],
-"depth_km": 10.5,
-"shift_km": 11.1
+"depth_km": 3.0,
+"shift_km": 16.7
 },
 "sightings": [
 {
@@ -485,6 +485,67 @@
 "title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
 "date": "2026-12-01",
 "url": "https://tverezo.net/news-from-the-fronts-30-11-2026/"
+}
+}
+},
+{
+"id": "ru-36smrb",
+"sector": "huliaipole",
+"sector_name": "Huliaipole direction",
+"name": "36th Guards Separate Motorized Rifle Brigade",
+"short": "36 Bde",
+"side": "ru",
+"echelon": "brigade",
+"type": "mot",
+"parent": "ru-29caa",
+"parent_name": "29th Combined Arms Army",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-14",
+"map": {
+"anchor": [
+36.075,
+47.95
+],
+"precision": "locality",
+"area": "Zelena Dolyna",
+"basis": "mod1214-36smrb",
+"date": "2026-12-14",
+"pos": [
+36.16,
+47.74
+],
+"depth_km": 3.0,
+"shift_km": 0.0
+},
+"sightings": [
+{
+"date": "2026-12-14",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1214-36",
+"note": "Russian MoD claim (video interview): a 36th Guards SMRB (Vostok group) assault soldier describes the 'liberation' of Zelenaya Dolina (Dnipropetrovsk region). Unconfirmed by Ukraine."
+},
+{
+"date": "2026-11-17",
+"group": "russia_official",
+"grade": "C",
+"source": "VD1117",
+"note": "Russian MoD claim: Zalivnoye (Zaporizhzhia region, right bank of the Verkhnia Tersa) taken by the 36th SMRB of the 29th Army, Vostok group. Unconfirmed by Ukraine."
+}
+],
+"sources": {
+"MOD1214-36": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "'We cut their power and they were plunged into chaos' (36th SMRB, Zelenaya Dolina)",
+"date": "2026-12-14",
+"url": "https://t.me/mod_russia_en/31107"
+},
+"VD1117": {
+"publisher": "Voennoe Delo",
+"title": "Important line taken: what changed after the capture of Zalivnoye",
+"date": "2026-11-17",
+"url": "https://voennoedelo.com/posts/id91940-vazhnyj-rubezh-vzjat-chto-izmenilos-posle-osvobozhdenija-zalivnogo"
 }
 }
 },
@@ -512,11 +573,11 @@
 "basis": "mz30-ru-394mrr",
 "date": "2026-11-29",
 "pos": [
-36.67,
-47.71
+36.56,
+47.77
 ],
-"depth_km": 12.0,
-"shift_km": 35.8
+"depth_km": 3.0,
+"shift_km": 28.1
 },
 "sightings": [
 {
@@ -560,11 +621,11 @@
 "basis": "mz30-ru-40nib",
 "date": "2026-11-29",
 "pos": [
-36.28,
-47.56
+36.36,
+47.58
 ],
-"depth_km": 12.0,
-"shift_km": 18.9
+"depth_km": 9.0,
+"shift_km": 20.0
 },
 "sightings": [
 {
@@ -608,11 +669,11 @@
 "basis": "mz30-ru-57smrb",
 "date": "2026-11-29",
 "pos": [
-36.37,
-47.62
+36.34,
+47.53
 ],
-"depth_km": 4.5,
-"shift_km": 17.4
+"depth_km": 15.0,
+"shift_km": 23.8
 },
 "sightings": [
 {
@@ -656,11 +717,11 @@
 "basis": "mz30-ru-60smrb",
 "date": "2026-11-29",
 "pos": [
-36.42,
-47.57
+36.52,
+47.6
 ],
-"depth_km": 9.0,
-"shift_km": 23.8
+"depth_km": 6.0,
+"shift_km": 27.9
 },
 "sightings": [
 {
@@ -704,11 +765,11 @@
 "basis": "mz30-ru-64smrb",
 "date": "2026-11-29",
 "pos": [
-36.41,
-47.52
+36.56,
+47.55
 ],
-"depth_km": 15.0,
-"shift_km": 27.5
+"depth_km": 12.0,
+"shift_km": 33.4
 },
 "sightings": [
 {
@@ -752,11 +813,11 @@
 "basis": "mz30-ru-69scb",
 "date": "2026-11-29",
 "pos": [
-36.55,
-47.57
+36.69,
+47.66
 ],
-"depth_km": 10.5,
-"shift_km": 31.5
+"depth_km": 15.0,
+"shift_km": 37.8
 },
 "sightings": [
 {
@@ -800,11 +861,11 @@
 "basis": "mz30-ru-872spar",
 "date": "2026-11-29",
 "pos": [
-36.56,
-47.77
+36.69,
+47.78
 ],
-"depth_km": 3.0,
-"shift_km": 28.1
+"depth_km": 12.0,
+"shift_km": 37.8
 },
 "sightings": [
 {
@@ -837,7 +898,7 @@
 "parent_name": null,
 "status": "current",
 "grade": "C",
-"last_reported": "2026-11-29",
+"last_reported": "2026-12-14",
 "map": {
 "anchor": [
 35.925,
@@ -1236,11 +1297,11 @@
 "basis": "mz07-28mrr",
 "date": "2026-11-07",
 "pos": [
-37.93,
-48.61
+37.97,
+48.48
 ],
-"depth_km": 12.0,
-"shift_km": 10.5
+"depth_km": 22.0,
+"shift_km": 18.9
 },
 "sightings": [
 {
@@ -1271,9 +1332,9 @@
 "type": "mot",
 "parent": null,
 "parent_name": null,
-"status": "likely",
+"status": "current",
 "grade": "D",
-"last_reported": "2026-11-05",
+"last_reported": "2026-12-14",
 "map": {
 "anchor": [
 37.8,
@@ -1281,16 +1342,23 @@
 ],
 "precision": "axis",
 "area": "Kramatorsk direction (Chasiv Yar)",
-"basis": "tg-dva_ma-101582-ru-33mrr",
-"date": "2026-11-05",
+"basis": "dm1214-33mrr",
+"date": "2026-12-14",
 "pos": [
-38.06,
-48.59
+37.96,
+48.62
 ],
-"depth_km": 22.0,
-"shift_km": 18.8
+"depth_km": 13.5,
+"shift_km": 10.6
 },
 "sightings": [
+{
+"date": "2026-12-14",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "DM1214-33",
+"note": "Two Majors posts drone footage it attributes to the 33rd Guards MRR on the 'Druzhkivka direction'; no settlement named."
+},
 {
 "date": "2026-11-05",
 "group": "russia_milblogger",
@@ -1300,6 +1368,12 @@
 }
 ],
 "sources": {
+"DM1214-33": {
+"publisher": "Two Majors (Telegram, dva_majors)",
+"title": "Дружковское направление (33rd MRR drone footage)",
+"date": "2026-12-14",
+"url": "https://t.me/dva_majors/103427"
+},
 "TG-dva_majors-101582": {
 "publisher": "Dva Mayora / Two Majors (Telegram)",
 "title": "Воздушная дуэль на Дружковском направлении",
@@ -1428,11 +1502,11 @@
 "basis": "mz07-81spar",
 "date": "2026-11-07",
 "pos": [
-37.97,
-48.48
+38.04,
+48.43
 ],
-"depth_km": 22.0,
-"shift_km": 18.9
+"depth_km": 29.5,
+"shift_km": 26.5
 },
 "sightings": [
 {
@@ -2510,9 +2584,9 @@
 "type": "sp_art",
 "parent": "ru-90td",
 "parent_name": "90th Guards Tank Division",
-"status": "likely",
+"status": "current",
 "grade": "B",
-"last_reported": "2026-11-06",
+"last_reported": "2026-12-14",
 "map": {
 "anchor": [
 36.75,
@@ -2520,16 +2594,23 @@
 ],
 "precision": "axis",
 "area": "Oleksandrivka direction (Velyka Novosilka)",
-"basis": "tg-mod_ru-68798-ru-400spar",
-"date": "2026-11-06",
+"basis": "mod1214-400spar",
+"date": "2026-12-14",
 "pos": [
-36.84,
-47.97
+36.95,
+47.91
 ],
-"depth_km": 3.0,
-"shift_km": 9.1
+"depth_km": 12.0,
+"shift_km": 10.7
 },
 "sightings": [
+{
+"date": "2026-12-14",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1214-400",
+"note": "Russian MoD claim (video post): MLRS crews of the 400th Guards SP Artillery Regiment (Tsentr group) struck a Ukrainian stronghold in the 'Dnepropetrovsk direction'."
+},
 {
 "date": "2026-11-06",
 "group": "russia_official",
@@ -2546,6 +2627,12 @@
 }
 ],
 "sources": {
+"MOD1214-400": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "Grad turns up the heat (400th SP Artillery Regiment)",
+"date": "2026-12-14",
+"url": "https://t.me/mod_russia_en/31111"
+},
 "MZ1012": {
 "publisher": "Tverezo (Kostiantyn Mashovets)",
 "title": "News from the fronts. 12.10.2026 (Novopavlivka / Velyka Novosilka direction)",
@@ -2584,11 +2671,11 @@
 "basis": "mz12-428mrr",
 "date": "2026-10-12",
 "pos": [
-36.64,
-47.82
+36.97,
+47.98
 ],
-"depth_km": 4.5,
-"shift_km": 14.8
+"depth_km": 12.0,
+"shift_km": 15.5
 },
 "sightings": [
 {
@@ -2632,11 +2719,11 @@
 "basis": "mz12-430mrr",
 "date": "2026-10-12",
 "pos": [
-36.97,
-47.98
+36.87,
+48.04
 ],
-"depth_km": 12.0,
-"shift_km": 15.5
+"depth_km": 3.0,
+"shift_km": 17.2
 },
 "sightings": [
 {
@@ -2680,11 +2767,11 @@
 "basis": "tg-mod_ru-69519-ru-439mrr",
 "date": "2026-12-01",
 "pos": [
-36.95,
-47.91
+36.84,
+47.97
 ],
-"depth_km": 12.0,
-"shift_km": 10.7
+"depth_km": 3.0,
+"shift_km": 9.1
 },
 "sightings": [
 {
@@ -2753,6 +2840,54 @@
 }
 },
 {
+"id": "ru-75mrr",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "75th Separate Motorized Rifle Regiment",
+"short": "75 MRR",
+"side": "ru",
+"echelon": "regiment",
+"type": "mot",
+"parent": "ru-tsentr",
+"parent_name": "Tsentr (Center) Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-14",
+"map": {
+"anchor": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "mod1214-75mrr",
+"date": "2026-12-14",
+"pos": [
+36.79,
+47.72
+],
+"depth_km": 13.5,
+"shift_km": 18.9
+},
+"sightings": [
+{
+"date": "2026-12-14",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1214-75",
+"note": "Russian MoD claim (video post): assault detachment of the 75th Separate MRR (Tsentr group) advancing in the 'Dnepropetrovsk direction'; no settlement named."
+}
+],
+"sources": {
+"MOD1214-75": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "'Krest' and 'Kursk' making waves in Dnepropetrovsk direction (75th MRR)",
+"date": "2026-12-14",
+"url": "https://t.me/mod_russia_en/31110"
+}
+}
+},
+{
 "id": "ru-80tr",
 "sector": "oleksandrivka",
 "sector_name": "Oleksandrivka direction (Velyka Novosilka)",
@@ -2776,11 +2911,11 @@
 "basis": "tg-mod_ru-69115-ru-80tr",
 "date": "2026-11-18",
 "pos": [
-36.79,
-47.72
+36.64,
+47.82
 ],
-"depth_km": 13.5,
-"shift_km": 18.9
+"depth_km": 4.5,
+"shift_km": 14.8
 },
 "sightings": [
 {
@@ -2839,7 +2974,7 @@
 "parent_name": "Tsentr (Center) Group of Forces",
 "status": "current",
 "grade": "B",
-"last_reported": "2026-12-03",
+"last_reported": "2026-12-14",
 "map": {
 "anchor": [
 36.75,
@@ -2985,11 +3120,11 @@
 "basis": "isw1212-1434",
 "date": "2026-12-12",
 "pos": [
-35.46,
-47.4
+35.44,
+47.45
 ],
-"depth_km": 15.0,
-"shift_km": 13.3
+"depth_km": 10.5,
+"shift_km": 7.9
 },
 "sightings": [
 {
@@ -3054,54 +3189,6 @@
 "title": "Андрей Белоусов – гвардейцам-десантникам, взявшим Юльевку: эта победа продолжает героический путь и славные тр",
 "date": "2026-10-21",
 "url": "https://t.me/mod_russia/68404"
-}
-}
-},
-{
-"id": "ru-36smrb",
-"sector": "orikhiv",
-"sector_name": "Orikhiv direction (Zaporizhzhia)",
-"name": "36th Guards Separate Motorized Rifle Brigade",
-"short": "36 Bde",
-"side": "ru",
-"echelon": "brigade",
-"type": "mot",
-"parent": "ru-29caa",
-"parent_name": "29th Combined Arms Army",
-"status": "current",
-"grade": "D",
-"last_reported": "2026-11-20",
-"map": {
-"anchor": [
-35.475,
-47.55
-],
-"precision": "axis",
-"area": "Orikhiv direction (Zaporizhzhia)",
-"basis": "tg-voin_d-22121-ru-36smrb",
-"date": "2026-11-20",
-"pos": [
-35.44,
-47.45
-],
-"depth_km": 10.5,
-"shift_km": 7.9
-},
-"sightings": [
-{
-"date": "2026-11-20",
-"group": "russia_milblogger",
-"grade": "D",
-"source": "TG-voin_dv-22121",
-"note": "Voin DV post names the 36th Guards Separate Motorized Rifle Brigade on the Orikhiv (Zaporizhzhia) direction."
-}
-],
-"sources": {
-"TG-voin_dv-22121": {
-"publisher": "Voin DV (Telegram)",
-"title": "36 омсбр уничтожает НСУ противника на Запорожском направлении",
-"date": "2026-11-20",
-"url": "https://t.me/voin_dv/22121"
 }
 }
 },
@@ -3190,11 +3277,11 @@
 "basis": "isw1212-481",
 "date": "2026-12-12",
 "pos": [
-35.31,
-47.46
+35.46,
+47.4
 ],
-"depth_km": 7.5,
-"shift_km": 13.0
+"depth_km": 15.0,
+"shift_km": 13.3
 },
 "sightings": [
 {
@@ -3286,11 +3373,11 @@
 "basis": "isw1212-78",
 "date": "2026-12-12",
 "pos": [
-35.29,
-47.4
+35.31,
+47.46
 ],
-"depth_km": 13.5,
-"shift_km": 18.3
+"depth_km": 7.5,
+"shift_km": 13.0
 },
 "sightings": [
 {
@@ -5845,7 +5932,7 @@
 "type": "naval",
 "parent": null,
 "parent_name": null,
-"status": "current",
+"status": "likely",
 "grade": "C",
 "last_reported": "2026-11-16",
 "map": {
@@ -6399,7 +6486,7 @@
 "type": "mech",
 "parent": null,
 "parent_name": null,
-"status": "current",
+"status": "likely",
 "grade": "C",
 "last_reported": "2026-11-16",
 "map": {
@@ -7293,7 +7380,7 @@
 "type": "uav",
 "parent": null,
 "parent_name": null,
-"status": "current",
+"status": "likely",
 "grade": "C",
 "last_reported": "2026-11-16",
 "map": {

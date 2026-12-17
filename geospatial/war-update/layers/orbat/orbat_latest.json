@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-16",
- "newest_allowed": "2026-12-13",
+ "as_of": "2026-12-17",
+ "newest_allowed": "2026-12-14",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
@@ -112,7 +112,7 @@
    },
    "sightings": 6,
    "held": {
-    "ru": 1
+    "ru": 2
    },
    "sightings_by_side": {
     "ru": 2,
@@ -176,17 +176,17 @@
     "ru": 13,
     "ua": 1
    },
-   "sightings": 11,
+   "sightings": 12,
    "held": {
     "ru": 1
    },
    "sightings_by_side": {
-    "ru": 10,
+    "ru": 11,
     "ua": 1
    },
    "by_family": {
     "ru": {
-     "ru_milblogger": 1,
+     "ru_milblogger": 2,
      "ru_official": 3,
      "ua_milblogger_osint": 6
     },
@@ -194,7 +194,7 @@
      "ua_milblogger_osint": 1
     }
    },
-   "newest_shown": "2026-12-11"
+   "newest_shown": "2026-12-14"
   },
   {
    "id": "kostiantynivka",
@@ -212,7 +212,7 @@
    },
    "sightings": 9,
    "held": {
-    "ua": 1
+    "ua": 3
    },
    "sightings_by_side": {
     "ru": 7,
@@ -244,7 +244,9 @@
     "ua": 11
    },
    "sightings": 46,
-   "held": {},
+   "held": {
+    "ru": 1
+   },
    "sightings_by_side": {
     "ru": 32,
     "ua": 14
@@ -273,20 +275,18 @@
    ],
    "ua_direction": "ua-oleksandrivka",
    "units": {
-    "ru": 27,
+    "ru": 28,
     "ua": 12
    },
-   "sightings": 39,
-   "held": {
-    "ru": 2
-   },
+   "sightings": 41,
+   "held": {},
    "sightings_by_side": {
-    "ru": 26,
+    "ru": 28,
     "ua": 13
    },
    "by_family": {
     "ru": {
-     "ru_official": 15,
+     "ru_official": 17,
      "ua_milblogger_osint": 11
     },
     "ua": {
@@ -295,7 +295,7 @@
      "ua_official": 9
     }
    },
-   "newest_shown": "2026-12-12"
+   "newest_shown": "2026-12-14"
   },
   {
    "id": "huliaipole",
@@ -310,17 +310,15 @@
     "ru": 26,
     "ua": 11
    },
-   "sightings": 43,
-   "held": {
-    "ru": 1
-   },
+   "sightings": 44,
+   "held": {},
    "sightings_by_side": {
-    "ru": 24,
+    "ru": 25,
     "ua": 19
    },
    "by_family": {
     "ru": {
-     "ru_official": 5,
+     "ru_official": 6,
      "ua_milblogger_osint": 19
     },
     "ua": {
@@ -330,7 +328,7 @@
      "ua_official": 13
     }
    },
-   "newest_shown": "2026-12-08"
+   "newest_shown": "2026-12-14"
   },
   {
    "id": "orikhiv",
@@ -402,7 +400,7 @@
   "lon_step": 0.075
  },
  "method": "methodology.html#orbat",
- "sources_total": 142,
+ "sources_total": 147,
  "placement": {
   "band_km": 40.0,
   "gap_km": 2.5,
@@ -436,8 +434,8 @@
    9.0,
    5.0
   ],
-  "units": 148,
-  "displaced": 112,
+  "units": 149,
+  "displaced": 113,
   "max_shift_km": 43.3,
   "crowded": [],
   "tight": []
@@ -446,6 +444,6 @@
  "unlocated_rows": 86,
  "map": {
   "file": "orbat_map.json",
-  "symbols": 148
+  "symbols": 149
  }
 }

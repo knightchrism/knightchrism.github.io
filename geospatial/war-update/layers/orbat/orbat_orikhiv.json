@@ -1,8 +1,8 @@
 {
  "id": "orikhiv",
  "name": "Orikhiv direction (Zaporizhzhia)",
- "as_of": "2026-12-16",
- "newest_allowed": "2026-12-13",
+ "as_of": "2026-12-17",
+ "newest_allowed": "2026-12-14",
  "newest_shown": "2026-12-12",
  "ua_direction": "ua-orikhiv",
  "sector_ids": [
@@ -114,11 +114,11 @@
     "basis": "isw1212-1434",
     "date": "2026-12-12",
     "pos": [
-     35.46,
-     47.4
+     35.44,
+     47.45
     ],
-    "depth_km": 15.0,
-    "shift_km": 13.3
+    "depth_km": 10.5,
+    "shift_km": 7.9
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -262,22 +262,6 @@
    ],
    "children": [],
    "unlocated": [],
-   "map": {
-    "anchor": [
-     35.475,
-     47.55
-    ],
-    "precision": "axis",
-    "area": "Orikhiv direction (Zaporizhzhia)",
-    "basis": "tg-voin_d-22121-ru-36smrb",
-    "date": "2026-11-20",
-    "pos": [
-     35.44,
-     47.45
-    ],
-    "depth_km": 10.5,
-    "shift_km": 7.9
-   },
    "last_reported": "2026-11-20",
    "status": "current",
    "grade": "D",
@@ -400,11 +384,11 @@
     "basis": "isw1212-481",
     "date": "2026-12-12",
     "pos": [
-     35.31,
-     47.46
+     35.46,
+     47.4
     ],
-    "depth_km": 7.5,
-    "shift_km": 13.0
+    "depth_km": 15.0,
+    "shift_km": 13.3
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -496,11 +480,11 @@
     "basis": "isw1212-78",
     "date": "2026-12-12",
     "pos": [
-     35.29,
-     47.4
+     35.31,
+     47.46
     ],
-    "depth_km": 13.5,
-    "shift_km": 18.3
+    "depth_km": 7.5,
+    "shift_km": 13.0
    },
    "last_reported": "2026-12-12",
    "status": "current",

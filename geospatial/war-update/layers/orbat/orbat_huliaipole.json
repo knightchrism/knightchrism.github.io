@@ -1,9 +1,9 @@
 {
  "id": "huliaipole",
  "name": "Huliaipole direction",
- "as_of": "2026-12-16",
- "newest_allowed": "2026-12-13",
- "newest_shown": "2026-12-08",
+ "as_of": "2026-12-17",
+ "newest_allowed": "2026-12-14",
+ "newest_shown": "2026-12-14",
  "ua_direction": "ua-huliaipole",
  "sector_ids": [
   "ru-vostok",
@@ -53,11 +53,11 @@
     "basis": "mz30-ru-104aar",
     "date": "2026-11-29",
     "pos": [
-     36.69,
-     47.66
+     36.54,
+     47.71
     ],
-    "depth_km": 15.0,
-    "shift_km": 37.8
+    "depth_km": 3.0,
+    "shift_km": 26.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -101,11 +101,11 @@
     "basis": "mz30-ru-114mrr",
     "date": "2026-11-29",
     "pos": [
-     36.12,
-     47.56
+     36.06,
+     47.53
     ],
     "depth_km": 4.5,
-    "shift_km": 18.4
+    "shift_km": 23.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -222,11 +222,11 @@
     "basis": "mz30-ru-143mrr",
     "date": "2026-11-29",
     "pos": [
-     36.54,
-     47.71
+     36.1,
+     47.48
     ],
-    "depth_km": 3.0,
-    "shift_km": 26.1
+    "depth_km": 10.5,
+    "shift_km": 27.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -270,11 +270,11 @@
     "basis": "mz30-ru-14sof",
     "date": "2026-11-29",
     "pos": [
-     36.19,
-     47.72
+     36.15,
+     47.69
     ],
-    "depth_km": 3.0,
-    "shift_km": 0.0
+    "depth_km": 7.5,
+    "shift_km": 4.5
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -318,11 +318,11 @@
     "basis": "mz30-ru-165ab",
     "date": "2026-11-29",
     "pos": [
-     36.12,
-     47.67
+     36.21,
+     47.63
     ],
-    "depth_km": 10.5,
-    "shift_km": 7.6
+    "depth_km": 15.0,
+    "shift_km": 10.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -366,11 +366,11 @@
     "basis": "mz30-ru-218tr",
     "date": "2026-11-29",
     "pos": [
-     36.08,
-     47.5
+     36.67,
+     47.71
     ],
-    "depth_km": 7.5,
-    "shift_km": 25.7
+    "depth_km": 12.0,
+    "shift_km": 35.8
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -414,11 +414,11 @@
     "basis": "mz30-ru-234aar",
     "date": "2026-11-29",
     "pos": [
-     36.11,
-     47.45
+     36.07,
+     47.43
     ],
-    "depth_km": 13.5,
-    "shift_km": 30.4
+    "depth_km": 15.0,
+    "shift_km": 33.3
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -443,7 +443,7 @@
    "children": [
     "ru-36smrb"
    ],
-   "last_reported": "2026-11-17",
+   "last_reported": "2026-12-14",
    "status": "current",
    "grade": null,
    "groups": []
@@ -500,11 +500,11 @@
     "basis": "mz30-ru-305ab",
     "date": "2026-11-29",
     "pos": [
-     36.27,
-     47.67
+     36.18,
+     47.58
     ],
-    "depth_km": 3.0,
-    "shift_km": 8.1
+    "depth_km": 15.0,
+    "shift_km": 15.5
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -548,11 +548,11 @@
     "basis": "mz30-ru-338rab",
     "date": "2026-11-29",
     "pos": [
-     36.2,
-     47.62
+     36.37,
+     47.63
     ],
-    "depth_km": 10.5,
-    "shift_km": 11.1
+    "depth_km": 3.0,
+    "shift_km": 16.7
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -599,6 +599,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "mod1214-36smrb",
+     "date": "2026-12-14",
+     "group": "russia_official",
+     "source": "MOD1214-36",
+     "grade": "C",
+     "claimed_parent": "ru-29caa",
+     "note": "Russian MoD claim (video interview): a 36th Guards SMRB (Vostok group) assault soldier describes the 'liberation' of Zelenaya Dolina (Dnipropetrovsk region). Unconfirmed by Ukraine."
+    },
+    {
      "id": "vd1117-36",
      "date": "2026-11-17",
      "group": "russia_official",
@@ -610,7 +619,23 @@
    ],
    "children": [],
    "unlocated": [],
-   "last_reported": "2026-11-17",
+   "map": {
+    "anchor": [
+     36.075,
+     47.95
+    ],
+    "precision": "locality",
+    "area": "Zelena Dolyna",
+    "basis": "mod1214-36smrb",
+    "date": "2026-12-14",
+    "pos": [
+     36.16,
+     47.74
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-14",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -684,11 +709,11 @@
     "basis": "mz30-ru-394mrr",
     "date": "2026-11-29",
     "pos": [
-     36.67,
-     47.71
+     36.56,
+     47.77
     ],
-    "depth_km": 12.0,
-    "shift_km": 35.8
+    "depth_km": 3.0,
+    "shift_km": 28.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -732,11 +757,11 @@
     "basis": "mz30-ru-40nib",
     "date": "2026-11-29",
     "pos": [
-     36.28,
-     47.56
+     36.36,
+     47.58
     ],
-    "depth_km": 12.0,
-    "shift_km": 18.9
+    "depth_km": 9.0,
+    "shift_km": 20.0
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -812,11 +837,11 @@
     "basis": "mz30-ru-57smrb",
     "date": "2026-11-29",
     "pos": [
-     36.37,
-     47.62
+     36.34,
+     47.53
     ],
-    "depth_km": 4.5,
-    "shift_km": 17.4
+    "depth_km": 15.0,
+    "shift_km": 23.8
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -884,11 +909,11 @@
     "basis": "mz30-ru-60smrb",
     "date": "2026-11-29",
     "pos": [
-     36.42,
-     47.57
+     36.52,
+     47.6
     ],
-    "depth_km": 9.0,
-    "shift_km": 23.8
+    "depth_km": 6.0,
+    "shift_km": 27.9
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -932,11 +957,11 @@
     "basis": "mz30-ru-64smrb",
     "date": "2026-11-29",
     "pos": [
-     36.41,
-     47.52
+     36.56,
+     47.55
     ],
-    "depth_km": 15.0,
-    "shift_km": 27.5
+    "depth_km": 12.0,
+    "shift_km": 33.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -980,11 +1005,11 @@
     "basis": "mz30-ru-69scb",
     "date": "2026-11-29",
     "pos": [
-     36.55,
-     47.57
+     36.69,
+     47.66
     ],
-    "depth_km": 10.5,
-    "shift_km": 31.5
+    "depth_km": 15.0,
+    "shift_km": 37.8
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1050,11 +1075,11 @@
     "basis": "mz30-ru-872spar",
     "date": "2026-11-29",
     "pos": [
-     36.56,
-     47.77
+     36.69,
+     47.78
     ],
-    "depth_km": 3.0,
-    "shift_km": 28.1
+    "depth_km": 12.0,
+    "shift_km": 37.8
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1142,7 +1167,7 @@
     "depth_km": 36.0,
     "shift_km": 0.0
    },
-   "last_reported": "2026-11-29",
+   "last_reported": "2026-12-14",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -1757,17 +1782,17 @@
  ],
  "counts_by_group": {
   "russia_milblogger": 1,
-  "russia_official": 6,
+  "russia_official": 7,
   "ukraine_milblogger": 23,
   "ukraine_official": 13
  },
  "counts_by_side": {
-  "ru": 24,
+  "ru": 25,
   "ua": 19
  },
  "counts_by_family": {
   "ru": {
-   "ru_official": 5,
+   "ru_official": 6,
    "ua_milblogger_osint": 19
   },
   "ua": {
@@ -1777,9 +1802,7 @@
    "ua_official": 13
   }
  },
- "held": {
-  "ru": 1
- },
+ "held": {},
  "gaps": [
   "Only six Ukrainian formations are named; the Zaporizhzhia city award (6 Dec) speaks of ten brigades and regiments under the 7th Corps without naming them.",
   "Russian MoD capture claims for the Vostok group name units only for some villages; Russian milblogger reporting was limited to one war correspondent remark.",
@@ -1808,6 +1831,13 @@
    "date": "2026-09-26",
    "url": "https://militarnyi.com/uk/news/7-j-korpus-dshv-zajshov-na-gulyajpilskyj-napryamok/",
    "claimant": "Ukrainian 7th Rapid Reaction Corps (Air Assault Forces)"
+  },
+  "MOD1214-36": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "'We cut their power and they were plunged into chaos' (36th SMRB, Zelenaya Dolina)",
+   "date": "2026-12-14",
+   "url": "https://t.me/mod_russia_en/31107",
+   "claimant": "Russian MoD (claim)"
   },
   "MZ1130": {
    "publisher": "Tverezo (Kostiantyn Mashovets)",

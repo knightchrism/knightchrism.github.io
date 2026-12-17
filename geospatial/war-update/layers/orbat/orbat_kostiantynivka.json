@@ -1,8 +1,8 @@
 {
  "id": "kostiantynivka",
  "name": "Kostiantynivka direction (Toretsk)",
- "as_of": "2026-12-16",
- "newest_allowed": "2026-12-13",
+ "as_of": "2026-12-17",
+ "newest_allowed": "2026-12-14",
  "newest_shown": "2026-12-02",
  "ua_direction": "ua-kostiantynivka",
  "sector_ids": [
@@ -367,7 +367,7 @@
     "shift_km": 3.0
    },
    "last_reported": "2026-11-16",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_official"
@@ -397,7 +397,7 @@
    "children": [],
    "unlocated": [],
    "last_reported": "2026-11-16",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_official"
@@ -426,7 +426,7 @@
   }
  },
  "held": {
-  "ua": 1
+  "ua": 3
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",

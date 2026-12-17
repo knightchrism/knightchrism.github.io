@@ -1,9 +1,9 @@
 {
  "id": "kramatorsk",
  "name": "Kramatorsk direction (Chasiv Yar)",
- "as_of": "2026-12-16",
- "newest_allowed": "2026-12-13",
- "newest_shown": "2026-12-11",
+ "as_of": "2026-12-17",
+ "newest_allowed": "2026-12-14",
+ "newest_shown": "2026-12-14",
  "ua_direction": "ua-kramatorsk",
  "sector_ids": [
   "ru-yug",
@@ -212,11 +212,11 @@
     "basis": "mz07-28mrr",
     "date": "2026-11-07",
     "pos": [
-     37.93,
-     48.61
+     37.97,
+     48.48
     ],
-    "depth_km": 12.0,
-    "shift_km": 10.5
+    "depth_km": 22.0,
+    "shift_km": 18.9
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -237,6 +237,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "dm1214-33mrr",
+     "date": "2026-12-14",
+     "group": "russia_milblogger",
+     "source": "DM1214-33",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Two Majors posts drone footage it attributes to the 33rd Guards MRR on the 'Druzhkivka direction'; no settlement named."
+    },
+    {
      "id": "tg-dva_ma-101582-ru-33mrr",
      "date": "2026-11-05",
      "group": "russia_milblogger",
@@ -255,17 +264,17 @@
     ],
     "precision": "axis",
     "area": "Kramatorsk direction (Chasiv Yar)",
-    "basis": "tg-dva_ma-101582-ru-33mrr",
-    "date": "2026-11-05",
+    "basis": "dm1214-33mrr",
+    "date": "2026-12-14",
     "pos": [
-     38.06,
-     48.59
+     37.96,
+     48.62
     ],
-    "depth_km": 22.0,
-    "shift_km": 18.8
+    "depth_km": 13.5,
+    "shift_km": 10.6
    },
-   "last_reported": "2026-11-05",
-   "status": "likely",
+   "last_reported": "2026-12-14",
+   "status": "current",
    "grade": "D",
    "groups": [
     "russia_milblogger"
@@ -464,11 +473,11 @@
     "basis": "mz07-81spar",
     "date": "2026-11-07",
     "pos": [
-     37.97,
-     48.48
+     38.04,
+     48.43
     ],
-    "depth_km": 22.0,
-    "shift_km": 18.9
+    "depth_km": 29.5,
+    "shift_km": 26.5
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -577,17 +586,17 @@
   }
  ],
  "counts_by_group": {
-  "russia_milblogger": 1,
+  "russia_milblogger": 2,
   "russia_official": 3,
   "ukraine_milblogger": 7
  },
  "counts_by_side": {
-  "ru": 10,
+  "ru": 11,
   "ua": 1
  },
  "counts_by_family": {
   "ru": {
-   "ru_milblogger": 1,
+   "ru_milblogger": 2,
    "ru_official": 3,
    "ua_milblogger_osint": 6
   },
@@ -609,6 +618,13 @@
    "date": "2026-12-11",
    "url": "https://t.me/ButusovPlus/35453",
    "claimant": "93rd Mechanized Brigade appeal relayed by Yurii Butusov (Ukrainian milblogger)"
+  },
+  "DM1214-33": {
+   "publisher": "Two Majors (Telegram, dva_majors)",
+   "title": "Дружковское направление (33rd MRR drone footage)",
+   "date": "2026-12-14",
+   "url": "https://t.me/dva_majors/103427",
+   "claimant": "A Russian milblogger (Two Majors)"
   },
   "MZ1107": {
    "publisher": "Tverezo (Kostiantyn Mashovets)",
