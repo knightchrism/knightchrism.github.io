@@ -1,3 +1,6 @@
+/* The site rule .band > .wrap > .muted pulls this byline up by 8px.
+   On this header the lead fills the last line, so the byline sat on the type. */
+.pagehead.band > .wrap > .muted{margin-top:16px}
 .tut{max-width:760px}
 .tut h2{margin-top:1.6em}
 .tut h3{margin-top:1.2em}
