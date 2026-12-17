@@ -1,0 +1,238 @@
+---
+layout: null
+permalink: /geospatial/war-update/analysis/drone-concealment/
+title: "Mapping where soldiers can hide from drones: Orikhiv sector – Daily War Update | GeoKnight GIS"
+description: "An attempt to map drone concealment for dismounted avenues of approach in the Orikhiv sector: a dynamic fog, darkness and wind map, static cover and concealment layers for January 05:00 Kyiv time, the former Kakhovka reservoir bed, and the data still missing. Open data, source-transparent, by GeoKnight GIS."
+image: /geospatial/war-update/og/war-globe-og.png
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.geoknightgis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'self'; connect-src 'self' https://stats.geoknightgis.com">
+<meta name="theme-color" content="#0b1f3a">
+{% include head-meta.html %}
+<meta property="og:type" content="article">
+<meta name="robots" content="noindex">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<link rel="stylesheet" href="/styles.css?v=20261208cat">
+<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">
+<link rel="stylesheet" href="/geospatial/war-update/analysis/losses/losses.css?v=20261215c"><link rel="stylesheet" href="/geospatial/war-update/analysis/drone-concealment/concealment.css?v=20261217a">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main" class="lpage"><section class="band pagehead"><div class="wrap">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/geospatial/war-update/">Daily War Update</a> <span aria-hidden="true">&rsaquo;</span> <a href="/geospatial/war-update/analysis/">Analysis</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">Drone concealment: Orikhiv</span></nav>
+<h1>Mapping where soldiers can hide from drones</h1>
+<p class="lead">An attempt to map drone concealment for dismounted avenues of approach in the Orikhiv sector, southern Ukraine: where soldiers moving on foot might stay out of sight of small camera drones. The story goes from a dynamic weather map, to a first static map in grey, to the same map with the fog shading turned green, then to the former Kakhovka reservoir bed and the data we are still missing. Every layer names its source and its limits. Source-transparent, built only from public, commercial-safe open data.</p>
+<p class="dcnote">The maps show terrain and vegetation <i>tendencies</i>, not measured fog or concealment on the ground, and they show no unit positions.</p>
+<ul class="dcsteps" aria-label="On this page"><li><a href="#question">The question</a></li><li><a href="#dynamic-map">Step 1: Dynamic map</a></li><li><a href="#static-grey">Step 2: First static map</a></li><li><a href="#static-green">Step 3: Turning the fog green</a></li><li><a href="#reservoir">Step 4: Former reservoir bed</a></li><li><a href="#missing-data">Step 5: Missing data</a></li><li><a href="#takeaway">Bottom line</a></li><li><a href="#methods">Sources &amp; methods</a></li></ul>
+</div></section>
+
+<section class="band" id="question"><div class="wrap">
+<h2>The question: when drones watch everything, where can people move on foot?</h2>
+<p>On a modern battlefield saturated with small camera drones, open farmland is unforgiving. For soldiers moving on foot&mdash;what military planners call dismounted avenues of approach&mdash;the margin between crossing a field unseen and being spotted from above often comes down to three ordinary things: darkness, fog, and whatever trees or low ground break up the view.</p>
+<p>We set out to test whether public, commercial-safe geospatial data could map those concealment windows across the Orikhiv sector in southern Ukraine. In terrain analysis, concealment means hiding from observation, while cover means protection from fire. You cannot cleanly separate the two from open data alone, so every layer in this experiment names its exact source and its limits.</p>
+<div class="kcards">
+<div class="kcard"><span class="ktier t2">Peak window</span><b>16.5%</b><span>of Zaporizhzhia airport reports had fog (visibility under 1 km) in January at 05:00 Kyiv time, the yearly maximum</span><small>NOAA ISD 3-hourly SYNOP, 2012&ndash;2021</small></div>
+<div class="kcard"><span class="ktier t3">Low ground</span><b>37.0%</b><span>of the map is low ground only, where fog tends to pool, plus 5.3% where mapped vegetation sits on low ground</span><small>Copernicus DEM GLO-30, 60 m grid</small></div>
+<div class="kcard"><span class="ktier t3">Open ground</span><b>48.6%</b><span>of the map is open ground with neither low-ground fog tendency nor mapped vegetation</span><small>Class share in the map view</small></div>
+<div class="kcard"><span class="ktier t2">Reservoir bed</span><b>42.9%</b><span>of the flat former Kakhovka reservoir bed is shaded as locally low, even though it is the lowest ground in the sector</span><small>Why the map understates Avenue A2</small></div>
+</div>
+</div></section>
+
+<section class="band alt" id="dynamic-map"><div class="wrap">
+<h2>Step 1: Watching the clock with the dynamic map</h2>
+<p>The map below is interactive: use the Month and Hour sliders or their play buttons, switch between fog and low ceiling, and turn darkness, wind, shading, the front and avenues, drone range bands and settlements on or off. Weather is not static, so we started with a dynamic map that lets you scrub through all twelve months and every three-hour slot of the day. The goal was to see when darkness, fog, low cloud ceilings, and wind line up&mdash;and when they work against each other. It opens on January at 03:00 UTC (05:00 Kyiv time). Move the Month and Hour sliders, or press play, to step through the year.</p>
+<div class="dcframe"><iframe src="dynamic/" title="Interactive dynamic map of drone fog, darkness and wind by month and hour, Orikhiv sector"></iframe></div>
+<p class="dcopen"><a href="dynamic/" target="_blank" rel="noopener">Open the dynamic map on its own page &rsaquo;</a> &middot; Map data &copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap contributors</a> (ODbL); Copernicus DEM GLO-30; NOAA ISD; NASA POWER.</p>
+<p>Under the hood, the dynamic map pairs three open feeds: 2012&ndash;2021 three-hourly SYNOP weather reports from Zaporizhzhia International Airport (UKDE, about 30&ndash;35 km north of the sector), a Copernicus 60 m digital elevation model (DEM) turned into a local-relief fog-pooling index (ground lower than its surroundings within about 2 km), and NASA POWER hourly 10 m wind model cells (MERRA-2).</p>
+<p>Scrubbing the sliders surfaced a clean pattern: wind tends to peak in the daytime (highest in March), while fog peaks before dawn in winter. Fog hits its yearly maximum in January at 16.5% of airport reports at two tied hours&mdash;05:00 Kyiv (03:00 UTC, 248 reports) and 08:00 Kyiv (06:00 UTC). We picked 05:00 Kyiv for the static deep dive because the sun is still 23.3&deg; below the horizon, stacking full darkness on top of peak fog; by 08:00 Kyiv the sun is 4.4&deg; above the horizon.</p>
+<figure class="dcchart">
+<h3>January: fog and low ceiling by hour of day (Kyiv time)</h3>
+<div class="dclegend"><span><i style="background:#5f7590"></i>Fog (visibility &lt;1 km)</span><span><i style="background:#b8c4d3"></i>Low ceiling (&lt;300 m)</span></div>
+<svg viewBox="0 0 720 340" role="img" aria-label="Grouped bar chart of January fog and low-ceiling share of airport reports at Kyiv hours 02:00, 05:00, 08:00, 11:00, 14:00, 17:00, 20:00 and 23:00. Fog: 8.8, 16.5, 16.5, 9.8, 3.4, 7.7, 10.5 and 13.0 percent. Low ceiling: 31.2, 36.7, 39.5, 33.3, 20.8, 27.1, 29.6 and 32.8 percent.">
+<line x1="60" x2="700" y1="290.0" y2="290.0" stroke="#e3e7ee"/>
+<text x="52" y="294.0" text-anchor="end" font-size="13" fill="#4c5666">0%</text>
+<line x1="60" x2="700" y1="232.2" y2="232.2" stroke="#e3e7ee"/>
+<text x="52" y="236.2" text-anchor="end" font-size="13" fill="#4c5666">10%</text>
+<line x1="60" x2="700" y1="174.4" y2="174.4" stroke="#e3e7ee"/>
+<text x="52" y="178.4" text-anchor="end" font-size="13" fill="#4c5666">20%</text>
+<line x1="60" x2="700" y1="116.7" y2="116.7" stroke="#e3e7ee"/>
+<text x="52" y="120.7" text-anchor="end" font-size="13" fill="#4c5666">30%</text>
+<line x1="60" x2="700" y1="58.9" y2="58.9" stroke="#e3e7ee"/>
+<text x="52" y="62.9" text-anchor="end" font-size="13" fill="#4c5666">40%</text>
+<rect x="70.0" y="239.2" width="28" height="50.8" fill="#5f7590"/>
+<text x="84.0" y="234.2" text-anchor="middle" font-size="12.5" fill="#1b2433">8.8</text>
+<rect x="102.0" y="109.7" width="28" height="180.3" fill="#b8c4d3"/>
+<text x="116.0" y="104.7" text-anchor="middle" font-size="12.5" fill="#1b2433">31.2</text>
+<text x="100.0" y="310" text-anchor="middle" font-size="13.5" fill="#1b2433" font-weight="400">02:00</text>
+<rect x="143.0" y="24" width="74.0" height="266" fill="#fff8e1"/>
+<rect x="150.0" y="194.7" width="28" height="95.3" fill="#5f7590"/>
+<text x="164.0" y="189.7" text-anchor="middle" font-size="12.5" fill="#1b2433">16.5</text>
+<rect x="182.0" y="78.0" width="28" height="212.0" fill="#b8c4d3"/>
+<text x="196.0" y="73.0" text-anchor="middle" font-size="12.5" fill="#1b2433">36.7</text>
+<text x="180.0" y="310" text-anchor="middle" font-size="13.5" fill="#1b2433" font-weight="700">05:00</text>
+<rect x="230.0" y="194.7" width="28" height="95.3" fill="#5f7590"/>
+<text x="244.0" y="189.7" text-anchor="middle" font-size="12.5" fill="#1b2433">16.5</text>
+<rect x="262.0" y="61.8" width="28" height="228.2" fill="#b8c4d3"/>
+<text x="276.0" y="56.8" text-anchor="middle" font-size="12.5" fill="#1b2433">39.5</text>
+<text x="260.0" y="310" text-anchor="middle" font-size="13.5" fill="#1b2433" font-weight="400">08:00</text>
+<rect x="310.0" y="233.4" width="28" height="56.6" fill="#5f7590"/>
+<text x="324.0" y="228.4" text-anchor="middle" font-size="12.5" fill="#1b2433">9.8</text>
+<rect x="342.0" y="97.6" width="28" height="192.4" fill="#b8c4d3"/>
+<text x="356.0" y="92.6" text-anchor="middle" font-size="12.5" fill="#1b2433">33.3</text>
+<text x="340.0" y="310" text-anchor="middle" font-size="13.5" fill="#1b2433" font-weight="400">11:00</text>
+<rect x="390.0" y="270.4" width="28" height="19.6" fill="#5f7590"/>
+<text x="404.0" y="265.4" text-anchor="middle" font-size="12.5" fill="#1b2433">3.4</text>
+<rect x="422.0" y="169.8" width="28" height="120.2" fill="#b8c4d3"/>
+<text x="436.0" y="164.8" text-anchor="middle" font-size="12.5" fill="#1b2433">20.8</text>
+<text x="420.0" y="310" text-anchor="middle" font-size="13.5" fill="#1b2433" font-weight="400">14:00</text>
+<rect x="470.0" y="245.5" width="28" height="44.5" fill="#5f7590"/>
+<text x="484.0" y="240.5" text-anchor="middle" font-size="12.5" fill="#1b2433">7.7</text>
+<rect x="502.0" y="133.4" width="28" height="156.6" fill="#b8c4d3"/>
+<text x="516.0" y="128.4" text-anchor="middle" font-size="12.5" fill="#1b2433">27.1</text>
+<text x="500.0" y="310" text-anchor="middle" font-size="13.5" fill="#1b2433" font-weight="400">17:00</text>
+<rect x="550.0" y="229.3" width="28" height="60.7" fill="#5f7590"/>
+<text x="564.0" y="224.3" text-anchor="middle" font-size="12.5" fill="#1b2433">10.5</text>
+<rect x="582.0" y="119.0" width="28" height="171.0" fill="#b8c4d3"/>
+<text x="596.0" y="114.0" text-anchor="middle" font-size="12.5" fill="#1b2433">29.6</text>
+<text x="580.0" y="310" text-anchor="middle" font-size="13.5" fill="#1b2433" font-weight="400">20:00</text>
+<rect x="630.0" y="214.9" width="28" height="75.1" fill="#5f7590"/>
+<text x="644.0" y="209.9" text-anchor="middle" font-size="12.5" fill="#1b2433">13.0</text>
+<rect x="662.0" y="100.5" width="28" height="189.5" fill="#b8c4d3"/>
+<text x="676.0" y="95.5" text-anchor="middle" font-size="12.5" fill="#1b2433">32.8</text>
+<text x="660.0" y="310" text-anchor="middle" font-size="13.5" fill="#1b2433" font-weight="400">23:00</text>
+<line x1="60" x2="700" y1="290" y2="290" stroke="#9aa3b2"/>
+<text x="380.0" y="332" text-anchor="middle" font-size="13" fill="#4c5666">Hour (Kyiv time; UTC+2 in January). Highlighted: 05:00, the static-map hour.</text>
+</svg>
+<figcaption>Share of Zaporizhzhia airport (UKDE) reports, January 2012&ndash;2021, NOAA ISD 3-hourly SYNOP. 05:00 and 08:00 Kyiv tie for the most fog (16.5%); 05:00 is still dark. Low cloud ceilings are more common than fog at every hour.</figcaption>
+</figure>
+</div></section>
+
+<section class="band" id="static-grey"><div class="wrap">
+<h2>Step 2: Freezing the peak window&mdash;the first static map</h2>
+<p>Next, we froze January at 05:00 Kyiv time into a single static cover-and-concealment map and added mapped vegetation from OpenStreetMap&mdash;woods, narrow farm shelterbelts, scrub, wetland reeds, and tree rows&mdash;along with brown outlines for mapped cover sources (wooded blocks at least 100 m wide and residential built-up edges).</p>
+<figure class="dcfig"><a href="img/cover_conceal_fog_jan_0500kyiv.png" target="_blank" rel="noopener"><img src="img/cover_conceal_fog_jan_0500kyiv.png" width="2400" height="1890" alt="First static cover and concealment map of the Orikhiv sector for January 05:00 Kyiv time, with pale blue-grey low-ground fog shading over grey hillshade"></a><figcaption>First static pass: low-ground fog tendency drawn in pale blue-grey over a muted grey hillshade, with green OpenStreetMap vegetation and brown cover outlines. Click the map to open it full size.</figcaption></figure>
+<p>The data was right, but the cartography hid the story. Because the low-ground fog tendency sat in muted blue-grey on top of a grey hillshade and light-blue water, your eye went straight to the thin green shelterbelt grid and missed the broad valley troughs connecting the sector.</p>
+</div></section>
+
+<section class="band alt" id="static-green"><div class="wrap">
+<h2>Step 3: One color change&mdash;turning the fog green</h2>
+<p>We kept every pixel of data identical and changed one design decision: we turned the low-ground fog tendency bright green, and shifted the mapped vegetation to a darker blue-green so the two layers still read apart.</p>
+<figure class="dcfig"><a href="img/cover_conceal_fog_green_jan_0500kyiv.png" target="_blank" rel="noopener"><img src="img/cover_conceal_fog_green_jan_0500kyiv.png" width="2400" height="1890" alt="Revised static cover and concealment map of the Orikhiv sector for January 05:00 Kyiv time, with low-ground fog tendency recolored green"></a><figcaption>Same January 05:00 Kyiv data, recolored: green now marks low ground where fog tends to pool, blue-green marks mapped vegetation, and dark blue-green marks where both stack. Click the map to open it full size.</figcaption></figure>
+<p>Instantly, the battlefield read differently. Instead of scattered puddles, the green shading revealed connected dismounted corridors&mdash;and made the exposed high ground between them unmistakable.</p>
+<div class="dcbars" role="list" aria-label="Share of the map view by class">
+<div class="dcbar" role="listitem"><div class="lbl">Open ground (no fog tendency, no mapped vegetation)<small>Fields and open ridges; darkness is the only optical cover at 05:00</small></div><div class="trk"><span style="width:48.6%;background:#b9bdc2"></span></div><b>48.6%</b></div>
+<div class="dcbar" role="listitem"><div class="lbl">Low ground only (fog-pooling tendency)<small>Valleys and balkas lower than surrounding ground within ~2 km</small></div><div class="trk"><span style="width:37.0%;background:#7cc47c"></span></div><b>37.0%</b></div>
+<div class="dcbar" role="listitem"><div class="lbl">Mapped vegetation only<small>Woods, narrow shelterbelts, scrub, wetland/reed, tree rows (OSM)</small></div><div class="trk"><span style="width:7.2%;background:#3f8f8a"></span></div><b>7.2%</b></div>
+<div class="dcbar" role="listitem"><div class="lbl">Stacked vegetation on low ground<small>Strongest optical-drone concealment strips in the sector</small></div><div class="trk"><span style="width:5.3%;background:#0f4c4a"></span></div><b>5.3%</b></div>
+<div class="dcbar" role="listitem"><div class="lbl">Mapped water<small>Remaining water and mapped channels (OSM)</small></div><div class="trk"><span style="width:1.9%;background:#a9cbe6"></span></div><b>1.9%</b></div>
+</div>
+<div class="dcfind">
+<article><span class="dclead">Finding 1</span><h3>A continuous east-west trough runs right along the front</h3><p>Green low ground links Kamianske through Stepove and Mali Shcherbaky toward Novodanylivka and Orikhiv, putting a long stretch of the front inside or right beside fog-pooling valleys.</p></article>
+<article><span class="dclead">Finding 2</span><h3>Stacked concealment covers only 5.3% of the sector</h3><p>Where mapped vegetation sits inside low ground&mdash;along the Konka valley north and east of Orikhiv, north-south balkas crossing avenues A3&ndash;A5, and the old shoreline bluff north of Kamianske toward Stepnohirsk and Prymorske&mdash;optical concealment stacks strongest.</p></article>
+<article><span class="dclead">Finding 3</span><h3>Nearly half the map is exposed open ridge</h3><p>Open ground makes up 48.6% of the view, especially the higher interfluves around Robotyne, Kopani, Hrozove, and Zherebianky. Even at 05:00 in January, crossing those ridges relies on darkness and thin shelterbelts, not terrain fog.</p></article>
+</div>
+</div></section>
+
+<section class="band" id="reservoir"><div class="wrap">
+<h2>Step 4: The former Kakhovka reservoir&mdash;why the map understates Avenue A2</h2>
+<div class="dccallout"><p><b>Critical terrain caveat: the flat reservoir bed fooled the 2 km relief filter.</b> Look at the western edge of the green map along Prymorske and Kamianske. The old shoreline bluff lights up bright green where the land drops down&mdash;and then out on the wide former bed of the Kakhovka Reservoir (Avenue A2), the green almost disappears. That does not mean fog avoids the reservoir bed. It is a math artifact: our terrain index flags ground lower than its neighbors within a 2 km window, and a wide flat lakebed has no local drop-off. Only 42.9% of the bed shades as locally low, even though it sits at roughly 14.5 m&mdash;the lowest elevation in the entire sector.</p></div>
+<p>In September 2021, that western basin was open water. After the reservoir drained, the former bed grew into dense wetland vegetation, reeds, and young trees. Ukrainian reporting (<a href="https://english.nv.ua/nation/russians-could-use-dried-up-kakhovka-reservoir-riverbed-to-break-through-to-zaporizhzhya-50645025.html" rel="noopener" target="_blank">NV, September 2026</a>) specifically noted that dense vegetation, humidity, and fog on the reservoir bed make drone reconnaissance difficult. For anyone reading this map, the drained reservoir bed has to be treated as its own concealed corridor rather than open grey steppe. See also the <a href="/geospatial/war-update/analysis/avenues-orikhiv/a2/">A2 deep dive on the former reservoir bed</a> and the <a href="/geospatial/war-update/analysis/avenues-orikhiv/">Orikhiv avenues-of-approach analysis</a>.</p>
+</div></section>
+
+<section class="band alt" id="missing-data"><div class="wrap">
+<h2>Step 5: What we are missing for a better battlefield read</h2>
+<p>A source-transparent map is only as honest as its blind spots. Here is the data we do not have&mdash;and why each piece matters if you want to move from a terrain tendency model to a reliable read of the battlefield.</p>
+<div class="tscroll"><table class="srctable dcmiss"><thead><tr><th>Missing data</th><th>What we have instead</th><th>Why it matters on the battlefield</th></tr></thead><tbody>
+<tr><td>Local weather sensors inside the valleys and reservoir bed</td><td>One airport station (Zaporizhzhia UKDE), 30&ndash;35 km north, with records stopping after Feb 2022.</td><td>Tells us seasonal odds (16.5% Jan 05:00 fog), not whether fog actually formed in a specific balka or on the drained lakebed on a given morning.</td></tr>
+<tr><td>Sub-meter imagery, LiDAR, or canopy-height DSM</td><td>60 m Copernicus DEM and static OpenStreetMap polygons; a 13 Dec 2025 leaf-off Sentinel-2 check could not separate woods (median NDVI 0.43) from open fields (0.41) or willow from reed.</td><td>Winter leaf-off branches, reed height, and drainage cuts decide whether a dismounted squad is hidden from a low-flying drone.</td></tr>
+<tr><td>Individual building footprints and fortifications</td><td>OSM residential outlines (1.6% of view) with only 4 individual building polygons in the sector extract&mdash;and no trenches, dugouts, or basements.</td><td>Leaves true cover from fire almost unmapped; residential edges show where structures cluster, not which blocks still stand or offer shelter.</td></tr>
+<tr><td>Thermal vs. optical drone strike breakdown</td><td>Optical-concealment framing only.</td><td>Darkness and light fog blind cheap optical FPV and recon drones, but thermal cameras still see through darkness and light fog.</td></tr>
+<tr><td>Geolocated, timestamped infiltration and strike records</td><td>Public social media and official posts that name villages or the reservoir bed with no coordinates or location tags.</td><td>Without exact coordinates and times, we cannot statistically test whether real dismounted movement clusters inside the green corridors during fog hours.</td></tr>
+<tr><td>Daily snow cover and ground passability (mud vs. frost)</td><td>Not mapped.</td><td>Snow changes visual contrast for overhead cameras, and mud in valley bottoms can turn a well-concealed balka into an impassable slog on foot.</td></tr>
+</tbody></table></div>
+</div></section>
+
+<section class="band" id="takeaway"><div class="wrap">
+<h2>Bottom line</h2>
+<p>On its own, this layer does not predict where fog will sit tomorrow morning. What it does is give a fast, honest first pass: it separates the sector into linked valley-and-shelterbelt corridors, exposed open ridges, and the special case of the drained Kakhovka reservoir bed&mdash;while putting the missing ground truth in plain view.</p>
+</div></section>
+
+<section class="band alt" id="methods"><div class="wrap"><div class="methods">
+<h2>Sources &amp; methods</h2>
+<ul>
+<li><b>Sector bounds.</b> 35.10&ndash;35.95&deg;E, 47.37&ndash;47.71&deg;N, the same view as the <a href="/geospatial/war-update/analysis/avenues-orikhiv/">Orikhiv avenues-of-approach analysis</a>. Front line as of 2026-12-15 in the dynamic map.</li>
+<li><b>Fog and low ceiling.</b> NOAA NCEI Global Hourly (ISD), Zaporizhzhia International Airport (UKDE, WMO 34601), 3-hourly SYNOP reports, 2012&ndash;2021. Fog = visibility under 1 km; low ceiling = cloud ceiling under 300 m. One station outside the sector; the whole sector gets the airport&rsquo;s value for the chosen month and hour. Records stop after Feb 2022.</li>
+<li><b>Fog-pooling tendency.</b> Copernicus DEM GLO-30 on a 60 m UTM 36N grid. Low ground = elevation minus the mean elevation within about 2 km is below zero (negative topographic position). This is a terrain tendency, not a fog measurement, and it under-marks wide flat lows such as the former reservoir bed.</li>
+<li><b>Wind.</b> NASA POWER hourly 10 m wind (MERRA-2), 2012&ndash;2021, shown as the share of hours at or above 8 m/s. A weather-model estimate on a coarse grid (about 0.5&deg; &times; 0.625&deg;); 8 m/s is a comparison line, not a drone cutoff.</li>
+<li><b>Vegetation and cover outlines.</b> OpenStreetMap woods and forest (including shelterbelts), scrub, wetland and tree rows; cover outlines are OSM wooded blocks at least 100 m wide and residential built-up areas. Individual buildings are almost unmapped. OSM in a war zone may be out of date.</li>
+<li><b>Winter vegetation check.</b> Sentinel-2, 13 Dec 2025 (leaf-off): median NDVI 0.43 in mapped woods vs 0.41 on open ground, so it was not used to draw vegetation.</li>
+<li><b>Sun and darkness.</b> Sun altitude computed for the sector on 15 January: &minus;23.3&deg; at 05:00 Kyiv (03:00 UTC), +4.4&deg; at 08:00 Kyiv (06:00 UTC).</li>
+<li><b>No terrain exaggeration in the data.</b> The fog percentages come straight from Zaporizhzhia airport SYNOP observations, with zero terrain exaggeration. The green and pale low-ground fog-tendency shading uses the raw, un-exaggerated Copernicus DEM (2 km local relief). Only the color opacity ramp is stretched, so shallow steppe valleys (about 8&ndash;9 m deep) read clearly; the shading strength changes, not which ground counts as low. The 2&times; vertical exaggeration applies only to the grey hillshade basemap, to make the relief visible.</li>
+<li><b>Class shares.</b> Counted over the map view: open ground 48.6%, low ground only 37.0%, mapped vegetation only 7.2%, vegetation on low ground 5.3%, mapped water 1.9%.</li>
+<li><b>Reporting.</b> NV (The New Voice of Ukraine), 27 Sep 2026, quoting a Ukrainian assault regiment commander: &ldquo;dense vegetation, high humidity, and fog during the fall and winter make it difficult for Ukraine&rsquo;s Defense Forces to conduct reconnaissance and maintain control over the dried riverbed.&rdquo; Treated as a reported claim about conditions, not a measurement.</li>
+<li><b>Limits.</b> Optical concealment only; thermal cameras still see through darkness and light fog. No snow, mud, fortification or building-level data.</li>
+<li><b>Excluded on purpose.</b> ACLED, DeepState or ISW geometry, the EOX Sentinel-2 cloudless mosaic, Open-Meteo, Maxar Open Data, and third-party photos.</li>
+<li><b>Tools.</b> Open-source only: Python, GDAL, QGIS-compatible GeoTIFF outputs and Leaflet 1.9.4. No commercial map keys or tile services.</li>
+<li><b>Corrections.</b> Email <a href="mailto:info@geoknightgis.com">info@geoknightgis.com</a>. See also <a href="/geospatial/war-update/methodology.html">how the Daily War Update sources claims</a>.</li>
+</ul></div></div></section>
+
+<section class="band" id="sources"><div class="wrap">
+<h2>Sources</h2>
+<div class="tscroll"><table class="srctable"><thead><tr><th>Used for</th><th>Source</th><th>Licence</th></tr></thead><tbody>
+<tr><td>Fog and low-ceiling frequency by month and hour</td><td><a href="https://www.ncei.noaa.gov/products/land-based-station/integrated-surface-database" rel="noopener" target="_blank">NOAA NCEI Global Hourly (ISD)</a>, Zaporizhzhia airport UKDE, 2012&ndash;2021</td><td>US government work, public domain</td></tr>
+<tr><td>Terrain and fog-pooling tendency</td><td><a href="https://spacedata.copernicus.eu/collections/copernicus-digital-elevation-model" rel="noopener" target="_blank">Copernicus DEM GLO-30</a></td><td>Copernicus DEM licence (free, with attribution)</td></tr>
+<tr><td>10 m wind</td><td><a href="https://power.larc.nasa.gov/" rel="noopener" target="_blank">NASA POWER</a> hourly API (MERRA-2), 2012&ndash;2021</td><td>Free, with attribution</td></tr>
+<tr><td>Vegetation, cover outlines, basemap, place names</td><td><a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap contributors</a></td><td>ODbL</td></tr>
+<tr><td>Winter vegetation check</td><td>Contains modified Copernicus Sentinel data 2025 (Sentinel-2, 13 Dec 2025)</td><td>Copernicus Sentinel data terms</td></tr>
+<tr><td>Reservoir bed conditions</td><td><a href="https://english.nv.ua/nation/russians-could-use-dried-up-kakhovka-reservoir-riverbed-to-break-through-to-zaporizhzhya-50645025.html" rel="noopener" target="_blank">NV, The New Voice of Ukraine, 27 Sep 2026</a></td><td>Linked, quoted as a claim</td></tr>
+<tr><td>Interactive map library</td><td><a href="https://leafletjs.com/" rel="noopener" target="_blank">Leaflet 1.9.4</a></td><td>BSD-2-Clause</td></tr>
+</tbody></table></div>
+</div></section>
+</main>
+</main><footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+<script src="/geospatial/war-update/analysis/drone-concealment/concealment.js?v=20261217a" defer></script>
+</body>
+</html>

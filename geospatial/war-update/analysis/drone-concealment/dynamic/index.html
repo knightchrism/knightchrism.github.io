@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drone fog, darkness and wind by month and hour – Orikhiv sector | GeoKnight GIS</title>
+<link rel="stylesheet" href="vendor/leaflet-1.9.4/leaflet.css">
+<style>
+:root{--ink:#1b2433;--mu:#5b6678;--line:#e3e7ee;--fog:#7b8fa6;--cig:#b8c4d3;--wind:#d9480f;--night:#1f2a52;--gold:#c9a227}
+*{box-sizing:border-box}body{margin:0;font:14px/1.4 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:#f6f7f9}
+header{padding:10px 16px;background:#1b2433;color:#fff}header h1{margin:0;font-size:18px}header p{margin:2px 0 0;font-size:12.5px;color:#c9d2df}
+.badge{display:inline-block;background:var(--gold);color:#1b2433;font-weight:700;font-size:11px;padding:1px 6px;border-radius:3px;margin-right:6px;vertical-align:2px}
+.wrap{display:flex;gap:0;height:740px;min-height:560px}
+#map{flex:1;min-width:0;background:#dfe3e8}
+aside{width:400px;overflow:auto;background:#fff;border-left:1px solid var(--line);padding:10px 14px}
+.ctl{margin:4px 0 8px}.ctl label{font-weight:600;font-size:12.5px}.row{display:flex;align-items:center;gap:8px}
+input[type=range]{flex:1}button.play{border:1px solid #c5ccd6;background:#f3f5f8;border-radius:4px;padding:2px 8px;cursor:pointer;font-size:12px}
+.time{font-size:20px;font-weight:700;margin:2px 0 6px}.time small{font-size:12px;font-weight:500;color:var(--mu)}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:2px 10px;font-size:12.5px;margin:4px 0 8px}
+.tg label{display:flex;gap:5px;align-items:center;cursor:pointer}
+.sw{display:inline-block;width:11px;height:11px;border-radius:2px;border:1px solid #0002}
+.read{display:grid;grid-template-columns:auto 1fr;gap:3px 10px;font-size:13px;background:#f6f7f9;border:1px solid var(--line);border-radius:6px;padding:7px 9px}
+.read b{font-variant-numeric:tabular-nums}
+h3{font-size:13px;margin:12px 0 2px}.note{font-size:11.5px;color:var(--mu);margin:2px 0}
+svg text{font:10.5px system-ui,sans-serif;fill:#444}
+.cave{font-size:11.8px;color:#333;border-top:1px solid var(--line);margin-top:10px;padding-top:6px}.cave li{margin:2px 0}
+.leaflet-container{font:12px system-ui,sans-serif}
+.lg{background:#fffffff0;padding:6px 8px;border-radius:5px;box-shadow:0 1px 4px #0003;font-size:11.5px;line-height:1.35;max-width:260px}
+.lg .bar{height:8px;border-radius:2px;margin:2px 0}
+.cellLbl{background:none;border:none;box-shadow:none;font-weight:700;font-size:13px;color:#7a1f00;text-shadow:0 0 3px #fff,0 0 3px #fff}
+.cellLbl:before{display:none}
+.stLbl{font-weight:600}
+@media (max-width:760px){.lg{display:none}.stLbl{font-size:11px;padding:1px 4px}.cellLbl{font-size:11px}.wrap{display:block;height:auto}#map{height:440px}aside{width:auto;border-left:0}}
+html,body{height:auto}
+</style></head><body>
+<header><h1>Drone fog, darkness and wind by month and hour – Orikhiv sector</h1>
+<p>When weather and darkness give cover from <b>optical</b> drones. Source-transparent: every layer names its data.</p></header>
+<div class="wrap"><div id="map"></div>
+<aside>
+ <div class="time" id="tread">Jan · 03 UTC</div>
+ <div class="ctl"><label for="mon">Month</label><div class="row"><input id="mon" type="range" min="0" max="11" value="0"><button class="play" data-k="mon">▶</button></div></div>
+ <div class="ctl"><label for="hr">Hour (3-hourly, UTC; local shown above)</label><div class="row"><input id="hr" type="range" min="0" max="7" value="1"><button class="play" data-k="hr">▶</button></div></div>
+ <div class="tg">
+  <label><input type="radio" name="cov" value="fog" checked> <span class="sw" style="background:#e9eef5"></span>Fog (vis &lt;1 km)</label>
+  <label><input type="radio" name="cov" value="cig"> <span class="sw" style="background:#e9eef5"></span>Low ceiling &lt;300 m</label>
+  <label><input type="checkbox" id="t-night" checked> <span class="sw" style="background:var(--night)"></span>Darkness</label>
+  <label><input type="checkbox" id="t-wind" checked> <span class="sw" style="background:var(--wind)"></span>Wind ≥ 8 m/s</label>
+  <label><input type="checkbox" id="t-cov" checked> <span class="sw" style="background:#cfd8e3"></span>Fog/cloud shading</label>
+  <label><input type="checkbox" id="t-mil" checked> <span class="sw" style="background:#a63d32"></span>Front, avenues</label>
+  <label><input type="checkbox" id="t-bands"> <span class="sw" style="background:#2a64a8"></span>Drone range bands</label>
+  <label><input type="checkbox" id="t-sett" checked> <span class="sw" style="background:#777"></span>Settlements</label>
+ </div>
+ <div class="read" id="read"></div>
+ <h3>Hour of day – selected month</h3>
+ <svg id="hchart" viewBox="0 0 372 170" width="100%"></svg>
+ <p class="note">Bars: fog and low ceiling at Zaporizhzhia airport (3-hourly SYNOP, 2012–2021). Orange line: share of hours with 10 m wind ≥ 8 m/s (NASA POWER, centre cell). Dark band: sun more than 6° below the horizon on the 15th.</p>
+ <h3>By month – the original chart, with wind added</h3>
+ <svg id="mchart" viewBox="0 0 372 175" width="100%"></svg>
+ <p class="note">Bars: fog and low-ceiling share of all reports that month. Navy line: night length (civil dusk to civil dawn). Orange line: wind ≥ 8 m/s share, all hours.</p>
+ <div class="cave"><b>What this map can and can't show</b><ul>
+  <li><b>Cover from optical drones, not invisibility.</b> Thermal cameras still see through fog and darkness; fog mainly hurts daytime optical cameras and the operator's view.</li>
+  <li><b>One station, outside the sector.</b> Fog and low ceiling come from Zaporizhzhia airport (UKDE, WMO 34601, NOAA ISD 34601099999), 30–35 km north of the sector. Reports stop after Feb 2022. The map does <b>not</b> show measured fog by location: the whole sector gets the airport's value for the chosen month and hour.</li>
+  <li><b>Fog shading is a terrain tendency.</b> The pale shading marks ground 0–15 m or more below its surroundings within ~2 km (Copernicus DEM GLO-30), where cold air and fog tend to pool: valleys, balkas and the former reservoir bed. Its strength follows the airport's frequency for the chosen time. It is not a fog measurement.</li>
+  <li><b>Wind is a weather-model estimate</b> (NASA POWER hourly, MERRA-2, 2012–2021), not an anemometer. The model grid is coarse (about 0.5° × 0.625°), so the sector falls into three cells; the cell outlines are approximate. Differences between cells are real model output but small; nothing is interpolated.</li>
+  <li><b>8 m/s (about 29 km/h) is a comparison line, not a drone cutoff.</b> Tolerance varies a lot by drone type and wind gusts. Sources report that fog, wind and rain degrade drone operations, without giving a speed.</li>
+  <li><b>Local time:</b> Kyiv time, UTC+2 Nov–Mar and UTC+3 Apr–Oct (clocks change on the last Sunday of March and October). Russian-held areas use Moscow time, UTC+3 all year.</li>
+  <li>Climatology 2012–2021: typical patterns, not a forecast for a given day.</li>
+ </ul>
+ <b>Data</b>: NOAA NCEI Global Hourly (ISD), US government, public domain · NASA POWER hourly API v2.10, free with attribution · night length computed from the sun's position · front line, avenues, settlements and range bands from the GeoKnight GIS Orikhiv avenues analysis (front as of 15 Dec 2026) · basemap © OpenStreetMap contributors (ODbL), Copernicus DEM GLO-30.</div>
+</aside></div>
+<script src="vendor/leaflet-1.9.4/leaflet.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body></html>
