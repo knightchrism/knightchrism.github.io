@@ -37,7 +37,7 @@ fetch("/geospatial/war-update/analysis/air-launches/data.json",{cache:"no-cache"
 function init(){
   var g=new Date(D.generated_at);
   setText("gen",g.toLocaleString("en-US",{timeZone:"America/New_York",year:"numeric",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"}));
-  kpis();chartDaily();chartMiss();chartSbs();chartMonth();logTable();coverage();
+  kpis();chartDaily();chartMiss();chartSbs();chartMonth();logTable();coverage();deepStrike();
 }
 
 function kpis(){
@@ -184,4 +184,54 @@ function logTable(){var tb=document.getElementById("log-rows");if(!tb)return;var
 }
 function coverage(){var u=D.coverage.ua,r=D.coverage.ru;
   setText("cov-note","Coverage: Ukrainian Air Force "+dlabel(u.first)+" \u2013 "+dlabel(u.last)+", "+u.days+" nights"+(u.missing_dates.length?" (no summary found: "+u.missing_dates.map(dlabel).join(", ")+")":"")+". Russian MoD "+dlabel(r.first)+" \u2013 "+dlabel(r.last)+", "+r.days+" days"+(r.missing_dates.length?" (no duty air-defence post found: "+r.missing_dates.map(dlabel).join(", ")+")":"")+".");}
+
+/* ---------- Episodic: Ukrainian deep-strike missile events ---------- */
+var DSC=["#5b3f8c","#2f7d6e","#b0782a","#3d6fb0","#9c3d6b","#6b7a2a","#7d8694","#2b3547"];
+function dsColor(sys){var S=D.deep_strike.systems;var i=S.indexOf(sys);return DSC[(i<0?S.length:i)%DSC.length];}
+function deepStrike(){var X=D.deep_strike;if(!X||!X.events||!X.events.length){var s=document.getElementById("ua-missiles");if(s)s.hidden=true;return;}
+  var E=X.events;setText("ds-n",fmt(E.length));
+  setText("ds-n-d",dlabel(X.first)+" \u2013 "+dlabel(X.last)+"; "+X.systems.length+" missile system"+(X.systems.length>1?"s":"")+" named");
+  var top=X.systems[0];setText("ds-top",top);setText("ds-top-l",fmt(X.by_system[top])+" of "+fmt(E.length)+" events");
+  setText("ds-top-d",X.systems.map(function(s){return s+" "+X.by_system[s];}).join(" \u00b7 "));
+  var L=E[E.length-1];setText("ds-last",dshort(L.event_date));setText("ds-last-l",L.weapon_system+" \u00b7 "+L.claimant);
+  setHTML("ds-last-d",esc(L.target_description||L.target_region||"")+". <a href='"+esc(L.source_url)+"' rel='noopener' target='_blank'>Source</a>");
+  dsMonth();dsTime();dsTable();redraws.push(function(){dsMonth();dsTime();});}
+function dsMonth(){var c=charts["c-ds-month"]||mk("c-ds-month");if(!c)return;var X=D.deep_strike,n=narrow();
+  var months=[];var a=X.by_month.length?X.by_month[0].month:null;var BM={};X.by_month.forEach(function(r){BM[r.month]=r;});
+  if(a){var y=+a.slice(0,4),m=+a.slice(5,7),last=X.by_month[X.by_month.length-1].month;while(true){var k=y+"-"+(m<10?"0":"")+m;months.push(k);if(k>=last)break;m++;if(m>12){m=1;y++;}}}
+  var o=base();o.grid.top=n?(X.systems.length>3?78:58):48;o.legend.data=X.systems;
+  o.tooltip.trigger="axis";o.tooltip.axisPointer={type:"shadow"};
+  o.tooltip.formatter=function(ps){var t=0;ps.forEach(function(p){t+=p.value||0;});return "<b>"+esc(ps[0].axisValueLabel)+"</b>: "+t+" event"+(t===1?"":"s")+"<br>"+ps.filter(function(p){return p.value;}).map(function(p){return p.marker+esc(p.seriesName)+": "+p.value;}).join("<br>");};
+  o.xAxis={type:"category",data:months.map(mlabel),axisLabel:{color:C.mu,fontSize:n?10:11,interval:n?1:0,formatter:function(v){return v.split(" ")[0];}},axisLine:{lineStyle:{color:C.line}},axisTick:{show:false}};
+  o.yAxis=axisNum("Events");o.yAxis.minInterval=1;
+  o.series=X.systems.map(function(s){return {name:s,type:"bar",stack:"ds",barMaxWidth:34,itemStyle:{color:dsColor(s)},data:months.map(function(k){return BM[k]?BM[k][s]||0:0;}),emphasis:{focus:"series"}};});
+  c.setOption(o,true);}
+function dsTime(){var c=charts["c-ds-time"]||mk("c-ds-time");if(!c)return;var X=D.deep_strike,n=narrow();var S=X.systems;
+  var o=base();o.legend.show=false;o.grid.left=n?96:130;o.grid.top=12;o.grid.bottom=n?40:44;o.grid.right=n?14:28;
+  o.tooltip={trigger:"item",confine:true,backgroundColor:"#fff",borderColor:C.line,textStyle:{color:C.ink,fontSize:12},extraCssText:"max-width:300px;white-space:normal;box-shadow:0 2px 8px rgba(11,31,58,.15)",
+    formatter:function(p){var e=p.data.e;return "<b>"+esc(dlabel(e.event_date))+"</b> \u00b7 "+esc(e.weapon_system)+(e.reported_count!=null?" \u00d7 "+e.reported_count:"")+"<br>"+esc(e.target_description||"")+(e.target_region?" ("+esc(e.target_region)+")":"")+"<br><span style='color:#5b6678'>Claimant: "+esc(e.claimant)+"</span>";}};
+  var y0=new Date(X.first.slice(0,4)+"-01-01T00:00:00Z").getTime();var y1=new Date(X.last.slice(0,7)+"-01T00:00:00Z");y1.setUTCMonth(y1.getUTCMonth()+1);
+  o.xAxis={type:"time",min:y0,max:y1.getTime(),axisLabel:{color:C.mu,fontSize:n?10:11,formatter:function(v){var d=new Date(v);return MON[d.getUTCMonth()];}},splitNumber:n?6:12,splitLine:{show:true,lineStyle:{color:C.line}},axisLine:{lineStyle:{color:C.line}}};
+  o.yAxis={type:"category",data:S,inverse:true,axisLabel:{color:C.ink,fontSize:n?10:12,width:n?88:120,overflow:"break"},axisTick:{show:false},axisLine:{lineStyle:{color:C.line}}};
+  var cnt={};
+  o.series=[{type:"scatter",data:X.events.map(function(e){var key=e.weapon_system+e.event_date;cnt[key]=(cnt[key]||0)+1;
+      return {value:[new Date(e.event_date+"T12:00:00Z").getTime(),e.weapon_system],e:e,symbolSize:e.reported_count!=null?Math.min(22,10+Math.sqrt(e.reported_count)*3):9,
+        itemStyle:{color:dsColor(e.weapon_system),opacity:.8,borderColor:"#fff",borderWidth:1}};}),
+    emphasis:{scale:1.4}}];
+  c.setOption(o,true);
+  if(!c.__dsClick){c.__dsClick=1;c.on("click",function(p){if(p.data&&p.data.e)window.open(p.data.e.source_url,"_blank","noopener");});}}
+function dsTable(){var tb=document.getElementById("ds-rows");if(!tb)return;var DPAGE=20,dshown=DPAGE;var more=document.getElementById("ds-more");var E=D.deep_strike.events.slice().reverse();
+  var fs=document.getElementById("ds-f-sys"),fc=document.getElementById("ds-f-cl"),fm=document.getElementById("ds-f-month"),fq=document.getElementById("ds-f-q");
+  function opts(sel,vals,lab){vals.forEach(function(v){var op=document.createElement("option");op.value=v;op.textContent=lab?lab(v):v;sel.appendChild(op);});}
+  var uniq=function(f){var o={};E.forEach(function(e){o[f(e)]=1;});return Object.keys(o);};
+  opts(fs,D.deep_strike.systems);opts(fc,uniq(function(e){return e.claimant;}).sort());opts(fm,uniq(function(e){return e.event_date.slice(0,7);}).sort().reverse(),mlabel);
+  function host(u){try{return new URL(u).hostname.replace(/^www\./,"");}catch(_){return "source";}}
+  function row(e){return "<tr><td class='src'>"+esc(e.event_date)+"</td><td><span class='tag ds' style='border-left:4px solid "+dsColor(e.weapon_system)+"'>"+esc(e.weapon_system)+"</span></td><td class='num'>"+(e.reported_count==null?"<span class='muted'>not stated</span>":fmt(e.reported_count))+"</td><td class='note'>"+esc(e.target_description||"")+(e.target_region?"<br><span class='muted'>"+esc(e.target_region)+"</span>":"")+"</td><td class='note'>"+esc(e.claimant)+"</td><td class='note'>"+esc(e.notes||"")+"</td><td><a href='"+esc(e.source_url)+"' rel='noopener' target='_blank'>"+esc(e.source_name||host(e.source_url))+"</a></td></tr>";}
+  function draw(){var s=fs.value,cl=fc.value,m=fm.value,q=fq.value.trim().toLowerCase();
+    var f=E.filter(function(e){if(s!=="all"&&e.weapon_system!==s)return false;if(cl!=="all"&&e.claimant!==cl)return false;if(m!=="all"&&e.event_date.slice(0,7)!==m)return false;
+      if(q&&[e.event_date,dlabel(e.event_date),e.target_region,e.target_description,e.notes,e.weapon_system].join(" ").toLowerCase().indexOf(q)<0)return false;return true;});
+    tb.innerHTML=f.slice(0,dshown).map(row).join("")||"<tr><td colspan='7'>No events match.</td></tr>";
+    setText("ds-count",(f.length>dshown?"Showing "+dshown+" of "+f.length+" matching":"Showing "+f.length+" of "+E.length)+" reported events.");if(more){more.hidden=f.length<=dshown;more.style.display=more.hidden?"none":"";}}
+  [fs,fc,fm].forEach(function(x){x.addEventListener("change",function(){dshown=DPAGE;draw();});});fq.addEventListener("input",function(){dshown=DPAGE;draw();});
+  if(more)more.addEventListener("click",function(){dshown+=DPAGE;draw();});draw();}
 })();

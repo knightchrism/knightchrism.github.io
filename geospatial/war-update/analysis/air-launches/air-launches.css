@@ -25,3 +25,13 @@
 .logtable td.note{font-size:.82rem;color:#3b4556;min-width:180px}
 .logtable a{white-space:nowrap}
 @media (max-width:640px){.logctl input[type=search]{min-width:0;width:100%}.logctl label{flex:1 1 100%}.logctl label.chk{flex:1 1 100%}.ctrls{width:100%}.seg button{padding:.4em .7em}.logtable td.note{min-width:140px}}
+
+/* Episodic deep-strike series */
+.ktier.tds{background:#ece6f5;color:#46307a}
+.kcard.ds{border-top:3px solid #5b3f8c}
+.dskpi{margin:.8rem 0 1rem}
+.dskpi .kcard b{font-size:1.6rem}
+.logtable .tag.ds{background:#f1eef7;color:#2b2140;text-transform:none;letter-spacing:0;font-size:.74rem;white-space:nowrap}
+.dstable td.note{min-width:150px}
+#c-ds-time{height:300px}
+@media (max-width:640px){#c-ds-time{height:280px}.dstable td.note{min-width:130px}}
