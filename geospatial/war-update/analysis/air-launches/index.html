@@ -1,0 +1,152 @@
+---
+layout: null
+permalink: /geospatial/war-update/analysis/air-launches/
+title: "Daily drone & missile launches – Daily War Update | GeoKnight GIS"
+description: "Russian drones and missiles launched at Ukraine each night, as reported by the Ukrainian Air Force, next to the Ukrainian drone interceptions Russia's MoD claims, kept apart and linked to every source post. Source-transparent, by GeoKnight GIS."
+image: /geospatial/war-update/og/war-globe-og.png
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.geoknightgis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'self'; connect-src 'self' https://stats.geoknightgis.com">
+<meta name="theme-color" content="#0b1f3a">
+{% include head-meta.html %}
+<meta property="og:type" content="article">
+<meta name="robots" content="noindex">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<link rel="stylesheet" href="/styles.css?v=20261208cat">
+<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">
+<link rel="stylesheet" href="/geospatial/war-update/analysis/losses/losses.css?v=20261215c"><link rel="stylesheet" href="/geospatial/war-update/analysis/air-launches/air-launches.css?v=20261217a">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main" class="lpage alpage"><section class="band pagehead"><div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="/geospatial/war-update/">Daily War Update</a> <span aria-hidden="true">&rsaquo;</span> <a href="/geospatial/war-update/analysis/">Analysis</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">Daily drone &amp; missile launches</span></nav><h1>Daily drone and missile launches</h1><p class="lead">Every night&rsquo;s long-range air attacks, counted from the two official daily communiqu&eacute;s. <b>Ukraine&rsquo;s Air Force</b> reports how many Russian strike drones and missiles were <b>launched</b> at Ukraine and how many it shot down or jammed. <b>Russia&rsquo;s Ministry of Defence</b> reports only how many Ukrainian drones (and sometimes missiles) it <b>claims to have intercepted</b>. Those are different measures, so they are labelled and coloured apart everywhere on this page.</p><p class="small muted">Source-transparent: every number links to the post it was read from. Data built <span id="gen"></span> ET. <a href="#charts">Charts</a> &middot; <a href="#log">Daily source log</a> &middot; <a href="#methods">Sources &amp; methods</a></p>
+<p class="apreview small">Preview: this page is under review and not linked from the main menu yet.</p>
+<p id="loaderr" class="lerr" hidden>The chart data could not be loaded. Try reloading the page.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<div class="kcards akpi">
+<div class="kcard ua"><span class="ktier tua">Ukrainian Air Force &middot; reported</span><b id="k-ua-last">&ndash;</b><span>Russian strike drones + missiles launched, latest night</span><small id="k-ua-last-d"></small></div>
+<div class="kcard ru"><span class="ktier tru">Russian MoD &middot; claimed</span><b id="k-ru-last">&ndash;</b><span>Ukrainian drones Russia claims it intercepted, latest day</span><small id="k-ru-last-d"></small></div>
+<div class="kcard ua"><span class="ktier tua">Ukrainian Air Force &middot; reported</span><b id="k-ua-avg">&ndash;</b><span>Average per night, last 7 nights</span><small id="k-ua-avg-d"></small></div>
+<div class="kcard ru"><span class="ktier tru">Russian MoD &middot; claimed</span><b id="k-ru-avg">&ndash;</b><span>Average claimed per day, last 7 days</span><small id="k-ru-avg-d"></small></div>
+<div class="kcard ua"><span class="ktier tua">Ukrainian Air Force &middot; reported</span><b id="k-ua-tot">&ndash;</b><span id="k-ua-tot-l">Strike drones launched at Ukraine, period total</span><small id="k-ua-tot-d"></small></div>
+<div class="kcard ua"><span class="ktier tua">Peak night</span><b id="k-ua-peak">&ndash;</b><span>Largest single night reported (drones + missiles)</span><small id="k-ua-peak-d"></small></div>
+</div>
+<p class="small muted">Ukrainian Air Force figures are reported launches. Russian MoD figures are claimed interceptions, not launches. The two are not comparable one-to-one.</p>
+</div></section>
+
+<section class="band alt" id="charts"><div class="wrap">
+<h2><span class="ktier tua">Ukrainian Air Force &middot; reported</span> Drones and missiles launched at Ukraine, night by night</h2>
+<article class="lchart">
+<header><h3>Russian strike drones and missiles launched</h3>
+<div class="ctrls"><div class="seg" data-seg="r1" role="group" aria-label="Time range"><button type="button" data-mode="30" aria-pressed="false">30D</button><button type="button" data-mode="90" class="on" aria-pressed="true">90D</button><button type="button" data-mode="all" aria-pressed="false">All</button></div>
+<div class="seg" data-seg="o1" role="group" aria-label="Overlay"><button type="button" data-mode="none" class="on" aria-pressed="true">Launches</button><button type="button" data-mode="neut" aria-pressed="false">+ Shot down</button><button type="button" data-mode="rate" aria-pressed="false">+ Rate</button></div></div></header>
+<p class="measure"><b>Measures:</b> <span class="swatch dr"></span> strike drones (Shahed-type, plus Gerbera and other decoy drones) and <span class="swatch ms"></span> missiles launched overnight, <b>as reported by Ukraine&rsquo;s Air Force</b>, with the <span class="swatch avg"></span> 7-night average. &ldquo;Shot down&rdquo; is what the Air Force reports as shot down or suppressed, including by electronic warfare.</p>
+<div id="c-daily" class="cbox" role="img" aria-label="Daily stacked bars of Russian strike drones and missiles launched at Ukraine, reported by the Ukrainian Air Force, with a 7-night average line"></div>
+<p class="small muted" id="daily-note"></p>
+</article>
+
+<article class="lchart">
+<header><h3>Missiles by class</h3>
+<div class="ctrls"><div class="seg" data-seg="g2" role="group" aria-label="Grouping"><button type="button" data-mode="day" aria-pressed="false">Daily</button><button type="button" data-mode="week" class="on" aria-pressed="true">Weekly</button><button type="button" data-mode="month" aria-pressed="false">Monthly</button></div></div></header>
+<p class="measure"><b>Measures:</b> missiles launched at Ukraine by class, as reported by Ukraine&rsquo;s Air Force: <span class="swatch mb"></span> ballistic, <span class="swatch mc"></span> cruise, <span class="swatch mg"></span> guided air-launched and <span class="swatch mo"></span> other (anti-ship and similar). <span class="swatch mw"></span> marks a night when a missile type was named but its count was withheld.</p>
+<div id="c-miss" class="cbox" role="img" aria-label="Missiles launched at Ukraine by class: ballistic, cruise, guided air-launched and other, with nights where counts were withheld marked"></div>
+<p class="small"><b>Reporting change:</b> from about 8&ndash;10 August 2026 the Air Force often names missile types, such as Iskander-M ballistic missiles, without saying how many were launched. Those counts are stored as <i>unreported</i>, never as zero. The shaded area marks that period, so bars there are <b>lower bounds</b>.</p>
+</article>
+
+<h2><span class="ktier tboth">Both sources &middot; different measures</span> Side by side, day by day</h2>
+<article class="lchart">
+<header><h3>Ukraine&rsquo;s reported Russian launches next to Russia&rsquo;s claimed interceptions</h3>
+<div class="ctrls"><div class="seg" data-seg="r3" role="group" aria-label="Time range"><button type="button" data-mode="30" aria-pressed="false">30D</button><button type="button" data-mode="90" class="on" aria-pressed="true">90D</button><button type="button" data-mode="all" aria-pressed="false">All</button></div>
+<div class="seg" data-seg="v3" role="group" aria-label="Values"><button type="button" data-mode="day" class="on" aria-pressed="true">Daily</button><button type="button" data-mode="avg" aria-pressed="false">7-day average</button></div></div></header>
+<p class="measure"><b>Measures:</b> <span class="swatch ru"></span> Russian drones and missiles <b>launched at Ukraine</b>, as reported by Ukraine&rsquo;s Air Force, and <span class="swatch ua"></span> Ukrainian drones and missiles that <b>Russia&rsquo;s MoD claims it intercepted</b> over Russia, occupied Crimea and nearby seas.</p>
+<div id="c-sbs" class="cbox" role="img" aria-label="Daily comparison of Russian launches reported by Ukraine and Ukrainian drone interceptions claimed by Russia"></div>
+<p class="small"><b>Why these cannot be compared directly:</b> one is a count of <i>launches</i> reported by the defender, the other a count of <i>claimed interceptions</i> published by the defender on the other side. Russia does not publish how many Ukrainian drones got through, and its figure cannot be read as Ukraine&rsquo;s total launches. The time windows also differ: the Ukrainian report covers the night from 18:00 Kyiv time; the Russian figure adds that day&rsquo;s duty air-defence posts, roughly 20:00 to 20:00 Moscow time.</p>
+</article>
+
+<h2>Month by month</h2>
+<article class="lchart">
+<header><h3>Monthly totals</h3></header>
+<p class="measure"><b>Measures:</b> per month, <span class="swatch dr"></span> drones and <span class="swatch ms"></span> missiles launched at Ukraine (Ukrainian Air Force, reported) in the left bar, and <span class="swatch ua"></span> Ukrainian drones and <span class="swatch ua2"></span> missiles Russia&rsquo;s MoD claims it intercepted in the right bar.</p>
+<div id="c-month" class="cbox" role="img" aria-label="Monthly totals: drones and missiles launched at Ukraine as reported by Ukraine, and interceptions claimed by Russia"></div>
+<p class="small muted" id="month-note"></p>
+</article>
+</div></section>
+
+<section class="band" id="log"><div class="wrap">
+<h2>Daily source log</h2>
+<p>One row per source per day. Every row links to the post it was read from, so each number can be checked.</p>
+<div class="logctl">
+<label>Source <select id="f-side"><option value="all">Both</option><option value="ua">Ukrainian Air Force (reported Russian launches)</option><option value="ru">Russian MoD (claimed interceptions)</option></select></label>
+<label>Month <select id="f-month"><option value="all">All months</option></select></label>
+<label>Search <input id="f-q" type="search" placeholder="Date, e.g. 2026-12-11" autocomplete="off"></label>
+<label class="chk"><input id="f-partial" type="checkbox"> Only nights with withheld missile counts</label>
+</div>
+<p class="small muted" id="log-count" aria-live="polite"></p>
+<div class="tscroll"><table class="srctable logtable"><thead><tr><th>Date</th><th>Source</th><th class="num">Drones</th><th class="num">Missiles</th><th>Missile classes / notes</th><th>Post</th></tr></thead><tbody id="log-rows"></tbody></table></div>
+<p><button type="button" id="log-more" class="btn btn-sm" hidden>Show more</button></p>
+</div></section>
+
+<section class="band alt" id="methods"><div class="wrap">
+<h2>Sources &amp; methods</h2>
+<div class="methods">
+<ul>
+<li><b>Ukrainian Air Force</b> (<a href="https://t.me/s/kpszsu" rel="noopener" target="_blank">t.me/kpszsu</a>). Each morning it posts a summary of the night: how many strike drones and missiles of each type Russia launched, from where, and how many were shot down or suppressed by electronic warfare. We read the summary for each night (&ldquo;У ніч на &hellip;&rdquo;) and store the counts with the link to that post. Drone counts include Shahed-type strike drones (jet versions too) and Gerbera and other decoy drones, because the Air Force reports them as one number.</li>
+<li><b>Russian Ministry of Defence</b> (<a href="https://t.me/s/mod_russia" rel="noopener" target="_blank">t.me/mod_russia</a>). It posts how many Ukrainian &ldquo;aircraft-type&rdquo; drones its duty air defences intercepted overnight and during the day. We add up that day&rsquo;s posts, about 20:00 to 20:00 Moscow time, and keep every post link. These are <b>claims of interceptions</b>, not launches. Missiles are counted only when a same-day MoD statement names them; its daily summary listed Neptune and Flamingo missiles until early 2026. HIMARS rockets are kept out of the missile total.</li>
+<li><b>Reporting change, August 2026.</b> From about 8&ndash;10 August 2026 the Ukrainian Air Force often names a missile type without its count. We store those counts as <i>unreported</i> (null), never as zero, and flag the night. Missile totals on those nights are lower bounds.</li>
+<li><b>Gaps.</b> A day with no summary found is left empty, never filled with zero or an estimate. The dates are listed below and in the chart notes.</li>
+<li><b>Commercial-safe sourcing.</b> Only primary official public posts are used. No third-party or non-commercial datasets are copied.</li>
+<li><b>Checks.</b> The parser&rsquo;s results are compared with each post&rsquo;s own headline total, and recent days are checked by hand against the original posts.</li>
+<li><b>Neither side&rsquo;s figures are independently verified.</b> Both are official wartime statements. Ukraine&rsquo;s numbers are preliminary morning figures and can be revised later in the day.</li>
+</ul>
+<p class="small muted" id="cov-note"></p>
+</div>
+</div></section>
+</main><footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+<script src="/geospatial/war-update/vendor/echarts-5.6.0/echarts.min.js" defer></script>
+<script src="/geospatial/war-update/analysis/air-launches/air-launches.js?v=20261217a" defer></script>
+</body>
+</html>
