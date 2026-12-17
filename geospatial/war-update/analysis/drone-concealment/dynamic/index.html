@@ -29,11 +29,16 @@ svg text{font:10.5px system-ui,sans-serif;fill:#444}
 .stLbl{font-weight:600}
 @media (max-width:760px){.lg{display:none}.stLbl{font-size:11px;padding:1px 4px}.cellLbl{font-size:11px}.wrap{display:block;height:auto}#map{height:440px}aside{width:auto;border-left:0}}
 html,body{height:auto}
+.autoctl{margin:0 0 8px}.autobtn{display:inline-flex;align-items:center;gap:6px;border:2px solid #1b2433;background:#1b2433;color:#fff;border-radius:6px;padding:6px 16px;font-size:15px;font-weight:700;cursor:pointer;min-width:140px;justify-content:center}
+.autobtn.on{background:#c9a227;color:#1b2433;border-color:#8a6d12}
+.autobtn:focus-visible{outline:3px solid #2a64a8;outline-offset:2px}
+.autohint{display:block;font-size:11.5px;color:var(--mu);margin:4px 0 0}
 </style></head><body>
 <header><h1>Drone fog, darkness and wind by month and hour – Orikhiv sector</h1>
 <p>When weather and darkness give cover from <b>optical</b> drones. Source-transparent: every layer names its data.</p></header>
 <div class="wrap"><div id="map"></div>
 <aside>
+ <div class="autoctl"><button type="button" id="autoplay" class="autobtn" aria-pressed="false">&#9654; Play (auto)</button><span class="autohint" id="autohint">Auto-plays through every 3-hour slot, then the next month. Press Pause, or move either slider, to stop and look closer.</span></div>
  <div class="time" id="tread">Jan · 03 UTC</div>
  <div class="ctl"><label for="mon">Month</label><div class="row"><input id="mon" type="range" min="0" max="11" value="0"><button class="play" data-k="mon">▶</button></div></div>
  <div class="ctl"><label for="hr">Hour (3-hourly, UTC; local shown above)</label><div class="row"><input id="hr" type="range" min="0" max="7" value="1"><button class="play" data-k="hr">▶</button></div></div>
