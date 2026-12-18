@@ -1,9 +1,9 @@
 {
  "id": "orikhiv",
  "name": "Orikhiv direction (Zaporizhzhia)",
- "as_of": "2026-12-17",
- "newest_allowed": "2026-12-14",
- "newest_shown": "2026-12-12",
+ "as_of": "2026-12-18",
+ "newest_allowed": "2026-12-15",
+ "newest_shown": "2026-12-15",
  "ua_direction": "ua-orikhiv",
  "sector_ids": [
   "ru-dnepr",
@@ -13,15 +13,66 @@
   "ru": [
    "ru-vostok",
    "ru-328aar",
-   "ru-dnepr"
+   "ru-dnepr",
+   "ru-10sof"
   ],
   "ua": [
    "ua-412uasb",
    "ua-128asb",
-   "ua-south-grp"
+   "ua-south-grp",
+   "ua-65ombr"
   ]
  },
  "units": {
+  "ru-10sof": {
+   "id": "ru-10sof",
+   "name": "10th Separate Special Purpose (Spetsnaz) Brigade (GRU)",
+   "short": "10 SSPB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "sof",
+   "aliases": [
+    "10th SSPB",
+    "10th Spetsnaz Brigade"
+   ],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "ki1215-10sof",
+     "date": "2026-12-15",
+     "group": "ukraine_official",
+     "source": "KI1215-GRU",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "HUR claim (via Kyiv Independent): its special forces captured Russian GRU special forces soldiers about 30 km outside Zaporizhzhia; a prisoner's statement on video addresses the 10th Special Purpose Brigade. Exact capture site not named; direction assigned as Orikhiv/Zaporizhzhia."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.475,
+     47.55
+    ],
+    "precision": "axis",
+    "area": "Orikhiv direction (Zaporizhzhia)",
+    "basis": "ki1215-10sof",
+    "date": "2026-12-15",
+    "pos": [
+     35.45,
+     47.5
+    ],
+    "depth_km": 4.5,
+    "shift_km": 2.3
+   },
+   "last_reported": "2026-12-15",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
   "ru-1198mrr": {
    "id": "ru-1198mrr",
    "name": "1198th Motorized Rifle Regiment",
@@ -66,11 +117,11 @@
     "basis": "mod1211-1198",
     "date": "2026-12-11",
     "pos": [
-     35.66,
-     47.44
+     35.67,
+     47.38
     ],
-    "depth_km": 9.0,
-    "shift_km": 5.6
+    "depth_km": 15.0,
+    "shift_km": 12.3
    },
    "last_reported": "2026-12-11",
    "status": "current",
@@ -114,11 +165,11 @@
     "basis": "isw1212-1434",
     "date": "2026-12-12",
     "pos": [
-     35.44,
-     47.45
+     35.3,
+     47.43
     ],
     "depth_km": 10.5,
-    "shift_km": 7.9
+    "shift_km": 15.5
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -202,11 +253,11 @@
     "basis": "tg-mod_ru-68404-ru-328aar",
     "date": "2026-10-21",
     "pos": [
-     35.28,
-     47.52
+     35.17,
+     47.44
     ],
-    "depth_km": 3.0,
-    "shift_km": 12.7
+    "depth_km": 15.0,
+    "shift_km": 22.7
    },
    "last_reported": "2026-10-21",
    "status": "likely",
@@ -326,6 +377,54 @@
     "russia_official"
    ]
   },
+  "ru-392r": {
+   "id": "ru-392r",
+   "name": "392nd Regiment (58th Combined Arms Army, as reported)",
+   "short": "392 Rgt",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "combat",
+   "aliases": [
+    "392nd Regiment"
+   ],
+   "parent": "ru-58a",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "dm1215-392r",
+     "date": "2026-12-15",
+     "group": "russia_milblogger",
+     "source": "DM1215-392",
+     "grade": "D",
+     "claimed_parent": "ru-58a",
+     "note": "Two Majors posts drone footage it attributes to the 'Fobiya' detachment of the 392nd Regiment, 58th CAA, on the 'Zaporozhye direction'; no settlement named."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.475,
+     47.55
+    ],
+    "precision": "axis",
+    "area": "Orikhiv direction (Zaporizhzhia)",
+    "basis": "dm1215-392r",
+    "date": "2026-12-15",
+    "pos": [
+     35.46,
+     47.4
+    ],
+    "depth_km": 15.0,
+    "shift_km": 13.3
+   },
+   "last_reported": "2026-12-15",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "russia_milblogger"
+   ]
+  },
   "ru-42mrd": {
    "id": "ru-42mrd",
    "name": "42nd Guards Motorized Rifle Division",
@@ -384,11 +483,11 @@
     "basis": "isw1212-481",
     "date": "2026-12-12",
     "pos": [
-     35.46,
-     47.4
+     35.29,
+     47.51
     ],
-    "depth_km": 15.0,
-    "shift_km": 13.3
+    "depth_km": 3.0,
+    "shift_km": 12.7
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -432,11 +531,11 @@
     "basis": "mod1212-50usb",
     "date": "2026-12-12",
     "pos": [
-     35.45,
-     47.5
+     35.43,
+     47.45
     ],
-    "depth_km": 4.5,
-    "shift_km": 2.3
+    "depth_km": 10.5,
+    "shift_km": 8.1
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -444,6 +543,25 @@
    "groups": [
     "russia_official"
    ]
+  },
+  "ru-58a": {
+   "id": "ru-58a",
+   "name": "58th Guards Combined Arms Army",
+   "short": "58 CAA",
+   "side": "ru",
+   "echelon": "army",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-dnepr",
+   "direct": false,
+   "sightings": [],
+   "children": [
+    "ru-392r"
+   ],
+   "last_reported": "2026-12-15",
+   "status": "current",
+   "grade": null,
+   "groups": []
   },
   "ru-78akh": {
    "id": "ru-78akh",
@@ -480,11 +598,11 @@
     "basis": "isw1212-78",
     "date": "2026-12-12",
     "pos": [
-     35.31,
-     47.46
+     35.64,
+     47.44
     ],
-    "depth_km": 7.5,
-    "shift_km": 13.0
+    "depth_km": 9.0,
+    "shift_km": 16.1
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -507,10 +625,11 @@
    "direct": false,
    "sightings": [],
    "children": [
+    "ru-58a",
     "ru-19mrd",
     "ru-42mrd"
    ],
-   "last_reported": "2026-12-12",
+   "last_reported": "2026-12-15",
    "status": "current",
    "grade": null,
    "groups": []
@@ -573,10 +692,10 @@
     "date": "2026-12-07",
     "pos": [
      35.88,
-     47.6
+     47.59
     ],
-    "depth_km": 7.5,
-    "shift_km": 3.6
+    "depth_km": 6.0,
+    "shift_km": 2.7
    },
    "last_reported": "2026-12-07",
    "status": "current",
@@ -665,15 +784,74 @@
     "date": "2026-11-23",
     "pos": [
      35.49,
-     47.64
+     47.63
     ],
     "depth_km": 10.5,
-    "shift_km": 7.9
+    "shift_km": 6.8
    },
    "last_reported": "2026-11-23",
    "status": "current",
    "grade": "C",
    "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-65ombr": {
+   "id": "ua-65ombr",
+   "name": "65th Separate Mechanized Brigade",
+   "short": "65 OMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [
+    "65th OMBr",
+    "65th Mech"
+   ],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mod1215-65ombr",
+     "date": "2026-12-15",
+     "group": "russia_official",
+     "source": "MOD1215-65",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim (video post): FAB-500 strikes on temporary deployment areas of Ukraine's 65th Separate Mechanised Brigade in Tavriiske (Zaporizhzhia region). Not confirmed by Ukraine."
+    },
+    {
+     "id": "isw1215-65ombr",
+     "date": "2026-12-15",
+     "group": "ukraine_official",
+     "source": "ISW1215-TAV",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "ISW (Dec 15) cites footage from Ukraine's 65th Mechanized Brigade showing its troops operating in Tavriiske, northwest of Orikhiv, in response to Russian claims of control."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.7,
+     47.65
+    ],
+    "precision": "locality",
+    "area": "Tavriiske",
+    "basis": "mod1215-65ombr",
+    "date": "2026-12-15",
+    "pos": [
+     35.71,
+     47.55
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-15",
+   "status": "current",
+   "grade": "B",
+   "groups": [
+    "russia_official",
     "ukraine_official"
    ]
   },
@@ -701,40 +879,62 @@
  },
  "disagreements": [],
  "counts_by_group": {
-  "russia_milblogger": 1,
-  "russia_official": 6,
+  "russia_milblogger": 2,
+  "russia_official": 7,
   "ukraine_milblogger": 3,
-  "ukraine_official": 3
+  "ukraine_official": 5
  },
  "counts_by_side": {
-  "ru": 10,
-  "ua": 3
+  "ru": 12,
+  "ua": 5
  },
  "counts_by_family": {
   "ru": {
-   "ru_milblogger": 1,
+   "ru_milblogger": 2,
    "ru_official": 6,
-   "ua_milblogger_osint": 3
+   "ua_milblogger_osint": 3,
+   "ua_official": 1
   },
   "ua": {
-   "ua_official": 3
+   "ru_official": 1,
+   "ua_official": 4
   }
  },
  "held": {
-  "ua": 2,
-  "ru": 3
+  "ru": 2
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
  ],
  "sources": {
+  "DM1215-392": {
+   "publisher": "Two Majors (Telegram, dva_majors)",
+   "title": "Запорожское направление (drone unit 'Fobiya', 392nd Regiment, 58th CAA)",
+   "date": "2026-12-15",
+   "url": "https://t.me/dva_majors/103461",
+   "claimant": "A Russian milblogger (Two Majors)"
+  },
   "ISW1212-ORB": {
    "publisher": "Institute for the Study of War (text)",
    "title": "Russian Offensive Campaign Assessment, December 12, 2026 (Order of Battle notes, Orikhiv / western Zaporizhia)",
    "date": "2026-12-12",
    "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-12-2026/",
    "claimant": "Kostiantyn Mashovets (Ukrainian military observer), as cited by ISW"
+  },
+  "ISW1215-TAV": {
+   "publisher": "Institute for the Study of War (text)",
+   "title": "Russian Offensive Campaign Assessment, December 15, 2026",
+   "date": "2026-12-15",
+   "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/",
+   "claimant": "ISW citing footage published by Ukraine's 65th Mechanized Brigade (via ArmyInform)"
+  },
+  "KI1215-GRU": {
+   "publisher": "The Kyiv Independent",
+   "title": "Ukrainian forces capture Russian GRU special forces near Zaporizhzhia",
+   "date": "2026-12-15",
+   "url": "https://kyivindependent.com/ukrainian-forces-capture-russian-gru-special-forces-near-zaporizhzhia/",
+   "claimant": "HUR, Ukrainian military intelligence (claim)"
   },
   "MOD1210-38": {
    "publisher": "Russian MoD (Telegram, mod_russia_en)",
@@ -755,6 +955,13 @@
    "title": "Clean work: Varyag drones never leave AFU missing",
    "date": "2026-12-12",
    "url": "https://t.me/mod_russia_en/31077",
+   "claimant": "Russian MoD (claim)"
+  },
+  "MOD1215-65": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "FABs wipe out enemy positions (AFU 65th Separate Mechanised Brigade, Tavriyskoye)",
+   "date": "2026-12-15",
+   "url": "https://t.me/mod_russia_en/31126",
    "claimant": "Russian MoD (claim)"
   },
   "TG-GeneralStaffZSU-42982": {

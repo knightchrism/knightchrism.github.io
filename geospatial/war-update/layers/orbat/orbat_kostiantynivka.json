@@ -1,8 +1,8 @@
 {
  "id": "kostiantynivka",
  "name": "Kostiantynivka direction (Toretsk)",
- "as_of": "2026-12-17",
- "newest_allowed": "2026-12-14",
+ "as_of": "2026-12-18",
+ "newest_allowed": "2026-12-15",
  "newest_shown": "2026-12-02",
  "ua_direction": "ua-kostiantynivka",
  "sector_ids": [
@@ -140,8 +140,8 @@
     "basis": "mz07-3ac",
     "date": "2026-11-07",
     "pos": [
-     37.63,
-     48.3
+     37.61,
+     48.29
     ],
     "depth_km": 22.0,
     "shift_km": 0.0
@@ -269,7 +269,7 @@
     "basis": "isw1202-84mrd",
     "date": "2026-12-02",
     "pos": [
-     37.6,
+     37.59,
      48.37
     ],
     "depth_km": 14.0,

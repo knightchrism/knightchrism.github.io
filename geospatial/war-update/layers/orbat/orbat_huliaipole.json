@@ -1,8 +1,8 @@
 {
  "id": "huliaipole",
  "name": "Huliaipole direction",
- "as_of": "2026-12-17",
- "newest_allowed": "2026-12-14",
+ "as_of": "2026-12-18",
+ "newest_allowed": "2026-12-15",
  "newest_shown": "2026-12-14",
  "ua_direction": "ua-huliaipole",
  "sector_ids": [
@@ -53,11 +53,11 @@
     "basis": "mz30-ru-104aar",
     "date": "2026-11-29",
     "pos": [
-     36.54,
-     47.71
+     36.7,
+     47.68
     ],
-    "depth_km": 3.0,
-    "shift_km": 26.1
+    "depth_km": 15.0,
+    "shift_km": 38.2
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -101,11 +101,11 @@
     "basis": "mz30-ru-114mrr",
     "date": "2026-11-29",
     "pos": [
-     36.06,
-     47.53
+     36.05,
+     47.54
     ],
-    "depth_km": 4.5,
-    "shift_km": 23.1
+    "depth_km": 3.0,
+    "shift_km": 22.5
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -222,11 +222,11 @@
     "basis": "mz30-ru-143mrr",
     "date": "2026-11-29",
     "pos": [
-     36.1,
-     47.48
+     36.08,
+     47.49
     ],
-    "depth_km": 10.5,
-    "shift_km": 27.4
+    "depth_km": 9.0,
+    "shift_km": 26.7
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -318,11 +318,11 @@
     "basis": "mz30-ru-165ab",
     "date": "2026-11-29",
     "pos": [
-     36.21,
-     47.63
+     36.22,
+     47.64
     ],
     "depth_km": 15.0,
-    "shift_km": 10.1
+    "shift_km": 9.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -366,11 +366,11 @@
     "basis": "mz30-ru-218tr",
     "date": "2026-11-29",
     "pos": [
-     36.67,
-     47.71
+     36.1,
+     47.44
     ],
-    "depth_km": 12.0,
-    "shift_km": 35.8
+    "depth_km": 15.0,
+    "shift_km": 31.7
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -414,11 +414,11 @@
     "basis": "mz30-ru-234aar",
     "date": "2026-11-29",
     "pos": [
-     36.07,
-     47.43
+     36.67,
+     47.73
     ],
-    "depth_km": 15.0,
-    "shift_km": 33.3
+    "depth_km": 12.0,
+    "shift_km": 35.8
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -500,11 +500,11 @@
     "basis": "mz30-ru-305ab",
     "date": "2026-11-29",
     "pos": [
-     36.18,
-     47.58
+     36.21,
+     47.59
     ],
-    "depth_km": 15.0,
-    "shift_km": 15.5
+    "depth_km": 12.0,
+    "shift_km": 14.5
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -548,11 +548,11 @@
     "basis": "mz30-ru-338rab",
     "date": "2026-11-29",
     "pos": [
-     36.37,
-     47.63
+     36.27,
+     47.54
     ],
-    "depth_km": 3.0,
-    "shift_km": 16.7
+    "depth_km": 15.0,
+    "shift_km": 20.8
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -709,11 +709,11 @@
     "basis": "mz30-ru-394mrr",
     "date": "2026-11-29",
     "pos": [
-     36.56,
-     47.77
+     36.58,
+     47.79
     ],
     "depth_km": 3.0,
-    "shift_km": 28.1
+    "shift_km": 30.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -757,11 +757,11 @@
     "basis": "mz30-ru-40nib",
     "date": "2026-11-29",
     "pos": [
-     36.36,
-     47.58
+     36.37,
+     47.63
     ],
-    "depth_km": 9.0,
-    "shift_km": 20.0
+    "depth_km": 3.0,
+    "shift_km": 16.7
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -837,11 +837,11 @@
     "basis": "mz30-ru-57smrb",
     "date": "2026-11-29",
     "pos": [
-     36.34,
-     47.53
+     36.42,
+     47.58
     ],
-    "depth_km": 15.0,
-    "shift_km": 23.8
+    "depth_km": 7.5,
+    "shift_km": 23.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -909,11 +909,11 @@
     "basis": "mz30-ru-60smrb",
     "date": "2026-11-29",
     "pos": [
-     36.52,
-     47.6
+     36.41,
+     47.53
     ],
-    "depth_km": 6.0,
-    "shift_km": 27.9
+    "depth_km": 13.5,
+    "shift_km": 26.6
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -957,11 +957,11 @@
     "basis": "mz30-ru-64smrb",
     "date": "2026-11-29",
     "pos": [
-     36.56,
-     47.55
+     36.55,
+     47.57
     ],
-    "depth_km": 12.0,
-    "shift_km": 33.4
+    "depth_km": 10.5,
+    "shift_km": 31.5
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1005,11 +1005,11 @@
     "basis": "mz30-ru-69scb",
     "date": "2026-11-29",
     "pos": [
-     36.69,
-     47.66
+     36.54,
+     47.71
     ],
-    "depth_km": 15.0,
-    "shift_km": 37.8
+    "depth_km": 3.0,
+    "shift_km": 26.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1075,11 +1075,11 @@
     "basis": "mz30-ru-872spar",
     "date": "2026-11-29",
     "pos": [
-     36.69,
-     47.78
+     35.92,
+     47.51
     ],
-    "depth_km": 12.0,
-    "shift_km": 37.8
+    "depth_km": 3.0,
+    "shift_km": 30.7
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1161,8 +1161,8 @@
     "basis": "tg-modrus-68392-ru-vostok",
     "date": "2026-10-21",
     "pos": [
-     36.56,
-     47.65
+     36.57,
+     47.66
     ],
     "depth_km": 36.0,
     "shift_km": 0.0
@@ -1257,11 +1257,11 @@
     "basis": "nv0923-108",
     "date": "2026-09-23",
     "pos": [
-     36.4,
+     36.39,
      47.74
     ],
     "depth_km": 9.0,
-    "shift_km": 6.7
+    "shift_km": 6.3
    },
    "last_reported": "2026-09-23",
    "status": "likely",
@@ -1371,11 +1371,11 @@
     "basis": "up1110-225",
     "date": "2026-11-10",
     "pos": [
-     36.2,
+     36.19,
      47.88
     ],
     "depth_km": 12.0,
-    "shift_km": 13.8
+    "shift_km": 14.0
    },
    "last_reported": "2026-11-10",
    "status": "likely",
@@ -1411,7 +1411,7 @@
    "children": [],
    "unlocated": [],
    "last_reported": "2026-11-17",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "russia_official"
@@ -1663,7 +1663,7 @@
     "shift_km": 0.0
    },
    "last_reported": "2026-11-17",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "russia_milblogger"
@@ -1713,11 +1713,11 @@
     "basis": "up1110-92",
     "date": "2026-11-10",
     "pos": [
-     36.19,
+     36.18,
      47.82
     ],
     "depth_km": 6.0,
-    "shift_km": 8.0
+    "shift_km": 8.4
    },
    "last_reported": "2026-11-10",
    "status": "likely",
@@ -1802,7 +1802,9 @@
    "ua_official": 13
   }
  },
- "held": {},
+ "held": {
+  "ru": 1
+ },
  "gaps": [
   "Only six Ukrainian formations are named; the Zaporizhzhia city award (6 Dec) speaks of ten brigades and regiments under the 7th Corps without naming them.",
   "Russian MoD capture claims for the Vostok group name units only for some villages; Russian milblogger reporting was limited to one war correspondent remark.",

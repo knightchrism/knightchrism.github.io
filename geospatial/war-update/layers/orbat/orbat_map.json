@@ -1,6 +1,6 @@
 {
-"as_of": "2026-12-17",
-"newest_allowed": "2026-12-14",
+"as_of": "2026-12-18",
+"newest_allowed": "2026-12-15",
 "hold_hours": 72,
 "grid": {
 "lat_step": 0.05,
@@ -32,11 +32,11 @@
 "basis": "mz30-ru-104aar",
 "date": "2026-11-29",
 "pos": [
-36.54,
-47.71
+36.7,
+47.68
 ],
-"depth_km": 3.0,
-"shift_km": 26.1
+"depth_km": 15.0,
+"shift_km": 38.2
 },
 "sightings": [
 {
@@ -80,11 +80,11 @@
 "basis": "mz30-ru-114mrr",
 "date": "2026-11-29",
 "pos": [
-36.06,
-47.53
+36.05,
+47.54
 ],
-"depth_km": 4.5,
-"shift_km": 23.1
+"depth_km": 3.0,
+"shift_km": 22.5
 },
 "sightings": [
 {
@@ -176,11 +176,11 @@
 "basis": "mz30-ru-143mrr",
 "date": "2026-11-29",
 "pos": [
-36.1,
-47.48
+36.08,
+47.49
 ],
-"depth_km": 10.5,
-"shift_km": 27.4
+"depth_km": 9.0,
+"shift_km": 26.7
 },
 "sightings": [
 {
@@ -272,11 +272,11 @@
 "basis": "mz30-ru-165ab",
 "date": "2026-11-29",
 "pos": [
-36.21,
-47.63
+36.22,
+47.64
 ],
 "depth_km": 15.0,
-"shift_km": 10.1
+"shift_km": 9.1
 },
 "sightings": [
 {
@@ -320,11 +320,11 @@
 "basis": "mz30-ru-218tr",
 "date": "2026-11-29",
 "pos": [
-36.67,
-47.71
+36.1,
+47.44
 ],
-"depth_km": 12.0,
-"shift_km": 35.8
+"depth_km": 15.0,
+"shift_km": 31.7
 },
 "sightings": [
 {
@@ -368,11 +368,11 @@
 "basis": "mz30-ru-234aar",
 "date": "2026-11-29",
 "pos": [
-36.07,
-47.43
+36.67,
+47.73
 ],
-"depth_km": 15.0,
-"shift_km": 33.3
+"depth_km": 12.0,
+"shift_km": 35.8
 },
 "sightings": [
 {
@@ -416,11 +416,11 @@
 "basis": "mz30-ru-305ab",
 "date": "2026-11-29",
 "pos": [
-36.18,
-47.58
+36.21,
+47.59
 ],
-"depth_km": 15.0,
-"shift_km": 15.5
+"depth_km": 12.0,
+"shift_km": 14.5
 },
 "sightings": [
 {
@@ -464,11 +464,11 @@
 "basis": "mz30-ru-338rab",
 "date": "2026-11-29",
 "pos": [
-36.37,
-47.63
+36.27,
+47.54
 ],
-"depth_km": 3.0,
-"shift_km": 16.7
+"depth_km": 15.0,
+"shift_km": 20.8
 },
 "sightings": [
 {
@@ -573,11 +573,11 @@
 "basis": "mz30-ru-394mrr",
 "date": "2026-11-29",
 "pos": [
-36.56,
-47.77
+36.58,
+47.79
 ],
 "depth_km": 3.0,
-"shift_km": 28.1
+"shift_km": 30.1
 },
 "sightings": [
 {
@@ -621,11 +621,11 @@
 "basis": "mz30-ru-40nib",
 "date": "2026-11-29",
 "pos": [
-36.36,
-47.58
+36.37,
+47.63
 ],
-"depth_km": 9.0,
-"shift_km": 20.0
+"depth_km": 3.0,
+"shift_km": 16.7
 },
 "sightings": [
 {
@@ -669,11 +669,11 @@
 "basis": "mz30-ru-57smrb",
 "date": "2026-11-29",
 "pos": [
-36.34,
-47.53
+36.42,
+47.58
 ],
-"depth_km": 15.0,
-"shift_km": 23.8
+"depth_km": 7.5,
+"shift_km": 23.1
 },
 "sightings": [
 {
@@ -717,11 +717,11 @@
 "basis": "mz30-ru-60smrb",
 "date": "2026-11-29",
 "pos": [
-36.52,
-47.6
+36.41,
+47.53
 ],
-"depth_km": 6.0,
-"shift_km": 27.9
+"depth_km": 13.5,
+"shift_km": 26.6
 },
 "sightings": [
 {
@@ -765,11 +765,11 @@
 "basis": "mz30-ru-64smrb",
 "date": "2026-11-29",
 "pos": [
-36.56,
-47.55
+36.55,
+47.57
 ],
-"depth_km": 12.0,
-"shift_km": 33.4
+"depth_km": 10.5,
+"shift_km": 31.5
 },
 "sightings": [
 {
@@ -813,11 +813,11 @@
 "basis": "mz30-ru-69scb",
 "date": "2026-11-29",
 "pos": [
-36.69,
-47.66
+36.54,
+47.71
 ],
-"depth_km": 15.0,
-"shift_km": 37.8
+"depth_km": 3.0,
+"shift_km": 26.1
 },
 "sightings": [
 {
@@ -861,11 +861,11 @@
 "basis": "mz30-ru-872spar",
 "date": "2026-11-29",
 "pos": [
-36.69,
-47.78
+35.92,
+47.51
 ],
-"depth_km": 12.0,
-"shift_km": 37.8
+"depth_km": 3.0,
+"shift_km": 30.7
 },
 "sightings": [
 {
@@ -909,8 +909,8 @@
 "basis": "tg-modrus-68392-ru-vostok",
 "date": "2026-10-21",
 "pos": [
-36.56,
-47.65
+36.57,
+47.66
 ],
 "depth_km": 36.0,
 "shift_km": 0.0
@@ -996,8 +996,8 @@
 "basis": "mz07-3ac",
 "date": "2026-11-07",
 "pos": [
-37.63,
-48.3
+37.61,
+48.29
 ],
 "depth_km": 22.0,
 "shift_km": 0.0
@@ -1092,7 +1092,7 @@
 "basis": "isw1202-84mrd",
 "date": "2026-12-02",
 "pos": [
-37.6,
+37.59,
 48.37
 ],
 "depth_km": 14.0,
@@ -1153,7 +1153,7 @@
 "basis": "mz07-17tr",
 "date": "2026-11-07",
 "pos": [
-37.79,
+37.8,
 48.6
 ],
 "depth_km": 3.0,
@@ -1201,7 +1201,7 @@
 "basis": "mz07-24mrr",
 "date": "2026-11-07",
 "pos": [
-37.76,
+37.77,
 48.55
 ],
 "depth_km": 7.5,
@@ -1249,11 +1249,11 @@
 "basis": "mz07-26mrr",
 "date": "2026-11-07",
 "pos": [
-37.8,
-48.48
+37.81,
+48.49
 ],
 "depth_km": 15.0,
-"shift_km": 13.3
+"shift_km": 12.2
 },
 "sightings": [
 {
@@ -1297,11 +1297,11 @@
 "basis": "mz07-28mrr",
 "date": "2026-11-07",
 "pos": [
-37.97,
-48.48
+37.99,
+48.49
 ],
 "depth_km": 22.0,
-"shift_km": 18.9
+"shift_km": 18.7
 },
 "sightings": [
 {
@@ -1346,10 +1346,10 @@
 "date": "2026-12-14",
 "pos": [
 37.96,
-48.62
+48.63
 ],
 "depth_km": 13.5,
-"shift_km": 10.6
+"shift_km": 10.2
 },
 "sightings": [
 {
@@ -1406,8 +1406,8 @@
 "basis": "mz07-70mrd",
 "date": "2026-11-07",
 "pos": [
-37.9,
-48.53
+37.91,
+48.54
 ],
 "depth_km": 14.0,
 "shift_km": 0.0
@@ -1502,11 +1502,11 @@
 "basis": "mz07-81spar",
 "date": "2026-11-07",
 "pos": [
-38.04,
-48.43
+38.06,
+48.44
 ],
 "depth_km": 29.5,
-"shift_km": 26.5
+"shift_km": 26.2
 },
 "sightings": [
 {
@@ -1550,11 +1550,11 @@
 "basis": "mz21-121mrr",
 "date": "2026-11-21",
 "pos": [
-37.8,
-49.78
+37.77,
+49.74
 ],
-"depth_km": 9.0,
-"shift_km": 9.9
+"depth_km": 4.5,
+"shift_km": 7.8
 },
 "sightings": [
 {
@@ -1598,11 +1598,11 @@
 "basis": "mz21-122mrr",
 "date": "2026-11-21",
 "pos": [
-37.81,
-49.71
+37.91,
+49.79
 ],
-"depth_km": 3.0,
-"shift_km": 11.8
+"depth_km": 15.0,
+"shift_km": 18.2
 },
 "sightings": [
 {
@@ -1646,11 +1646,11 @@
 "basis": "mz21-153tr",
 "date": "2026-11-21",
 "pos": [
-37.94,
-49.7
+37.83,
+49.68
 ],
-"depth_km": 12.0,
-"shift_km": 21.2
+"depth_km": 3.0,
+"shift_km": 14.8
 },
 "sightings": [
 {
@@ -1742,11 +1742,11 @@
 "basis": "mz21-26tr",
 "date": "2026-11-21",
 "pos": [
-37.84,
-49.64
+37.96,
+49.71
 ],
-"depth_km": 3.0,
-"shift_km": 18.3
+"depth_km": 13.5,
+"shift_km": 22.3
 },
 "sightings": [
 {
@@ -1790,11 +1790,11 @@
 "basis": "mz21-272mrr",
 "date": "2026-11-21",
 "pos": [
-37.97,
-49.64
+37.96,
+49.66
 ],
 "depth_km": 12.0,
-"shift_km": 26.0
+"shift_km": 24.3
 },
 "sightings": [
 {
@@ -1838,11 +1838,11 @@
 "basis": "mz21-288ab",
 "date": "2026-11-21",
 "pos": [
-37.67,
+37.64,
 49.76
 ],
 "depth_km": 3.0,
-"shift_km": 0.0
+"shift_km": 2.2
 },
 "sightings": [
 {
@@ -1887,10 +1887,10 @@
 "date": "2026-11-21",
 "pos": [
 37.86,
-49.59
+49.6
 ],
 "depth_km": 3.0,
-"shift_km": 23.5
+"shift_km": 22.7
 },
 "sightings": [
 {
@@ -2030,11 +2030,11 @@
 "basis": "mz21-4td",
 "date": "2026-11-21",
 "pos": [
-37.81,
+37.8,
 49.9
 ],
 "depth_km": 21.5,
-"shift_km": 8.1
+"shift_km": 7.6
 },
 "sightings": [
 {
@@ -2078,11 +2078,11 @@
 "basis": "mz21-68mrd",
 "date": "2026-11-21",
 "pos": [
-37.87,
-49.83
+37.78,
+49.79
 ],
-"depth_km": 21.5,
-"shift_km": 10.7
+"depth_km": 14.0,
+"shift_km": 7.6
 },
 "sightings": [
 {
@@ -2126,11 +2126,11 @@
 "basis": "tg-mod_ru-68272-ru-6a",
 "date": "2026-10-16",
 "pos": [
-37.88,
+37.87,
 50.04
 ],
 "depth_km": 37.5,
-"shift_km": 7.3
+"shift_km": 8.3
 },
 "sightings": [
 {
@@ -2174,11 +2174,11 @@
 "basis": "mz21-744spar",
 "date": "2026-11-21",
 "pos": [
-38.0,
-49.87
+37.98,
+49.84
 ],
-"depth_km": 32.5,
-"shift_km": 27.4
+"depth_km": 29.5,
+"shift_km": 24.7
 },
 "sightings": [
 {
@@ -2393,7 +2393,7 @@
 "date": "2026-11-10",
 "pos": [
 35.44,
-51.34
+51.33
 ],
 "depth_km": 36.0,
 "shift_km": 0.0
@@ -2453,7 +2453,7 @@
 "basis": "tg-mod_ru-69539-ru-120ab",
 "date": "2026-12-02",
 "pos": [
-36.81,
+36.82,
 47.89
 ],
 "depth_km": 3.0,
@@ -2502,7 +2502,7 @@
 "date": "2026-10-12",
 "pos": [
 37.17,
-47.83
+47.84
 ],
 "depth_km": 30.0,
 "shift_km": 0.0
@@ -2549,11 +2549,11 @@
 "basis": "mz12-39mrb",
 "date": "2026-10-12",
 "pos": [
-36.85,
+36.87,
 47.78
 ],
-"depth_km": 10.5,
-"shift_km": 12.5
+"depth_km": 12.0,
+"shift_km": 12.7
 },
 "sightings": [
 {
@@ -2598,10 +2598,10 @@
 "date": "2026-12-14",
 "pos": [
 36.95,
-47.91
+47.92
 ],
 "depth_km": 12.0,
-"shift_km": 10.7
+"shift_km": 10.2
 },
 "sightings": [
 {
@@ -2671,11 +2671,11 @@
 "basis": "mz12-428mrr",
 "date": "2026-10-12",
 "pos": [
-36.97,
-47.98
+36.86,
+47.97
 ],
-"depth_km": 12.0,
-"shift_km": 15.5
+"depth_km": 4.5,
+"shift_km": 9.3
 },
 "sightings": [
 {
@@ -2719,11 +2719,11 @@
 "basis": "mz12-430mrr",
 "date": "2026-10-12",
 "pos": [
-36.92,
-48.03
+36.65,
+47.81
 ],
-"depth_km": 7.5,
-"shift_km": 17.5
+"depth_km": 3.0,
+"shift_km": 15.4
 },
 "sightings": [
 {
@@ -2767,11 +2767,11 @@
 "basis": "tg-mod_ru-69519-ru-439mrr",
 "date": "2026-12-01",
 "pos": [
-36.84,
-47.97
+36.7,
+47.75
 ],
-"depth_km": 3.0,
-"shift_km": 9.1
+"depth_km": 9.0,
+"shift_km": 17.9
 },
 "sightings": [
 {
@@ -2815,11 +2815,11 @@
 "basis": "tg-mod_ru-69285-ru-74smrb",
 "date": "2026-11-24",
 "pos": [
-36.78,
+36.8,
 47.83
 ],
-"depth_km": 3.0,
-"shift_km": 7.0
+"depth_km": 4.5,
+"shift_km": 6.8
 },
 "sightings": [
 {
@@ -2863,11 +2863,11 @@
 "basis": "mod1214-75mrr",
 "date": "2026-12-14",
 "pos": [
-36.79,
-47.72
+36.84,
+47.73
 ],
-"depth_km": 13.5,
-"shift_km": 18.9
+"depth_km": 15.0,
+"shift_km": 17.8
 },
 "sightings": [
 {
@@ -2911,11 +2911,11 @@
 "basis": "tg-mod_ru-69115-ru-80tr",
 "date": "2026-11-18",
 "pos": [
-36.64,
-47.82
+36.69,
+47.7
 ],
-"depth_km": 4.5,
-"shift_km": 14.8
+"depth_km": 15.0,
+"shift_km": 23.1
 },
 "sightings": [
 {
@@ -2986,7 +2986,7 @@
 "date": "2026-12-03",
 "pos": [
 36.96,
-47.86
+47.87
 ],
 "depth_km": 14.0,
 "shift_km": 0.0
@@ -3036,6 +3036,54 @@
 }
 },
 {
+"id": "ru-10sof",
+"sector": "orikhiv",
+"sector_name": "Orikhiv direction (Zaporizhzhia)",
+"name": "10th Separate Special Purpose (Spetsnaz) Brigade (GRU)",
+"short": "10 SSPB",
+"side": "ru",
+"echelon": "brigade",
+"type": "sof",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-15",
+"map": {
+"anchor": [
+35.475,
+47.55
+],
+"precision": "axis",
+"area": "Orikhiv direction (Zaporizhzhia)",
+"basis": "ki1215-10sof",
+"date": "2026-12-15",
+"pos": [
+35.45,
+47.5
+],
+"depth_km": 4.5,
+"shift_km": 2.3
+},
+"sightings": [
+{
+"date": "2026-12-15",
+"group": "ukraine_official",
+"grade": "C",
+"source": "KI1215-GRU",
+"note": "HUR claim (via Kyiv Independent): its special forces captured Russian GRU special forces soldiers about 30 km outside Zaporizhzhia; a prisoner's statement on video addresses the 10th Special Purpose Brigade. Exact capture site not named; direction assigned as Orikhiv/Zaporizhzhia."
+}
+],
+"sources": {
+"KI1215-GRU": {
+"publisher": "The Kyiv Independent",
+"title": "Ukrainian forces capture Russian GRU special forces near Zaporizhzhia",
+"date": "2026-12-15",
+"url": "https://kyivindependent.com/ukrainian-forces-capture-russian-gru-special-forces-near-zaporizhzhia/"
+}
+}
+},
+{
 "id": "ru-1198mrr",
 "sector": "orikhiv",
 "sector_name": "Orikhiv direction (Zaporizhzhia)",
@@ -3059,11 +3107,11 @@
 "basis": "mod1211-1198",
 "date": "2026-12-11",
 "pos": [
-35.66,
-47.44
+35.67,
+47.38
 ],
-"depth_km": 9.0,
-"shift_km": 5.6
+"depth_km": 15.0,
+"shift_km": 12.3
 },
 "sightings": [
 {
@@ -3120,11 +3168,11 @@
 "basis": "isw1212-1434",
 "date": "2026-12-12",
 "pos": [
-35.44,
-47.45
+35.3,
+47.43
 ],
 "depth_km": 10.5,
-"shift_km": 7.9
+"shift_km": 15.5
 },
 "sightings": [
 {
@@ -3168,11 +3216,11 @@
 "basis": "tg-mod_ru-68404-ru-328aar",
 "date": "2026-10-21",
 "pos": [
-35.28,
-47.52
+35.17,
+47.44
 ],
-"depth_km": 3.0,
-"shift_km": 12.7
+"depth_km": 15.0,
+"shift_km": 22.7
 },
 "sightings": [
 {
@@ -3254,6 +3302,54 @@
 }
 },
 {
+"id": "ru-392r",
+"sector": "orikhiv",
+"sector_name": "Orikhiv direction (Zaporizhzhia)",
+"name": "392nd Regiment (58th Combined Arms Army, as reported)",
+"short": "392 Rgt",
+"side": "ru",
+"echelon": "regiment",
+"type": "combat",
+"parent": "ru-58a",
+"parent_name": "58th Guards Combined Arms Army",
+"status": "current",
+"grade": "D",
+"last_reported": "2026-12-15",
+"map": {
+"anchor": [
+35.475,
+47.55
+],
+"precision": "axis",
+"area": "Orikhiv direction (Zaporizhzhia)",
+"basis": "dm1215-392r",
+"date": "2026-12-15",
+"pos": [
+35.46,
+47.4
+],
+"depth_km": 15.0,
+"shift_km": 13.3
+},
+"sightings": [
+{
+"date": "2026-12-15",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "DM1215-392",
+"note": "Two Majors posts drone footage it attributes to the 'Fobiya' detachment of the 392nd Regiment, 58th CAA, on the 'Zaporozhye direction'; no settlement named."
+}
+],
+"sources": {
+"DM1215-392": {
+"publisher": "Two Majors (Telegram, dva_majors)",
+"title": "Запорожское направление (drone unit 'Fobiya', 392nd Regiment, 58th CAA)",
+"date": "2026-12-15",
+"url": "https://t.me/dva_majors/103461"
+}
+}
+},
+{
 "id": "ru-481aamr",
 "sector": "orikhiv",
 "sector_name": "Orikhiv direction (Zaporizhzhia)",
@@ -3277,11 +3373,11 @@
 "basis": "isw1212-481",
 "date": "2026-12-12",
 "pos": [
-35.46,
-47.4
+35.29,
+47.51
 ],
-"depth_km": 15.0,
-"shift_km": 13.3
+"depth_km": 3.0,
+"shift_km": 12.7
 },
 "sightings": [
 {
@@ -3325,11 +3421,11 @@
 "basis": "mod1212-50usb",
 "date": "2026-12-12",
 "pos": [
-35.45,
-47.5
+35.43,
+47.45
 ],
-"depth_km": 4.5,
-"shift_km": 2.3
+"depth_km": 10.5,
+"shift_km": 8.1
 },
 "sightings": [
 {
@@ -3373,11 +3469,11 @@
 "basis": "isw1212-78",
 "date": "2026-12-12",
 "pos": [
-35.31,
-47.46
+35.64,
+47.44
 ],
-"depth_km": 7.5,
-"shift_km": 13.0
+"depth_km": 9.0,
+"shift_km": 16.1
 },
 "sightings": [
 {
@@ -3413,7 +3509,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -3421,11 +3517,11 @@
 "basis": "mz22-ru-110smrb",
 "date": "2026-11-22",
 "pos": [
-37.07,
-48.35
+37.08,
+48.33
 ],
-"depth_km": 3.0,
-"shift_km": 0.0
+"depth_km": 6.0,
+"shift_km": 3.7
 },
 "sightings": [
 {
@@ -3461,7 +3557,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -3469,11 +3565,11 @@
 "basis": "mz22-ru-114smrb",
 "date": "2026-11-22",
 "pos": [
-37.21,
-48.32
+37.19,
+48.3
 ],
-"depth_km": 13.5,
-"shift_km": 10.9
+"depth_km": 15.0,
+"shift_km": 12.5
 },
 "sightings": [
 {
@@ -3509,7 +3605,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -3517,11 +3613,11 @@
 "basis": "mz22-ru-132smrb",
 "date": "2026-11-22",
 "pos": [
-37.17,
-48.27
+37.05,
+48.29
 ],
-"depth_km": 13.5,
-"shift_km": 11.6
+"depth_km": 6.0,
+"shift_km": 6.7
 },
 "sightings": [
 {
@@ -3557,7 +3653,7 @@
 "last_reported": "2026-10-12",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -3565,11 +3661,11 @@
 "basis": "tg-mod_ru-68145-ru-137asb",
 "date": "2026-10-12",
 "pos": [
-37.34,
-48.3
+37.07,
+48.14
 ],
-"depth_km": 23.5,
-"shift_km": 20.9
+"depth_km": 15.0,
+"shift_km": 23.3
 },
 "sightings": [
 {
@@ -3613,11 +3709,11 @@
 "basis": "isw1208-1437",
 "date": "2026-12-08",
 "pos": [
-37.49,
-48.39
+37.24,
+48.44
 ],
-"depth_km": 34.0,
-"shift_km": 31.3
+"depth_km": 3.0,
+"shift_km": 17.3
 },
 "sightings": [
 {
@@ -3653,7 +3749,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -3661,11 +3757,11 @@
 "basis": "mz22-ru-14ab",
 "date": "2026-11-22",
 "pos": [
-37.22,
-48.38
+37.16,
+48.26
 ],
-"depth_km": 13.5,
-"shift_km": 11.7
+"depth_km": 15.0,
+"shift_km": 13.4
 },
 "sightings": [
 {
@@ -3701,7 +3797,7 @@
 "last_reported": "2026-12-08",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -3709,11 +3805,11 @@
 "basis": "mz22-ru-15smrb",
 "date": "2026-11-22",
 "pos": [
-37.04,
-48.3
+37.08,
+48.38
 ],
-"depth_km": 3.0,
-"shift_km": 6.0
+"depth_km": 4.5,
+"shift_km": 4.5
 },
 "sightings": [
 {
@@ -3757,11 +3853,11 @@
 "basis": "mz22-ru-177nir",
 "date": "2026-11-22",
 "pos": [
-37.22,
-48.19
+36.96,
+48.13
 ],
-"depth_km": 25.0,
-"shift_km": 23.3
+"depth_km": 7.5,
+"shift_km": 34.4
 },
 "sightings": [
 {
@@ -3797,7 +3893,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -3805,11 +3901,11 @@
 "basis": "mz22-ru-1smrb",
 "date": "2026-11-22",
 "pos": [
-37.04,
+37.02,
 48.25
 ],
 "depth_km": 6.0,
-"shift_km": 11.3
+"shift_km": 11.2
 },
 "sightings": [
 {
@@ -3845,7 +3941,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -3853,11 +3949,11 @@
 "basis": "mz22-ru-228mrr",
 "date": "2026-11-22",
 "pos": [
-37.41,
-48.15
+37.26,
+48.25
 ],
-"depth_km": 35.5,
-"shift_km": 33.6
+"depth_km": 22.0,
+"shift_km": 19.8
 },
 "sightings": [
 {
@@ -3893,7 +3989,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -3901,11 +3997,11 @@
 "basis": "mz22-ru-239tr",
 "date": "2026-11-22",
 "pos": [
-37.5,
-48.33
+37.3,
+48.21
 ],
-"depth_km": 35.5,
-"shift_km": 32.1
+"depth_km": 26.5,
+"shift_km": 24.8
 },
 "sightings": [
 {
@@ -3941,7 +4037,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -3949,11 +4045,11 @@
 "basis": "mz22-ru-268spar",
 "date": "2026-11-22",
 "pos": [
-37.17,
-48.1
+37.41,
+48.18
 ],
 "depth_km": 35.5,
-"shift_km": 28.6
+"shift_km": 33.4
 },
 "sightings": [
 {
@@ -3989,7 +4085,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -3997,11 +4093,11 @@
 "basis": "mz22-ru-30smrb",
 "date": "2026-11-22",
 "pos": [
-37.09,
-48.2
+37.13,
+48.22
 ],
-"depth_km": 12.0,
-"shift_km": 16.7
+"depth_km": 15.0,
+"shift_km": 15.9
 },
 "sightings": [
 {
@@ -4050,7 +4146,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -4058,11 +4154,11 @@
 "basis": "mz22-ru-35smrb",
 "date": "2026-11-22",
 "pos": [
-37.09,
-48.15
+36.99,
+48.21
 ],
-"depth_km": 15.0,
-"shift_km": 22.2
+"depth_km": 6.0,
+"shift_km": 15.9
 },
 "sightings": [
 {
@@ -4098,7 +4194,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -4106,11 +4202,11 @@
 "basis": "mz22-ru-385ab",
 "date": "2026-11-22",
 "pos": [
-36.95,
+37.1,
 48.18
 ],
-"depth_km": 4.5,
-"shift_km": 20.8
+"depth_km": 15.0,
+"shift_km": 19.3
 },
 "sightings": [
 {
@@ -4146,7 +4242,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -4154,11 +4250,11 @@
 "basis": "mz22-ru-433mrr",
 "date": "2026-11-22",
 "pos": [
-37.41,
-48.1
+37.17,
+48.14
 ],
-"depth_km": 38.5,
-"shift_km": 37.5
+"depth_km": 31.0,
+"shift_km": 25.2
 },
 "sightings": [
 {
@@ -4194,7 +4290,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -4202,11 +4298,11 @@
 "basis": "mz22-ru-506mrr",
 "date": "2026-11-22",
 "pos": [
-37.35,
-48.05
+37.18,
+48.1
 ],
-"depth_km": 37.0,
-"shift_km": 39.2
+"depth_km": 35.5,
+"shift_km": 29.5
 },
 "sightings": [
 {
@@ -4242,7 +4338,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -4250,11 +4346,11 @@
 "basis": "tg-mod_ru-68188-ru-51caa",
 "date": "2026-10-14",
 "pos": [
-37.37,
-48.2
+37.38,
+48.26
 ],
 "depth_km": 30.0,
-"shift_km": 9.6
+"shift_km": 2.3
 },
 "sightings": [
 {
@@ -4290,7 +4386,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -4298,11 +4394,11 @@
 "basis": "mz22-ru-55smrb",
 "date": "2026-11-22",
 "pos": [
-37.22,
-48.43
+37.18,
+48.4
 ],
 "depth_km": 3.0,
-"shift_km": 14.3
+"shift_km": 11.8
 },
 "sightings": [
 {
@@ -4338,7 +4434,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -4346,11 +4442,11 @@
 "basis": "mz22-ru-589mrr",
 "date": "2026-11-22",
 "pos": [
-37.5,
-48.22
+37.27,
+48.17
 ],
-"depth_km": 34.0,
-"shift_km": 35.1
+"depth_km": 26.5,
+"shift_km": 26.3
 },
 "sightings": [
 {
@@ -4394,11 +4490,11 @@
 "basis": "isw1110-5cmdt",
 "date": "2026-11-10",
 "pos": [
-37.19,
-48.05
+37.03,
+48.09
 ],
-"depth_km": 26.5,
-"shift_km": 39.8
+"depth_km": 13.5,
+"shift_km": 37.3
 },
 "sightings": [
 {
@@ -4434,7 +4530,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -4442,11 +4538,11 @@
 "basis": "mz22-ru-5smrb",
 "date": "2026-11-22",
 "pos": [
-37.36,
-48.36
+37.22,
+48.35
 ],
-"depth_km": 15.0,
-"shift_km": 21.6
+"depth_km": 9.0,
+"shift_km": 13.4
 },
 "sightings": [
 {
@@ -4490,11 +4586,11 @@
 "basis": "mz22-ru-61nib",
 "date": "2026-11-22",
 "pos": [
-37.35,
-48.41
+37.28,
+48.4
 ],
-"depth_km": 10.5,
-"shift_km": 12.0
+"depth_km": 7.5,
+"shift_km": 6.7
 },
 "sightings": [
 {
@@ -4530,7 +4626,7 @@
 "last_reported": "2026-11-04",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -4538,11 +4634,11 @@
 "basis": "tg-mod_ru-68753-ru-6tr",
 "date": "2026-11-04",
 "pos": [
-37.33,
-48.0
+37.38,
+48.14
 ],
-"depth_km": 38.5,
-"shift_km": 43.3
+"depth_km": 35.5,
+"shift_km": 34.4
 },
 "sightings": [
 {
@@ -4578,7 +4674,7 @@
 "last_reported": "2026-11-22",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -4587,10 +4683,10 @@
 "date": "2026-11-22",
 "pos": [
 36.96,
-48.13
+48.17
 ],
-"depth_km": 7.5,
-"shift_km": 25.7
+"depth_km": 6.0,
+"shift_km": 20.8
 },
 "sightings": [
 {
@@ -4634,8 +4730,8 @@
 "basis": "tg-modrus-69584-ru-tsentr",
 "date": "2026-12-04",
 "pos": [
-37.48,
-48.28
+37.45,
+48.22
 ],
 "depth_km": 36.0,
 "shift_km": 0.0
@@ -4878,11 +4974,11 @@
 "basis": "tg-motopa-57916-ru-119aar",
 "date": "2026-12-06",
 "pos": [
-38.17,
+38.16,
 48.91
 ],
 "depth_km": 15.0,
-"shift_km": 14.4
+"shift_km": 13.9
 },
 "sightings": [
 {
@@ -5444,11 +5540,11 @@
 "basis": "nv0923-108",
 "date": "2026-09-23",
 "pos": [
-36.4,
+36.39,
 47.74
 ],
 "depth_km": 9.0,
-"shift_km": 6.7
+"shift_km": 6.3
 },
 "sightings": [
 {
@@ -5540,11 +5636,11 @@
 "basis": "up1110-225",
 "date": "2026-11-10",
 "pos": [
-36.2,
+36.19,
 47.88
 ],
 "depth_km": 12.0,
-"shift_km": 13.8
+"shift_km": 14.0
 },
 "sightings": [
 {
@@ -5823,7 +5919,7 @@
 "type": "airassault",
 "parent": "ua-south-grp",
 "parent_name": "\"South\" Group of Forces",
-"status": "current",
+"status": "likely",
 "grade": "D",
 "last_reported": "2026-11-17",
 "map": {
@@ -5884,11 +5980,11 @@
 "basis": "up1110-92",
 "date": "2026-11-10",
 "pos": [
-36.19,
+36.18,
 47.82
 ],
 "depth_km": 6.0,
-"shift_km": 8.0
+"shift_km": 8.4
 },
 "sightings": [
 {
@@ -6041,11 +6137,11 @@
 "basis": "gs43111-429uasb",
 "date": "2026-12-07",
 "pos": [
-37.6,
-49.65
+37.59,
+49.63
 ],
-"depth_km": 10.5,
-"shift_km": 7.3
+"depth_km": 12.0,
+"shift_km": 9.6
 },
 "sightings": [
 {
@@ -6090,10 +6186,10 @@
 "date": "2026-12-13",
 "pos": [
 37.63,
-49.7
+49.69
 ],
 "depth_km": 4.5,
-"shift_km": 1.3
+"shift_km": 2.3
 },
 "sightings": [
 {
@@ -6150,11 +6246,11 @@
 "basis": "gs43036-9uasb",
 "date": "2026-11-30",
 "pos": [
-37.6,
-49.6
+37.56,
+49.75
 ],
-"depth_km": 15.0,
-"shift_km": 12.5
+"depth_km": 3.0,
+"shift_km": 7.4
 },
 "sightings": [
 {
@@ -6246,11 +6342,11 @@
 "basis": "gs42693-3asb",
 "date": "2026-10-26",
 "pos": [
-37.99,
-49.23
+37.9,
+49.24
 ],
-"depth_km": 10.5,
-"shift_km": 6.7
+"depth_km": 15.0,
+"shift_km": 11.3
 },
 "sightings": [
 {
@@ -6499,11 +6595,11 @@
 "basis": "gs42921-142mb",
 "date": "2026-11-16",
 "pos": [
-36.69,
-48.07
+36.7,
+48.05
 ],
-"depth_km": 10.5,
-"shift_km": 19.0
+"depth_km": 9.0,
+"shift_km": 16.9
 },
 "sightings": [
 {
@@ -6547,11 +6643,11 @@
 "basis": "gs42982-31ombr",
 "date": "2026-11-23",
 "pos": [
-36.74,
-47.97
+36.6,
+47.99
 ],
-"depth_km": 4.5,
-"shift_km": 7.8
+"depth_km": 15.0,
+"shift_km": 14.4
 },
 "sightings": [
 {
@@ -6595,11 +6691,11 @@
 "basis": "gs42852-37nib",
 "date": "2026-11-09",
 "pos": [
-36.52,
-47.87
+36.68,
+48.1
 ],
-"depth_km": 3.0,
-"shift_km": 16.0
+"depth_km": 12.0,
+"shift_km": 22.6
 },
 "sightings": [
 {
@@ -6643,11 +6739,11 @@
 "basis": "but1211-42mb",
 "date": "2026-12-11",
 "pos": [
-36.6,
-47.92
+36.58,
+47.93
 ],
-"depth_km": 13.5,
-"shift_km": 9.9
+"depth_km": 15.0,
+"shift_km": 12.4
 },
 "sightings": [
 {
@@ -6691,11 +6787,11 @@
 "basis": "but1212-79aab",
 "date": "2026-12-12",
 "pos": [
-36.73,
+36.72,
 47.9
 ],
-"depth_km": 3.0,
-"shift_km": 0.0
+"depth_km": 4.5,
+"shift_km": 1.5
 },
 "sightings": [
 {
@@ -6765,11 +6861,11 @@
 "basis": "gs42982-80aab",
 "date": "2026-11-23",
 "pos": [
-36.71,
-48.02
+36.73,
+48.0
 ],
-"depth_km": 7.5,
-"shift_km": 13.4
+"depth_km": 6.0,
+"shift_km": 11.1
 },
 "sightings": [
 {
@@ -6813,11 +6909,11 @@
 "basis": "tg-mod_ru-69125-ua-80tr",
 "date": "2026-11-18",
 "pos": [
-36.42,
-47.92
+36.48,
+47.86
 ],
-"depth_km": 12.0,
-"shift_km": 23.2
+"depth_km": 6.0,
+"shift_km": 19.9
 },
 "sightings": [
 {
@@ -6861,11 +6957,11 @@
 "basis": "gs43111-95aab",
 "date": "2026-12-07",
 "pos": [
-36.59,
-47.97
+36.73,
+47.95
 ],
-"depth_km": 15.0,
-"shift_km": 13.0
+"depth_km": 4.5,
+"shift_km": 5.6
 },
 "sightings": [
 {
@@ -6923,10 +7019,10 @@
 "date": "2026-12-07",
 "pos": [
 35.88,
-47.6
+47.59
 ],
-"depth_km": 7.5,
-"shift_km": 3.6
+"depth_km": 6.0,
+"shift_km": 2.7
 },
 "sightings": [
 {
@@ -7019,10 +7115,10 @@
 "date": "2026-11-23",
 "pos": [
 35.49,
-47.64
+47.63
 ],
 "depth_km": 10.5,
-"shift_km": 7.9
+"shift_km": 6.8
 },
 "sightings": [
 {
@@ -7039,6 +7135,67 @@
 "title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
 "date": "2026-11-23",
 "url": "https://t.me/GeneralStaffZSU/42982"
+}
+}
+},
+{
+"id": "ua-65ombr",
+"sector": "orikhiv",
+"sector_name": "Orikhiv direction (Zaporizhzhia)",
+"name": "65th Separate Mechanized Brigade",
+"short": "65 OMBr",
+"side": "ua",
+"echelon": "brigade",
+"type": "mech",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "B",
+"last_reported": "2026-12-15",
+"map": {
+"anchor": [
+35.7,
+47.65
+],
+"precision": "locality",
+"area": "Tavriiske",
+"basis": "mod1215-65ombr",
+"date": "2026-12-15",
+"pos": [
+35.71,
+47.55
+],
+"depth_km": 3.0,
+"shift_km": 0.0
+},
+"sightings": [
+{
+"date": "2026-12-15",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1215-65",
+"note": "Russian MoD claim (video post): FAB-500 strikes on temporary deployment areas of Ukraine's 65th Separate Mechanised Brigade in Tavriiske (Zaporizhzhia region). Not confirmed by Ukraine."
+},
+{
+"date": "2026-12-15",
+"group": "ukraine_official",
+"grade": "C",
+"source": "ISW1215-TAV",
+"note": "ISW (Dec 15) cites footage from Ukraine's 65th Mechanized Brigade showing its troops operating in Tavriiske, northwest of Orikhiv, in response to Russian claims of control."
+}
+],
+"sources": {
+"ISW1215-TAV": {
+"publisher": "Institute for the Study of War (text)",
+"title": "Russian Offensive Campaign Assessment, December 15, 2026",
+"date": "2026-12-15",
+"url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-15-2026/"
+},
+"MOD1215-65": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "FABs wipe out enemy positions (AFU 65th Separate Mechanised Brigade, Tavriyskoye)",
+"date": "2026-12-15",
+"url": "https://t.me/mod_russia_en/31126"
 }
 }
 },
@@ -7066,11 +7223,11 @@
 "basis": "vv1110-12",
 "date": "2026-11-10",
 "pos": [
-36.9,
-48.3
+36.8,
+48.38
 ],
-"depth_km": 6.0,
-"shift_km": 8.1
+"depth_km": 15.0,
+"shift_km": 12.4
 },
 "sightings": [
 {
@@ -7119,7 +7276,7 @@
 "last_reported": "2026-11-23",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -7127,10 +7284,10 @@
 "basis": "gs42982-14ngu",
 "date": "2026-11-23",
 "pos": [
-36.89,
-48.42
+36.86,
+48.43
 ],
-"depth_km": 10.5,
+"depth_km": 13.5,
 "shift_km": 10.5
 },
 "sightings": [
@@ -7175,8 +7332,8 @@
 "basis": "sus1204-1ngu",
 "date": "2026-12-02",
 "pos": [
-36.97,
-48.58
+36.96,
+48.57
 ],
 "depth_km": 22.0,
 "shift_km": 0.0
@@ -7223,11 +7380,11 @@
 "basis": "gs1207-1osp",
 "date": "2026-12-07",
 "pos": [
-37.17,
-48.48
+37.09,
+48.55
 ],
-"depth_km": 4.5,
-"shift_km": 5.3
+"depth_km": 15.0,
+"shift_km": 12.5
 },
 "sightings": [
 {
@@ -7297,11 +7454,11 @@
 "basis": "sus1204-25",
 "date": "2026-12-04",
 "pos": [
-37.15,
-48.53
+37.17,
+48.48
 ],
-"depth_km": 9.0,
-"shift_km": 10.1
+"depth_km": 4.5,
+"shift_km": 5.3
 },
 "sightings": [
 {
@@ -7337,7 +7494,7 @@
 "last_reported": "2026-11-02",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -7345,11 +7502,11 @@
 "basis": "gs42769-32mb",
 "date": "2026-11-02",
 "pos": [
-37.03,
+37.04,
 48.45
 ],
 "depth_km": 4.5,
-"shift_km": 10.2
+"shift_km": 10.3
 },
 "sightings": [
 {
@@ -7385,7 +7542,7 @@
 "last_reported": "2026-11-16",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -7393,11 +7550,11 @@
 "basis": "gs42921-414uasb",
 "date": "2026-11-16",
 "pos": [
-36.81,
-48.36
+36.94,
+48.33
 ],
-"depth_km": 15.0,
-"shift_km": 14.2
+"depth_km": 3.0,
+"shift_km": 5.0
 },
 "sightings": [
 {
@@ -7441,11 +7598,11 @@
 "basis": "sus1204-425",
 "date": "2026-12-04",
 "pos": [
-36.88,
-48.5
+36.89,
+48.49
 ],
 "depth_km": 15.0,
-"shift_km": 19.8
+"shift_km": 18.7
 },
 "sightings": [
 {
@@ -7494,7 +7651,7 @@
 "last_reported": "2026-11-02",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -7502,11 +7659,11 @@
 "basis": "gs42769-427uasb",
 "date": "2026-11-02",
 "pos": [
-37.01,
+37.02,
 48.5
 ],
 "depth_km": 10.5,
-"shift_km": 15.5
+"shift_km": 14.8
 },
 "sightings": [
 {
@@ -7542,7 +7699,7 @@
 "last_reported": "2026-11-30",
 "map": {
 "anchor": [
-37.05,
+36.975,
 48.35
 ],
 "precision": "axis",
@@ -7550,11 +7707,11 @@
 "basis": "gs43036-8ab",
 "date": "2026-11-30",
 "pos": [
-36.94,
-48.37
+36.93,
+48.38
 ],
-"depth_km": 7.5,
-"shift_km": 4.6
+"depth_km": 6.0,
+"shift_km": 3.2
 },
 "sightings": [
 {

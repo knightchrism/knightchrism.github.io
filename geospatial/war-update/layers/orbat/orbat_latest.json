@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-17",
- "newest_allowed": "2026-12-14",
+ "as_of": "2026-12-18",
+ "newest_allowed": "2026-12-15",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
@@ -49,7 +49,9 @@
     "ua": 2
    },
    "sightings": 9,
-   "held": {},
+   "held": {
+    "ru": 1
+   },
    "sightings_by_side": {
     "ru": 4,
     "ua": 5
@@ -279,7 +281,10 @@
     "ua": 12
    },
    "sightings": 41,
-   "held": {},
+   "held": {
+    "ru": 1,
+    "ua": 1
+   },
    "sightings_by_side": {
     "ru": 28,
     "ua": 13
@@ -311,7 +316,9 @@
     "ua": 11
    },
    "sightings": 44,
-   "held": {},
+   "held": {
+    "ru": 1
+   },
    "sightings_by_side": {
     "ru": 25,
     "ua": 19
@@ -340,29 +347,30 @@
    ],
    "ua_direction": "ua-orikhiv",
    "units": {
-    "ru": 14,
-    "ua": 4
+    "ru": 17,
+    "ua": 5
    },
-   "sightings": 13,
+   "sightings": 17,
    "held": {
-    "ua": 2,
-    "ru": 3
+    "ru": 2
    },
    "sightings_by_side": {
-    "ru": 10,
-    "ua": 3
+    "ru": 12,
+    "ua": 5
    },
    "by_family": {
     "ru": {
-     "ru_milblogger": 1,
+     "ru_milblogger": 2,
      "ru_official": 6,
-     "ua_milblogger_osint": 3
+     "ua_milblogger_osint": 3,
+     "ua_official": 1
     },
     "ua": {
-     "ua_official": 3
+     "ru_official": 1,
+     "ua_official": 4
     }
    },
-   "newest_shown": "2026-12-12"
+   "newest_shown": "2026-12-15"
   },
   {
    "id": "prydniprovske",
@@ -400,7 +408,7 @@
   "lon_step": 0.075
  },
  "method": "methodology.html#orbat",
- "sources_total": 147,
+ "sources_total": 151,
  "placement": {
   "band_km": 40.0,
   "gap_km": 2.5,
@@ -434,16 +442,18 @@
    9.0,
    5.0
   ],
-  "units": 149,
-  "displaced": 114,
-  "max_shift_km": 43.3,
+  "units": 152,
+  "displaced": 119,
+  "max_shift_km": 38.2,
   "crowded": [],
-  "tight": []
+  "tight": [
+   "pokrovsk/ru (footprint x0.80)"
+  ]
  },
  "outside_sectors": 0,
  "unlocated_rows": 86,
  "map": {
   "file": "orbat_map.json",
-  "symbols": 149
+  "symbols": 152
  }
 }

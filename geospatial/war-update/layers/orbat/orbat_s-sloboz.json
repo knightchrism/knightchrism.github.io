@@ -1,8 +1,8 @@
 {
  "id": "s-sloboz",
  "name": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
- "as_of": "2026-12-17",
- "newest_allowed": "2026-12-14",
+ "as_of": "2026-12-18",
+ "newest_allowed": "2026-12-15",
  "newest_shown": "2026-12-07",
  "ua_direction": "ua-s-sloboz",
  "sector_ids": [
@@ -313,7 +313,9 @@
    "ua_official": 5
   }
  },
- "held": {},
+ "held": {
+  "ru": 1
+ },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."

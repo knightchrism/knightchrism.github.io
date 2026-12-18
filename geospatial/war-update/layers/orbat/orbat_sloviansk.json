@@ -1,8 +1,8 @@
 {
  "id": "sloviansk",
  "name": "Sloviansk direction (Siversk)",
- "as_of": "2026-12-17",
- "newest_allowed": "2026-12-14",
+ "as_of": "2026-12-18",
+ "newest_allowed": "2026-12-15",
  "newest_shown": "2026-12-06",
  "ua_direction": "ua-sloviansk",
  "sector_ids": [
@@ -181,11 +181,11 @@
     "basis": "tg-motopa-57916-ru-119aar",
     "date": "2026-12-06",
     "pos": [
-     38.17,
+     38.16,
      48.91
     ],
     "depth_km": 15.0,
-    "shift_km": 14.4
+    "shift_km": 13.9
    },
    "last_reported": "2026-12-06",
    "status": "current",
