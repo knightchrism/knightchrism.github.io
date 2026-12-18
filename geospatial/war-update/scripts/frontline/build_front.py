@@ -379,6 +379,126 @@ gzll = unproj_geom(gz); gzll = shapely.set_precision(gzll, 1e-4)
 feats.append(dict(type='Feature', geometry=mapping(gzll), properties=dict(id='gray', kind='gray_zone', as_of=AS_OF,
     note='Continuous contested ground: near-zero score band (|score| < 0.25) bridged smoothly to contested (1.5 km) and infiltrated (1.0 km) settlements within 6 km of the front line.')))
 
+# ---------- slim grey-zone corridors (both sides) ----------
+# Held settlements (UA-held / RU-held) whose note reports ENEMY infiltration, cleared/repelled infiltrators,
+# bypassing groups or attacks/pushes toward the place get a slim corridor of grey zone back to the existing
+# grey zone (which touches the land front). Same text rule for both sides; see slim_corridor_decision().
+import re
+
+ENEMY_WORD = {'UA-held': r"(?:Russian|Russians|Russia)", 'RU-held': r"(?:Ukrainian|Ukrainians|Ukraine)"}
+OWN_WORD = {'UA-held': 'Ukrainian', 'RU-held': 'Russian'}
+SLIM_MAX_LAND_KM = 11.0   # settlement centre to the land contact line
+
+NEVER_REACHED = re.compile(r"no (?:ukrainian|russian) presence|km short\b|short of|have not reached|has not reached|furthest assessed|farthest assessed|nearest (?:russian|ukrainian)-held ground is over", re.I)
+
+def _include_patterns(side):
+    E = ENEMY_WORD[side]
+    return [
+        (r"infiltrat", "enemy infiltration / infiltrators (incl. cleared or repelled)"),
+        (E + r"[^.;()]{0,60}?\b(?:cleared out|pushed out|driven out)", "enemy cleared / pushed out"),
+        (r"\bcleared out of\b", "enemy cleared out"),
+        (r"clearing operations", "clearing operations (enemy presence cleared)"),
+        (E + r"\s+(?:infantry |assault |sabotage |small )?(?:groups?|troops|infantry|units|forces)\b[^.;]{0,40}?\b(?:bypass|push|advance|entered|reach)", "enemy groups pushing / bypassing"),
+        (E + r"[^.;()]{0,40}?\bbypass", "enemy bypassing"),
+        (r"attacks? (?:repelled|repulsed)", "attacks repelled at/near the place"),
+        (r"(?:attacks?|assaults?|attacked)\b[^.;]{0,40}?(?:'toward'|'towards'|'near'|'on'|toward|towards|on)\b", "attacks toward / on the place"),
+        (r"(?:attempts? to advance|advance[sd]?)[^.;]{0,60}?\btoward", "advance toward the place"),
+        (r"gr[ae]y zone (?:widening|widened) toward|widened the gr[ae]y zone toward", "enemy widened the grey zone toward it"),
+        (r"(?:groups|forces|troops) pushing[^.;]{0,60}toward", "enemy groups pushing toward it"),
+        (r"trying to dislodge|bypassing it", "enemy trying to dislodge / bypassing it"),
+        (E + r" (?:advance|attacks?) (?:south-west|south-east|north-west|north-east|east|west|north|south)? ?of ", "enemy advance near it"),
+        (r"presence in the area", "enemy presence reported in the area"),
+    ]
+
+def _exclude_patterns(side):
+    E = ENEMY_WORD[side]; O = OWN_WORD[side]
+    return [
+        (r"(?:attacks?|assaults?|advances?|advance)[^.;]{0,80}?\b(?:come|comes|launched|launch|start|started|starting) from\b", "launch point: attacks come FROM it toward somewhere else"),
+        (r"(?:attacks?|assaults?)\s+(?:toward|towards)\s+(?!it\b)[A-Z][\w' -]+?\s+from\b", "launch point: attacks from it toward another place"),
+        (r"(?:attack|attacks|assaults?|advance)[^.;]{0,60}?\bfrom (?:the direction of )?(?:it|[A-Z][\w'-]+)\s+(?:toward|towards)", "launch point: attacks from it toward another place"),
+        (r"launch area", "launch area (origin of infiltration, not a target)"),
+        (r"push(?:es)? started from", "holder's own push started from it"),
+        (r"preparing assaults", "assaults only being prepared, none reported"),
+        (O + r" assault groups", "holder's own assault groups"),
+        (O + r" forces restored control|control re-established|retook|recaptured", "holder restored control; no enemy action at the place"),
+        (O + r" infiltration (?:west|east|north|south) of", "holder's own infiltration beyond it"),
+    ]
+
+def slim_corridor_decision(side, note, name=None):
+    """Return (include: bool, reason: str). Only meaningful for side in UA-held / RU-held."""
+    note = note or ''
+    if side not in ENEMY_WORD: return False, 'not a held settlement'
+    if NEVER_REACHED.search(note):
+        return False, 'note says the enemy never reached / was not present: "%s"' % NEVER_REACHED.search(note).group(0)
+    inc = [why for p, why in _include_patterns(side) if re.search(p, note, re.I)]
+    exc = []
+    for p, why in _exclude_patterns(side):
+        for m in re.finditer(p, note, re.I):
+            # 'from A toward B': only a launch point when A is this settlement (or 'it') and B is somewhere else
+            if 'from it toward another place' in why and 'direction of' in p:
+                frm = note[m.start():]
+                mm = re.search(r"\bfrom (?:the direction of )?(it|[A-Z][\w'-]+)\s+(?:toward|towards)\s+([A-Za-z][\w'-]+)", frm)
+                if mm:
+                    origin, target = mm.group(1), mm.group(2)
+                    if target == 'it' or (name and target.lower() == name.lower()):
+                        continue
+                    if origin != 'it' and name and origin.lower() != name.lower():
+                        continue
+                else:
+                    continue
+            exc.append(why)
+            break
+    if exc:
+        return False, '; '.join(dict.fromkeys(exc))
+    if inc:
+        return True, '; '.join(dict.fromkeys(inc))
+    return False, 'no enemy action at/toward the place in the note'
+
+SLIM_HALF_KM = 0.42     # corridor half-width at the settlement end (~0.85 km wide)
+SLIM_TIP_KM = 0.58     # tip radius around the settlement
+SLIM_ROOT_KM = 0.85    # half-width where the corridor joins the grey zone (tapers outward toward the front)
+waterline = unary_union([s for k, s, _ in merged if k < 0]) if any(k < 0 for k, _, _ in merged) else None
+slim_added, slim_skipped = [], []
+slim_lobes = []
+for pid, v in sorted(pts.items()):
+    side = v['status']
+    if side not in ('UA-held', 'RU-held'): continue
+    ok, why = slim_corridor_decision(side, v.get('note'), v.get('name'))
+    if not ok: continue
+    p = Point(xy(v['lon'], v['lat']))
+    d_land = p.distance(landline)
+    if d_land > SLIM_MAX_LAND_KM:
+        slim_skipped.append((v['name'], side, round(d_land, 2), 'beyond %.0f km' % SLIM_MAX_LAND_KM)); continue
+    if gz.contains(p) or gz.distance(p) <= SLIM_TIP_KM:
+        slim_skipped.append((v['name'], side, round(d_land, 2), 'already inside / touching the grey zone')); continue
+    _, q = nearest_points(p, gz)
+    seg = LineString([p, q])
+    if waterline is not None and not waterline.is_empty and seg.crosses(waterline):
+        slim_skipped.append((v['name'], side, round(d_land, 2), 'would cross the Dnipro / reservoir line')); continue
+    # tapered corridor: tip disk at the settlement, wider disk rooted inside the grey zone, straight sides
+    root = q
+    if seg.length > 0.3:
+        root = seg.interpolate(min(seg.length + 0.4, seg.length))
+    corr = unary_union([p.buffer(SLIM_TIP_KM, quad_segs=12), q.buffer(SLIM_ROOT_KM, quad_segs=12)]).convex_hull
+    slim_lobes.append(corr)
+    slim_added.append((v['name'], side, round(d_land, 2), round(p.distance(q), 2), why))
+if slim_lobes:
+    gz = unary_union([gz] + slim_lobes).buffer(0)
+    gz = gz.buffer(0.15, quad_segs=12).buffer(-0.15, quad_segs=12).buffer(0)
+    gz = gz.simplify(0.05, preserve_topology=True).buffer(0)
+    # keep only parts connected to the land front
+    if gz.geom_type == 'MultiPolygon':
+        gz = unary_union([g for g in gz.geoms if g.distance(landline) < 0.05])
+    gzll = unproj_geom(gz); gzll = shapely.set_precision(gzll, 1e-4)
+    for ft in feats:
+        if ft['properties'].get('kind') == 'gray_zone':
+            ft['geometry'] = mapping(gzll)
+            ft['properties']['note'] = ('Continuous contested ground: near-zero score band (|score| < 0.25) bridged smoothly to contested (1.5 km) and '
+                'infiltrated (1.0 km) settlements within 6 km of the front line, plus slim corridors (~0.85-1.7 km wide) to UA-held and RU-held '
+                'settlements within 11 km whose reports mention enemy infiltration, cleared/repelled infiltrators, bypassing groups or attacks toward them.')
+print('slim corridors added', len(slim_added)); [print('  +', *a) for a in slim_added]
+print('slim corridors skipped', len(slim_skipped)); [print('  -', *a) for a in slim_skipped]
+
 # ---------- settlements to publish: everything within 15 km of the line, plus all claims ----------
 pubs = []; cnt = collections.Counter(); oldest = None
 srcused = set()

@@ -572,11 +572,11 @@
     "basis": "gs43111-118mb",
     "date": "2026-12-07",
     "pos": [
-     35.89,
-     47.58
+     35.88,
+     47.6
     ],
-    "depth_km": 4.5,
-    "shift_km": 1.3
+    "depth_km": 7.5,
+    "shift_km": 3.6
    },
    "last_reported": "2026-12-07",
    "status": "current",
