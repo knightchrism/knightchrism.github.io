@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "categories": [
     {
       "key": "desktop",
@@ -679,7 +679,8 @@
       "links": [
         {"label": "Homepage", "url": "https://pdal.io"},
         {"label": "Source", "url": "https://github.com/PDAL/PDAL"},
-        {"label": "Docs", "url": "https://pdal.io/en/latest/"}
+        {"label": "Docs", "url": "https://pdal.io/en/latest/"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/tree-canopy-with-pdal/"}
       ],
       "credit": {"maintainer": "Hobu, Inc.", "license": "BSD-3-Clause"},
       "added": "2026-12-08"
