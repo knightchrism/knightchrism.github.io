@@ -40,6 +40,7 @@ The home hero is the 3D night globe restored from the live site (MapLibre GL 5.2
 
 ## Change log
 
+- 2026-12-18: Blog post, tree canopy over Avondale and Riverside in Jacksonville from USGS lidar with PDAL. AI-assisted; no secrets.
 - 2026-12-17: Blog post, straight-line distance from each Duval tract to the nearest hospital, with Apache Sedona. AI-assisted; no secrets.
 - 2026-12-16: Blog post, which Jacksonville hexes have the most buildings in flood zones, with H3. AI-assisted; no secrets.
 - 2026-12-16: Blog post, which Duval County buildings sit in a FEMA flood zone, with DuckDB spatial. AI-assisted; no secrets.
