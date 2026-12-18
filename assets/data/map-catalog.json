@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "florida-evacuation-routes",
+      "title": "Florida Evacuation Routes",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia, resvg) with Python data prep from FDEM designated hurricane evacuation routes (Sept 2026), FDEM Know Your Zone evacuation zones (Nov 2026), U.S. Census TIGER/Line 2024 boundaries and roads, USGS NHD lakes, and Natural Earth rivers and bathymetry.",
+      "tags": [
+        "#florida",
+        "#hurricanes",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/florida-evacuation-routes-thumb-800.webp",
+      "link": "/assets/img/map-catalog/florida-evacuation-routes-1600.webp",
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/florida-evacuation-routes.dzi"
+    },
+    {
       "id": "floridas-seaports",
       "title": "Florida's Seaports",
       "series": "",
