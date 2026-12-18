@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where the trees are: mapping Jacksonville's canopy with PDAL lidar | GeoKnight GIS</title>
+<meta name="description" content="Tree canopy 3 m and taller over Avondale and Riverside in Jacksonville, from USGS 3DEP lidar with PDAL, summarized by census block group and by street.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Where the trees are: mapping Jacksonville's canopy with PDAL lidar | GeoKnight GIS">
+<meta property="og:description" content="Tree canopy 3 m and taller over Avondale and Riverside in Jacksonville, from USGS 3DEP lidar with PDAL, summarized by census block group and by street.">
+<meta property="og:url" content="https://geoknightgis.com/blog/tree-canopy-with-pdal/">
+<meta property="og:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GeoKnight GIS logo over a night-lights map.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="Where the trees are: mapping Jacksonville's canopy with PDAL lidar | GeoKnight GIS">
+<meta name="twitter:description" content="Tree canopy 3 m and taller over Avondale and Riverside in Jacksonville, from USGS 3DEP lidar with PDAL, summarized by census block group and by street.">
+<meta name="twitter:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<link rel="canonical" href="https://geoknightgis.com/blog/tree-canopy-with-pdal/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="post.css">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap">
+<p class="eyebrow gold">Tutorial</p>
+<h1>Where the trees are: mapping Jacksonville's canopy with PDAL lidar</h1>
+<p class="lead">Jacksonville gets hot, and shade is one of the few things that makes a sidewalk, a bus stop, or a playground usable in the afternoon. Before anyone decides where to plant, it helps to know where the trees already are, how tall they are, and which blocks have almost none. Airborne lidar measures that directly, and PDAL turns the raw point cloud into a canopy map.</p>
+<p class="muted">Christopher Michael Knight, GeoKnight GIS · <time datetime="2026-12-18">18 December 2026</time></p>
+</div></section>
+<section class="band"><div class="wrap tut prose">
+<p>An aerial photo shows that a neighborhood is green. It does not tell you how tall the green is, or whether the shade falls on the street or only in back yards. Lidar does. Each laser pulse comes back from whatever it hits, so the point cloud holds the ground, the roofs, and the tops of the trees, each with a height. Subtract the ground and you have height above ground for every return. Keep the returns that are well above the ground and not on a building, and you have the tree canopy.</p>
+
+<h2>Why map the canopy</h2>
+<ul>
+<li><strong>Urban heat.</strong> Shaded pavement and shaded walls heat up less than bare ones. A canopy map shows which blocks are exposed, which is where heat is hardest on people who walk, wait, or work outside.</li>
+<li><strong>Where to plant.</strong> A city or a neighborhood group with a limited tree budget wants to plant where canopy is thin, not where it is already thick. A percentage per block group puts neighborhoods on the same scale.</li>
+<li><strong>Shade on walking routes and at bus stops.</strong> Two streets can be the same length and feel very different in July. Measuring canopy in a strip along each street centerline shows which routes are shaded and which are not.</li>
+<li><strong>Canopy goals.</strong> Cities that set a canopy target need a measured baseline and a way to check it again later. Lidar flown in different years can be run through the same steps.</li>
+</ul>
+<p>This run covers one 5,000 ft square over Avondale and Riverside, west of downtown and the St. Johns River. The square is a study area I drew, not a neighborhood boundary. The lidar was flown in late 2018, so trees planted, cut, or lost to storms since then are not in it.</p>
+
+<h2>What you need</h2>
+<ul>
+<li>PDAL. This machine ran PDAL 2.10.2, installed from conda-forge.</li>
+<li>GDAL. This machine ran GDAL 3.13.4.</li>
+<li>Python with rasterio, GeoPandas, NumPy, and SciPy for the summaries and the map.</li>
+</ul>
+<pre><code>conda create -n canopy -c conda-forge pdal gdal rasterio geopandas scipy matplotlib
+conda activate canopy
+pdal --version</code></pre>
+
+<h2>The data</h2>
+<p>The points are USGS 3DEP lidar, project <code>FL_Peninsular_FDEM_2018_D19_DRRA</code>, subproject <code>FL_Peninsular_FDEM_Duval_2018</code>. The tile metadata gives collection dates of 28 November 2018 to 18 December 2018, and a publication date of 12 May 2021. The same metadata does not name a license. Its use constraints say there is no warranty, that acknowledgement of the originating agencies would be appreciated, and that anyone who modifies the data has to describe the changes. I am not going to add a license line the source does not give.</p>
+<p>USGS publishes this project as Entwine Point Tiles on the public <code>usgs-lidar-public</code> bucket on AWS. That matters for a tutorial: <code>readers.ept</code> asks the server only for the points inside a bounding box, so you do not download a whole tile. The source tiles are in NAD83(2011) / Florida East, US survey feet, with heights in US survey feet (EPSG:6438 + EPSG:6360). The EPT copy is stored in Web Mercator. I reprojected it back to the source system so the heights stay in feet and the horizontal units match the vertical ones.</p>
+<p>The square runs from 435,500 to 440,500 ft east and 2,171,500 to 2,176,500 ft north in that system. It holds 54,976,803 points.</p>
+<p>One thing to check before you copy a vegetation recipe: this collection has no vegetation classes. The classes in the square are 1 (unclassified), 2 (ground), 6 (building), 7 and 18 (noise), 9 (water), and 20 (ignored ground). There are no class 3, 4, or 5 points. So canopy here means returns above a height threshold that are not buildings, not "points classified as vegetation".</p>
+<table>
+<thead><tr><th>Class</th><th class="num">Points</th><th class="num">Of which withheld</th></tr></thead>
+<tbody>
+<tr><td>1, unclassified</td><td class="num">33,636,919</td><td class="num">8,339,120</td></tr>
+<tr><td>2, ground</td><td class="num">14,563,593</td><td class="num">0</td></tr>
+<tr><td>6, building</td><td class="num">6,730,470</td><td class="num">0</td></tr>
+<tr><td>7, low noise</td><td class="num">30,637</td><td class="num">0</td></tr>
+<tr><td>9, water</td><td class="num">11,654</td><td class="num">0</td></tr>
+<tr><td>18, high noise</td><td class="num">56</td><td class="num">0</td></tr>
+<tr><td>20, ignored ground</td><td class="num">3,474</td><td class="num">0</td></tr>
+</tbody>
+</table>
+<p>The withheld flag marks points the producer set aside, 8,339,120 of them, all in class 1. I dropped them, along with the noise classes.</p>
+
+<h2>What came back</h2>
+<p>A cell counts as canopy when its highest qualifying return is at least 3 m above ground, it is not in a building footprint, and it is not a flat roof that the building class missed. On that rule, <strong>22.7%</strong> of the square is canopy 3 m or taller. Buildings, from lidar class 6 plus OpenStreetMap building outlines, cover 29.9%. Water covers 0.7%. The rest is streets, lawns, parking, and plants shorter than 3 m.</p>
+<p>Among the canopy cells, the median height is 4.33 m, 90% are under 5.94 m, and the tallest is 14.13 m.</p>
+<table>
+<thead><tr><th>Census block group</th><th class="num">Acres inside the square</th><th class="num">Canopy 3 m+</th><th class="num">Building</th></tr></thead>
+<tbody>
+<tr><td>Tract 171.01, Block Group 1</td><td class="num">163.4</td><td class="num">13.5%</td><td class="num">25.1%</td></tr>
+<tr><td>Tract 171.01, Block Group 3</td><td class="num">88.5</td><td class="num">20.1%</td><td class="num">35.1%</td></tr>
+<tr><td>Tract 21.02, Block Group 1</td><td class="num">70.5</td><td class="num">23.0%</td><td class="num">34.8%</td></tr>
+<tr><td>Tract 171.01, Block Group 4</td><td class="num">81.0</td><td class="num">28.8%</td><td class="num">29.8%</td></tr>
+<tr><td>Tract 171.01, Block Group 2</td><td class="num">48.5</td><td class="num">29.1%</td><td class="num">33.0%</td></tr>
+<tr><td>Tract 21.01, Block Group 2</td><td class="num">50.3</td><td class="num">29.3%</td><td class="num">31.7%</td></tr>
+<tr><td>Tract 21.01, Block Group 1</td><td class="num">46.9</td><td class="num">31.5%</td><td class="num">25.3%</td></tr>
+</tbody>
+</table>
+<p>Each row counts only the part of the block group inside the square. Three more block groups touch the square with 12 acres or less each, and I left them out of the table. Tract 171.01, Block Group 1 is the low one at 13.5%. It includes the large buildings and the river edge in the southeast of the square, where there are few trees.</p>
+<p>For streets, I measured canopy in a strip 30 ft to each side of the TIGER centerline. Across all street strips in the square, 21.7% is canopy, against 24.8% outside the strips. By street, counting only the part inside the square and only streets with at least 1,500 ft in it:</p>
+<table>
+<thead><tr><th>Street</th><th class="num">Canopy within 30 ft</th></tr></thead>
+<tbody>
+<tr><td>King St</td><td class="num">13.5%</td></tr>
+<tr><td>Saint Johns Ave</td><td class="num">16.8%</td></tr>
+<tr><td>Barrs St</td><td class="num">17.0%</td></tr>
+<tr><td>Post St</td><td class="num">18.2%</td></tr>
+<tr><td>Riverside Ave</td><td class="num">28.3%</td></tr>
+<tr><td>James St</td><td class="num">29.9%</td></tr>
+<tr><td>West St</td><td class="num">30.2%</td></tr>
+</tbody>
+</table>
+<p>King Street has less than half the street-strip canopy of West Street. If the question is where a walk in the afternoon is unshaded, that is the kind of gap this number shows. The strip includes the road and part of the sidewalk and front yards, so it is a measure of shade near the street, not of the pavement alone.</p>
+
+<figure>
+<img src="avondale-riverside-tree-canopy.png" width="1215" height="1000" alt="Map of a square over Avondale and Riverside in Jacksonville. Tree canopy 3 m and taller is green, darker where taller. Buildings are gray, water is blue, and census block groups are outlined with their canopy percentage.">
+<figcaption>Canopy 3 m and taller in a 5,000 ft square over Avondale and Riverside, from USGS 3DEP lidar collected in 2018. Labels give the canopy share of each census block group's area inside the square. The panel lists the lowest and highest street strips.</figcaption>
+</figure>
+
+<ol>
+<li>
+<h2>Stream the neighborhood from EPT</h2>
+<p>The EPT bounds are in Web Mercator. I converted the corners of the square from EPSG:6438 to EPSG:3857, asked for a slightly larger box, and cropped exactly after reprojecting. Streaming and reprojecting took about 75 seconds and wrote a 319 MB LAZ.</p>
+<pre><code>{
+  "pipeline": [
+    {
+      "type": "readers.ept",
+      "filename": "https://usgs-lidar-public.s3.amazonaws.com/FL_Peninsular_FDEM_Duval_2018/ept.json",
+      "bounds": "([-9094721, -9092967], [3542804, 3544589])"
+    },
+    { "type": "filters.reprojection", "out_srs": "EPSG:6438+EPSG:6360" },
+    { "type": "filters.crop", "bounds": "([435500, 440500], [2171500, 2176500])" },
+    { "type": "writers.las", "filename": "avondale_riverside.laz", "compression": "laszip" }
+  ]
+}</code></pre>
+<pre><code>pdal pipeline fetch.json
+pdal info --summary avondale_riverside.laz</code></pre>
+</li>
+<li>
+<h2>Height above ground</h2>
+<p><code>filters.hag_delaunay</code> builds a surface from the class 2 ground points and stores each point's height above it in <code>HeightAboveGround</code>. Before that, I dropped withheld points and the noise classes 7 and 18. Ground points come out at 0. The highest unclassified return above ground is 15.22 m.</p>
+</li>
+<li>
+<h2>Write a canopy height model</h2>
+<p><code>writers.gdal</code> with <code>output_type: max</code> writes the highest <code>HeightAboveGround</code> in each 1 m cell. I kept returns at least 1 m above ground, left out building class 6 and water class 9, and applied the 3 m canopy threshold later, so the same raster can be tested at other thresholds.</p>
+<pre><code>{ "type": "filters.expression",
+  "expression": "Withheld == 0 &amp;&amp; Classification != 7 &amp;&amp; Classification != 18" },
+{ "type": "filters.hag_delaunay" },
+{ "type": "filters.expression",
+  "expression": "Classification != 6 &amp;&amp; Classification != 9 &amp;&amp; HeightAboveGround &gt;= 3.2808333" },
+{ "type": "writers.gdal",
+  "filename": "canopy_max_ft.tif",
+  "resolution": 3.2808333333,
+  "output_type": "max",
+  "dimension": "HeightAboveGround",
+  "bounds": "([435500, 440500], [2171500, 2176500])",
+  "nodata": -9999,
+  "data_type": "float32" }</code></pre>
+<p>The resolution is 1 m in US survey feet. The heights in the raster are feet too, so I multiplied by 0.3048006 to get meters. The full pipeline, from the EPT reader through the writer, is the one above with the fetch stages in front.</p>
+</li>
+<li>
+<h2>Take the roofs out</h2>
+<p>Dropping class 6 was not enough. Some large flat roofs in the southeast of the square are stored as class 1, unclassified, so they passed the filter and showed up as solid rectangles 3 m or more above ground. I checked one of those cells: every return in it was class 1, single return, and within about a foot of the same elevation.</p>
+<p>I masked buildings two ways. First, cells with any class 6 return, plus cells inside OpenStreetMap building outlines, which covered those missed roofs. Second, cells whose returns are almost all single returns (under 5%) and whose elevations barely vary (standard deviation under 0.5 ft), which is what a flat roof looks like and what a tree crown does not. Trees often return more than once from the crown down, and their heights vary.</p>
+<table>
+<thead><tr><th>Rule</th><th class="num">Canopy share of the square</th></tr></thead>
+<tbody>
+<tr><td>Height 3 m+, class 6 cells removed</td><td class="num">24.8%</td></tr>
+<tr><td>Also remove OpenStreetMap building outlines</td><td class="num">23.7%</td></tr>
+<tr><td>Height 3 m+, flat single-return cells removed, no building mask</td><td class="num">29.6%</td></tr>
+<tr><td>Building masks and flat single-return cells removed (used here)</td><td class="num">22.7%</td></tr>
+</tbody>
+</table>
+<p>The rule you pick moves the answer by a few points. Say which one you used.</p>
+</li>
+<li>
+<h2>Summarize by block group and by street</h2>
+<p>I rasterized the 2024 TIGER block groups for Duval County, clipped to the square, onto the same 1 m grid, and divided canopy cells by all cells in each piece. For streets I buffered the TIGER road centerlines by 30 ft, using primary, secondary, and local roads, and did the same division inside each buffer. Block group and street boundaries come from the Census Bureau and are public domain.</p>
+</li>
+</ol>
+
+<h2>When the canopy looks wrong</h2>
+<h3>Rectangles in the canopy</h3>
+<p>If solid rectangles show up as canopy, they are probably roofs the building class missed. Look at the classification of the points in one of them before you trust the percentage.</p>
+<h3>Feet and meters</h3>
+<p>In Florida East the coordinates and heights are US survey feet. A 3 m threshold is 9.8425 ft, and a 1 m cell is 3.2808333 ft. Using 3 as the threshold in this file would count everything above about 0.9 m.</p>
+<h3>Web Mercator</h3>
+<p>The EPT data is in EPSG:3857, where a meter is not a ground meter at this latitude. Reproject to a local system before you measure heights or set a cell size.</p>
+<h3>No vegetation class</h3>
+<p>A pipeline that keeps only classes 3, 4, and 5 returns nothing here. Check the class list with <code>pdal info</code> before you filter on it.</p>
+<h3>Old lidar</h3>
+<p>These points are from late 2018. Treat the map as the canopy then, not today.</p>
+
+<h2>Credits</h2>
+<ul>
+<li><a href="https://pdal.io/">PDAL</a> 2.10.2, BSD-3-Clause. I ran it with GDAL 3.13.4. I did not write either one.</li>
+<li>Lidar: USGS 3D Elevation Program, <code>FL_Peninsular_FDEM_Duval_2018</code> (<code>FL_Peninsular_FDEM_2018_D19_DRRA</code>), collected 28 November to 18 December 2018, read from the USGS Entwine Point Tiles on AWS. The tile metadata does not name a license.</li>
+<li>Block groups and roads: U.S. Census Bureau, TIGER/Line 2024, Florida block groups and Duval County roads. Public-domain U.S. government work.</li>
+<li>Building outlines: OpenStreetMap, © OpenStreetMap contributors, ODbL, downloaded 18 December 2026.</li>
+<li>Neighborhood names: OpenStreetMap reverse geocoding, © OpenStreetMap contributors, ODbL.</li>
+</ul>
+<p>PDAL is in the <a href="/open-source-gis/?cat=photogrammetry">Open-Source GIS feed</a>. The counts, percentages, and map are the run from 18 December 2026.</p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>
