@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-16",
+ "as_of": "2026-12-19",
  "title": "Daily War Update - Weapons & Capabilities library",
  "note": "Every spec is a reported claim, attributed to its claimant and source. Values from different claimants are kept side by side.",
  "entries": [
@@ -4609,6 +4609,145 @@
    "aliases_case_sensitive": [
     "Pantsir"
    ]
+  },
+  {
+   "id": "ka-52",
+   "name": "Kamov Ka-52 Alligator",
+   "aliases": [
+    "Ka-52",
+    "Ka 52",
+    "Ка-52",
+    "Ka-52 Alligator",
+    "Alligator helicopter"
+   ],
+   "family": "Attack helicopters",
+   "category": "aircraft",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (Kamov design bureau; two-seat development of the Ka-50)",
+   "first_combat_use": "reported deployed in the Russo-Ukrainian war (Wikipedia)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "launch_platform": [
+     {
+      "value": "Two-seat attack helicopter with coaxial contra-rotating rotors (Kamov Ka-50 family)",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "Wikipedia",
+      "source_name": "Wikipedia: Kamov Ka-50 (describes the Ka-52 variant)",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-50",
+      "date": "2026-12-19",
+      "accessed": "2026-12-19",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "Russian two-seat coaxial-rotor attack helicopter, the two-seat development of the Ka-50. Sumy Oblast authorities said two people were killed in an attack by a Russian Ka-52 on Dec 18-19, 2026, as reported by the Kyiv Independent.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-19-ukr-21",
+     "note": "Sumy Oblast authorities reported two killed in a Russian Ka-52 attack"
+    }
+   ],
+   "last_updated": "2026-12-19",
+   "images": []
+  },
+  {
+   "id": "bm-27-uragan",
+   "name": "BM-27 Uragan (9P140)",
+   "aliases": [
+    "BM-27",
+    "Uragan",
+    "BM-27 Uragan",
+    "БМ-27",
+    "Ураган",
+    "9P140"
+   ],
+   "family": "Rocket artillery",
+   "category": "artillery/rocket",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    },
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Soviet Union",
+   "first_combat_use": "in Soviet Army service from the late 1970s (Wikipedia)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "35",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "Wikipedia",
+      "source_name": "Wikipedia: BM-27 Uragan",
+      "url": "https://en.wikipedia.org/wiki/BM-27_Uragan",
+      "date": "2026-12-19",
+      "accessed": "2026-12-19",
+      "confidence": "medium",
+      "note": "Wikipedia: maximum engagement range of a salvo"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "16 launch tubes for 220 mm rockets on a ZIL-135 8x8 chassis",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "Wikipedia",
+      "source_name": "Wikipedia: BM-27 Uragan",
+      "url": "https://en.wikipedia.org/wiki/BM-27_Uragan",
+      "date": "2026-12-19",
+      "accessed": "2026-12-19",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "90-100",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "Wikipedia",
+      "source_name": "Wikipedia: BM-27 Uragan",
+      "url": "https://en.wikipedia.org/wiki/BM-27_Uragan",
+      "date": "2026-12-19",
+      "accessed": "2026-12-19",
+      "confidence": "medium",
+      "note": "Wikipedia: warhead weight depending on type (HE-FRAG, cluster, scatterable mines)"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "name": "Uragan-1M"
+    }
+   ],
+   "countermeasures": [
+    "Drones"
+   ],
+   "summary": "Soviet-designed 220 mm self-propelled multiple rocket launcher with 16 tubes, used for high-explosive, cluster and scatterable-mine rockets. Ukraine's 413th Unmanned Systems Regiment said on Dec 19, 2026 that its drone operators destroyed a BM-27 Uragan in occupied Zaporizhzhia Oblast.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-19-ukr-17",
+     "note": "Ukrainian 413th Regiment claimed destruction of a BM-27 Uragan in occupied Zaporizhzhia Oblast"
+    }
+   ],
+   "last_updated": "2026-12-19",
+   "images": []
   }
  ]
 }
