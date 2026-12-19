@@ -1,0 +1,194 @@
+{
+ "snapshots": [
+  {
+   "date": "2026-12-09",
+   "run_time_et": "18:12 ET",
+   "archive_front": "front_2026-12-09_1812.geojson",
+   "archive_settlements": "settlements_2026-12-09_1812.geojson",
+   "source_commit": "9836dd4",
+   "runs_archived": 1,
+   "front_km": 1524,
+   "settlements": 1003,
+   "by_status": {
+    "UA-held": 652,
+    "RU-held": 258,
+    "contested": 74,
+    "infiltrated": 19
+   },
+   "gray_km2": 2359.7,
+   "gray_method": "v1-original",
+   "gray_method_label": "original: near-zero score band plus buffers around contested/infiltrated settlements (separate islands)"
+  },
+  {
+   "date": "2026-12-10",
+   "run_time_et": "18:15 ET",
+   "archive_front": "front_2026-12-10_1815.geojson",
+   "archive_settlements": "settlements_2026-12-10_1815.geojson",
+   "source_commit": "34c0322",
+   "runs_archived": 1,
+   "front_km": 1524,
+   "settlements": 1004,
+   "by_status": {
+    "UA-held": 651,
+    "RU-held": 258,
+    "contested": 76,
+    "infiltrated": 19
+   },
+   "gray_km2": 2378.1,
+   "gray_method": "v1-original",
+   "gray_method_label": "original: near-zero score band plus buffers around contested/infiltrated settlements (separate islands)"
+  },
+  {
+   "date": "2026-12-11",
+   "run_time_et": "18:13 ET",
+   "archive_front": "front_2026-12-11_1813.geojson",
+   "archive_settlements": "settlements_2026-12-11_1813.geojson",
+   "source_commit": "5a589e6",
+   "runs_archived": 1,
+   "front_km": 1524,
+   "settlements": 1004,
+   "by_status": {
+    "UA-held": 651,
+    "RU-held": 258,
+    "contested": 76,
+    "infiltrated": 19
+   },
+   "gray_km2": 2385.5,
+   "gray_method": "v1-original",
+   "gray_method_label": "original: near-zero score band plus buffers around contested/infiltrated settlements (separate islands)"
+  },
+  {
+   "date": "2026-12-12",
+   "run_time_et": "18:05 ET",
+   "archive_front": "front_2026-12-12_1805.geojson",
+   "archive_settlements": "settlements_2026-12-12_1805.geojson",
+   "source_commit": "38e955f",
+   "runs_archived": 1,
+   "front_km": 1527,
+   "settlements": 1001,
+   "by_status": {
+    "UA-held": 647,
+    "RU-held": 258,
+    "contested": 78,
+    "infiltrated": 18
+   },
+   "gray_km2": 2413.5,
+   "gray_method": "v1-original",
+   "gray_method_label": "original: near-zero score band plus buffers around contested/infiltrated settlements (separate islands)"
+  },
+  {
+   "date": "2026-12-13",
+   "run_time_et": "18:10 ET",
+   "archive_front": "front_2026-12-13_1810.geojson",
+   "archive_settlements": "settlements_2026-12-13_1810.geojson",
+   "source_commit": "2c4a8c2",
+   "runs_archived": 1,
+   "front_km": 1523,
+   "settlements": 1001,
+   "by_status": {
+    "UA-held": 647,
+    "RU-held": 256,
+    "contested": 81,
+    "infiltrated": 17
+   },
+   "gray_km2": 2416.2,
+   "gray_method": "v1-original",
+   "gray_method_label": "original: near-zero score band plus buffers around contested/infiltrated settlements (separate islands)"
+  },
+  {
+   "date": "2026-12-14",
+   "run_time_et": "18:03 ET",
+   "archive_front": "front_2026-12-14_1803.geojson",
+   "archive_settlements": "settlements_2026-12-14_1803.geojson",
+   "source_commit": "fe6b7a1",
+   "runs_archived": 1,
+   "front_km": 1523,
+   "settlements": 1001,
+   "by_status": {
+    "UA-held": 647,
+    "RU-held": 256,
+    "contested": 81,
+    "infiltrated": 17
+   },
+   "gray_km2": 2416.2,
+   "gray_method": "v1-original",
+   "gray_method_label": "original: near-zero score band plus buffers around contested/infiltrated settlements (separate islands)"
+  },
+  {
+   "date": "2026-12-15",
+   "run_time_et": "18:15 ET",
+   "archive_front": "front_2026-12-15_1815.geojson",
+   "archive_settlements": "settlements_2026-12-15_1815.geojson",
+   "source_commit": "ec17203",
+   "runs_archived": 1,
+   "front_km": 1521,
+   "settlements": 1002,
+   "by_status": {
+    "UA-held": 644,
+    "RU-held": 253,
+    "contested": 88,
+    "infiltrated": 17
+   },
+   "gray_km2": 2460.4,
+   "gray_method": "v1-original",
+   "gray_method_label": "original: near-zero score band plus buffers around contested/infiltrated settlements (separate islands)"
+  },
+  {
+   "date": "2026-12-16",
+   "run_time_et": "18:07 ET",
+   "archive_front": "front_2026-12-16_1807.geojson",
+   "archive_settlements": "settlements_2026-12-16_1807.geojson",
+   "source_commit": "b7f0694",
+   "runs_archived": 1,
+   "front_km": 1522,
+   "settlements": 1002,
+   "by_status": {
+    "UA-held": 639,
+    "RU-held": 253,
+    "contested": 93,
+    "infiltrated": 17
+   },
+   "gray_km2": 2521.2,
+   "gray_method": "v1-original",
+   "gray_method_label": "original: near-zero score band plus buffers around contested/infiltrated settlements (separate islands)"
+  },
+  {
+   "date": "2026-12-17",
+   "run_time_et": "20:48 ET",
+   "archive_front": "front_2026-12-17_2048.geojson",
+   "archive_settlements": "settlements_2026-12-17_2048.geojson",
+   "source_commit": "31ffbca (settlements from 348d2f5)",
+   "runs_archived": 1,
+   "front_km": 1522,
+   "settlements": 1002,
+   "by_status": {
+    "UA-held": 639,
+    "RU-held": 253,
+    "contested": 93,
+    "infiltrated": 17
+   },
+   "gray_km2": 3011.1,
+   "gray_method": "v3-continuous-slim-corridors",
+   "gray_method_label": "continuous + slim corridors to held settlements with infiltration/attack notes (both sides)"
+  },
+  {
+   "date": "2026-12-18",
+   "run_time_et": "18:06 ET",
+   "archive_front": "front_2026-12-18_1806.geojson",
+   "archive_settlements": "settlements_2026-12-18_1806.geojson",
+   "source_commit": "d1cbf31",
+   "runs_archived": 1,
+   "front_km": 1521,
+   "settlements": 1003,
+   "by_status": {
+    "UA-held": 640,
+    "RU-held": 253,
+    "contested": 94,
+    "infiltrated": 16
+   },
+   "gray_km2": 3005.5,
+   "gray_method": "v3-continuous-slim-corridors",
+   "gray_method_label": "continuous + slim corridors to held settlements with infiltration/attack notes (both sides)"
+  }
+ ]
+}

@@ -33,4 +33,11 @@ fetch("air-launches/data.json",{cache:"no-cache"}).then(function(r){return r.jso
   if(S.ua_avg7_drones!=null)set("l-avg",(Math.round((S.ua_avg7_drones+(S.ua_avg7_missiles_known||0))*10)/10).toLocaleString("en-US"));
   if(S.ua_total_drones!=null)set("l-tot",fmt(S.ua_total_drones));
 }).catch(function(e){console.error(e);});
+fetch("front-timelapse/data/changes.json",{cache:"no-cache"}).then(function(r){return r.json();}).then(function(D){
+  var S=D.snapshots||[];var MON=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  set("t-n",String(S.length));
+  if(S.length){var d=S[S.length-1].date;set("t-latest",MON[+d.slice(5,7)-1]+" "+(+d.slice(8))+", "+d.slice(0,4));}
+  var c=(D.changes||{})[D.default_start+"_"+D.default_end];
+  if(c){set("t-ru",c.totals_km2.ru_gain.toFixed(2));set("t-ua",c.totals_km2.ua_gain.toFixed(2));}
+}).catch(function(e){console.error(e);});
 })();
