@@ -1,8 +1,8 @@
 {
  "id": "kupiansk",
  "name": "Kupiansk direction (Oskil, Borova)",
- "as_of": "2026-12-18",
- "newest_allowed": "2026-12-15",
+ "as_of": "2026-12-19",
+ "newest_allowed": "2026-12-16",
  "newest_shown": "2026-12-13",
  "ua_direction": "ua-kupiansk",
  "sector_ids": [
@@ -406,10 +406,10 @@
     "date": "2026-11-21",
     "pos": [
      37.86,
-     49.6
+     49.59
     ],
     "depth_km": 3.0,
-    "shift_km": 22.7
+    "shift_km": 23.5
    },
    "last_reported": "2026-11-21",
    "status": "current",
@@ -664,11 +664,11 @@
     "basis": "tg-mod_ru-68272-ru-6a",
     "date": "2026-10-16",
     "pos": [
-     37.87,
+     37.88,
      50.04
     ],
     "depth_km": 37.5,
-    "shift_km": 8.3
+    "shift_km": 8.6
    },
    "last_reported": "2026-11-21",
    "status": "current",

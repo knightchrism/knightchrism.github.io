@@ -1,9 +1,9 @@
 {
  "id": "n-sloboz",
  "name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
- "as_of": "2026-12-18",
- "newest_allowed": "2026-12-15",
- "newest_shown": "2026-12-07",
+ "as_of": "2026-12-19",
+ "newest_allowed": "2026-12-16",
+ "newest_shown": "2026-12-16",
  "ua_direction": "ua-n-sloboz",
  "sector_ids": [
   "ru-sever",
@@ -178,6 +178,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "mod1216-sever",
+     "date": "2026-12-16",
+     "group": "russia_official",
+     "source": "MOD1216-SEVER",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim (video post): Sever Group attack UAVs destroyed ground robotic systems, antennas and UAV control posts in Sumy region; no settlement named."
+    },
+    {
      "id": "tg-modrus-68902-ru-sever",
      "date": "2026-11-10",
      "group": "russia_official",
@@ -202,22 +211,22 @@
    "unlocated": [],
    "map": {
     "anchor": [
-     35.025,
-     51.0
+     34.275,
+     51.45
     ],
-    "precision": "locality",
-    "area": "Mykilske",
-    "basis": "tg-modrus-68902-ru-sever",
-    "date": "2026-11-10",
+    "precision": "axis",
+    "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+    "basis": "mod1216-sever",
+    "date": "2026-12-16",
     "pos": [
-     35.44,
-     51.33
+     34.72,
+     51.36
     ],
     "depth_km": 36.0,
     "shift_km": 0.0
    },
-   "last_reported": "2026-11-10",
-   "status": "likely",
+   "last_reported": "2026-12-16",
+   "status": "current",
    "grade": "C",
    "groups": [
     "russia_official"
@@ -373,29 +382,36 @@
   }
  ],
  "counts_by_group": {
-  "russia_official": 5,
+  "russia_official": 6,
   "ukraine_official": 3
  },
  "counts_by_side": {
-  "ru": 5,
+  "ru": 6,
   "ua": 3
  },
  "counts_by_family": {
   "ru": {
-   "ru_official": 5
+   "ru_official": 6
   },
   "ua": {
    "ua_official": 3
   }
  },
  "held": {
-  "ru": 1
+  "ua": 1
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
  ],
  "sources": {
+  "MOD1216-SEVER": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "Sever Group's drones are in (Sumy region)",
+   "date": "2026-12-16",
+   "url": "https://t.me/mod_russia_en/31142",
+   "claimant": "Russian MoD (claim)"
+  },
   "TG-GeneralStaffZSU-42982": {
    "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
    "title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",

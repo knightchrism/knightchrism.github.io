@@ -1,9 +1,9 @@
 {
  "id": "orikhiv",
  "name": "Orikhiv direction (Zaporizhzhia)",
- "as_of": "2026-12-18",
- "newest_allowed": "2026-12-15",
- "newest_shown": "2026-12-15",
+ "as_of": "2026-12-19",
+ "newest_allowed": "2026-12-16",
+ "newest_shown": "2026-12-16",
  "ua_direction": "ua-orikhiv",
  "sector_ids": [
   "ru-dnepr",
@@ -117,11 +117,11 @@
     "basis": "mod1211-1198",
     "date": "2026-12-11",
     "pos": [
-     35.67,
-     47.38
+     35.66,
+     47.44
     ],
-    "depth_km": 15.0,
-    "shift_km": 12.3
+    "depth_km": 9.0,
+    "shift_km": 5.6
    },
    "last_reported": "2026-12-11",
    "status": "current",
@@ -165,11 +165,11 @@
     "basis": "isw1212-1434",
     "date": "2026-12-12",
     "pos": [
-     35.3,
-     47.43
+     35.31,
+     47.46
     ],
-    "depth_km": 10.5,
-    "shift_km": 15.5
+    "depth_km": 7.5,
+    "shift_km": 13.0
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -253,11 +253,11 @@
     "basis": "tg-mod_ru-68404-ru-328aar",
     "date": "2026-10-21",
     "pos": [
-     35.17,
-     47.44
+     35.61,
+     47.39
     ],
-    "depth_km": 15.0,
-    "shift_km": 22.7
+    "depth_km": 13.5,
+    "shift_km": 18.7
    },
    "last_reported": "2026-10-21",
    "status": "likely",
@@ -484,10 +484,10 @@
     "date": "2026-12-12",
     "pos": [
      35.29,
-     47.51
+     47.4
     ],
-    "depth_km": 3.0,
-    "shift_km": 12.7
+    "depth_km": 13.5,
+    "shift_km": 18.3
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -531,11 +531,11 @@
     "basis": "mod1212-50usb",
     "date": "2026-12-12",
     "pos": [
-     35.43,
+     35.44,
      47.45
     ],
     "depth_km": 10.5,
-    "shift_km": 8.1
+    "shift_km": 7.9
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -598,11 +598,11 @@
     "basis": "isw1212-78",
     "date": "2026-12-12",
     "pos": [
-     35.64,
-     47.44
+     35.29,
+     47.51
     ],
-    "depth_km": 9.0,
-    "shift_km": 16.1
+    "depth_km": 3.0,
+    "shift_km": 12.7
    },
    "last_reported": "2026-12-12",
    "status": "current",
@@ -622,17 +622,46 @@
     "Dnepr"
    ],
    "parent": null,
-   "direct": false,
-   "sightings": [],
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mod1216-dnepr",
+     "date": "2026-12-16",
+     "group": "russia_official",
+     "source": "MOD1216-DNEPR",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim (video post): Dnepr Group attack UAVs struck Ukrainian personnel north-west of Orekhov (Orikhiv), Zaporizhzhia region."
+    }
+   ],
    "children": [
     "ru-58a",
     "ru-19mrd",
     "ru-42mrd"
    ],
-   "last_reported": "2026-12-15",
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.475,
+     47.55
+    ],
+    "precision": "axis",
+    "area": "Orikhiv direction (Zaporizhzhia)",
+    "basis": "mod1216-dnepr",
+    "date": "2026-12-16",
+    "pos": [
+     35.37,
+     47.22
+    ],
+    "depth_km": 36.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-16",
    "status": "current",
-   "grade": null,
-   "groups": []
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
   },
   "ru-vostok": {
    "id": "ru-vostok",
@@ -692,10 +721,10 @@
     "date": "2026-12-07",
     "pos": [
      35.88,
-     47.59
+     47.6
     ],
-    "depth_km": 6.0,
-    "shift_km": 2.7
+    "depth_km": 7.5,
+    "shift_km": 3.6
    },
    "last_reported": "2026-12-07",
    "status": "current",
@@ -784,10 +813,10 @@
     "date": "2026-11-23",
     "pos": [
      35.49,
-     47.63
+     47.64
     ],
     "depth_km": 10.5,
-    "shift_km": 6.8
+    "shift_km": 7.9
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -880,18 +909,18 @@
  "disagreements": [],
  "counts_by_group": {
   "russia_milblogger": 2,
-  "russia_official": 7,
+  "russia_official": 8,
   "ukraine_milblogger": 3,
   "ukraine_official": 5
  },
  "counts_by_side": {
-  "ru": 12,
+  "ru": 13,
   "ua": 5
  },
  "counts_by_family": {
   "ru": {
    "ru_milblogger": 2,
-   "ru_official": 6,
+   "ru_official": 7,
    "ua_milblogger_osint": 3,
    "ua_official": 1
   },
@@ -901,7 +930,7 @@
   }
  },
  "held": {
-  "ru": 2
+  "ru": 1
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
@@ -962,6 +991,13 @@
    "title": "FABs wipe out enemy positions (AFU 65th Separate Mechanised Brigade, Tavriyskoye)",
    "date": "2026-12-15",
    "url": "https://t.me/mod_russia_en/31126",
+   "claimant": "Russian MoD (claim)"
+  },
+  "MOD1216-DNEPR": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "Shelters don't save: Dnepr Group attack UAVs north-west of Orekhov",
+   "date": "2026-12-16",
+   "url": "https://t.me/mod_russia_en/31141",
    "claimant": "Russian MoD (claim)"
   },
   "TG-GeneralStaffZSU-42982": {

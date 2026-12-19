@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-18",
- "newest_allowed": "2026-12-15",
+ "as_of": "2026-12-19",
+ "newest_allowed": "2026-12-16",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
@@ -17,23 +17,23 @@
     "ru": 3,
     "ua": 3
    },
-   "sightings": 8,
+   "sightings": 9,
    "held": {
-    "ru": 1
+    "ua": 1
    },
    "sightings_by_side": {
-    "ru": 5,
+    "ru": 6,
     "ua": 3
    },
    "by_family": {
     "ru": {
-     "ru_official": 5
+     "ru_official": 6
     },
     "ua": {
      "ua_official": 3
     }
    },
-   "newest_shown": "2026-12-07"
+   "newest_shown": "2026-12-16"
   },
   {
    "id": "s-sloboz",
@@ -112,24 +112,24 @@
     "ru": 2,
     "ua": 3
    },
-   "sightings": 6,
+   "sightings": 7,
    "held": {
-    "ru": 2
+    "ru": 1
    },
    "sightings_by_side": {
-    "ru": 2,
+    "ru": 3,
     "ua": 4
    },
    "by_family": {
     "ru": {
-     "ru_official": 2
+     "ru_official": 3
     },
     "ua": {
      "ua_milblogger_osint": 1,
      "ua_official": 3
     }
    },
-   "newest_shown": "2026-11-30"
+   "newest_shown": "2026-12-16"
   },
   {
    "id": "sloviansk",
@@ -210,15 +210,15 @@
    "ua_direction": "ua-kostiantynivka",
    "units": {
     "ru": 9,
-    "ua": 2
-   },
-   "sightings": 9,
-   "held": {
     "ua": 3
+   },
+   "sightings": 11,
+   "held": {
+    "ua": 2
    },
    "sightings_by_side": {
     "ru": 7,
-    "ua": 2
+    "ua": 4
    },
    "by_family": {
     "ru": {
@@ -227,10 +227,11 @@
      "ua_milblogger_osint": 2
     },
     "ua": {
+     "ua_milblogger_osint": 2,
      "ua_official": 2
     }
    },
-   "newest_shown": "2026-12-02"
+   "newest_shown": "2026-12-16"
   },
   {
    "id": "pokrovsk",
@@ -247,7 +248,7 @@
    },
    "sightings": 46,
    "held": {
-    "ru": 1
+    "ru": 2
    },
    "sightings_by_side": {
     "ru": 32,
@@ -350,18 +351,18 @@
     "ru": 17,
     "ua": 5
    },
-   "sightings": 17,
+   "sightings": 18,
    "held": {
-    "ru": 2
+    "ru": 1
    },
    "sightings_by_side": {
-    "ru": 12,
+    "ru": 13,
     "ua": 5
    },
    "by_family": {
     "ru": {
      "ru_milblogger": 2,
-     "ru_official": 6,
+     "ru_official": 7,
      "ua_milblogger_osint": 3,
      "ua_official": 1
     },
@@ -370,7 +371,7 @@
      "ua_official": 4
     }
    },
-   "newest_shown": "2026-12-15"
+   "newest_shown": "2026-12-16"
   },
   {
    "id": "prydniprovske",
@@ -408,7 +409,7 @@
   "lon_step": 0.075
  },
  "method": "methodology.html#orbat",
- "sources_total": 151,
+ "sources_total": 156,
  "placement": {
   "band_km": 40.0,
   "gap_km": 2.5,
@@ -442,9 +443,9 @@
    9.0,
    5.0
   ],
-  "units": 152,
+  "units": 155,
   "displaced": 119,
-  "max_shift_km": 38.2,
+  "max_shift_km": 42.3,
   "crowded": [],
   "tight": [
    "pokrovsk/ru (footprint x0.80)"
@@ -454,6 +455,6 @@
  "unlocated_rows": 86,
  "map": {
   "file": "orbat_map.json",
-  "symbols": 152
+  "symbols": 155
  }
 }

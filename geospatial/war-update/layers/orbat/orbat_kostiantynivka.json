@@ -1,9 +1,9 @@
 {
  "id": "kostiantynivka",
  "name": "Kostiantynivka direction (Toretsk)",
- "as_of": "2026-12-18",
- "newest_allowed": "2026-12-15",
- "newest_shown": "2026-12-02",
+ "as_of": "2026-12-19",
+ "newest_allowed": "2026-12-16",
+ "newest_shown": "2026-12-16",
  "ua_direction": "ua-kostiantynivka",
  "sector_ids": [
   "ru-yug",
@@ -16,6 +16,7 @@
    "ru-dnepr"
   ],
   "ua": [
+   "ua-100mb",
    "ua-93mb",
    "ua-36nib"
   ]
@@ -140,7 +141,7 @@
     "basis": "mz07-3ac",
     "date": "2026-11-07",
     "pos": [
-     37.61,
+     37.62,
      48.29
     ],
     "depth_km": 22.0,
@@ -269,7 +270,7 @@
     "basis": "isw1202-84mrd",
     "date": "2026-12-02",
     "pos": [
-     37.59,
+     37.6,
      48.37
     ],
     "depth_km": 14.0,
@@ -327,6 +328,55 @@
    "grade": null,
    "groups": []
   },
+  "ua-100mb": {
+   "id": "ua-100mb",
+   "name": "100th Separate Mechanized Brigade",
+   "short": "100 OMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [
+    "100th OMBr",
+    "100 OMBr"
+   ],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "but1219-100mb",
+     "date": "2026-12-16",
+     "group": "ukraine_milblogger",
+     "source": "BUT1219-100",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Butusov reports (Dec 19) that two infantrymen of the 3rd Mechanized Battalion, 100th Separate Mechanized Brigade, were withdrawn on Dec 16 from positions on the Kostiantynivka direction where they had been for more than 14 months."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     37.575,
+     48.5
+    ],
+    "precision": "axis",
+    "area": "Kostiantynivka direction (Toretsk)",
+    "basis": "but1219-100mb",
+    "date": "2026-12-16",
+    "pos": [
+     37.54,
+     48.51
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-16",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
   "ua-36nib": {
    "id": "ua-36nib",
    "name": "36th Separate Marine Brigade",
@@ -360,11 +410,11 @@
     "basis": "gs42921-36nib",
     "date": "2026-11-16",
     "pos": [
-     37.56,
-     48.56
+     37.51,
+     48.62
     ],
-    "depth_km": 6.0,
-    "shift_km": 3.0
+    "depth_km": 13.5,
+    "shift_km": 9.4
    },
    "last_reported": "2026-11-16",
    "status": "likely",
@@ -385,6 +435,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "but1216-93mb",
+     "date": "2026-12-16",
+     "group": "ukraine_milblogger",
+     "source": "BUT1216-93",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Butusov relays the 93rd Brigade's video: its 'Alter Ego' battalion evacuated civilians from Druzhkivka under Russian FPV drone activity."
+    },
+    {
      "id": "gs42921-93mb",
      "date": "2026-11-16",
      "group": "ukraine_official",
@@ -396,10 +455,27 @@
    ],
    "children": [],
    "unlocated": [],
-   "last_reported": "2026-11-16",
-   "status": "likely",
+   "map": {
+    "anchor": [
+     37.575,
+     48.5
+    ],
+    "precision": "axis",
+    "area": "Kostiantynivka direction (Toretsk)",
+    "basis": "but1216-93mb",
+    "date": "2026-12-16",
+    "pos": [
+     37.52,
+     48.57
+    ],
+    "depth_km": 9.0,
+    "shift_km": 6.8
+   },
+   "last_reported": "2026-12-16",
+   "status": "current",
    "grade": "C",
    "groups": [
+    "ukraine_milblogger",
     "ukraine_official"
    ]
   }
@@ -408,12 +484,12 @@
  "counts_by_group": {
   "russia_milblogger": 3,
   "russia_official": 2,
-  "ukraine_milblogger": 2,
+  "ukraine_milblogger": 4,
   "ukraine_official": 2
  },
  "counts_by_side": {
   "ru": 7,
-  "ua": 2
+  "ua": 4
  },
  "counts_by_family": {
   "ru": {
@@ -422,17 +498,32 @@
    "ua_milblogger_osint": 2
   },
   "ua": {
+   "ua_milblogger_osint": 2,
    "ua_official": 2
   }
  },
  "held": {
-  "ua": 3
+  "ua": 2
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
  ],
  "sources": {
+  "BUT1216-93": {
+   "publisher": "Butusov Plus (Telegram, ButusovPlus)",
+   "title": "93rd Brigade 'Alter Ego' battalion evacuates civilians from Druzhkivka",
+   "date": "2026-12-16",
+   "url": "https://t.me/ButusovPlus/35559",
+   "claimant": "93rd Mechanized Brigade video relayed by Yurii Butusov (Ukrainian milblogger)"
+  },
+  "BUT1219-100": {
+   "publisher": "Butusov Plus (Telegram, ButusovPlus)",
+   "title": "Two infantrymen of the 100th Separate Mechanized Brigade evacuated after more than 14 months on positions on the Kostiantynivka direction",
+   "date": "2026-12-19",
+   "url": "https://t.me/ButusovPlus/35630",
+   "claimant": "Ukrainian milblogger Yurii Butusov (Butusov Plus)"
+  },
   "ISW1202": {
    "publisher": "Institute for the Study of War (text)",
    "title": "Russian Offensive Campaign Assessment, December 2, 2026",
