@@ -1,6 +1,6 @@
 {
-"as_of": "2026-12-19",
-"newest_allowed": "2026-12-16",
+"as_of": "2026-12-20",
+"newest_allowed": "2026-12-17",
 "hold_hours": 72,
 "grid": {
 "lat_step": 0.05,
@@ -1527,6 +1527,54 @@
 }
 },
 {
+"id": "ru-yug",
+"sector": "kramatorsk",
+"sector_name": "Kramatorsk direction (Chasiv Yar)",
+"name": "Yug (South) Group of Forces",
+"short": "Yug",
+"side": "ru",
+"echelon": "group",
+"type": "combat",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-17",
+"map": {
+"anchor": [
+37.8,
+48.65
+],
+"precision": "axis",
+"area": "Kramatorsk direction (Chasiv Yar)",
+"basis": "mod1217-yug",
+"date": "2026-12-17",
+"pos": [
+38.25,
+48.57
+],
+"depth_km": 36.0,
+"shift_km": 0.0
+},
+"sightings": [
+{
+"date": "2026-12-17",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1217-YUG",
+"note": "Russian MoD claim (video post): drone pilots of the Yuzhnaya (South) Group of Forces struck a Ukrainian UAV command post and UGV near Kramatorsk."
+}
+],
+"sources": {
+"MOD1217-YUG": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "Yuzhnaya Group of Forces drone pilots in the vicinity of Kramatorsk",
+"date": "2026-12-17",
+"url": "https://t.me/mod_russia_en/31152"
+}
+}
+},
+{
 "id": "ru-121mrr",
 "sector": "kupiansk",
 "sector_name": "Kupiansk direction (Oskil, Borova)",
@@ -2211,7 +2259,7 @@
 "parent_name": "Zapad (West) Group of Forces",
 "status": "current",
 "grade": "C",
-"last_reported": "2026-11-22",
+"last_reported": "2026-12-17",
 "map": {
 "anchor": [
 38.1,
@@ -2219,8 +2267,8 @@
 ],
 "precision": "axis",
 "area": "Lyman direction",
-"basis": "tg-mod_ru-69233-ru-25a",
-"date": "2026-11-22",
+"basis": "mod1217-25a",
+"date": "2026-12-17",
 "pos": [
 38.47,
 49.38
@@ -2229,6 +2277,13 @@
 "shift_km": 17.7
 },
 "sightings": [
+{
+"date": "2026-12-17",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1217-25A",
+"note": "Russian MoD claim (video post): FPV-PVO air defence crews of the 25th Combined Arms Army (Zapad Group of Forces) operated in the Krasny Liman (Lyman) direction."
+},
 {
 "date": "2026-11-22",
 "group": "russia_official",
@@ -2245,6 +2300,12 @@
 }
 ],
 "sources": {
+"MOD1217-25A": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "FPV-PVO air defence crews of 25th CAA (Zapad Group) in Krasny Liman direction",
+"date": "2026-12-17",
+"url": "https://t.me/mod_russia_en/31148"
+},
 "TG-mod_russia-68506": {
 "publisher": "Russian Ministry of Defence (Telegram)",
 "title": "Кровью и потом",
@@ -2272,7 +2333,7 @@
 "parent_name": null,
 "status": "current",
 "grade": "C",
-"last_reported": "2026-12-16",
+"last_reported": "2026-12-17",
 "map": {
 "anchor": [
 38.1,
@@ -3626,11 +3687,11 @@
 "basis": "mz22-ru-110smrb",
 "date": "2026-11-22",
 "pos": [
-37.07,
-48.35
+37.18,
+48.32
 ],
-"depth_km": 6.0,
-"shift_km": 3.2
+"depth_km": 15.0,
+"shift_km": 12.0
 },
 "sightings": [
 {
@@ -3674,11 +3735,11 @@
 "basis": "mz22-ru-114smrb",
 "date": "2026-11-22",
 "pos": [
-37.18,
-48.32
+37.02,
+48.31
 ],
-"depth_km": 15.0,
-"shift_km": 12.0
+"depth_km": 4.5,
+"shift_km": 5.6
 },
 "sightings": [
 {
@@ -3722,11 +3783,11 @@
 "basis": "mz22-ru-132smrb",
 "date": "2026-11-22",
 "pos": [
-37.02,
-48.31
+37.12,
+48.28
 ],
-"depth_km": 4.5,
-"shift_km": 5.6
+"depth_km": 12.0,
+"shift_km": 11.1
 },
 "sightings": [
 {
@@ -3770,11 +3831,11 @@
 "basis": "tg-mod_ru-68145-ru-137asb",
 "date": "2026-10-12",
 "pos": [
-37.05,
-48.16
+36.91,
+48.14
 ],
-"depth_km": 12.0,
-"shift_km": 22.2
+"depth_km": 3.0,
+"shift_km": 25.9
 },
 "sightings": [
 {
@@ -3818,11 +3879,11 @@
 "basis": "isw1208-1437",
 "date": "2026-12-08",
 "pos": [
-36.95,
-48.14
+37.05,
+48.12
 ],
-"depth_km": 6.0,
-"shift_km": 26.1
+"depth_km": 13.5,
+"shift_km": 27.7
 },
 "sightings": [
 {
@@ -3866,11 +3927,11 @@
 "basis": "mz22-ru-14ab",
 "date": "2026-11-22",
 "pos": [
-37.12,
-48.28
+37.05,
+48.4
 ],
-"depth_km": 12.0,
-"shift_km": 11.1
+"depth_km": 3.0,
+"shift_km": 4.7
 },
 "sightings": [
 {
@@ -3914,11 +3975,11 @@
 "basis": "mz22-ru-15smrb",
 "date": "2026-11-22",
 "pos": [
-37.05,
-48.4
+37.17,
+48.37
 ],
-"depth_km": 3.0,
-"shift_km": 4.7
+"depth_km": 12.0,
+"shift_km": 10.5
 },
 "sightings": [
 {
@@ -4010,11 +4071,11 @@
 "basis": "mz22-ru-1smrb",
 "date": "2026-11-22",
 "pos": [
-37.17,
-48.37
+37.0,
+48.27
 ],
-"depth_km": 12.0,
-"shift_km": 10.5
+"depth_km": 4.5,
+"shift_km": 10.2
 },
 "sightings": [
 {
@@ -4058,11 +4119,11 @@
 "basis": "mz22-ru-228mrr",
 "date": "2026-11-22",
 "pos": [
-37.06,
-48.11
+37.05,
+48.08
 ],
 "depth_km": 15.0,
-"shift_km": 27.7
+"shift_km": 31.0
 },
 "sightings": [
 {
@@ -4202,11 +4263,11 @@
 "basis": "mz22-ru-30smrb",
 "date": "2026-11-22",
 "pos": [
-37.0,
-48.27
+37.11,
+48.24
 ],
-"depth_km": 4.5,
-"shift_km": 10.2
+"depth_km": 13.5,
+"shift_km": 14.5
 },
 "sightings": [
 {
@@ -4263,11 +4324,11 @@
 "basis": "mz22-ru-35smrb",
 "date": "2026-11-22",
 "pos": [
-37.11,
-48.24
+36.98,
+48.22
 ],
-"depth_km": 13.5,
-"shift_km": 14.5
+"depth_km": 4.5,
+"shift_km": 15.9
 },
 "sightings": [
 {
@@ -4311,11 +4372,11 @@
 "basis": "mz22-ru-385ab",
 "date": "2026-11-22",
 "pos": [
-36.98,
-48.22
+37.09,
+48.2
 ],
-"depth_km": 4.5,
-"shift_km": 15.9
+"depth_km": 13.5,
+"shift_km": 18.2
 },
 "sightings": [
 {
@@ -4332,6 +4393,54 @@
 "title": "News from the fronts. 11/22/2026 (Dobropillia direction)",
 "date": "2026-11-22",
 "url": "https://tverezo.net/news-from-the-fronts-11-22-2026/"
+}
+}
+},
+{
+"id": "ru-3sof",
+"sector": "pokrovsk",
+"sector_name": "Pokrovsk direction (incl. Dobropillia)",
+"name": "3rd Separate Special Purpose (Spetsnaz) Brigade (GRU)",
+"short": "3 SSPB",
+"side": "ru",
+"echelon": "brigade",
+"type": "sof",
+"parent": "ru-tsentr",
+"parent_name": "Tsentr (Center) Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-17",
+"map": {
+"anchor": [
+36.975,
+48.35
+],
+"precision": "axis",
+"area": "Pokrovsk direction (incl. Dobropillia)",
+"basis": "mod1217-3sof",
+"date": "2026-12-17",
+"pos": [
+37.07,
+48.35
+],
+"depth_km": 6.0,
+"shift_km": 3.2
+},
+"sightings": [
+{
+"date": "2026-12-17",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1217-3SOF",
+"note": "Russian MoD claim (video post): counter-UAV teams of the 3rd Separate Special Forces Brigade (Tsentr Group) downed Ukrainian heavy hexacopters in Dnipropetrovsk region border area; direction assigned as Pokrovsk/Tsentr sector."
+}
+],
+"sources": {
+"MOD1217-3SOF": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "Tsentr Group 3rd Separate Special Forces Brigade counter-UAV teams in Dnepropetrovsk region",
+"date": "2026-12-17",
+"url": "https://t.me/mod_russia_en/31151"
 }
 }
 },
@@ -4503,11 +4612,11 @@
 "basis": "mz22-ru-55smrb",
 "date": "2026-11-22",
 "pos": [
-37.09,
-48.2
+37.17,
+48.42
 ],
-"depth_km": 13.5,
-"shift_km": 18.2
+"depth_km": 6.0,
+"shift_km": 12.4
 },
 "sightings": [
 {
@@ -4647,11 +4756,11 @@
 "basis": "mz22-ru-5smrb",
 "date": "2026-11-22",
 "pos": [
-37.17,
-48.42
+36.95,
+48.18
 ],
-"depth_km": 6.0,
-"shift_km": 12.4
+"depth_km": 4.5,
+"shift_km": 20.8
 },
 "sightings": [
 {
@@ -4791,11 +4900,11 @@
 "basis": "mz22-ru-9smrb",
 "date": "2026-11-22",
 "pos": [
-36.95,
-48.18
+37.05,
+48.16
 ],
-"depth_km": 4.5,
-"shift_km": 20.8
+"depth_km": 12.0,
+"shift_km": 22.2
 },
 "sightings": [
 {
@@ -4828,7 +4937,7 @@
 "parent_name": null,
 "status": "current",
 "grade": "C",
-"last_reported": "2026-12-08",
+"last_reported": "2026-12-17",
 "map": {
 "anchor": [
 36.9,
@@ -5918,106 +6027,6 @@
 }
 },
 {
-"id": "ua-7rrc",
-"sector": "huliaipole",
-"sector_name": "Huliaipole direction",
-"name": "7th Rapid Reaction Corps (Air Assault Forces)",
-"short": "7 Corps",
-"side": "ua",
-"echelon": "corps",
-"type": "airassault",
-"parent": "ua-south-grp",
-"parent_name": "\"South\" Group of Forces",
-"status": "current",
-"grade": "C",
-"last_reported": "2026-12-08",
-"map": {
-"anchor": [
-36.225,
-47.75
-],
-"precision": "axis",
-"area": "Huliaipole direction",
-"basis": "riam1206-7",
-"date": "2026-12-06",
-"pos": [
-36.42,
-47.88
-],
-"depth_km": 22.0,
-"shift_km": 0.0
-},
-"sightings": [
-{
-"date": "2026-12-06",
-"group": "ukraine_official",
-"grade": "C",
-"source": "RIAM1206",
-"note": "Zaporizhzhia city awards troops of ten brigades and regiments that hold the Huliaipole direction under the command of the 7th Air Assault Corps (units not named)."
-},
-{
-"date": "2026-12-03",
-"group": "ukraine_official",
-"grade": "C",
-"source": "ISW1203",
-"note": "ISW: 7th Rapid Reaction Corps spokesperson Col. Volodymyr Polevyi on Russian losses in a recent mechanized assault in the Hulyaipole direction."
-},
-{
-"date": "2026-11-12",
-"group": "ukraine_official",
-"grade": "C",
-"source": "ISW1112",
-"note": "ISW: the Ukrainian 7th Corps reported striking a Russian drone launch site in occupied Huliaipole."
-},
-{
-"date": "2026-11-10",
-"group": "ukraine_official",
-"grade": "C",
-"source": "UP1110",
-"note": "Corps commander Lasiichuk: the corps HQ has been on the Huliaipole direction for several months, commanding brigades that are not its own."
-},
-{
-"date": "2026-09-26",
-"group": "ukraine_official",
-"grade": "C",
-"source": "MIL0926",
-"note": "The 7th Rapid Reaction Corps of the Air Assault Forces began operating on the Huliaipole direction."
-}
-],
-"sources": {
-"ISW1112": {
-"publisher": "Institute for the Study of War (text)",
-"title": "Russian Offensive Campaign Assessment, November 12, 2026",
-"date": "2026-11-12",
-"url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-november-12-2026/"
-},
-"ISW1203": {
-"publisher": "Institute for the Study of War (text)",
-"title": "Russian Offensive Campaign Assessment, December 3, 2026",
-"date": "2026-12-03",
-"url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-3-2026/"
-},
-"MIL0926": {
-"publisher": "Militarnyi",
-"title": "The 7th Corps of the Air Assault Forces has entered the Huliaipole direction",
-"date": "2026-09-26",
-"url": "https://militarnyi.com/uk/news/7-j-korpus-dshv-zajshov-na-gulyajpilskyj-napryamok/"
-},
-"RIAM1206": {
-"publisher": "RIA-Pivden",
-"title": "Zaporizhzhia honours troops of ten brigades and regiments holding the Huliaipole direction",
-"date": "2026-12-06",
-"url": "https://ria-m.tv/ua/news/419973/u-zaporijji-nagorodili-viyskovih-desyati-brigad-i-polkiv-yaki-trimayut-oboronu-na-gulyaypilskomu-napryamku.html"
-},
-"UP1110": {
-"publisher": "Ukrainska Pravda",
-"title": "Interview: 7th Air Assault Corps commander Yevhen Lasiichuk",
-"date": "2026-11-10",
-"url": "https://www.pravda.com.ua/articles/2026/11/10/8061990/"
-}
-}
-},
-{
 "id": "ua-82odshbr",
 "sector": "huliaipole",
 "sector_name": "Huliaipole direction",
@@ -6150,11 +6159,11 @@
 "basis": "but1219-100mb",
 "date": "2026-12-16",
 "pos": [
-37.54,
-48.51
+37.5,
+48.62
 ],
-"depth_km": 3.0,
-"shift_km": 0.0
+"depth_km": 15.0,
+"shift_km": 12.5
 },
 "sightings": [
 {
@@ -6171,6 +6180,54 @@
 "title": "Two infantrymen of the 100th Separate Mechanized Brigade evacuated after more than 14 months on positions on the Kostiantynivka direction",
 "date": "2026-12-19",
 "url": "https://t.me/ButusovPlus/35630"
+}
+}
+},
+{
+"id": "ua-109tdf",
+"sector": "kostiantynivka",
+"sector_name": "Kostiantynivka direction (Toretsk)",
+"name": "109th Separate Territorial Defense Brigade",
+"short": "109 TDF",
+"side": "ua",
+"echelon": "brigade",
+"type": "inf",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-17",
+"map": {
+"anchor": [
+37.575,
+48.5
+],
+"precision": "axis",
+"area": "Kostiantynivka direction (Toretsk)",
+"basis": "but1217-109tdf",
+"date": "2026-12-17",
+"pos": [
+37.54,
+48.51
+],
+"depth_km": 3.0,
+"shift_km": 0.0
+},
+"sightings": [
+{
+"date": "2026-12-17",
+"group": "ukraine_milblogger",
+"grade": "C",
+"source": "BUT1217-93",
+"note": "Butusov relays 93rd Brigade video naming the adjacent 109th Territorial Defense Brigade on the Kostiantynivka direction."
+}
+],
+"sources": {
+"BUT1217-93": {
+"publisher": "Butusov Plus (Telegram, ButusovPlus)",
+"title": "93rd OMBr 'Alter Ego' battalion rescues wounded including 109th TDF Brigade soldier on Kostiantynivka direction",
+"date": "2026-12-17",
+"url": "https://t.me/ButusovPlus/35601"
 }
 }
 },
@@ -6198,11 +6255,11 @@
 "basis": "gs42921-36nib",
 "date": "2026-11-16",
 "pos": [
-37.51,
+37.63,
 48.62
 ],
-"depth_km": 13.5,
-"shift_km": 9.4
+"depth_km": 3.0,
+"shift_km": 7.0
 },
 "sightings": [
 {
@@ -6235,7 +6292,7 @@
 "parent_name": null,
 "status": "current",
 "grade": "C",
-"last_reported": "2026-12-16",
+"last_reported": "2026-12-17",
 "map": {
 "anchor": [
 37.575,
@@ -6243,8 +6300,8 @@
 ],
 "precision": "axis",
 "area": "Kostiantynivka direction (Toretsk)",
-"basis": "but1216-93mb",
-"date": "2026-12-16",
+"basis": "but1217-93mb",
+"date": "2026-12-17",
 "pos": [
 37.52,
 48.57
@@ -6253,6 +6310,13 @@
 "shift_km": 6.8
 },
 "sightings": [
+{
+"date": "2026-12-17",
+"group": "ukraine_milblogger",
+"grade": "C",
+"source": "BUT1217-93",
+"note": "Butusov relays 93rd Separate Mechanized Brigade video: its 'Alter Ego' battalion evacuated three wounded soldiers on the Kostiantynivka direction using ground robots."
+},
 {
 "date": "2026-12-16",
 "group": "ukraine_milblogger",
@@ -6274,6 +6338,12 @@
 "title": "93rd Brigade 'Alter Ego' battalion evacuates civilians from Druzhkivka",
 "date": "2026-12-16",
 "url": "https://t.me/ButusovPlus/35559"
+},
+"BUT1217-93": {
+"publisher": "Butusov Plus (Telegram, ButusovPlus)",
+"title": "93rd OMBr 'Alter Ego' battalion rescues wounded including 109th TDF Brigade soldier on Kostiantynivka direction",
+"date": "2026-12-17",
+"url": "https://t.me/ButusovPlus/35601"
 },
 "TG-GeneralStaffZSU-42921": {
 "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
@@ -6765,11 +6835,11 @@
 "basis": "gs42921-142mb",
 "date": "2026-11-16",
 "pos": [
-36.76,
-48.01
+36.78,
+48.06
 ],
 "depth_km": 3.0,
-"shift_km": 12.4
+"shift_km": 18.1
 },
 "sightings": [
 {
@@ -6813,11 +6883,11 @@
 "basis": "gs42982-31ombr",
 "date": "2026-11-23",
 "pos": [
-36.58,
-47.96
+36.76,
+48.01
 ],
-"depth_km": 15.0,
-"shift_km": 13.0
+"depth_km": 3.0,
+"shift_km": 12.4
 },
 "sightings": [
 {
@@ -6861,11 +6931,11 @@
 "basis": "gs42852-37nib",
 "date": "2026-11-09",
 "pos": [
-36.65,
-48.06
+36.64,
+48.09
 ],
-"depth_km": 12.0,
-"shift_km": 18.7
+"depth_km": 13.5,
+"shift_km": 22.1
 },
 "sightings": [
 {
@@ -6909,11 +6979,11 @@
 "basis": "but1211-42mb",
 "date": "2026-12-11",
 "pos": [
-36.59,
-47.91
+36.72,
+47.95
 ],
-"depth_km": 13.5,
-"shift_km": 10.5
+"depth_km": 4.5,
+"shift_km": 5.6
 },
 "sightings": [
 {
@@ -7008,6 +7078,54 @@
 }
 },
 {
+"id": "ua-7rrc",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "7th Rapid Reaction Corps (Air Assault Forces)",
+"short": "7 Corps",
+"side": "ua",
+"echelon": "corps",
+"type": "airassault",
+"parent": "ua-south-grp",
+"parent_name": "\"South\" Group of Forces",
+"status": "current",
+"grade": "B",
+"last_reported": "2026-12-17",
+"map": {
+"anchor": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "isw1217-7rrc",
+"date": "2026-12-17",
+"pos": [
+36.48,
+47.93
+],
+"depth_km": 22.0,
+"shift_km": 0.0
+},
+"sightings": [
+{
+"date": "2026-12-17",
+"group": "ukraine_official",
+"grade": "B",
+"source": "ISW1217-7RRC",
+"note": "ISW (Dec 17) cites video published by Ukraine's 7th Airborne Assault / Rapid Reaction Corps commander refuting Russian claims that Russian forces seized Tersyanka southwest of Oleksandrivka."
+}
+],
+"sources": {
+"ISW1217-7RRC": {
+"publisher": "Institute for the Study of War (text)",
+"title": "Russian Offensive Campaign Assessment, December 17, 2026 (7th Airborne Assault Corps refutes Tersyanka claim)",
+"date": "2026-12-17",
+"url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-17-2026/"
+}
+}
+},
+{
 "id": "ua-80aab",
 "sector": "oleksandrivka",
 "sector_name": "Oleksandrivka direction (Velyka Novosilka)",
@@ -7031,11 +7149,11 @@
 "basis": "gs42982-80aab",
 "date": "2026-11-23",
 "pos": [
-36.59,
-48.01
+36.62,
+48.03
 ],
-"depth_km": 15.0,
-"shift_km": 16.0
+"depth_km": 13.5,
+"shift_km": 16.5
 },
 "sightings": [
 {
@@ -7079,11 +7197,11 @@
 "basis": "tg-mod_ru-69125-ua-80tr",
 "date": "2026-11-18",
 "pos": [
-36.78,
-48.06
+36.48,
+47.86
 ],
-"depth_km": 3.0,
-"shift_km": 18.1
+"depth_km": 6.0,
+"shift_km": 19.1
 },
 "sightings": [
 {
@@ -7127,11 +7245,11 @@
 "basis": "gs43111-95aab",
 "date": "2026-12-07",
 "pos": [
-36.72,
-47.95
+36.59,
+47.98
 ],
-"depth_km": 4.5,
-"shift_km": 5.6
+"depth_km": 15.0,
+"shift_km": 13.7
 },
 "sightings": [
 {

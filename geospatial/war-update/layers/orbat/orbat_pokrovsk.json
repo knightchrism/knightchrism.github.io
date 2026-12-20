@@ -1,9 +1,9 @@
 {
  "id": "pokrovsk",
  "name": "Pokrovsk direction (incl. Dobropillia)",
- "as_of": "2026-12-19",
- "newest_allowed": "2026-12-16",
- "newest_shown": "2026-12-08",
+ "as_of": "2026-12-20",
+ "newest_allowed": "2026-12-17",
+ "newest_shown": "2026-12-17",
  "ua_direction": "ua-pokrovsk",
  "sector_ids": [
   "ru-tsentr",
@@ -57,11 +57,11 @@
     "basis": "mz22-ru-110smrb",
     "date": "2026-11-22",
     "pos": [
-     37.07,
-     48.35
+     37.18,
+     48.32
     ],
-    "depth_km": 6.0,
-    "shift_km": 3.2
+    "depth_km": 15.0,
+    "shift_km": 12.0
    },
    "last_reported": "2026-11-22",
    "status": "current",
@@ -105,11 +105,11 @@
     "basis": "mz22-ru-114smrb",
     "date": "2026-11-22",
     "pos": [
-     37.18,
-     48.32
+     37.02,
+     48.31
     ],
-    "depth_km": 15.0,
-    "shift_km": 12.0
+    "depth_km": 4.5,
+    "shift_km": 5.6
    },
    "last_reported": "2026-11-22",
    "status": "current",
@@ -194,11 +194,11 @@
     "basis": "mz22-ru-132smrb",
     "date": "2026-11-22",
     "pos": [
-     37.02,
-     48.31
+     37.12,
+     48.28
     ],
-    "depth_km": 4.5,
-    "shift_km": 5.6
+    "depth_km": 12.0,
+    "shift_km": 11.1
    },
    "last_reported": "2026-11-22",
    "status": "current",
@@ -240,11 +240,11 @@
     "basis": "tg-mod_ru-68145-ru-137asb",
     "date": "2026-10-12",
     "pos": [
-     37.05,
-     48.16
+     36.91,
+     48.14
     ],
-    "depth_km": 12.0,
-    "shift_km": 22.2
+    "depth_km": 3.0,
+    "shift_km": 25.9
    },
    "last_reported": "2026-10-12",
    "status": "likely",
@@ -288,11 +288,11 @@
     "basis": "isw1208-1437",
     "date": "2026-12-08",
     "pos": [
-     36.95,
-     48.14
+     37.05,
+     48.12
     ],
-    "depth_km": 6.0,
-    "shift_km": 26.1
+    "depth_km": 13.5,
+    "shift_km": 27.7
    },
    "last_reported": "2026-12-08",
    "status": "current",
@@ -336,11 +336,11 @@
     "basis": "mz22-ru-14ab",
     "date": "2026-11-22",
     "pos": [
-     37.12,
-     48.28
+     37.05,
+     48.4
     ],
-    "depth_km": 12.0,
-    "shift_km": 11.1
+    "depth_km": 3.0,
+    "shift_km": 4.7
    },
    "last_reported": "2026-11-22",
    "status": "current",
@@ -386,11 +386,11 @@
     "basis": "mz22-ru-15smrb",
     "date": "2026-11-22",
     "pos": [
-     37.05,
-     48.4
+     37.17,
+     48.37
     ],
-    "depth_km": 3.0,
-    "shift_km": 4.7
+    "depth_km": 12.0,
+    "shift_km": 10.5
    },
    "last_reported": "2026-12-08",
    "status": "current",
@@ -491,11 +491,11 @@
     "basis": "mz22-ru-1smrb",
     "date": "2026-11-22",
     "pos": [
-     37.17,
-     48.37
+     37.0,
+     48.27
     ],
-    "depth_km": 12.0,
-    "shift_km": 10.5
+    "depth_km": 4.5,
+    "shift_km": 10.2
    },
    "last_reported": "2026-11-22",
    "status": "current",
@@ -539,11 +539,11 @@
     "basis": "mz22-ru-228mrr",
     "date": "2026-11-22",
     "pos": [
-     37.06,
-     48.11
+     37.05,
+     48.08
     ],
     "depth_km": 15.0,
-    "shift_km": 27.7
+    "shift_km": 31.0
    },
    "last_reported": "2026-11-22",
    "status": "current",
@@ -750,11 +750,11 @@
     "basis": "mz22-ru-30smrb",
     "date": "2026-11-22",
     "pos": [
-     37.0,
-     48.27
+     37.11,
+     48.24
     ],
-    "depth_km": 4.5,
-    "shift_km": 10.2
+    "depth_km": 13.5,
+    "shift_km": 14.5
    },
    "last_reported": "2026-11-22",
    "status": "current",
@@ -799,11 +799,11 @@
     "basis": "mz22-ru-35smrb",
     "date": "2026-11-22",
     "pos": [
-     37.11,
-     48.24
+     36.98,
+     48.22
     ],
-    "depth_km": 13.5,
-    "shift_km": 14.5
+    "depth_km": 4.5,
+    "shift_km": 15.9
    },
    "last_reported": "2026-11-22",
    "status": "current",
@@ -847,17 +847,66 @@
     "basis": "mz22-ru-385ab",
     "date": "2026-11-22",
     "pos": [
-     36.98,
-     48.22
+     37.09,
+     48.2
     ],
-    "depth_km": 4.5,
-    "shift_km": 15.9
+    "depth_km": 13.5,
+    "shift_km": 18.2
    },
    "last_reported": "2026-11-22",
    "status": "current",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
+   ]
+  },
+  "ru-3sof": {
+   "id": "ru-3sof",
+   "name": "3rd Separate Special Purpose (Spetsnaz) Brigade (GRU)",
+   "short": "3 SSPB",
+   "side": "ru",
+   "echelon": "brigade",
+   "type": "sof",
+   "aliases": [
+    "3rd Separate Special Forces Brigade",
+    "3rd Spetsnaz Brigade"
+   ],
+   "parent": "ru-tsentr",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mod1217-3sof",
+     "date": "2026-12-17",
+     "group": "russia_official",
+     "source": "MOD1217-3SOF",
+     "grade": "C",
+     "claimed_parent": "ru-tsentr",
+     "note": "Russian MoD claim (video post): counter-UAV teams of the 3rd Separate Special Forces Brigade (Tsentr Group) downed Ukrainian heavy hexacopters in Dnipropetrovsk region border area; direction assigned as Pokrovsk/Tsentr sector."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.975,
+     48.35
+    ],
+    "precision": "axis",
+    "area": "Pokrovsk direction (incl. Dobropillia)",
+    "basis": "mod1217-3sof",
+    "date": "2026-12-17",
+    "pos": [
+     37.07,
+     48.35
+    ],
+    "depth_km": 6.0,
+    "shift_km": 3.2
+   },
+   "last_reported": "2026-12-17",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
    ]
   },
   "ru-41caa": {
@@ -1131,11 +1180,11 @@
     "basis": "mz22-ru-55smrb",
     "date": "2026-11-22",
     "pos": [
-     37.09,
-     48.2
+     37.17,
+     48.42
     ],
-    "depth_km": 13.5,
-    "shift_km": 18.2
+    "depth_km": 6.0,
+    "shift_km": 12.4
    },
    "last_reported": "2026-11-22",
    "status": "current",
@@ -1273,11 +1322,11 @@
     "basis": "mz22-ru-5smrb",
     "date": "2026-11-22",
     "pos": [
-     37.17,
-     48.42
+     36.95,
+     48.18
     ],
-    "depth_km": 6.0,
-    "shift_km": 12.4
+    "depth_km": 4.5,
+    "shift_km": 20.8
    },
    "last_reported": "2026-11-22",
    "status": "current",
@@ -1543,11 +1592,11 @@
     "basis": "mz22-ru-9smrb",
     "date": "2026-11-22",
     "pos": [
-     36.95,
-     48.18
+     37.05,
+     48.16
     ],
-    "depth_km": 4.5,
-    "shift_km": 20.8
+    "depth_km": 12.0,
+    "shift_km": 22.2
    },
    "last_reported": "2026-11-22",
    "status": "current",
@@ -1604,6 +1653,7 @@
     "ru-51caa",
     "ru-90td",
     "ru-137asb",
+    "ru-3sof",
     "ru-61nib",
     "ru-177nir"
    ],
@@ -1624,7 +1674,7 @@
     "depth_km": 36.0,
     "shift_km": 5.0
    },
-   "last_reported": "2026-12-08",
+   "last_reported": "2026-12-17",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -2213,18 +2263,18 @@
  ],
  "counts_by_group": {
   "independent": 1,
-  "russia_official": 9,
+  "russia_official": 10,
   "ukraine_milblogger": 24,
   "ukraine_official": 12
  },
  "counts_by_side": {
-  "ru": 32,
+  "ru": 33,
   "ua": 14
  },
  "counts_by_family": {
   "ru": {
    "independent": 1,
-   "ru_official": 9,
+   "ru_official": 10,
    "ua_milblogger_osint": 22
   },
   "ua": {
@@ -2233,7 +2283,7 @@
   }
  },
  "held": {
-  "ru": 2
+  "ru": 1
  },
  "gaps": [
   "Ukrainian brigades of the 1st NGU Corps beyond the 12th (e.g. National Guard units the 1st OShP commander says held the defence) are not named in the sources opened.",
@@ -2264,6 +2314,13 @@
    "date": "2026-12-08",
    "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-8-2026/",
    "claimant": "ISW relaying the Russian MoD"
+  },
+  "MOD1217-3SOF": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "Tsentr Group 3rd Separate Special Forces Brigade counter-UAV teams in Dnepropetrovsk region",
+   "date": "2026-12-17",
+   "url": "https://t.me/mod_russia_en/31151",
+   "claimant": "Russian MoD (claim)"
   },
   "MZ1122": {
    "publisher": "Tverezo (Kostiantyn Mashovets)",

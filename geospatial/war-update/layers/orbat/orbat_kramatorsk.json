@@ -1,9 +1,9 @@
 {
  "id": "kramatorsk",
  "name": "Kramatorsk direction (Chasiv Yar)",
- "as_of": "2026-12-19",
- "newest_allowed": "2026-12-16",
- "newest_shown": "2026-12-14",
+ "as_of": "2026-12-20",
+ "newest_allowed": "2026-12-17",
+ "newest_shown": "2026-12-17",
  "ua_direction": "ua-kramatorsk",
  "sector_ids": [
   "ru-yug",
@@ -518,15 +518,44 @@
     "Yug"
    ],
    "parent": null,
-   "direct": false,
-   "sightings": [],
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mod1217-yug",
+     "date": "2026-12-17",
+     "group": "russia_official",
+     "source": "MOD1217-YUG",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim (video post): drone pilots of the Yuzhnaya (South) Group of Forces struck a Ukrainian UAV command post and UGV near Kramatorsk."
+    }
+   ],
    "children": [
     "ru-3a"
    ],
-   "last_reported": "2026-11-05",
-   "status": "likely",
-   "grade": null,
-   "groups": []
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     37.8,
+     48.65
+    ],
+    "precision": "axis",
+    "area": "Kramatorsk direction (Chasiv Yar)",
+    "basis": "mod1217-yug",
+    "date": "2026-12-17",
+    "pos": [
+     38.25,
+     48.57
+    ],
+    "depth_km": 36.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-17",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
   },
   "ua-93mb": {
    "id": "ua-93mb",
@@ -571,17 +600,17 @@
  ],
  "counts_by_group": {
   "russia_milblogger": 2,
-  "russia_official": 3,
+  "russia_official": 4,
   "ukraine_milblogger": 7
  },
  "counts_by_side": {
-  "ru": 11,
+  "ru": 12,
   "ua": 1
  },
  "counts_by_family": {
   "ru": {
    "ru_milblogger": 2,
-   "ru_official": 3,
+   "ru_official": 4,
    "ua_milblogger_osint": 6
   },
   "ua": {
@@ -589,7 +618,8 @@
   }
  },
  "held": {
-  "ru": 1
+  "ua": 1,
+  "ru": 2
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
@@ -609,6 +639,13 @@
    "date": "2026-12-14",
    "url": "https://t.me/dva_majors/103427",
    "claimant": "A Russian milblogger (Two Majors)"
+  },
+  "MOD1217-YUG": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "Yuzhnaya Group of Forces drone pilots in the vicinity of Kramatorsk",
+   "date": "2026-12-17",
+   "url": "https://t.me/mod_russia_en/31152",
+   "claimant": "Russian MoD (claim)"
   },
   "MZ1107": {
    "publisher": "Tverezo (Kostiantyn Mashovets)",

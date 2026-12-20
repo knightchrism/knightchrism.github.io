@@ -1,8 +1,8 @@
 {
  "id": "huliaipole",
  "name": "Huliaipole direction",
- "as_of": "2026-12-19",
- "newest_allowed": "2026-12-16",
+ "as_of": "2026-12-20",
+ "newest_allowed": "2026-12-17",
  "newest_shown": "2026-12-14",
  "ua_direction": "ua-huliaipole",
  "sector_ids": [
@@ -1598,22 +1598,6 @@
     "ua-225osp"
    ],
    "unlocated": [],
-   "map": {
-    "anchor": [
-     36.225,
-     47.75
-    ],
-    "precision": "axis",
-    "area": "Huliaipole direction",
-    "basis": "riam1206-7",
-    "date": "2026-12-06",
-    "pos": [
-     36.42,
-     47.88
-    ],
-    "depth_km": 22.0,
-    "shift_km": 0.0
-   },
    "last_reported": "2026-12-08",
    "status": "current",
    "grade": "C",

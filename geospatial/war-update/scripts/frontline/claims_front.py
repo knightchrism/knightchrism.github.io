@@ -81,6 +81,7 @@ SOURCES = {
  "KI18": dict(publisher="Kyiv Independent (quoting National Guard Commander Pivnenko)", title="Dobropillia cleared of Russian troops despite being outnumbered 4 to 1, Ukraine says", date="2026-12-18", url="https://kyivindependent.com/ukraine-war-latest-dobropillia-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukraine-says/", claimant="Ukrainian National Guard", kind="official_statement"),
  "G15": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Operational update as of 22:00 on 19 December 2026 (85 clashes)", date="2026-12-19", url="https://t.me/GeneralStaffZSU/43237", claimant="Ukrainian General Staff", kind="official_statement"),
  "D8": dict(publisher="DeepStateUA (Telegram, text post only; map not used)", title="Map updated: enemy advanced near Dobropillia", date="2026-12-19", url="https://t.me/DeepStateUA/24277", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="osint_text"),
+ "R5": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="Sever Group units took control of Berezhnoye, Kharkov region", date="2026-12-20", url="https://t.me/mod_russia_en/31286", claimant="Russian MoD (claim)", kind="official_statement"),
 }
 # Detailed sectors: inside these circles the grid is finer (250 m, sigma 0.75 km) and segments are flagged detail=<name>.
 DETAIL = [
@@ -113,6 +114,7 @@ CLAIMS = [
  ("Vovchansk", "Kharkivska", "Vovchansk", CT, "A", ["I6"], "2026-12-06", "Ukraine keeps positions in eastern and parts of western Vovchansk and south/south-west of it while Russian infiltration continues (ISW)."),
  ("Volokhivka", "Kharkivska", "Vovchansk", UA, "C", ["G3", "I27"], "2026-12-04", "General Staff: attacks 'toward' Volokhivka. Russian flag-raising claim (Nov 26-27) unconfirmed."),
  ("Mala Vovcha", "Kharkivska", "Vovchansk", CT, "C", ["G15", "G3", "G4", "I27"], "2026-12-19", "General Staff says (Dec 19, 22:00) Russian forces tried to advance near Mala Vovcha on the Southern Slobozhanskyi direction (fighting at the village; was Ukrainian-held with attacks 'toward' it on Dec 4)."),
+ ("Berezhne", "Kharkivska", (37.0696, 50.1100), CT, "D", ["R5"], "2026-12-20", "The Russian MoD claims (Dec 20) that units of its Sever grouping 'took control over' Berezhnoye (Berezhne) in Kharkiv region; a lone capture claim, not confirmed by Ukraine, so logged as contested. New place."),
  ("Varvarivka", "Kharkivska", "Vovchansk", UA, "B", ["I6", "I27"], "2026-12-06", "ISW: Ukrainian forces maintain positions near Varvarivka (north-east of Kharkiv City)."),
  ("Komisarove", "Kharkivska", "Velykyi Burluk", UA, "C", ["I20", "G3", "I5"], "2026-12-05", "Reported retaken in Operation Bear Trap (475th Assault Regiment, Nov 20); General Staff: attacks 'toward' it (Dec 4); Mashovets: Ukrainian clearing operations."),
  ("Shyroke", "Kharkivska", "Velykyi Burluk", UA, "C", ["I20", "I5"], "2026-12-05", "Reported retaken in Operation Bear Trap; Ukrainian clearing operations reported (Mashovets, Dec 5)."),

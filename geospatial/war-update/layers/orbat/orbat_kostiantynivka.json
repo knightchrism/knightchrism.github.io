@@ -1,9 +1,9 @@
 {
  "id": "kostiantynivka",
  "name": "Kostiantynivka direction (Toretsk)",
- "as_of": "2026-12-19",
- "newest_allowed": "2026-12-16",
- "newest_shown": "2026-12-16",
+ "as_of": "2026-12-20",
+ "newest_allowed": "2026-12-17",
+ "newest_shown": "2026-12-17",
  "ua_direction": "ua-kostiantynivka",
  "sector_ids": [
   "ru-yug",
@@ -16,8 +16,9 @@
    "ru-dnepr"
   ],
   "ua": [
-   "ua-100mb",
    "ua-93mb",
+   "ua-109tdf",
+   "ua-100mb",
    "ua-36nib"
   ]
  },
@@ -364,13 +365,62 @@
     "basis": "but1219-100mb",
     "date": "2026-12-16",
     "pos": [
+     37.5,
+     48.62
+    ],
+    "depth_km": 15.0,
+    "shift_km": 12.5
+   },
+   "last_reported": "2026-12-16",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  "ua-109tdf": {
+   "id": "ua-109tdf",
+   "name": "109th Separate Territorial Defense Brigade",
+   "short": "109 TDF",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "inf",
+   "aliases": [
+    "109th TDF Brigade",
+    "109-a bryhada TrO"
+   ],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "but1217-109tdf",
+     "date": "2026-12-17",
+     "group": "ukraine_milblogger",
+     "source": "BUT1217-93",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Butusov relays 93rd Brigade video naming the adjacent 109th Territorial Defense Brigade on the Kostiantynivka direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     37.575,
+     48.5
+    ],
+    "precision": "axis",
+    "area": "Kostiantynivka direction (Toretsk)",
+    "basis": "but1217-109tdf",
+    "date": "2026-12-17",
+    "pos": [
      37.54,
      48.51
     ],
     "depth_km": 3.0,
     "shift_km": 0.0
    },
-   "last_reported": "2026-12-16",
+   "last_reported": "2026-12-17",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -410,11 +460,11 @@
     "basis": "gs42921-36nib",
     "date": "2026-11-16",
     "pos": [
-     37.51,
+     37.63,
      48.62
     ],
-    "depth_km": 13.5,
-    "shift_km": 9.4
+    "depth_km": 3.0,
+    "shift_km": 7.0
    },
    "last_reported": "2026-11-16",
    "status": "likely",
@@ -434,6 +484,15 @@
    "parent": null,
    "direct": true,
    "sightings": [
+    {
+     "id": "but1217-93mb",
+     "date": "2026-12-17",
+     "group": "ukraine_milblogger",
+     "source": "BUT1217-93",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Butusov relays 93rd Separate Mechanized Brigade video: its 'Alter Ego' battalion evacuated three wounded soldiers on the Kostiantynivka direction using ground robots."
+    },
     {
      "id": "but1216-93mb",
      "date": "2026-12-16",
@@ -462,8 +521,8 @@
     ],
     "precision": "axis",
     "area": "Kostiantynivka direction (Toretsk)",
-    "basis": "but1216-93mb",
-    "date": "2026-12-16",
+    "basis": "but1217-93mb",
+    "date": "2026-12-17",
     "pos": [
      37.52,
      48.57
@@ -471,7 +530,7 @@
     "depth_km": 9.0,
     "shift_km": 6.8
    },
-   "last_reported": "2026-12-16",
+   "last_reported": "2026-12-17",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -484,12 +543,12 @@
  "counts_by_group": {
   "russia_milblogger": 3,
   "russia_official": 2,
-  "ukraine_milblogger": 4,
+  "ukraine_milblogger": 6,
   "ukraine_official": 2
  },
  "counts_by_side": {
   "ru": 7,
-  "ua": 4
+  "ua": 6
  },
  "counts_by_family": {
   "ru": {
@@ -498,13 +557,11 @@
    "ua_milblogger_osint": 2
   },
   "ua": {
-   "ua_milblogger_osint": 2,
+   "ua_milblogger_osint": 4,
    "ua_official": 2
   }
  },
- "held": {
-  "ua": 2
- },
+ "held": {},
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
@@ -515,6 +572,13 @@
    "title": "93rd Brigade 'Alter Ego' battalion evacuates civilians from Druzhkivka",
    "date": "2026-12-16",
    "url": "https://t.me/ButusovPlus/35559",
+   "claimant": "93rd Mechanized Brigade video relayed by Yurii Butusov (Ukrainian milblogger)"
+  },
+  "BUT1217-93": {
+   "publisher": "Butusov Plus (Telegram, ButusovPlus)",
+   "title": "93rd OMBr 'Alter Ego' battalion rescues wounded including 109th TDF Brigade soldier on Kostiantynivka direction",
+   "date": "2026-12-17",
+   "url": "https://t.me/ButusovPlus/35601",
    "claimant": "93rd Mechanized Brigade video relayed by Yurii Butusov (Ukrainian milblogger)"
   },
   "BUT1219-100": {

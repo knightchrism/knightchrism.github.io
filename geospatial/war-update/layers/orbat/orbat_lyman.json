@@ -1,9 +1,9 @@
 {
  "id": "lyman",
  "name": "Lyman direction",
- "as_of": "2026-12-19",
- "newest_allowed": "2026-12-16",
- "newest_shown": "2026-12-16",
+ "as_of": "2026-12-20",
+ "newest_allowed": "2026-12-17",
+ "newest_shown": "2026-12-17",
  "ua_direction": "ua-lyman",
  "sector_ids": [
   "ru-zapad",
@@ -31,6 +31,15 @@
    "parent": "ru-zapad",
    "direct": true,
    "sightings": [
+    {
+     "id": "mod1217-25a",
+     "date": "2026-12-17",
+     "group": "russia_official",
+     "source": "MOD1217-25A",
+     "grade": "C",
+     "claimed_parent": "ru-zapad",
+     "note": "Russian MoD claim (video post): FPV-PVO air defence crews of the 25th Combined Arms Army (Zapad Group of Forces) operated in the Krasny Liman (Lyman) direction."
+    },
     {
      "id": "tg-mod_ru-69233-ru-25a",
      "date": "2026-11-22",
@@ -100,8 +109,8 @@
     ],
     "precision": "axis",
     "area": "Lyman direction",
-    "basis": "tg-mod_ru-69233-ru-25a",
-    "date": "2026-11-22",
+    "basis": "mod1217-25a",
+    "date": "2026-12-17",
     "pos": [
      38.47,
      49.38
@@ -109,7 +118,7 @@
     "depth_km": 30.0,
     "shift_km": 17.7
    },
-   "last_reported": "2026-11-22",
+   "last_reported": "2026-12-17",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -159,7 +168,7 @@
     "depth_km": 36.0,
     "shift_km": 0.0
    },
-   "last_reported": "2026-12-16",
+   "last_reported": "2026-12-17",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -317,26 +326,24 @@
  },
  "disagreements": [],
  "counts_by_group": {
-  "russia_official": 3,
+  "russia_official": 4,
   "ukraine_milblogger": 1,
   "ukraine_official": 3
  },
  "counts_by_side": {
-  "ru": 3,
+  "ru": 4,
   "ua": 4
  },
  "counts_by_family": {
   "ru": {
-   "ru_official": 3
+   "ru_official": 4
   },
   "ua": {
    "ua_milblogger_osint": 1,
    "ua_official": 3
   }
  },
- "held": {
-  "ru": 1
- },
+ "held": {},
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
@@ -347,6 +354,13 @@
    "title": "Double strike: Zapad Group FPV drones in Krasny Liman direction",
    "date": "2026-12-16",
    "url": "https://t.me/mod_russia_en/31137",
+   "claimant": "Russian MoD (claim)"
+  },
+  "MOD1217-25A": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "FPV-PVO air defence crews of 25th CAA (Zapad Group) in Krasny Liman direction",
+   "date": "2026-12-17",
+   "url": "https://t.me/mod_russia_en/31148",
    "claimant": "Russian MoD (claim)"
   },
   "TG-DeepStateUA-24046": {
