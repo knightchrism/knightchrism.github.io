@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T18:01:23-05:00",
+ "generated_at": "2026-12-20T18:12:09-05:00",
  "briefs": {
   "ukraine": {
    "headline": "Ukraine's General Staff says overnight strike made the Crimean Bridge's railway section unusable; Russian strikes kill five in Zaporizhzhia during the day and Moscow claims hits on bridges and ships",
@@ -1423,14 +1423,6 @@
    "source_groups": [
     "russia_official"
    ],
-   "media": [
-    {
-     "platform": "telegram",
-     "url": "https://t.me/mod_russia_en/31295",
-     "kind": "video",
-     "label": "Russian MoD (claim): video post saying Geran-4 Seeker drones struck three dry cargo ships in the Black Sea"
-    }
-   ],
    "elev_m": 0
   },
   {
@@ -1610,14 +1602,6 @@
     {
      "name": "Voenkor Kotenok (Telegram), Dec 20 2026",
      "url": "https://t.me/voenkorKotenok/79060"
-    }
-   ],
-   "media": [
-    {
-     "platform": "telegram",
-     "url": "https://t.me/milinfolive/185145",
-     "kind": "photo",
-     "label": "Military Informant (Russian milblogger claim): photo post saying a bridge at Bylbasivka west of Sloviansk stopped functioning"
     }
    ],
    "elev_m": 75
