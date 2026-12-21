@@ -43,7 +43,7 @@ image: /geospatial/war-update/analysis/kaliningrad-terrain/maps/01_overview.png
 </dl>
 <p class="ktactions"><a class="ktbtn" href="Kaliningrad_Terrain_Analysis_Brief.pdf" download>Download the brief (PDF)</a> <a class="ktlink" href="../">All analyses</a></p>
 <p class="ktnote"><b>How to read this brief.</b> Figures marked <b>(computed)</b> come from GeoKnight GIS processing of the open datasets listed in Section 6. Figures marked <b>[Sx]</b> come from the cited public source. Areas are measured in UTM 34N (EPSG:32634) on a 50 m grid.</p>
-<ul class="ktsteps" aria-label="On this page"><li><a href="#bottom-line">Bottom line</a></li><li><a href="#corridors">1. Corridors &amp; choke points</a></li><li><a href="#obstacles">2. Obstacles</a></li><li><a href="#visibility">3. Visibility &amp; concealment</a></li><li><a href="#key-terrain">4. Key terrain</a></li><li><a href="#seasonal">5. Seasonal shifts</a></li><li><a href="#sources">6. Open-source data &amp; methods</a></li></ul>
+<ul class="ktsteps" aria-label="On this page"><li><a href="#bottom-line">Bottom line</a></li><li><a href="#corridors">1. Corridors &amp; choke points</a></li><li><a href="#obstacles">2. Obstacles</a></li><li><a href="#visibility">3. Visibility &amp; concealment</a></li><li><a href="#key-terrain">4. Key terrain</a></li><li><a href="#seasonal">5. Weather &amp; seasonal effects</a></li><li><a href="#sources">6. Open-source data &amp; methods</a></li></ul>
 </div></section>
 <section class="band"><div class="wrap ktbody">
 <h2 id="bottom-line">Bottom-Line Assessment</h2>
@@ -52,7 +52,7 @@ image: /geospatial/war-update/analysis/kaliningrad-terrain/maps/01_overview.png
 <li><strong>Generalized mobility: GO 59.5% / SLOW-GO 37.9% / NO-GO 2.6%</strong> of oblast land (computed, analyst-defined rules). Below-sea-level polder land covers <strong>233 km²</strong>, mostly in the Neman delta and along the Curonian Lagoon.</li>
 <li><strong>Two great water lines divide the ground.</strong> The Pregolya–Deima line cuts the oblast west to east. The Neman (border river, ~100 km along the oblast, mean discharge 678 m³/s [S9]) has only <strong>2 major-road and 1 rail crossing</strong> in OSM, all at Sovetsk–Panemunė (computed).</li>
 <li><strong>Best-going corridor: A4, the eastern "Insterburg Gap" (Kybartai–Gusev–Chernyakhovsk).</strong> Its 10 km strip is 69.0% open with a median slope of 1.4% (computed), but west of Chernyakhovsk it must cross or follow the Pregolya repeatedly before reaching Kaliningrad. The Suwałki Gap, the land link between the oblast and Belarus, is <strong>65.4 km</strong> wide (computed).</li>
-<li><strong>Views are short despite open ground.</strong> From the four highest open vantage points modelled, a 2 m observer sees only <strong>2.3–16.9%</strong> of the land within 20 km (computed), because flat relief and 35% woodland mask the view. In the December 18, 2026 evening weather snapshot (10–11 PM ET), Kaliningrad airport reported drizzle, mist and a 500 ft ceiling, giving a <strong>High</strong> optical-concealment score (73/100).</li>
+<li><strong>Views are short despite open ground.</strong> From the four highest open vantage points modelled, a 2 m observer sees only <strong>2.3–16.9%</strong> of the land within 20 km (computed), because flat relief and 35% woodland mask the view. In the December 18, 2026 evening weather snapshot (10–11 PM ET), Kaliningrad airport reported drizzle, mist and a 500 ft ceiling, giving a <strong>High</strong> optical-concealment score (73/100). A fresh snapshot on Dec 20, 2026 (11:00 PM ET – 12:00 AM ET) was mild, dry and overcast with high bases, and all 7 stations scored <strong>Low</strong> (Section 5).</li>
 </ul>
 <h3 id="metrics">At-a-Glance Terrain Metrics</h3>
 <div class="tscroll"><table class="srctable">
@@ -127,6 +127,21 @@ image: /geospatial/war-update/analysis/kaliningrad-terrain/maps/01_overview.png
 <tr>
 <td>Optical-concealment snapshot, Dec 18, 2026 (10–11 PM ET)</td>
 <td>Kaliningrad (UMKK) 73 High · Gdańsk (EPGD) 90 High · Kaunas (EYKA) 48 Moderate · region mean index 40.9</td>
+<td>NOAA AWC METAR, MET Norway</td>
+</tr>
+<tr>
+<td>30-year climate, 1991–2020 (coast / inland)</td>
+<td>Annual mean 7.4 / 6.7 °C · Dec–Feb mean −2.3 / −4.1 °C · precipitation 734 / 698 mm per year · freeze–thaw days 79 / 85 per year · ice days 40 / 54 per year</td>
+<td>NASA POWER daily, computed</td>
+</tr>
+<tr>
+<td>Daylight at 54.71°N</td>
+<td>7 h 14 min at the Dec 21 solstice · 17 h 18 min at the Jun 21 solstice</td>
+<td>computed, NOAA solar equations</td>
+</tr>
+<tr>
+<td>Weather snapshot, Dec 20, 2026 (11:00 PM ET – 12:00 AM ET)</td>
+<td>All 7 METAR stations Low (scores 0–10) · visibility ≥9 km · ceilings ≥3,600 ft · region mean index 37.5</td>
 <td>NOAA AWC METAR, MET Norway</td>
 </tr>
 </tbody>
@@ -405,18 +420,408 @@ image: /geospatial/war-update/analysis/kaliningrad-terrain/maps/01_overview.png
 <figure class="ktfig"><a href="maps/01_overview.png" target="_blank" rel="noopener"><img src="maps/01_overview.png" width="1828" height="1208" loading="lazy" alt="Regional setting and key terrain of Kaliningrad Oblast and border approaches"></a><figcaption>Map 5. Regional setting and key terrain: Kaliningrad Oblast, its border approaches and the Suwałki Gap. Select the map to open it full size.</figcaption></figure>
 
 <hr />
-<h2 id="seasonal">5. Environmental &amp; Seasonal Shifts</h2>
+<h2 id="seasonal">5. Weather, Climatology &amp; Seasonal Effects (Open Source)</h2>
+<div class="ktopen"><p><span class="ktpill">Open Source</span> This section uses only open, commercial-safe data: <strong>NASA POWER</strong> daily meteorology for 1991–2020 (NASA Langley Research Center; US Government public domain) for a 30-year monthly climatology at two contrasting points, the <strong>Kaliningrad coast</strong> (54.71 N, 20.51 E) and the <strong>Suwałki Gap inland</strong> (54.11 N, 22.93 E); a fresh <strong>NOAA Aviation Weather Center METAR</strong> snapshot (US public domain) from 7 regional stations; a fresh <strong>MET Norway Locationforecast 2.0</strong> grid (CC BY 4.0) of 20 points; and daylight computed in Python from the NOAA solar-position equations. Monthly means, mean daily minimum and maximum temperatures, precipitation totals, wet days, freeze–thaw days and ice days were computed by GeoKnight GIS from the daily NASA POWER series (computed).</p></div>
+<p><em>Definitions.</em> <strong>Freeze–thaw day</strong>: daily minimum below 0 °C and daily maximum at or above 0 °C. <strong>Ice day</strong>: daily maximum below 0 °C. <strong>Wet day</strong>: precipitation of 1 mm or more. NASA POWER is a reanalysis-based product (MERRA-2), so values are modelled grid estimates, not single station records.</p>
+<h3 id="weather-5-1">Climate Regime &amp; Coastal–Inland Gradient</h3>
+<p>Kaliningrad has a humid temperate climate on the boundary between maritime and continental influences. The Baltic Sea moderates the coast; the Suwałki inland point, about 170 km to the south-east, is more continental in winter.</p>
 <ul>
-<li><strong>Baltic coastal fog and low ceilings.</strong> The Dec 18, 2026 snapshot shows drizzle, mist and ceilings of 100–700 ft at most stations, which sharply reduces optical visibility near the coast.</li>
-<li><strong>Drainage and mud.</strong> Autumn and spring wetness softens the clay and peat lowlands and the polder belt; off-road movement there degrades, while roads and embankments carry traffic. Not quantified (no soil or seasonal model).</li>
-<li><strong>Winter freeze-thaw.</strong> Hard frost firms wet ground and can freeze shallow water and ditches; thaws reverse this. Baltiysk is described as an ice-free port [S11].</li>
-<li><strong>Leaf-off canopy.</strong> Winter leaf-off reduces concealment in the deciduous and mixed stands that make up much of the 35% forest cover, and slightly opens sight lines.</li>
-<li><strong>Water levels.</strong> Spring snowmelt raises the Neman and Pregolya; polder flooding depends on dikes and pumps.</li>
+<li><strong>Winters are milder on the coast.</strong> December–February mean temperature is <strong>−2.3 °C on the coast vs −4.1 °C inland</strong>. January means are −3.3 °C vs −5.2 °C, and mean daily minima are −5.7 °C vs −7.8 °C (computed).</li>
+<li><strong>Summers are alike.</strong> June–August means are 17.2 °C (coast) and 17.4 °C (inland); July is the warmest month at both points (18.1 °C / 18.3 °C).</li>
+<li><strong>Annual means:</strong> 7.4 °C coast, 6.7 °C inland. Extremes in the 30-year daily record: coast −31.6 °C to 35.2 °C; inland −36.9 °C to 35.1 °C.</li>
+<li><strong>Precipitation:</strong> <strong>734 mm/yr on the coast vs 698 mm/yr inland</strong>. Both peak in July (80 / 87 mm). From September to January the coast is wetter than the inland point (for example October 68 vs 56 mm, November 64 vs 52 mm), the maritime autumn pattern. April is the driest month (42 / 45 mm).</li>
+<li><strong>Wet days (≥1 mm):</strong> about 150 per year at both points, 10–15 per month; December on the coast has the most (14.7).</li>
+<li><strong>Humidity and cloud</strong> are high in the cold season: relative humidity 92–96% and cloud amount 75–79% in November–January, falling to about 76–79% humidity and 61–66% cloud in May–August.</li>
 </ul>
-<p><em>These seasonal points are qualitative assessments; this brief does not model soils, hydrology or climate.</em></p>
+<p><strong>30-year monthly climatology, 1991–2020 (NASA POWER daily, computed): Kaliningrad coast / Suwałki inland</strong></p>
+<div class="tscroll"><table class="srctable">
+<thead>
+<tr>
+<th>Month</th>
+<th>Mean °C coast / inland</th>
+<th>Mean daily min °C coast / inland</th>
+<th>Mean daily max °C coast / inland</th>
+<th>Precip mm coast / inland</th>
+<th>Freeze–thaw days coast / inland</th>
+<th>Ice days coast / inland</th>
+<th>Cloud % coast / inland</th>
+<th>10 m wind m/s coast / inland</th>
+<th>Daylight at 54.71°N (15th)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Jan</td>
+<td>−3.3 / −5.2</td>
+<td>−5.7 / −7.8</td>
+<td>−0.9 / −2.5</td>
+<td>56 / 47</td>
+<td>11.3 / 10.4</td>
+<td>13.7 / 17.5</td>
+<td>77 / 76</td>
+<td>5.7 / 4.5</td>
+<td>7 h 51 min</td>
+</tr>
+<tr>
+<td>Feb</td>
+<td>−2.3 / −4.0</td>
+<td>−5.1 / −7.1</td>
+<td>0.7 / −0.8</td>
+<td>47 / 42</td>
+<td>12.8 / 12.1</td>
+<td>10.1 / 13.4</td>
+<td>76 / 76</td>
+<td>5.6 / 4.5</td>
+<td>9 h 45 min</td>
+</tr>
+<tr>
+<td>Mar</td>
+<td>1.2 / 0.3</td>
+<td>−2.2 / −3.4</td>
+<td>5.3 / 4.6</td>
+<td>49 / 44</td>
+<td>19.0 / 20.0</td>
+<td>2.9 / 4.7</td>
+<td>70 / 72</td>
+<td>5.2 / 4.3</td>
+<td>11 h 49 min</td>
+</tr>
+<tr>
+<td>Apr</td>
+<td>7.0 / 6.8</td>
+<td>2.1 / 1.7</td>
+<td>12.1 / 12.2</td>
+<td>42 / 45</td>
+<td>9.0 / 10.8</td>
+<td>0.1 / 0.0</td>
+<td>64 / 65</td>
+<td>4.4 / 3.7</td>
+<td>14 h 06 min</td>
+</tr>
+<tr>
+<td>May</td>
+<td>12.2 / 12.5</td>
+<td>6.8 / 6.9</td>
+<td>17.1 / 17.7</td>
+<td>58 / 68</td>
+<td>0.9 / 1.1</td>
+<td>0.0 / 0.0</td>
+<td>61 / 63</td>
+<td>4.2 / 3.6</td>
+<td>16 h 06 min</td>
+</tr>
+<tr>
+<td>Jun</td>
+<td>15.7 / 16.0</td>
+<td>10.5 / 10.6</td>
+<td>20.0 / 20.7</td>
+<td>73 / 77</td>
+<td>0.0 / 0.0</td>
+<td>0.0 / 0.0</td>
+<td>65 / 66</td>
+<td>4.1 / 3.4</td>
+<td>17 h 16 min</td>
+</tr>
+<tr>
+<td>Jul</td>
+<td>18.1 / 18.3</td>
+<td>13.3 / 13.1</td>
+<td>22.5 / 22.9</td>
+<td>80 / 87</td>
+<td>0.0 / 0.0</td>
+<td>0.0 / 0.0</td>
+<td>64 / 66</td>
+<td>4.0 / 3.3</td>
+<td>16 h 45 min</td>
+</tr>
+<tr>
+<td>Aug</td>
+<td>17.9 / 17.7</td>
+<td>13.2 / 12.6</td>
+<td>22.6 / 22.7</td>
+<td>74 / 74</td>
+<td>0.0 / 0.0</td>
+<td>0.0 / 0.0</td>
+<td>62 / 63</td>
+<td>3.9 / 3.2</td>
+<td>14 h 57 min</td>
+</tr>
+<tr>
+<td>Sep</td>
+<td>13.4 / 12.7</td>
+<td>9.2 / 8.2</td>
+<td>18.2 / 17.7</td>
+<td>61 / 57</td>
+<td>0.1 / 0.3</td>
+<td>0.0 / 0.0</td>
+<td>64 / 65</td>
+<td>4.4 / 3.5</td>
+<td>12 h 45 min</td>
+</tr>
+<tr>
+<td>Oct</td>
+<td>7.8 / 6.6</td>
+<td>4.5 / 3.2</td>
+<td>11.8 / 10.8</td>
+<td>68 / 56</td>
+<td>4.1 / 6.7</td>
+<td>0.0 / 0.1</td>
+<td>70 / 72</td>
+<td>4.9 / 3.9</td>
+<td>10 h 33 min</td>
+</tr>
+<tr>
+<td>Nov</td>
+<td>2.6 / 1.4</td>
+<td>0.5 / −0.7</td>
+<td>5.1 / 3.9</td>
+<td>64 / 52</td>
+<td>9.5 / 11.4</td>
+<td>2.7 / 4.2</td>
+<td>78 / 79</td>
+<td>5.1 / 4.0</td>
+<td>8 h 27 min</td>
+</tr>
+<tr>
+<td>Dec</td>
+<td>−1.4 / −3.2</td>
+<td>−3.6 / −5.5</td>
+<td>0.7 / −1.0</td>
+<td>61 / 50</td>
+<td>12.4 / 12.1</td>
+<td>10.4 / 14.3</td>
+<td>75 / 75</td>
+<td>5.4 / 4.2</td>
+<td>7 h 16 min</td>
+</tr>
+<tr>
+<td><strong>Year</strong></td>
+<td><strong>7.4 / 6.7</strong></td>
+<td><strong>3.6 / 2.6</strong></td>
+<td><strong>11.3 / 10.7</strong></td>
+<td><strong>734 / 698</strong></td>
+<td><strong>79 / 85</strong></td>
+<td><strong>40 / 54</strong></td>
+<td><strong>69 / 70</strong></td>
+<td><strong>4.7 / 3.8</strong></td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<figure class="ktfig"><a href="maps/06_weather_climatology.png" target="_blank" rel="noopener"><img src="maps/06_weather_climatology.png" width="2025" height="2280" loading="lazy" alt="Weather climatology and seasonal trafficability"></a><figcaption>Figure 6. Open-source 30-year monthly climatology (NASA POWER, 1991–2020) for the Kaliningrad coast and Suwałki inland points: temperature, precipitation, freeze–thaw and ice days, cloud and humidity, wind, daylight at 54.71°N, and the seasonal ground-mobility calendar. Select the figure to open it full size.</figcaption></figure>
+<h3 id="weather-5-2">Seasonal Ground Mobility &amp; Trafficability Calendar</h3>
+<p>The generalized mobility classes in Section 2 (GO 59.5% / SLOW-GO 37.9% / NO-GO 2.6%) describe terrain in average conditions. Weather moves the practical limits through the year, most of all on the <strong>233 km² of below-sea-level polder land</strong> and the alluvial clay and peat lowlands of the Neman and Pregolya, which drain slowly.</p>
+<div class="tscroll"><table class="srctable">
+<thead>
+<tr>
+<th>Season</th>
+<th>Climate signal (coast / inland, computed)</th>
+<th>Terrain effect</th>
+<th>Mobility tendency (analyst assessment)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Winter freeze–thaw, Dec–Feb</strong></td>
+<td>Mean −2.3 / −4.1 °C; 36.5 / 34.6 freeze–thaw days; 34.2 / 45.2 ice days</td>
+<td>Coastal frost is interrupted by thaws; frozen crusts form and break repeatedly. Inland cold is steadier.</td>
+<td>Variable. Frozen ground can carry loads, but thaws return clay and polder soils to mud. River and lagoon ice on the coast is unreliable (see below).</td>
+</tr>
+<tr>
+<td><strong>Spring thaw &amp; mud (<em>rasputitsa</em>), Mar–Apr</strong></td>
+<td>March has the most freeze–thaw days of any month (19.0 / 20.0); April 9.0 / 10.8; snowmelt</td>
+<td>Meltwater and rain sit on frozen subsoil; clay lowlands and polders saturate; Neman and Pregolya levels rise.</td>
+<td>Worst off-road season in the lowlands. Roads and embankments carry traffic; unpaved tracks degrade.</td>
+</tr>
+<tr>
+<td><strong>Late spring transition, May</strong></td>
+<td>12.2 / 12.5 °C; rain rising (58 / 68 mm)</td>
+<td>Soils dry out; leaf-out begins.</td>
+<td>Improving; drying depends on drainage and pumping in the polders.</td>
+</tr>
+<tr>
+<td><strong>Firm summer window, Jun–Aug</strong></td>
+<td>15.7–18.1 °C; highest rainfall (Jun–Aug total 228 / 238 mm) but warm, with high evaporation</td>
+<td>Soils driest of the year; convective showers wet the surface for short periods.</td>
+<td>Best off-road going, including on drained polder land. Short wet spells after heavy showers.</td>
+</tr>
+<tr>
+<td><strong>Autumn wet onset &amp; leaf-off, Sep–Nov</strong></td>
+<td>Rain 61–68 mm/month on the coast; freeze–thaw returns in October (4.1) and November (9.5 / 11.4); cloud and humidity climb</td>
+<td>Soils re-wet; deciduous and mixed stands lose leaves.</td>
+<td>Off-road going declines steadily, especially on clay and peat; roads remain usable. Leaf-off slightly opens sight lines in the 35% forest cover.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why coastal ice is unreliable for heavy crossings.</strong> On the Kaliningrad coast the mean daily maximum stays below 0 °C on only <strong>13.7 days in January, 10.1 in February and 10.4 in December</strong>, and the mean daily maximum in February (+0.7 °C) and December (+0.7 °C) is above freezing. About 11–13 days each winter month swing across 0 °C. The inland point has more ice days (17.5 / 13.4 / 14.3) and lower winter means, so ice there forms more steadily, but even it averages only about 45 ice days a year. With repeated thaws, ice on the shallow Vistula and Curonian Lagoons (average depth 2.7 m [S14]) and on the rivers cannot be assumed to carry heavy loads. Baltiysk is described as an ice-free port [S11]. These are climatological tendencies, not ice-thickness measurements.</p>
+<h3 id="weather-5-3">Cloud Cover, Coastal Fog &amp; Optical/Drone Concealment</h3>
+<ul>
+<li><strong>Cloud seasonality (computed).</strong> Cloud amount is highest in <strong>November (78% coast / 79% inland)</strong> and January (77% / 76%), and lowest in <strong>May (61% / 63%)</strong>. April–September stays near 61–66%. Low cloud, mist and fog are most likely in the cold, humid months, when relative humidity averages above 92%.</li>
+<li><strong>Earlier snapshot (Dec 18, 2026, 10–11 PM ET).</strong> Drizzle, mist and ceilings of 100–700 ft at most stations; Kaliningrad (UMKK) scored 73 (High) and the regional mean index was 40.9 (Section 3).</li>
+</ul>
+<p><strong>Fresh live snapshot (Open Source: NOAA AWC METAR + MET Norway Locationforecast 2.0).</strong> METAR observations <strong>Dec 20, 2026, 11:00 PM ET to Dec 21, 2026, 12:00 AM ET</strong>; MET Norway model updated <strong>Dec 20, 2026, 11:28 PM ET</strong>.</p>
+<div class="tscroll"><table class="srctable">
+<thead>
+<tr>
+<th>Station</th>
+<th>Obs. time (ET)</th>
+<th>Temp °C</th>
+<th>Wind</th>
+<th>Visibility</th>
+<th>Ceiling</th>
+<th>Weather</th>
+<th>Concealment score / tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kaliningrad/Khrabrovo (UMKK)</td>
+<td>Dec 20, 11:30 PM ET</td>
+<td>8</td>
+<td>150° 10 kt (5.1 m/s)</td>
+<td>≥10 km</td>
+<td>3,600 ft</td>
+<td>overcast 3,600 ft</td>
+<td>0 · Low</td>
+</tr>
+<tr>
+<td>Gdańsk (EPGD)</td>
+<td>Dec 20, 11:30 PM ET</td>
+<td>7</td>
+<td>210° 6 kt (3.1 m/s)</td>
+<td>≥10 km</td>
+<td>4,800 ft</td>
+<td>broken 4,800 ft</td>
+<td>0 · Low</td>
+</tr>
+<tr>
+<td>Szymany (EPSY)</td>
+<td>Dec 20, 11:30 PM ET</td>
+<td>9</td>
+<td>160° 6 kt (3.1 m/s)</td>
+<td>≥10 km</td>
+<td>4,700 ft</td>
+<td>overcast 4,700 ft</td>
+<td>0 · Low</td>
+</tr>
+<tr>
+<td>Kaunas (EYKA)</td>
+<td>Dec 21, 12:00 AM ET</td>
+<td>6</td>
+<td>160° 8 kt (4.1 m/s)</td>
+<td>≥10 km</td>
+<td>none (CAVOK)</td>
+<td>clear / CAVOK</td>
+<td>0 · Low</td>
+</tr>
+<tr>
+<td>Vilnius (EYVI)</td>
+<td>Dec 21, 12:00 AM ET</td>
+<td>4</td>
+<td>160° 11 kt (5.7 m/s)</td>
+<td>≥10 km</td>
+<td>none (CAVOK)</td>
+<td>clear / CAVOK</td>
+<td>10 · Low</td>
+</tr>
+<tr>
+<td>Palanga (EYPA)</td>
+<td>Dec 21, 12:00 AM ET</td>
+<td>6</td>
+<td>140° 11 kt (5.7 m/s)</td>
+<td>≥10 km</td>
+<td>none (scattered 4,200 ft)</td>
+<td>few 3,500 ft, scattered 4,200 ft</td>
+<td>10 · Low</td>
+</tr>
+<tr>
+<td>Hrodna (UMMG)</td>
+<td>Dec 20, 11:00 PM ET</td>
+<td>5</td>
+<td>130° 4 kt (2.1 m/s)</td>
+<td>9.0 km</td>
+<td>4,400 ft</td>
+<td>broken 4,400 ft, overcast 6,600 ft</td>
+<td>0 · Low</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>All 7 stations reported Low optical concealment</strong> (scores 0–10). Visibility was 9 km or better, ceilings were 3,600 ft or higher where a ceiling existed, and no station reported fog, mist or precipitation. Vilnius and Palanga scored 10 only because the temperature–dew-point spread was 1 °C or less. Winds were south to south-west, 4–11 kt, and temperatures 4–9 °C, well above the December normal (coast December mean −1.4 °C).</li>
+<li><strong>MET Norway 20-point grid (19.8–23.8 E, 53.95–55.15 N):</strong> air temperature 3.7–7.6 °C; 10 m wind 2.4–6.2 m/s (mean 4.7 m/s), from the south-east to south; total cloud cover averaging 100% and low cloud 94%; fog fraction at most 2.5%; relative humidity 93–100%; no precipitation in the next hour.</li>
+<li><strong>Regional optical-concealment index over land:</strong> mean <strong>37.5</strong>; <strong>0.6%</strong> of land High (≥65); <strong>28.3%</strong> Moderate (45–64). The index (0–100) adds MET Norway weather points (fog, low cloud, humidity, precipitation; 0–60) to valley fog-pooling from terrain (0–20) and canopy (0–20), the same method as the Dec 18 layer.</li>
+<li><strong>Contrast with Dec 18.</strong> Two nights apart, the same region went from drizzle, mist and low ceilings (mean index 40.9, UMKK 73 High) to a mild, dry, overcast night with high cloud bases (mean index 37.5, UMKK 0 Low). With overcast skies but bases above 3,500 ft and good visibility, the remaining concealment comes mostly from forest canopy and terrain, not weather. Single snapshots vary widely; the climatology above shows how often cloudy, humid conditions recur.</li>
+</ul>
+<figure class="ktfig"><a href="maps/07_live_weather_concealment.png" target="_blank" rel="noopener"><img src="maps/07_live_weather_concealment.png" width="2475" height="1530" loading="lazy" alt="Live weather and optical concealment"></a><figcaption>Figure 7. Fresh live weather and optical-concealment map: NOAA AWC METAR stations (observations Dec 20, 2026, 11:00 PM ET – Dec 21, 2026, 12:00 AM ET), MET Norway 20-point grid wind and optical-concealment index (model updated Dec 20, 2026, 11:28 PM ET). Open-source data. Select the figure to open it full size.</figcaption></figure>
+<h3 id="weather-5-4">Wind Regime &amp; Small-UAS / Coastal Exposure</h3>
+<ul>
+<li><strong>The coast is windier all year (computed).</strong> Annual mean 10 m wind is <strong>4.7 m/s on the coast vs 3.8 m/s inland</strong>; at 50 m, <strong>6.8 vs 5.8 m/s</strong>.</li>
+<li><strong>Winter peak.</strong> Coast 10 m wind averages <strong>5.7 m/s in January</strong> and 5.4 m/s in December; at 50 m, 8.1 m/s in January and 7.7 m/s in December. The calmest month is August (coast 3.9 m/s at 10 m, 5.8 m/s at 50 m; inland 3.2 / 5.0 m/s).</li>
+<li><strong>Upper-percentile days.</strong> The 90th-percentile daily mean 10 m wind on the coast reaches 9.1 m/s in January and 8.3 m/s in December, against 7.1 and 6.4 m/s inland.</li>
+<li><strong>Exposure.</strong> The Sambia peninsula's cliffs (over 20 m high along 53.8% of the north coast and 42.2% of the west coast, computed) and the narrow, dune-backed Curonian Spit are open to Baltic winds, so surface winds there are typically stronger than the grid-cell means suggest. Forested interiors (35.2% tree cover) and built-up areas shelter the surface layer.</li>
+<li><strong>Small-UAS thresholds (practical rules of thumb, aircraft-dependent).</strong> Many small multirotor drones are rated for sustained winds of about 10 m/s; winds of 6–10 m/s raise battery use and reduce stability for imaging. On monthly means, both points stay below 6 m/s at 10 m all year, but winter coastal days often approach the moderate band, and gusts (not in the monthly means) can exceed it. In the fresh snapshot, grid winds were 2.4–6.2 m/s, with 2 of 20 points at or above 6 m/s.</li>
+</ul>
+<h3 id="weather-5-5">High-Latitude Daylight &amp; Sensor Windows (54.7°N)</h3>
+<p>Daylight and civil twilight at Kaliningrad (54.71°N), computed from the NOAA solar-position equations for 2026:</p>
+<div class="tscroll"><table class="srctable">
+<thead>
+<tr>
+<th>Date</th>
+<th>Daylight (sunrise–sunset)</th>
+<th>Civil daylight (incl. twilight)</th>
+<th>Civil twilight, morning + evening</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Winter solstice, Dec 21</td>
+<td><strong>7 h 14 min</strong></td>
+<td>8 h 44 min</td>
+<td>90 min</td>
+</tr>
+<tr>
+<td>Dec 15</td>
+<td>7 h 16 min</td>
+<td>8 h 46 min</td>
+<td>90 min</td>
+</tr>
+<tr>
+<td>Spring equinox, Mar 20</td>
+<td>12 h 11 min</td>
+<td>13 h 23 min</td>
+<td>72 min</td>
+</tr>
+<tr>
+<td>Summer solstice, Jun 21</td>
+<td><strong>17 h 18 min</strong></td>
+<td>19 h 13 min</td>
+<td>114 min</td>
+</tr>
+<tr>
+<td>Jun 15</td>
+<td>17 h 16 min</td>
+<td>19 h 10 min</td>
+<td>114 min</td>
+</tr>
+<tr>
+<td>Autumn equinox, Sep 23</td>
+<td>12 h 09 min</td>
+<td>13 h 21 min</td>
+<td>72 min</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>The seasonal swing is about 10 hours:</strong> daylight ranges from about 7¼ hours in late December to about 17¼ hours in late June.</li>
+<li><strong>Optical sensors</strong> (visual and electro-optical cameras, and optical satellites) have short winter windows: roughly 7–8 hours of usable daylight per day in December–January, often under 75–78% cloud cover. In June the optical window is more than twice as long.</li>
+<li><strong>Thermal and radar sensors</strong> do not depend on daylight. Thermal imaging works day and night, and synthetic-aperture radar (Sentinel-1) is unaffected by darkness or cloud, so in the dark, cloudy winter months these sensors carry more of the observation load. The Dec 2026 change-detection results in Section 2 include winter Sentinel-1 SAR scenes for this reason.</li>
+<li><strong>Civil twilight</strong> adds about 70–115 minutes a day of dim light, longest near the summer solstice.</li>
+</ul>
+<p><em>Seasonal mobility and ice statements are analyst assessments that link the open climate statistics to the terrain mapped in Sections 1–2. No soil-moisture, snow-depth or ice-thickness dataset was used.</em></p>
+
 <hr />
 <h2 id="sources">6. Data Sources, Methodology &amp; Limits</h2>
-<div class="ktopen"><p><span class="ktpill">Open Source</span> <b>Built entirely with open-source data and open-source GIS tools.</b> Every dataset in this brief is openly licensed, commercial-safe open data: Copernicus GLO-30 DSM, ESA WorldCover 2021 (CC BY 4.0), Copernicus Sentinel-1 and Sentinel-2 (Copernicus open licence), OpenStreetMap (ODbL), Natural Earth (public domain), NOAA Aviation Weather Center METAR (US public domain) and MET Norway Locationforecast 2.0 (CC BY 4.0). All processing and maps were made with open-source software: Python, GDAL, rasterio and matplotlib. Each figure is labelled as computed by GeoKnight GIS or linked to its public source, so every number can be traced.</p></div>
+<div class="ktopen"><p><span class="ktpill">Open Source</span> <b>Built entirely with open-source data and open-source GIS tools.</b> Every dataset in this brief is openly licensed, commercial-safe open data: Copernicus GLO-30 DSM, ESA WorldCover 2021 (CC BY 4.0), Copernicus Sentinel-1 and Sentinel-2 (Copernicus open licence), OpenStreetMap (ODbL), Natural Earth (public domain), NOAA Aviation Weather Center METAR (US public domain), MET Norway Locationforecast 2.0 (CC BY 4.0), NASA POWER (US Government public domain) and the NOAA solar-position equations (US Government public domain). All processing and maps were made with open-source software: Python, GDAL, rasterio and matplotlib. Each figure is labelled as computed by GeoKnight GIS or linked to its public source, so every number can be traced.</p></div>
 
 <div class="tscroll"><table class="srctable">
 <thead>
@@ -466,15 +871,27 @@ image: /geospatial/war-update/analysis/kaliningrad-terrain/maps/01_overview.png
 </tr>
 <tr>
 <td>NOAA Aviation Weather Center METAR</td>
-<td>Station weather for concealment snapshot</td>
+<td>Station weather for concealment snapshots (Dec 18 and Dec 20, 2026, ET)</td>
 <td>US public domain</td>
 <td>https://aviationweather.gov/data/api/</td>
 </tr>
 <tr>
 <td>MET Norway Locationforecast 2.0</td>
-<td>Gridded weather for concealment snapshot</td>
+<td>Gridded weather for concealment snapshots (Dec 18 and Dec 20, 2026)</td>
 <td>CC BY 4.0</td>
 <td>https://api.met.no/weatherapi/locationforecast/2.0/documentation</td>
+</tr>
+<tr>
+<td>NASA POWER daily &amp; climatology API</td>
+<td>30-year monthly climatology 1991–2020: temperature, precipitation, humidity, cloud, wind (Section 5)</td>
+<td>US Government public domain</td>
+<td>https://power.larc.nasa.gov/</td>
+</tr>
+<tr>
+<td>NOAA Global Monitoring Laboratory solar equations</td>
+<td>Daylight and civil twilight at 54.71°N (computed in Python)</td>
+<td>US Government public domain (method)</td>
+<td>https://gml.noaa.gov/grad/solcalc/</td>
 </tr>
 </tbody>
 </table></div>
@@ -491,7 +908,7 @@ image: /geospatial/war-update/analysis/kaliningrad-terrain/maps/01_overview.png
 [S17] Wikipedia, Queen Louise Bridge — https://en.wikipedia.org/wiki/Queen_Louise_Bridge ·
 [S18] Wikipedia, Pregolya — https://en.wikipedia.org/wiki/Pregolya ·
 [S19] Wikipedia, Battle of Königsberg — https://en.wikipedia.org/wiki/Battle_of_K%C3%B6nigsberg</p>
-<p><strong>Method.</strong> All rasters resampled to a 50 m grid in UTM 34N; slope by central differences. Viewsheds: custom radial line-of-sight. Corridor strips: ±5 km buffers. Crossings: OSM motorway/trunk/primary or rail lines intersecting the river, merged within 1 km. Change detection: Sentinel-2 NDVI/bare-earth deltas between baseline and target scenes, and Sentinel-1 RTC backscatter change (±3.5 dB) between winter composites; polygons tagged by WorldCover context. Maps prepared by GeoKnight GIS with open-source Python tools.</p>
+<p><strong>Method.</strong> All rasters resampled to a 50 m grid in UTM 34N; slope by central differences. Viewsheds: custom radial line-of-sight. Corridor strips: ±5 km buffers. Crossings: OSM motorway/trunk/primary or rail lines intersecting the river, merged within 1 km. Change detection: Sentinel-2 NDVI/bare-earth deltas between baseline and target scenes, and Sentinel-1 RTC backscatter change (±3.5 dB) between winter composites; polygons tagged by WorldCover context. Maps prepared by GeoKnight GIS with open-source Python tools. Climatology: NASA POWER daily series 1991-01-01 to 2020-12-31 aggregated by month. Daylight: NOAA solar-position equations, sunrise/sunset at solar elevation −0.833°, civil twilight at −6°.</p>
 <p><strong>Limits and caveats</strong>
 1. <strong>DSM canopy bias.</strong> GLO-30 is a surface model including canopy and buildings. The 256 m maximum and steep-slope shares are inflated at forest edges and towns; open-interior slope is reported separately. For viewsheds the DSM is appropriate because canopy really masks.
 2. <strong>Analyst-defined mobility thresholds.</strong> GO/SLOW-GO/NO-GO are GeoKnight GIS generalized rules, not a vehicle-specific trafficability survey.
@@ -500,8 +917,9 @@ image: /geospatial/war-update/analysis/kaliningrad-terrain/maps/01_overview.png
 5. <strong>OSM polygon</strong> includes territorial sea and lagoon waters; land areas use the WorldCover land mask.
 6. <strong>Corridor lines</strong> join town points and are not routed along the actual roads.
 7. <strong>Change detection</strong> is automated; detections are surface changes, not confirmed earthworks, and require visual verification.
-8. <strong>Weather snapshot timestamp.</strong> The concealment figures are a single snapshot from the evening of Dec 18, 2026 (10–11 PM ET) and describe optical concealment only.
-9. <strong>No soil, hydrology or climate dataset</strong> was used; seasonal statements are qualitative.</p>
+8. <strong>Weather snapshot timestamps.</strong> Concealment figures are snapshots (Dec 18, 2026, 10–11 PM ET; Dec 20, 2026, 11:00 PM ET – Dec 21, 12:00 AM ET) and describe optical concealment only.
+9. <strong>Climate data are reanalysis-based.</strong> NASA POWER monthly values are modelled grid estimates (MERRA-2), not single station records. Seasonal mobility and ice statements link climate to terrain by analyst judgement; no soil-moisture, snow-depth or ice-thickness dataset was used.
+10. <strong>Weather snapshots are single moments.</strong> The Dec 18 and Dec 20, 2026 concealment snapshots describe optical visibility only and are not a climatology.</p>
 <p class="ktactions"><a class="ktbtn" href="Kaliningrad_Terrain_Analysis_Brief.pdf" download>Download the brief (PDF)</a> <a class="ktlink" href="../">Back to all analyses</a></p>
 </div></section>
 </main>
