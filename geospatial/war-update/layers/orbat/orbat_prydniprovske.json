@@ -1,8 +1,8 @@
 {
  "id": "prydniprovske",
  "name": "Prydniprovske direction (Dnipro river, Kherson)",
- "as_of": "2026-12-20",
- "newest_allowed": "2026-12-17",
+ "as_of": "2026-12-21",
+ "newest_allowed": "2026-12-18",
  "newest_shown": "2026-12-07",
  "ua_direction": "ua-prydniprovske",
  "sector_ids": [

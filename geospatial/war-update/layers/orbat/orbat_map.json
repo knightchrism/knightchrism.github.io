@@ -1,6 +1,6 @@
 {
-"as_of": "2026-12-20",
-"newest_allowed": "2026-12-17",
+"as_of": "2026-12-21",
+"newest_allowed": "2026-12-18",
 "hold_hours": 72,
 "grid": {
 "lat_step": 0.05,
@@ -32,11 +32,11 @@
 "basis": "mz30-ru-104aar",
 "date": "2026-11-29",
 "pos": [
-36.05,
-47.54
+36.68,
+47.63
 ],
-"depth_km": 3.0,
-"shift_km": 22.5
+"depth_km": 15.0,
+"shift_km": 37.8
 },
 "sightings": [
 {
@@ -80,11 +80,11 @@
 "basis": "mz30-ru-114mrr",
 "date": "2026-11-29",
 "pos": [
-36.08,
-47.49
+36.68,
+47.68
 ],
-"depth_km": 9.0,
-"shift_km": 26.7
+"depth_km": 13.5,
+"shift_km": 36.8
 },
 "sightings": [
 {
@@ -176,11 +176,11 @@
 "basis": "mz30-ru-143mrr",
 "date": "2026-11-29",
 "pos": [
-36.11,
-47.44
+36.06,
+47.54
 ],
-"depth_km": 15.0,
-"shift_km": 31.5
+"depth_km": 3.0,
+"shift_km": 22.1
 },
 "sightings": [
 {
@@ -320,11 +320,11 @@
 "basis": "mz30-ru-218tr",
 "date": "2026-11-29",
 "pos": [
-36.55,
-47.73
+36.09,
+47.49
 ],
-"depth_km": 3.0,
-"shift_km": 26.8
+"depth_km": 9.0,
+"shift_km": 26.5
 },
 "sightings": [
 {
@@ -368,11 +368,11 @@
 "basis": "mz30-ru-234aar",
 "date": "2026-11-29",
 "pos": [
-36.68,
-47.75
+36.12,
+47.44
 ],
-"depth_km": 12.0,
-"shift_km": 36.6
+"depth_km": 15.0,
+"shift_km": 31.4
 },
 "sightings": [
 {
@@ -573,11 +573,11 @@
 "basis": "mz30-ru-394mrr",
 "date": "2026-11-29",
 "pos": [
-35.92,
-47.51
+36.55,
+47.73
 ],
 "depth_km": 3.0,
-"shift_km": 30.7
+"shift_km": 26.8
 },
 "sightings": [
 {
@@ -669,11 +669,11 @@
 "basis": "mz30-ru-57smrb",
 "date": "2026-11-29",
 "pos": [
-36.42,
+36.39,
 47.58
 ],
-"depth_km": 7.5,
-"shift_km": 23.1
+"depth_km": 9.0,
+"shift_km": 21.5
 },
 "sightings": [
 {
@@ -717,11 +717,11 @@
 "basis": "mz30-ru-60smrb",
 "date": "2026-11-29",
 "pos": [
-36.4,
+36.42,
 47.53
 ],
 "depth_km": 13.5,
-"shift_km": 26.2
+"shift_km": 27.1
 },
 "sightings": [
 {
@@ -766,10 +766,10 @@
 "date": "2026-11-29",
 "pos": [
 36.55,
-47.57
+47.52
 ],
-"depth_km": 10.5,
-"shift_km": 31.5
+"depth_km": 15.0,
+"shift_km": 34.8
 },
 "sightings": [
 {
@@ -813,11 +813,11 @@
 "basis": "mz30-ru-69scb",
 "date": "2026-11-29",
 "pos": [
-36.69,
-47.68
+36.55,
+47.66
 ],
-"depth_km": 15.0,
-"shift_km": 37.5
+"depth_km": 4.5,
+"shift_km": 27.6
 },
 "sightings": [
 {
@@ -861,11 +861,11 @@
 "basis": "mz30-ru-872spar",
 "date": "2026-11-29",
 "pos": [
-35.95,
-47.46
+36.68,
+47.73
 ],
-"depth_km": 9.0,
-"shift_km": 33.9
+"depth_km": 12.0,
+"shift_km": 36.5
 },
 "sightings": [
 {
@@ -898,24 +898,31 @@
 "parent_name": null,
 "status": "current",
 "grade": "C",
-"last_reported": "2026-12-14",
+"last_reported": "2026-12-18",
 "map": {
 "anchor": [
-35.925,
-47.7
+36.225,
+47.75
 ],
-"precision": "locality",
-"area": "Chervonyi Yar",
-"basis": "tg-modrus-68392-ru-vostok",
-"date": "2026-10-21",
+"precision": "axis",
+"area": "Huliaipole direction",
+"basis": "mod1218-vostok",
+"date": "2026-12-18",
 "pos": [
-36.56,
-47.66
+35.89,
+47.5
 ],
 "depth_km": 36.0,
 "shift_km": 0.0
 },
 "sightings": [
+{
+"date": "2026-12-18",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1218-VOSTOK",
+"note": "Russian MoD claim (video post): Vostok Group T-80BV tank crews engaged Ukrainian positions in Zaporizhzhia Oblast."
+},
 {
 "date": "2026-10-21",
 "group": "russia_official",
@@ -946,6 +953,12 @@
 }
 ],
 "sources": {
+"MOD1218-VOSTOK": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "Vostok Group T-80BV tank crews in Zaporozhye region",
+"date": "2026-12-18",
+"url": "https://t.me/mod_russia_en/31267"
+},
 "TG-mod_russia-68134": {
 "publisher": "Russian Ministry of Defence (Telegram)",
 "title": "Подразделения группировки войск «Восток» освободили населенный пункт Никольское Запорожской области.",
@@ -996,8 +1009,8 @@
 "basis": "mz07-3ac",
 "date": "2026-11-07",
 "pos": [
-37.62,
-48.29
+37.64,
+48.3
 ],
 "depth_km": 22.0,
 "shift_km": 0.0
@@ -1092,7 +1105,7 @@
 "basis": "isw1202-84mrd",
 "date": "2026-12-02",
 "pos": [
-37.6,
+37.61,
 48.37
 ],
 "depth_km": 14.0,
@@ -1249,11 +1262,11 @@
 "basis": "mz07-26mrr",
 "date": "2026-11-07",
 "pos": [
-37.76,
-48.5
+37.8,
+48.48
 ],
-"depth_km": 12.0,
-"shift_km": 11.5
+"depth_km": 15.0,
+"shift_km": 13.3
 },
 "sightings": [
 {
@@ -1297,11 +1310,11 @@
 "basis": "mz07-28mrr",
 "date": "2026-11-07",
 "pos": [
-37.98,
+37.96,
 48.58
 ],
-"depth_km": 13.5,
-"shift_km": 13.6
+"depth_km": 12.0,
+"shift_km": 12.1
 },
 "sightings": [
 {
@@ -1406,7 +1419,7 @@
 "basis": "mz07-70mrd",
 "date": "2026-11-07",
 "pos": [
-37.91,
+37.9,
 48.53
 ],
 "depth_km": 14.0,
@@ -1550,8 +1563,8 @@
 "basis": "mod1217-yug",
 "date": "2026-12-17",
 "pos": [
-38.25,
-48.57
+38.24,
+48.56
 ],
 "depth_km": 36.0,
 "shift_km": 0.0
@@ -1598,11 +1611,11 @@
 "basis": "mz21-121mrr",
 "date": "2026-11-21",
 "pos": [
-37.77,
-49.74
+37.71,
+49.81
 ],
-"depth_km": 4.5,
-"shift_km": 7.8
+"depth_km": 9.0,
+"shift_km": 6.3
 },
 "sightings": [
 {
@@ -1646,11 +1659,11 @@
 "basis": "mz21-122mrr",
 "date": "2026-11-21",
 "pos": [
-37.91,
-49.79
+37.82,
+49.72
 ],
-"depth_km": 15.0,
-"shift_km": 18.2
+"depth_km": 4.5,
+"shift_km": 12.0
 },
 "sightings": [
 {
@@ -1694,11 +1707,11 @@
 "basis": "mz21-153tr",
 "date": "2026-11-21",
 "pos": [
-37.83,
-49.68
+37.89,
+49.77
 ],
-"depth_km": 3.0,
-"shift_km": 14.8
+"depth_km": 12.0,
+"shift_km": 16.4
 },
 "sightings": [
 {
@@ -1742,7 +1755,7 @@
 "basis": "mz21-1ta",
 "date": "2026-11-21",
 "pos": [
-37.82,
+37.83,
 49.98
 ],
 "depth_km": 30.0,
@@ -1838,11 +1851,11 @@
 "basis": "mz21-272mrr",
 "date": "2026-11-21",
 "pos": [
-37.96,
+37.84,
 49.66
 ],
-"depth_km": 12.0,
-"shift_km": 24.3
+"depth_km": 3.0,
+"shift_km": 16.8
 },
 "sightings": [
 {
@@ -1886,11 +1899,11 @@
 "basis": "mz21-288ab",
 "date": "2026-11-21",
 "pos": [
-37.64,
+37.67,
 49.76
 ],
 "depth_km": 3.0,
-"shift_km": 2.2
+"shift_km": 0.0
 },
 "sightings": [
 {
@@ -1934,11 +1947,11 @@
 "basis": "mz21-347mrr",
 "date": "2026-11-21",
 "pos": [
-37.86,
-49.59
+37.98,
+49.66
 ],
-"depth_km": 3.0,
-"shift_km": 23.5
+"depth_km": 13.5,
+"shift_km": 25.6
 },
 "sightings": [
 {
@@ -1982,11 +1995,11 @@
 "basis": "mz21-380mrr",
 "date": "2026-11-21",
 "pos": [
-37.99,
+37.86,
 49.59
 ],
-"depth_km": 12.0,
-"shift_km": 30.4
+"depth_km": 3.0,
+"shift_km": 23.5
 },
 "sightings": [
 {
@@ -2030,11 +2043,11 @@
 "basis": "mz21-47td",
 "date": "2026-11-21",
 "pos": [
-37.73,
-49.85
+37.76,
+49.87
 ],
-"depth_km": 14.0,
-"shift_km": 0.0
+"depth_km": 17.0,
+"shift_km": 2.7
 },
 "sightings": [
 {
@@ -2078,11 +2091,11 @@
 "basis": "mz21-4td",
 "date": "2026-11-21",
 "pos": [
-37.8,
-49.9
+37.83,
+49.92
 ],
-"depth_km": 21.5,
-"shift_km": 7.6
+"depth_km": 24.5,
+"shift_km": 10.2
 },
 "sightings": [
 {
@@ -2126,11 +2139,11 @@
 "basis": "mz21-68mrd",
 "date": "2026-11-21",
 "pos": [
-37.78,
-49.79
+37.89,
+49.85
 ],
-"depth_km": 14.0,
-"shift_km": 7.6
+"depth_km": 24.5,
+"shift_km": 11.2
 },
 "sightings": [
 {
@@ -2174,11 +2187,11 @@
 "basis": "tg-mod_ru-68272-ru-6a",
 "date": "2026-10-16",
 "pos": [
-37.88,
-50.04
+37.89,
+50.03
 ],
 "depth_km": 37.5,
-"shift_km": 8.6
+"shift_km": 7.3
 },
 "sightings": [
 {
@@ -2222,11 +2235,11 @@
 "basis": "mz21-744spar",
 "date": "2026-11-21",
 "pos": [
-37.98,
-49.84
+37.99,
+49.59
 ],
-"depth_km": 29.5,
-"shift_km": 24.7
+"depth_km": 12.0,
+"shift_km": 30.4
 },
 "sightings": [
 {
@@ -2263,18 +2276,18 @@
 "map": {
 "anchor": [
 38.1,
-49.3
+49.25
 ],
 "precision": "axis",
 "area": "Lyman direction",
 "basis": "mod1217-25a",
 "date": "2026-12-17",
 "pos": [
-38.47,
-49.38
+38.48,
+49.32
 ],
 "depth_km": 30.0,
-"shift_km": 17.7
+"shift_km": 10.0
 },
 "sightings": [
 {
@@ -2337,15 +2350,15 @@
 "map": {
 "anchor": [
 38.1,
-49.3
+49.25
 ],
 "precision": "axis",
 "area": "Lyman direction",
 "basis": "mod1216-zapad",
 "date": "2026-12-16",
 "pos": [
-38.55,
-49.21
+38.56,
+49.23
 ],
 "depth_km": 36.0,
 "shift_km": 0.0
@@ -2474,80 +2487,6 @@
 "title": "Сработали по красоте!",
 "date": "2026-11-02",
 "url": "https://t.me/mod_russia/68713"
-}
-}
-},
-{
-"id": "ru-sever",
-"sector": "n-sloboz",
-"sector_name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
-"name": "Sever (North) Group of Forces",
-"short": "Sever",
-"side": "ru",
-"echelon": "group",
-"type": "combat",
-"parent": null,
-"parent_name": null,
-"status": "current",
-"grade": "C",
-"last_reported": "2026-12-16",
-"map": {
-"anchor": [
-34.275,
-51.45
-],
-"precision": "axis",
-"area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
-"basis": "mod1216-sever",
-"date": "2026-12-16",
-"pos": [
-34.72,
-51.36
-],
-"depth_km": 36.0,
-"shift_km": 0.0
-},
-"sightings": [
-{
-"date": "2026-12-16",
-"group": "russia_official",
-"grade": "C",
-"source": "MOD1216-SEVER",
-"note": "Russian MoD claim (video post): Sever Group attack UAVs destroyed ground robotic systems, antennas and UAV control posts in Sumy region; no settlement named."
-},
-{
-"date": "2026-11-10",
-"group": "russia_official",
-"grade": "C",
-"source": "TG-mod_russia-68902",
-"note": "Russian MoD post claims units of the Sever (North) Group of Forces captured Mykilske (claim, not independently confirmed)."
-},
-{
-"date": "2026-10-28",
-"group": "russia_official",
-"grade": "C",
-"source": "TG-mod_russia-68601",
-"note": "Russian MoD post claims units of the Sever (North) Group of Forces captured Barylivka (claim, not independently confirmed)."
-}
-],
-"sources": {
-"MOD1216-SEVER": {
-"publisher": "Russian MoD (Telegram, mod_russia_en)",
-"title": "Sever Group's drones are in (Sumy region)",
-"date": "2026-12-16",
-"url": "https://t.me/mod_russia_en/31142"
-},
-"TG-mod_russia-68601": {
-"publisher": "Russian Ministry of Defence (Telegram)",
-"title": "Подразделения группировки войск «Север» освободили населенный пункт Бариловка в Сумской области.",
-"date": "2026-10-28",
-"url": "https://t.me/mod_russia/68601"
-},
-"TG-mod_russia-68902": {
-"publisher": "Russian Ministry of Defence (Telegram)",
-"title": "Подразделения группировки войск «Север» освободили населенный пункт Никольское Сумской области.",
-"date": "2026-11-10",
-"url": "https://t.me/mod_russia/68902"
 }
 }
 },
@@ -2842,10 +2781,10 @@
 "date": "2026-10-12",
 "pos": [
 36.65,
-47.81
+47.82
 ],
 "depth_km": 3.0,
-"shift_km": 14.8
+"shift_km": 14.2
 },
 "sightings": [
 {
@@ -2889,11 +2828,11 @@
 "basis": "tg-mod_ru-69519-ru-439mrr",
 "date": "2026-12-01",
 "pos": [
-36.99,
-47.94
+36.69,
+47.75
 ],
-"depth_km": 15.0,
-"shift_km": 14.5
+"depth_km": 9.0,
+"shift_km": 17.9
 },
 "sightings": [
 {
@@ -2985,11 +2924,11 @@
 "basis": "mod1214-75mrr",
 "date": "2026-12-14",
 "pos": [
-36.85,
-47.96
+36.95,
+47.94
 ],
-"depth_km": 4.5,
-"shift_km": 8.3
+"depth_km": 12.0,
+"shift_km": 11.8
 },
 "sightings": [
 {
@@ -3020,9 +2959,9 @@
 "type": "armor",
 "parent": "ru-90td",
 "parent_name": "90th Guards Tank Division",
-"status": "likely",
+"status": "current",
 "grade": "B",
-"last_reported": "2026-11-18",
+"last_reported": "2026-12-18",
 "map": {
 "anchor": [
 36.75,
@@ -3030,16 +2969,23 @@
 ],
 "precision": "axis",
 "area": "Oleksandrivka direction (Velyka Novosilka)",
-"basis": "tg-mod_ru-69115-ru-80tr",
-"date": "2026-11-18",
+"basis": "mod1218-80tr",
+"date": "2026-12-18",
 "pos": [
-36.7,
-47.75
+36.82,
+47.94
 ],
-"depth_km": 9.0,
-"shift_km": 17.5
+"depth_km": 3.0,
+"shift_km": 5.6
 },
 "sightings": [
+{
+"date": "2026-12-18",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1218-80TR",
+"note": "Russian MoD claim (video post): Tsentr Group 80th Guards Tank Regiment Msta-B crew struck Ukrainian infantry in the Dnipropetrovsk (Oleksandrivka) direction."
+},
 {
 "date": "2026-11-18",
 "group": "russia_official",
@@ -3063,6 +3009,12 @@
 }
 ],
 "sources": {
+"MOD1218-80TR": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "Tsentr Group 80th Guards Tank Regiment Msta-B crew in Dnepropetrovsk direction",
+"date": "2026-12-18",
+"url": "https://t.me/mod_russia_en/31265"
+},
 "MZ1012": {
 "publisher": "Tverezo (Kostiantyn Mashovets)",
 "title": "News from the fronts. 12.10.2026 (Novopavlivka / Velyka Novosilka direction)",
@@ -3096,7 +3048,7 @@
 "parent_name": "Tsentr (Center) Group of Forces",
 "status": "current",
 "grade": "B",
-"last_reported": "2026-12-14",
+"last_reported": "2026-12-18",
 "map": {
 "anchor": [
 36.75,
@@ -3229,11 +3181,11 @@
 "basis": "mod1211-1198",
 "date": "2026-12-11",
 "pos": [
-35.66,
-47.44
+35.7,
+47.38
 ],
-"depth_km": 9.0,
-"shift_km": 5.6
+"depth_km": 15.0,
+"shift_km": 12.7
 },
 "sightings": [
 {
@@ -3290,11 +3242,11 @@
 "basis": "isw1212-1434",
 "date": "2026-12-12",
 "pos": [
-35.31,
-47.46
+35.58,
+47.43
 ],
-"depth_km": 7.5,
-"shift_km": 13.0
+"depth_km": 9.0,
+"shift_km": 13.4
 },
 "sightings": [
 {
@@ -3338,11 +3290,11 @@
 "basis": "tg-mod_ru-68404-ru-328aar",
 "date": "2026-10-21",
 "pos": [
-35.61,
-47.39
+35.19,
+47.48
 ],
-"depth_km": 13.5,
-"shift_km": 18.7
+"depth_km": 10.5,
+"shift_km": 19.9
 },
 "sightings": [
 {
@@ -3447,11 +3399,11 @@
 "basis": "dm1215-392r",
 "date": "2026-12-15",
 "pos": [
-35.46,
-47.4
+35.29,
+47.42
 ],
-"depth_km": 15.0,
-"shift_km": 13.3
+"depth_km": 12.0,
+"shift_km": 16.8
 },
 "sightings": [
 {
@@ -3468,6 +3420,54 @@
 "title": "Запорожское направление (drone unit 'Fobiya', 392nd Regiment, 58th CAA)",
 "date": "2026-12-15",
 "url": "https://t.me/dva_majors/103461"
+}
+}
+},
+{
+"id": "ru-42mrd",
+"sector": "orikhiv",
+"sector_name": "Orikhiv direction (Zaporizhzhia)",
+"name": "42nd Guards Motorized Rifle Division",
+"short": "42 MRD",
+"side": "ru",
+"echelon": "division",
+"type": "mot",
+"parent": "ru-dnepr",
+"parent_name": "Dnepr Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-18",
+"map": {
+"anchor": [
+35.475,
+47.55
+],
+"precision": "axis",
+"area": "Orikhiv direction (Zaporizhzhia)",
+"basis": "mod1218-42mrd",
+"date": "2026-12-18",
+"pos": [
+35.42,
+47.42
+],
+"depth_km": 14.0,
+"shift_km": 0.0
+},
+"sightings": [
+{
+"date": "2026-12-18",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1218-42MRD",
+"note": "Russian MoD claim (video post): soldiers of the 42nd Guards Motorised Rifle Division (Dnepr Group) recounted their claimed capture of Orikhiv; Ukrainian General Staff did not acknowledge the town's loss."
+}
+],
+"sources": {
+"MOD1218-42MRD": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "42nd Guards Motorised Rifle Division (Dnepr Group) video on Orikhiv",
+"date": "2026-12-18",
+"url": "https://t.me/mod_russia_en/31232"
 }
 }
 },
@@ -3495,11 +3495,11 @@
 "basis": "isw1212-481",
 "date": "2026-12-12",
 "pos": [
-35.29,
-47.4
+35.57,
+47.38
 ],
-"depth_km": 13.5,
-"shift_km": 18.3
+"depth_km": 15.0,
+"shift_km": 17.5
 },
 "sightings": [
 {
@@ -3543,11 +3543,11 @@
 "basis": "mod1212-50usb",
 "date": "2026-12-12",
 "pos": [
-35.44,
-47.45
+35.32,
+47.48
 ],
-"depth_km": 10.5,
-"shift_km": 7.9
+"depth_km": 4.5,
+"shift_km": 11.3
 },
 "sightings": [
 {
@@ -3591,11 +3591,11 @@
 "basis": "isw1212-78",
 "date": "2026-12-12",
 "pos": [
-35.29,
-47.51
+35.26,
+47.53
 ],
 "depth_km": 3.0,
-"shift_km": 12.7
+"shift_km": 14.9
 },
 "sightings": [
 {
@@ -3628,7 +3628,7 @@
 "parent_name": null,
 "status": "current",
 "grade": "C",
-"last_reported": "2026-12-16",
+"last_reported": "2026-12-18",
 "map": {
 "anchor": [
 35.475,
@@ -3639,7 +3639,7 @@
 "basis": "mod1216-dnepr",
 "date": "2026-12-16",
 "pos": [
-35.37,
+35.36,
 47.22
 ],
 "depth_km": 36.0,
@@ -5169,6 +5169,67 @@
 }
 },
 {
+"id": "ru-sever",
+"sector": "s-sloboz",
+"sector_name": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+"name": "Sever (North) Group of Forces",
+"short": "Sever",
+"side": "ru",
+"echelon": "group",
+"type": "combat",
+"parent": null,
+"parent_name": null,
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-18",
+"map": {
+"anchor": [
+36.9,
+50.3
+],
+"precision": "axis",
+"area": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+"basis": "mod1218-sever",
+"date": "2026-12-18",
+"pos": [
+36.59,
+50.59
+],
+"depth_km": 36.0,
+"shift_km": 0.0
+},
+"sightings": [
+{
+"date": "2026-12-18",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1218-SEVER",
+"note": "Russian MoD claim (Gerasimov briefing): Sever Group of Forces continues operations in border areas of northeastern Kharkiv and Sumy oblasts."
+},
+{
+"date": "2026-10-28",
+"group": "russia_official",
+"grade": "C",
+"source": "TG-mod_russia-68603",
+"note": "Russian MoD post claims units of the Sever (North) Group of Forces captured Alisivka (claim, not independently confirmed)."
+}
+],
+"sources": {
+"MOD1218-SEVER": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "Gerasimov briefing: Sever Group of Forces in northeastern Kharkiv Oblast",
+"date": "2026-12-18",
+"url": "https://t.me/mod_russia_en/31253"
+},
+"TG-mod_russia-68603": {
+"publisher": "Russian Ministry of Defence (Telegram)",
+"title": "Подразделения группировки войск «Север» освободили населенный пункт Алисовка в Харьковской области.",
+"date": "2026-10-28",
+"url": "https://t.me/mod_russia/68603"
+}
+}
+},
+{
 "id": "ru-119aar",
 "sector": "sloviansk",
 "sector_name": "Sloviansk direction (Siversk)",
@@ -5184,7 +5245,7 @@
 "last_reported": "2026-12-06",
 "map": {
 "anchor": [
-37.95,
+38.025,
 48.8
 ],
 "precision": "axis",
@@ -5192,11 +5253,11 @@
 "basis": "tg-motopa-57916-ru-119aar",
 "date": "2026-12-06",
 "pos": [
-38.04,
-48.72
+38.16,
+48.9
 ],
-"depth_km": 3.0,
-"shift_km": 11.1
+"depth_km": 13.5,
+"shift_km": 13.1
 },
 "sightings": [
 {
@@ -5414,7 +5475,7 @@
 "last_reported": "2026-11-07",
 "map": {
 "anchor": [
-37.95,
+38.025,
 48.8
 ],
 "precision": "axis",
@@ -5462,7 +5523,7 @@
 "last_reported": "2026-11-07",
 "map": {
 "anchor": [
-37.95,
+38.025,
 48.8
 ],
 "precision": "axis",
@@ -5470,11 +5531,11 @@
 "basis": "mz07-127mrb",
 "date": "2026-11-07",
 "pos": [
-38.18,
+38.19,
 48.84
 ],
 "depth_km": 15.0,
-"shift_km": 11.4
+"shift_km": 12.1
 },
 "sightings": [
 {
@@ -5518,8 +5579,8 @@
 "basis": "mz07-3a",
 "date": "2026-11-07",
 "pos": [
-38.36,
-48.93
+38.38,
+48.91
 ],
 "depth_km": 30.0,
 "shift_km": 0.0
@@ -5558,7 +5619,7 @@
 "last_reported": "2026-11-07",
 "map": {
 "anchor": [
-37.95,
+38.025,
 48.8
 ],
 "precision": "axis",
@@ -5606,7 +5667,7 @@
 "last_reported": "2026-11-07",
 "map": {
 "anchor": [
-37.95,
+38.025,
 48.8
 ],
 "precision": "axis",
@@ -5614,11 +5675,11 @@
 "basis": "mz07-85mrb",
 "date": "2026-11-07",
 "pos": [
-38.15,
-48.89
+38.18,
+48.79
 ],
 "depth_km": 13.5,
-"shift_km": 11.8
+"shift_km": 11.7
 },
 "sightings": [
 {
@@ -5654,7 +5715,7 @@
 "last_reported": "2026-11-07",
 "map": {
 "anchor": [
-37.95,
+38.025,
 48.8
 ],
 "precision": "axis",
@@ -5662,11 +5723,11 @@
 "basis": "mz07-88mrb",
 "date": "2026-11-07",
 "pos": [
-38.18,
-48.78
+38.02,
+48.89
 ],
-"depth_km": 13.5,
-"shift_km": 12.0
+"depth_km": 3.0,
+"shift_km": 7.8
 },
 "sightings": [
 {
@@ -5758,11 +5819,11 @@
 "basis": "nv0923-108",
 "date": "2026-09-23",
 "pos": [
-36.39,
+36.4,
 47.74
 ],
 "depth_km": 9.0,
-"shift_km": 6.3
+"shift_km": 6.7
 },
 "sightings": [
 {
@@ -5810,7 +5871,7 @@
 47.77
 ],
 "depth_km": 4.5,
-"shift_km": 1.9
+"shift_km": 1.3
 },
 "sightings": [
 {
@@ -5854,11 +5915,11 @@
 "basis": "up1110-225",
 "date": "2026-11-10",
 "pos": [
-36.18,
-47.88
+36.06,
+47.87
 ],
-"depth_km": 12.0,
-"shift_km": 14.0
+"depth_km": 13.5,
+"shift_km": 18.7
 },
 "sightings": [
 {
@@ -5928,11 +5989,11 @@
 "basis": "nv0923-33",
 "date": "2026-09-23",
 "pos": [
-36.46,
-47.79
+36.27,
+47.87
 ],
-"depth_km": 15.0,
-"shift_km": 13.8
+"depth_km": 13.5,
+"shift_km": 20.8
 },
 "sightings": [
 {
@@ -5980,7 +6041,7 @@
 47.82
 ],
 "depth_km": 12.0,
-"shift_km": 9.4
+"shift_km": 8.9
 },
 "sightings": [
 {
@@ -6102,7 +6163,7 @@
 47.82
 ],
 "depth_km": 6.0,
-"shift_km": 8.0
+"shift_km": 8.4
 },
 "sightings": [
 {
@@ -6378,10 +6439,10 @@
 "date": "2026-12-07",
 "pos": [
 37.59,
-49.63
+49.65
 ],
-"depth_km": 12.0,
-"shift_km": 9.6
+"depth_km": 10.5,
+"shift_km": 7.6
 },
 "sightings": [
 {
@@ -6426,10 +6487,10 @@
 "date": "2026-12-13",
 "pos": [
 37.63,
-49.69
+49.7
 ],
 "depth_km": 4.5,
-"shift_km": 2.3
+"shift_km": 1.3
 },
 "sightings": [
 {
@@ -6486,11 +6547,11 @@
 "basis": "gs43036-9uasb",
 "date": "2026-11-30",
 "pos": [
-37.56,
-49.75
+37.6,
+49.6
 ],
-"depth_km": 3.0,
-"shift_km": 7.4
+"depth_km": 15.0,
+"shift_km": 12.5
 },
 "sightings": [
 {
@@ -6527,7 +6588,7 @@
 "map": {
 "anchor": [
 38.1,
-49.3
+49.25
 ],
 "precision": "axis",
 "area": "Lyman direction",
@@ -6535,10 +6596,10 @@
 "date": "2026-11-23",
 "pos": [
 37.9,
-49.3
+49.28
 ],
 "depth_km": 13.5,
-"shift_km": 10.7
+"shift_km": 10.5
 },
 "sightings": [
 {
@@ -6575,18 +6636,18 @@
 "map": {
 "anchor": [
 38.1,
-49.3
+49.25
 ],
 "precision": "axis",
 "area": "Lyman direction",
 "basis": "gs42693-3asb",
 "date": "2026-10-26",
 "pos": [
-37.99,
-49.23
+37.97,
+49.22
 ],
-"depth_km": 10.5,
-"shift_km": 6.7
+"depth_km": 12.0,
+"shift_km": 7.6
 },
 "sightings": [
 {
@@ -6623,7 +6684,7 @@
 "map": {
 "anchor": [
 38.1,
-49.3
+49.25
 ],
 "precision": "axis",
 "area": "Lyman direction",
@@ -6631,7 +6692,7 @@
 "date": "2026-11-30",
 "pos": [
 38.04,
-49.28
+49.27
 ],
 "depth_km": 3.0,
 "shift_km": 0.0
@@ -8266,7 +8327,7 @@
 "last_reported": "2026-11-23",
 "map": {
 "anchor": [
-37.95,
+38.025,
 48.8
 ],
 "precision": "axis",
@@ -8274,11 +8335,11 @@
 "basis": "gs42982-10asb",
 "date": "2026-11-23",
 "pos": [
-37.79,
+37.96,
 48.77
 ],
-"depth_km": 15.0,
-"shift_km": 12.7
+"depth_km": 3.0,
+"shift_km": 5.6
 },
 "sightings": [
 {
@@ -8314,7 +8375,7 @@
 "last_reported": "2026-11-26",
 "map": {
 "anchor": [
-37.95,
+38.025,
 48.8
 ],
 "precision": "axis",
@@ -8323,7 +8384,7 @@
 "date": "2026-11-26",
 "pos": [
 37.95,
-48.81
+48.82
 ],
 "depth_km": 3.0,
 "shift_km": 0.0

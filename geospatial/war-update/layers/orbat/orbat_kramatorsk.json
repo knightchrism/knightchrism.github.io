@@ -1,8 +1,8 @@
 {
  "id": "kramatorsk",
  "name": "Kramatorsk direction (Chasiv Yar)",
- "as_of": "2026-12-20",
- "newest_allowed": "2026-12-17",
+ "as_of": "2026-12-21",
+ "newest_allowed": "2026-12-18",
  "newest_shown": "2026-12-17",
  "ua_direction": "ua-kramatorsk",
  "sector_ids": [
@@ -166,11 +166,11 @@
     "basis": "mz07-26mrr",
     "date": "2026-11-07",
     "pos": [
-     37.76,
-     48.5
+     37.8,
+     48.48
     ],
-    "depth_km": 12.0,
-    "shift_km": 11.5
+    "depth_km": 15.0,
+    "shift_km": 13.3
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -212,11 +212,11 @@
     "basis": "mz07-28mrr",
     "date": "2026-11-07",
     "pos": [
-     37.98,
+     37.96,
      48.58
     ],
-    "depth_km": 13.5,
-    "shift_km": 13.6
+    "depth_km": 12.0,
+    "shift_km": 12.1
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -381,7 +381,7 @@
     "basis": "mz07-70mrd",
     "date": "2026-11-07",
     "pos": [
-     37.91,
+     37.9,
      48.53
     ],
     "depth_km": 14.0,
@@ -544,8 +544,8 @@
     "basis": "mod1217-yug",
     "date": "2026-12-17",
     "pos": [
-     38.25,
-     48.57
+     38.24,
+     48.56
     ],
     "depth_km": 36.0,
     "shift_km": 0.0
@@ -619,7 +619,7 @@
  },
  "held": {
   "ua": 1,
-  "ru": 2
+  "ru": 3
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",

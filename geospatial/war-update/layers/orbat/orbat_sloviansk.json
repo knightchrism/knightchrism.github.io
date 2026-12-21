@@ -1,8 +1,8 @@
 {
  "id": "sloviansk",
  "name": "Sloviansk direction (Siversk)",
- "as_of": "2026-12-20",
- "newest_allowed": "2026-12-17",
+ "as_of": "2026-12-21",
+ "newest_allowed": "2026-12-18",
  "newest_shown": "2026-12-06",
  "ua_direction": "ua-sloviansk",
  "sector_ids": [
@@ -173,7 +173,7 @@
    "unlocated": [],
    "map": {
     "anchor": [
-     37.95,
+     38.025,
      48.8
     ],
     "precision": "axis",
@@ -181,11 +181,11 @@
     "basis": "tg-motopa-57916-ru-119aar",
     "date": "2026-12-06",
     "pos": [
-     38.04,
-     48.72
+     38.16,
+     48.9
     ],
-    "depth_km": 3.0,
-    "shift_km": 11.1
+    "depth_km": 13.5,
+    "shift_km": 13.1
    },
    "last_reported": "2026-12-06",
    "status": "current",
@@ -219,7 +219,7 @@
    "unlocated": [],
    "map": {
     "anchor": [
-     37.95,
+     38.025,
      48.8
     ],
     "precision": "axis",
@@ -265,7 +265,7 @@
    "unlocated": [],
    "map": {
     "anchor": [
-     37.95,
+     38.025,
      48.8
     ],
     "precision": "axis",
@@ -273,11 +273,11 @@
     "basis": "mz07-127mrb",
     "date": "2026-11-07",
     "pos": [
-     38.18,
+     38.19,
      48.84
     ],
     "depth_km": 15.0,
-    "shift_km": 11.4
+    "shift_km": 12.1
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -325,8 +325,8 @@
     "basis": "mz07-3a",
     "date": "2026-11-07",
     "pos": [
-     38.36,
-     48.93
+     38.38,
+     48.91
     ],
     "depth_km": 30.0,
     "shift_km": 0.0
@@ -363,7 +363,7 @@
    "unlocated": [],
    "map": {
     "anchor": [
-     37.95,
+     38.025,
      48.8
     ],
     "precision": "axis",
@@ -426,7 +426,7 @@
    ],
    "map": {
     "anchor": [
-     37.95,
+     38.025,
      48.8
     ],
     "precision": "axis",
@@ -434,11 +434,11 @@
     "basis": "mz07-85mrb",
     "date": "2026-11-07",
     "pos": [
-     38.15,
-     48.89
+     38.18,
+     48.79
     ],
     "depth_km": 13.5,
-    "shift_km": 11.8
+    "shift_km": 11.7
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -472,7 +472,7 @@
    "unlocated": [],
    "map": {
     "anchor": [
-     37.95,
+     38.025,
      48.8
     ],
     "precision": "axis",
@@ -480,11 +480,11 @@
     "basis": "mz07-88mrb",
     "date": "2026-11-07",
     "pos": [
-     38.18,
-     48.78
+     38.02,
+     48.89
     ],
-    "depth_km": 13.5,
-    "shift_km": 12.0
+    "depth_km": 3.0,
+    "shift_km": 7.8
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -539,7 +539,7 @@
    "unlocated": [],
    "map": {
     "anchor": [
-     37.95,
+     38.025,
      48.8
     ],
     "precision": "axis",
@@ -547,11 +547,11 @@
     "basis": "gs42982-10asb",
     "date": "2026-11-23",
     "pos": [
-     37.79,
+     37.96,
      48.77
     ],
-    "depth_km": 15.0,
-    "shift_km": 12.7
+    "depth_km": 3.0,
+    "shift_km": 5.6
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -585,7 +585,7 @@
    "unlocated": [],
    "map": {
     "anchor": [
-     37.95,
+     38.025,
      48.8
     ],
     "precision": "axis",
@@ -594,7 +594,7 @@
     "date": "2026-11-26",
     "pos": [
      37.95,
-     48.81
+     48.82
     ],
     "depth_km": 3.0,
     "shift_km": 0.0

@@ -1,9 +1,9 @@
 {
  "id": "oleksandrivka",
  "name": "Oleksandrivka direction (Velyka Novosilka)",
- "as_of": "2026-12-20",
- "newest_allowed": "2026-12-17",
- "newest_shown": "2026-12-17",
+ "as_of": "2026-12-21",
+ "newest_allowed": "2026-12-18",
+ "newest_shown": "2026-12-18",
  "ua_direction": "ua-oleksandrivka",
  "sector_ids": [
   "ru-tsentr",
@@ -556,10 +556,10 @@
     "date": "2026-10-12",
     "pos": [
      36.65,
-     47.81
+     47.82
     ],
     "depth_km": 3.0,
-    "shift_km": 14.8
+    "shift_km": 14.2
    },
    "last_reported": "2026-10-12",
    "status": "likely",
@@ -601,11 +601,11 @@
     "basis": "tg-mod_ru-69519-ru-439mrr",
     "date": "2026-12-01",
     "pos": [
-     36.99,
-     47.94
+     36.69,
+     47.75
     ],
-    "depth_km": 15.0,
-    "shift_km": 14.5
+    "depth_km": 9.0,
+    "shift_km": 17.9
    },
    "last_reported": "2026-12-01",
    "status": "current",
@@ -972,11 +972,11 @@
     "basis": "mod1214-75mrr",
     "date": "2026-12-14",
     "pos": [
-     36.85,
-     47.96
+     36.95,
+     47.94
     ],
-    "depth_km": 4.5,
-    "shift_km": 8.3
+    "depth_km": 12.0,
+    "shift_km": 11.8
    },
    "last_reported": "2026-12-14",
    "status": "current",
@@ -996,6 +996,15 @@
    "parent": "ru-90td",
    "direct": true,
    "sightings": [
+    {
+     "id": "mod1218-80tr",
+     "date": "2026-12-18",
+     "group": "russia_official",
+     "source": "MOD1218-80TR",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim (video post): Tsentr Group 80th Guards Tank Regiment Msta-B crew struck Ukrainian infantry in the Dnipropetrovsk (Oleksandrivka) direction."
+    },
     {
      "id": "tg-mod_ru-69115-ru-80tr",
      "date": "2026-11-18",
@@ -1042,17 +1051,17 @@
     ],
     "precision": "axis",
     "area": "Oleksandrivka direction (Velyka Novosilka)",
-    "basis": "tg-mod_ru-69115-ru-80tr",
-    "date": "2026-11-18",
+    "basis": "mod1218-80tr",
+    "date": "2026-12-18",
     "pos": [
-     36.7,
-     47.75
+     36.82,
+     47.94
     ],
-    "depth_km": 9.0,
-    "shift_km": 17.5
+    "depth_km": 3.0,
+    "shift_km": 5.6
    },
-   "last_reported": "2026-11-18",
-   "status": "likely",
+   "last_reported": "2026-12-18",
+   "status": "current",
    "grade": "B",
    "groups": [
     "russia_official",
@@ -1134,7 +1143,7 @@
     "depth_km": 14.0,
     "shift_km": 0.0
    },
-   "last_reported": "2026-12-14",
+   "last_reported": "2026-12-18",
    "status": "current",
    "grade": "B",
    "groups": [
@@ -1197,7 +1206,7 @@
     "ru-177nir",
     "ru-75mrr"
    ],
-   "last_reported": "2026-12-14",
+   "last_reported": "2026-12-18",
    "status": "current",
    "grade": null,
    "groups": []
@@ -1818,17 +1827,17 @@
   }
  ],
  "counts_by_group": {
-  "russia_official": 18,
+  "russia_official": 19,
   "ukraine_milblogger": 14,
   "ukraine_official": 10
  },
  "counts_by_side": {
-  "ru": 28,
+  "ru": 29,
   "ua": 14
  },
  "counts_by_family": {
   "ru": {
-   "ru_official": 17,
+   "ru_official": 18,
    "ua_milblogger_osint": 11
   },
   "ua": {
@@ -1838,6 +1847,7 @@
   }
  },
  "held": {
+  "ua": 1,
   "ru": 1
  },
  "gaps": [
@@ -1878,6 +1888,13 @@
    "title": "'Krest' and 'Kursk' making waves in Dnepropetrovsk direction (75th MRR)",
    "date": "2026-12-14",
    "url": "https://t.me/mod_russia_en/31110",
+   "claimant": "Russian MoD (claim)"
+  },
+  "MOD1218-80TR": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "Tsentr Group 80th Guards Tank Regiment Msta-B crew in Dnepropetrovsk direction",
+   "date": "2026-12-18",
+   "url": "https://t.me/mod_russia_en/31265",
    "claimant": "Russian MoD (claim)"
   },
   "MZ1012": {

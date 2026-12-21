@@ -1,8 +1,8 @@
 {
  "id": "lyman",
  "name": "Lyman direction",
- "as_of": "2026-12-20",
- "newest_allowed": "2026-12-17",
+ "as_of": "2026-12-21",
+ "newest_allowed": "2026-12-18",
  "newest_shown": "2026-12-17",
  "ua_direction": "ua-lyman",
  "sector_ids": [
@@ -105,18 +105,18 @@
    "map": {
     "anchor": [
      38.1,
-     49.3
+     49.25
     ],
     "precision": "axis",
     "area": "Lyman direction",
     "basis": "mod1217-25a",
     "date": "2026-12-17",
     "pos": [
-     38.47,
-     49.38
+     38.48,
+     49.32
     ],
     "depth_km": 30.0,
-    "shift_km": 17.7
+    "shift_km": 10.0
    },
    "last_reported": "2026-12-17",
    "status": "current",
@@ -155,15 +155,15 @@
    "map": {
     "anchor": [
      38.1,
-     49.3
+     49.25
     ],
     "precision": "axis",
     "area": "Lyman direction",
     "basis": "mod1216-zapad",
     "date": "2026-12-16",
     "pos": [
-     38.55,
-     49.21
+     38.56,
+     49.23
     ],
     "depth_km": 36.0,
     "shift_km": 0.0
@@ -201,7 +201,7 @@
    "map": {
     "anchor": [
      38.1,
-     49.3
+     49.25
     ],
     "precision": "axis",
     "area": "Lyman direction",
@@ -209,10 +209,10 @@
     "date": "2026-11-23",
     "pos": [
      37.9,
-     49.3
+     49.28
     ],
     "depth_km": 13.5,
-    "shift_km": 10.7
+    "shift_km": 10.5
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -247,18 +247,18 @@
    "map": {
     "anchor": [
      38.1,
-     49.3
+     49.25
     ],
     "precision": "axis",
     "area": "Lyman direction",
     "basis": "gs42693-3asb",
     "date": "2026-10-26",
     "pos": [
-     37.99,
-     49.23
+     37.97,
+     49.22
     ],
-    "depth_km": 10.5,
-    "shift_km": 6.7
+    "depth_km": 12.0,
+    "shift_km": 7.6
    },
    "last_reported": "2026-10-26",
    "status": "likely",
@@ -302,7 +302,7 @@
    "map": {
     "anchor": [
      38.1,
-     49.3
+     49.25
     ],
     "precision": "axis",
     "area": "Lyman direction",
@@ -310,7 +310,7 @@
     "date": "2026-11-30",
     "pos": [
      38.04,
-     49.28
+     49.27
     ],
     "depth_km": 3.0,
     "shift_km": 0.0
