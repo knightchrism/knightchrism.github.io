@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GeoKnight GIS · St. Augustine 3D Storm-Surge &amp; Flood Simulator</title>
+<link rel="stylesheet" href="style.css">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="canonical" href="https://geoknightgis.com/geospatial/st-augustine-flood-3d/">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+<script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+
+<header id="topbar" class="glass">
+  <div class="brand">
+    <div class="logo">GK</div>
+    <div>
+      <div class="brand-name">GeoKnight GIS</div>
+      <div class="title">St. Augustine 3D Storm-Surge &amp; Flood Simulator</div>
+    </div>
+  </div>
+  <div class="top-right">
+    <button id="btn-method" class="btn gold">Methodology &amp; caveats</button>
+  </div>
+</header>
+
+<aside id="left" class="glass">
+  <div class="section-label">Water level above MHHW</div>
+  <div class="level-readout"><span id="level-val">+0.0</span><span class="unit">ft</span></div>
+  <input type="range" id="level" min="0" max="30" step="1" value="0">
+  <div class="ticks"><span>0</span><span>+5</span><span>+10</span><span>+15 ft</span></div>
+  <div class="presets">
+    <button class="btn preset" data-step="4">King Tide<br><b>+2 ft</b></button>
+    <button class="btn preset" data-step="12">Hurricane Matthew<br><b>+6 ft</b></button>
+    <button class="btn preset" data-step="20">Cat 3<br><b>+10 ft</b></button>
+    <button class="btn preset" data-step="30">Cat 5<br><b>+15 ft</b></button>
+  </div>
+  <div class="hint" id="preset-note">Presets are illustrative scenario labels, not measured storm peaks.</div>
+
+  <div class="section-label">Impact at this level</div>
+  <div class="stat big"><div class="stat-label">Flooded land</div><div><span id="s-acres">0</span> <small>acres</small></div></div>
+  <div class="stat big"><div class="stat-label">Affected buildings</div><div><span id="s-bld">0</span> <small id="s-bld-total"></small></div></div>
+  <div class="bands">
+    <div class="band b1"><span>&lt; 1 ft</span><b id="s-b1">0</b></div>
+    <div class="band b2"><span>1–3 ft</span><b id="s-b2">0</b></div>
+    <div class="band b3"><span>3+ ft</span><b id="s-b3">0</b></div>
+  </div>
+  <div class="stat big"><div class="stat-label">Flooded roads</div><div><span id="s-roads">0.0</span> <small>miles</small></div></div>
+  <div class="stat small-stat"><div class="stat-label">Naive bathtub flooded land</div><div><span id="s-bath">0</span> <small>acres</small></div></div>
+
+  <div class="section-label">Vertical exaggeration</div>
+  <div class="exag-row"><input type="range" id="exag" min="1" max="5" step="0.1" value="2.5"><span id="exag-val">2.5×</span></div>
+</aside>
+
+<aside id="right" class="glass">
+  <div class="section-label">Camera</div>
+  <div class="cam-grid">
+    <button class="btn cam" data-cam="overview">Overview</button>
+    <button class="btn cam" data-cam="downtown">Historic Downtown</button>
+    <button class="btn cam" data-cam="bridge">Bridge of Lions</button>
+    <button class="btn cam" data-cam="davis">Davis Shores</button>
+  </div>
+  <div class="section-label">Layers</div>
+  <div class="seg" id="basemap">
+    <button class="btn seg-btn active" data-base="sat">Satellite</button>
+    <button class="btn seg-btn" data-base="relief">Shaded Relief</button>
+    <button class="btn seg-btn" data-base="depth">Depth Heatmap</button>
+  </div>
+  <label class="toggle"><input type="checkbox" id="t-buildings" checked> 3D Buildings</label>
+  <label class="toggle"><input type="checkbox" id="t-color" checked> Color buildings by flood depth</label>
+  <label class="toggle"><input type="checkbox" id="t-bathtub"> Show bathtub (unconnected) water</label>
+  <div class="legend" id="legend-depth">
+    <div class="section-label">Building flood depth</div>
+    <div><i style="background:#d9d3c3"></i>Dry</div>
+    <div><i style="background:#ffd34d"></i>&lt; 1 ft</div>
+    <div><i style="background:#f28c28"></i>1–3 ft</div>
+    <div><i style="background:#c62828"></i>3+ ft</div>
+  </div>
+  <div class="legend" id="legend-heat" hidden>
+    <div class="section-label">Water depth</div>
+    <div class="ramp"></div>
+    <div class="ramp-labels"><span>0 ft</span><span>5</span><span>10</span><span>15+ ft</span></div>
+  </div>
+</aside>
+
+<div id="probe" class="glass" hidden>
+  <div class="section-label">Terrain probe</div>
+  <div id="probe-body"></div>
+</div>
+
+<div id="status" class="glass">Loading terrain…</div>
+<div id="help" class="glass">Drag: orbit · Right-drag: pan · Scroll: zoom · Click: probe elevation &amp; depth</div>
+
+<a class="gk-home" href="https://geoknightgis.com/" title="Home" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h4.5v-5.5h4V20h4.5V10" fill="none" stroke="#c9a227" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></a>
+
+<button id="mobile-toggle" class="btn" type="button" aria-expanded="false" aria-controls="left">Show controls</button>
+
+<div id="attrib">Elevation: USGS 3DEP 1 m lidar · Imagery: USGS The National Map · Buildings &amp; roads: © OpenStreetMap contributors (ODbL) · Datum: NOAA CO-OPS 8720587</div>
+
+<div id="method-modal" hidden>
+  <div class="modal glass">
+    <button class="close" id="method-close">×</button>
+    <h2>Methodology &amp; caveats</h2>
+    <div id="method-body"></div>
+  </div>
+</div>
+
+<script type="module" src="app.js"></script>
+<script>
+(function(){
+  var b=document.getElementById('mobile-toggle');
+  b.addEventListener('click',function(){
+    var hidden=!document.body.classList.toggle('m-show');
+    b.textContent=hidden?'Show controls':'Hide controls';
+    b.setAttribute('aria-expanded', hidden?'false':'true');
+  });
+})();
+</script>
+</body>
+</html>
