@@ -1,0 +1,541 @@
+---
+layout: null
+permalink: /geospatial/war-update/analysis/kaliningrad-terrain/
+title: "Kaliningrad Terrain Analysis Brief – Daily War Update | GeoKnight GIS"
+description: "Open-source, source-transparent terrain analysis brief for Kaliningrad Oblast and its border approaches: movement corridors and choke points, obstacles, visibility, key terrain and seasonal shifts, from Copernicus, ESA WorldCover, OpenStreetMap and Natural Earth open data."
+image: /geospatial/war-update/analysis/kaliningrad-terrain/maps/01_overview.png
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.geoknightgis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'self'; connect-src 'self' https://stats.geoknightgis.com">
+<meta name="theme-color" content="#0b1f3a">
+{% include head-meta.html %}
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<link rel="stylesheet" href="/styles.css?v=20261208cat">
+<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">
+<link rel="stylesheet" href="/geospatial/war-update/analysis/losses/losses.css?v=20261215c"><link rel="stylesheet" href="/geospatial/war-update/analysis/analysis.css?v=20261220k">
+<link rel="stylesheet" href="/geospatial/war-update/analysis/kaliningrad-terrain/kaliningrad-terrain.css?v=20261220a">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main" class="lpage"><section class="band pagehead"><div class="wrap">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/geospatial/war-update/">Daily War Update</a> <span aria-hidden="true">&rsaquo;</span> <a href="/geospatial/war-update/analysis/">Analysis</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">Kaliningrad terrain analysis brief</span></nav>
+<p class="ktbadges"><span class="ktpill ktpill-lg">Open Source</span> <span class="ktpill2">Open Data</span> <span class="ktpill2">Source-Transparent</span></p>
+<h1>Kaliningrad Terrain Analysis Brief</h1>
+<p class="lead">An independent GeoKnight GIS terrain analysis of Kaliningrad Oblast and its Polish and Lithuanian border approaches, including the Suwa&#322;ki Gap: movement corridors and choke points, natural and built obstacles, visibility and concealment, key terrain, and seasonal shifts. It is an <b>open-source</b> assessment: every dataset and GIS tool used is open source and openly licensed, and every figure is labelled as computed by GeoKnight GIS or linked to its public source.</p>
+<dl class="ktmeta">
+<div><dt>Publisher</dt><dd>GeoKnight GIS</dd></div>
+<div><dt>Date</dt><dd>December 20, 2026</dd></div>
+<div><dt>Type</dt><dd>Open Source &middot; Open Data &middot; Source-Transparent Assessment</dd></div>
+<div><dt>Scope</dt><dd>Kaliningrad Oblast (Russia), its Polish and Lithuanian border approaches, and the Suwa&#322;ki Gap corridor</dd></div>
+</dl>
+<p class="ktactions"><a class="ktbtn" href="Kaliningrad_Terrain_Analysis_Brief.pdf" download>Download the brief (PDF)</a> <a class="ktlink" href="../">All analyses</a></p>
+<p class="ktnote"><b>How to read this brief.</b> Figures marked <b>(computed)</b> come from GeoKnight GIS processing of the open datasets listed in Section 6. Figures marked <b>[Sx]</b> come from the cited public source. Areas are measured in UTM 34N (EPSG:32634) on a 50 m grid.</p>
+<ul class="ktsteps" aria-label="On this page"><li><a href="#bottom-line">Bottom line</a></li><li><a href="#corridors">1. Corridors &amp; choke points</a></li><li><a href="#obstacles">2. Obstacles</a></li><li><a href="#visibility">3. Visibility &amp; concealment</a></li><li><a href="#key-terrain">4. Key terrain</a></li><li><a href="#seasonal">5. Seasonal shifts</a></li><li><a href="#sources">6. Open-source data &amp; methods</a></li></ul>
+</div></section>
+<section class="band"><div class="wrap ktbody">
+<h2 id="bottom-line">Bottom-Line Assessment</h2>
+<ul>
+<li><strong>Flat, wet and wooded: water and wet ground matter more than relief.</strong> The oblast has 13,342 km² of land (computed; official area 15,125 km² including inland waters [S2]) with a median elevation of 35 m. In open ground, <strong>92.7%</strong> of the land slopes less than 3% (computed). Woodland covers <strong>35.2%</strong> of the land and open grassland/cropland <strong>61%</strong> (computed).</li>
+<li><strong>Generalized mobility: GO 59.5% / SLOW-GO 37.9% / NO-GO 2.6%</strong> of oblast land (computed, analyst-defined rules). Below-sea-level polder land covers <strong>233 km²</strong>, mostly in the Neman delta and along the Curonian Lagoon.</li>
+<li><strong>Two great water lines divide the ground.</strong> The Pregolya–Deima line cuts the oblast west to east. The Neman (border river, ~100 km along the oblast, mean discharge 678 m³/s [S9]) has only <strong>2 major-road and 1 rail crossing</strong> in OSM, all at Sovetsk–Panemunė (computed).</li>
+<li><strong>Best-going corridor: A4, the eastern "Insterburg Gap" (Kybartai–Gusev–Chernyakhovsk).</strong> Its 10 km strip is 69.0% open with a median slope of 1.4% (computed), but west of Chernyakhovsk it must cross or follow the Pregolya repeatedly before reaching Kaliningrad. The Suwałki Gap, the land link between the oblast and Belarus, is <strong>65.4 km</strong> wide (computed).</li>
+<li><strong>Views are short despite open ground.</strong> From the four highest open vantage points modelled, a 2 m observer sees only <strong>2.3–16.9%</strong> of the land within 20 km (computed), because flat relief and 35% woodland mask the view. In the December 18, 2026 evening weather snapshot (10–11 PM ET), Kaliningrad airport reported drizzle, mist and a 500 ft ceiling, giving a <strong>High</strong> optical-concealment score (73/100).</li>
+</ul>
+<h3 id="metrics">At-a-Glance Terrain Metrics</h3>
+<div class="tscroll"><table class="srctable">
+<thead>
+<tr>
+<th>Metric</th>
+<th>Value</th>
+<th>Basis</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Land area inside oblast polygon (excl. water)</td>
+<td>13,342 km² (official 15,125 km² incl. inland water)</td>
+<td>computed; [S2]</td>
+</tr>
+<tr>
+<td>Elevation (land)</td>
+<td>min −16.8 m · median 35 m · mean 42 m · 95th pct 119 m · DSM max 256 m (treetop)</td>
+<td>computed, GLO-30 DSM</td>
+</tr>
+<tr>
+<td>Open-ground maximum</td>
+<td>240 m, Vištytis upland, ~2 km from the LT–PL–RU tripoint (official high point Gora Dozor 230 m)</td>
+<td>computed; [S2]</td>
+</tr>
+<tr>
+<td>Land below 0 m / below 2 m / below 5 m</td>
+<td>233 km² / 845 km² / 1,441 km² (10.8% of land below 5 m)</td>
+<td>computed</td>
+</tr>
+<tr>
+<td>Open-ground slope (4,834 km² open interior)</td>
+<td>median 0.85%; 92.7% under 3%; 7.0% at 3–8%; 0.3% at 8–15%</td>
+<td>computed</td>
+</tr>
+<tr>
+<td>Land cover (% of land)</td>
+<td>Grassland 40.2 · Tree cover 35.2 · Cropland 20.8 · Wetland 2.5 · Built-up 1.1 · Bare 0.1</td>
+<td>ESA WorldCover 2021, computed</td>
+</tr>
+<tr>
+<td>Generalized mobility</td>
+<td>GO 59.5% · SLOW-GO 37.9% · NO-GO 2.6%</td>
+<td>computed, analyst rules</td>
+</tr>
+<tr>
+<td>Neman crossings (along ~100 km of border river)</td>
+<td>2 major-road + 1 rail, all at Sovetsk–Panemunė</td>
+<td>OSM, computed</td>
+</tr>
+<tr>
+<td>Suwałki Gap width</td>
+<td>65.4 km (oblast boundary to Belarus); zone 43.1% forest; 2 major roads + 1 rail cross the PL–LT border</td>
+<td>computed; [S3]</td>
+</tr>
+<tr>
+<td>20 km viewshed coverage (2 m observer)</td>
+<td>Sambian upland 14.3% · Vištytis (oblast side) 2.3% · Curonian Spit dunes 16.9% · Vištytis heights outside oblast 8.2%</td>
+<td>computed</td>
+</tr>
+<tr>
+<td>Sambia coastal cliffs (&gt;20 m within 300 m of shore)</td>
+<td>North coast 53.8% (median 22.9 m) · West coast 42.2% (median 17.0 m)</td>
+<td>computed</td>
+</tr>
+<tr>
+<td>Dec 2026 Sentinel-1/2 change (non-cropland, 4 sites)</td>
+<td>Sentinel-2: Gołdap 28.9 ha · Kybartai 169.1 ha · Panemunė/Sovetsk 127.6 ha · Chkalovsk 13.2 ha; Sentinel-1 winter SAR: 2.5 · 23.4 · 31.4 · 45.2 ha</td>
+<td>computed, change-detection run of 18 Dec 2026</td>
+</tr>
+<tr>
+<td>Optical-concealment snapshot, Dec 18, 2026 (10–11 PM ET)</td>
+<td>Kaliningrad (UMKK) 73 High · Gdańsk (EPGD) 90 High · Kaunas (EYKA) 48 Moderate · region mean index 40.9</td>
+<td>NOAA AWC METAR, MET Norway</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="corridors">1. Movement Corridors &amp; Choke Points</h2>
+<p>Each corridor (A1–A6, S) is a centreline through OSM town points along the main road and rail axis; statistics cover a <strong>10 km wide strip (±5 km)</strong>.</p>
+<div class="tscroll"><table class="srctable">
+<thead>
+<tr>
+<th>Corridor</th>
+<th>Length in oblast</th>
+<th>Open</th>
+<th>Forest</th>
+<th>Wetland</th>
+<th>Water in strip</th>
+<th>Median slope</th>
+<th>Terrain character</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>A1</strong> SW coastal: Elbląg–Braniewo–Mamonovo–Kaliningrad</td>
+<td>50 km</td>
+<td>40.0%</td>
+<td>41.7%</td>
+<td>7.7%</td>
+<td>18.6%</td>
+<td>2.0%</td>
+<td>Pinched between the Vistula Lagoon and southern woods; constrained</td>
+</tr>
+<tr>
+<td><strong>A2</strong> South: Bartoszyce–Bagrationovsk–Kaliningrad</td>
+<td>39 km</td>
+<td>55.3%</td>
+<td>32.4%</td>
+<td>1.1%</td>
+<td>1.3%</td>
+<td>1.5%</td>
+<td>Shortest land route to the city; fairly open; meets the Pregolya only at the city</td>
+</tr>
+<tr>
+<td><strong>A3</strong> Southeast: Gołdap–Ozyorsk–Chernyakhovsk</td>
+<td>43 km</td>
+<td>69.3%</td>
+<td>28.5%</td>
+<td>0.5%</td>
+<td>0.4%</td>
+<td>2.2%</td>
+<td>Open but rolling moraine (to 202 m); leads to Chernyakhovsk</td>
+</tr>
+<tr>
+<td><strong>A4</strong> East / Insterburg Gap: Kybartai–Gusev–Chernyakhovsk–Kaliningrad</td>
+<td>146 km</td>
+<td>69.0%</td>
+<td>23.5%</td>
+<td>2.8%</td>
+<td>1.4%</td>
+<td>1.4%</td>
+<td>Best-going ground; river net west of Chernyakhovsk is the catch</td>
+</tr>
+<tr>
+<td><strong>A5</strong> Northeast: Pagėgiai–Sovetsk–Gvardeysk–Kaliningrad</td>
+<td>110 km</td>
+<td>55.4%</td>
+<td>36.0%</td>
+<td>3.4%</td>
+<td>1.5%</td>
+<td>1.7%</td>
+<td>Starts at the Neman crossing; low, ditched land (−7 to 59 m)</td>
+</tr>
+<tr>
+<td><strong>A6</strong> Curonian Spit: Nida–Zelenogradsk</td>
+<td>48 km</td>
+<td>33.2%</td>
+<td>58.8%</td>
+<td>4.3%</td>
+<td>80.3%</td>
+<td>3.0%</td>
+<td>Single-road dune defile, as narrow as 400 m [S10]</td>
+</tr>
+</tbody>
+</table></div>
+<p><em>Slope values are inflated at forest and town edges because the DSM includes canopy and buildings; in open interiors only 0.3% of land exceeds 8%.</em></p>
+<p><strong>Choke points</strong>
+- <strong>Sovetsk–Panemunė (Neman).</strong> The only major road and rail bridges over the Neman along the oblast border, including the Queen Louise Bridge (416 m, 1907) [S17]. It is the northern gate of the oblast.
+- <strong>Chernyakhovsk–Znamensk–Gvardeysk (Pregolya crossings).</strong> Every east–west corridor converges on these crossings. OSM shows 4 major-road and 1 rail crossing of the Pregolya (computed; city channels mapped under other names are not counted), and the Deima has 2 major-road crossings.
+- <strong>Kybartai–Chernyshevskoye.</strong> The main Lithuania transit road crossing [S2] and the eastern gate of A4.
+- <strong>Suwałki Gap.</strong> 65.4 km from the oblast boundary to Belarus (computed; "65 km" [S3]). A 4,096 km² zone either side of the Polish–Lithuanian border is 43.1% forest, 3.2% lakes, 75–303 m elevation. Only <strong>2 major roads and 1 rail line</strong> cross the PL–LT border (computed; [S3]); Via Baltica is the main road [S3]. The S corridor strip is 64.6% open and 30.8% forest, but rolling (54–253 m).
+- <strong>Curonian Spit (A6)</strong> and the <strong>Baltiysk Strait / sea canal</strong> are single-route defiles by land and by sea.</p>
+<figure class="ktfig"><a href="maps/05_movement_corridors.png" target="_blank" rel="noopener"><img src="maps/05_movement_corridors.png" width="2317" height="1238" loading="lazy" alt="Movement corridors and choke points with generalized mobility terrain"></a><figcaption>Map 1. Movement corridors A1–A6 and the Suwałki Gap corridor (S), over generalized GO / SLOW-GO / NO-GO mobility terrain. Select the map to open it full size.</figcaption></figure>
+
+<hr />
+<h2 id="obstacles">2. Natural &amp; Built Obstacles</h2>
+<ul>
+<li><strong>Rivers.</strong> The Neman (~100 km, border river), the Pregolya (~99 km; formed at Chernyakhovsk by the Instruch and Angrapa, basin 15,500 km² [S18]) and the Deima (~22 km, from Gvardeysk to the Curonian Lagoon) are the main lines. Tributaries include the Instruch (~114 km), Angrapa (~104 km), Pissa (~115 km), Lava (~69 km) and Šešupė (computed OSM lengths).</li>
+<li><strong>Wet ground and polders.</strong> Land below 0 m: <strong>233 km²</strong>; below 2 m: 845 km²; below 5 m: 1,441 km². The polders are kept dry by dikes, pumps and ditches; if those fail they flood, so they are classed SLOW-GO even when dry. Herbaceous wetland is 2.5% of land (~340 km²); peat bogs under forest or scrub are probably under-counted.</li>
+<li><strong>Forests and urban ground.</strong> Tree cover (35.2%) channels off-road movement onto roads. Kaliningrad, the only large city, sits astride the Pregolya delta channels and its 19th-century fortress ring of fifteen forts [S19], the largest single urban obstacle.</li>
+<li><strong>Lagoons and coast.</strong> The Vistula Lagoon (838 km², average depth 2.7 m [S14]) is too wide to bridge and too shallow for large ships outside the dredged channel. The Sambia peninsula has cliffs on 53.8% of its north coast and 42.2% of its west coast (computed).</li>
+<li><strong>Generalized mobility (analyst rules, not a survey):</strong> GO = open land, slope ≤15%; SLOW-GO = forest, built-up, slope 15–30%, or land below 0 m; NO-GO = herbaceous wetland or slope &gt;30%. <strong>Result: GO 59.5%, SLOW-GO 37.9%, NO-GO 2.6%.</strong></li>
+<li><strong>Soils (qualitative; no soil dataset used).</strong> Uplands are glacial till and loam, firm when dry; the Neman and Pregolya lowlands are alluvial clays and peat, poor when wet; the spits are sand dunes.</li>
+</ul>
+<div class="ktcallout">
+<p><strong>Recent built obstacles: Sentinel-1/2 change detection (run generated Dec 18, 2026, 10:50 PM ET).</strong> Automated detections classed as "vegetation clearing or earthwork", with cropland-context polygons filtered out using ESA WorldCover. These are <em>detected surface changes</em>, not confirmed constructions.</p>
+</div>
+<div class="tscroll"><table class="srctable">
+<thead>
+<tr>
+<th>Site</th>
+<th>Sentinel-2 optical baseline → target</th>
+<th>S2 change polygons</th>
+<th>S2 non-cropland change</th>
+<th>Sentinel-1 winter SAR non-cropland change (Nov–Dec 2025 → Nov–Dec 2026)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gołdap–Dubeninki border strip (PL–RU)</td>
+<td>2024‑07‑10 → 2026‑06‑20</td>
+<td>46 (150.1 ha)</td>
+<td>28.9 ha</td>
+<td>2.5 ha</td>
+</tr>
+<tr>
+<td>Kybartai–Chernyshevskoye corridor (LT–RU)</td>
+<td>2025‑08‑14 → 2026‑08‑14</td>
+<td>50 (819.4 ha)</td>
+<td>169.1 ha</td>
+<td>23.4 ha</td>
+</tr>
+<tr>
+<td>Panemunė–Sovetsk Neman crossing (LT–RU)</td>
+<td>2025‑07‑02 → 2026‑06‑27</td>
+<td>50 (127.6 ha)</td>
+<td>127.6 ha</td>
+<td>31.4 ha</td>
+</tr>
+<tr>
+<td>Chkalovsk airfield, NW of Kaliningrad</td>
+<td>2025‑09‑25 → 2026‑09‑28</td>
+<td>39 (22.7 ha)</td>
+<td>13.2 ha</td>
+<td>45.2 ha</td>
+</tr>
+</tbody>
+</table></div>
+<p>The largest optical changes are at the Kybartai–Chernyshevskoye corridor and the Panemunė–Sovetsk crossing approaches, i.e. at two of the main border choke points. Automated results need visual checking; harvest, tillage and seasonal effects can mimic clearing.</p>
+<figure class="ktfig"><a href="maps/02_relief_slope.png" target="_blank" rel="noopener"><img src="maps/02_relief_slope.png" width="1918" height="1726" loading="lazy" alt="Relief, elevation and slope of Kaliningrad Oblast"></a><figcaption>Map 2. Relief, elevation and slope. Red marks land below sea level (polders). Select the map to open it full size.</figcaption></figure>
+
+<figure class="ktfig"><a href="maps/03_landcover_obstacles.png" target="_blank" rel="noopener"><img src="maps/03_landcover_obstacles.png" width="2007" height="1045" loading="lazy" alt="Land cover, obstacles and mobility constraints"></a><figcaption>Map 3. Land cover, main river obstacles and their major-road and rail crossings; hatched areas are polders below sea level. Select the map to open it full size.</figcaption></figure>
+
+<hr />
+<h2 id="visibility">3. Visibility, Line-of-Sight &amp; Concealment</h2>
+<p><strong>Viewsheds (computed).</strong> Radial line-of-sight: 0.1° rays, 20 km radius, observer 2 m above the DSM, earth curvature with refraction k = 0.13.</p>
+<div class="tscroll"><table class="srctable">
+<thead>
+<tr>
+<th>Vantage point (highest open cell)</th>
+<th>Ground</th>
+<th>Land visible within 20 km</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sambian upland (Galtgarben area), 54.903 N, 20.214 E</td>
+<td>92 m</td>
+<td>14.3% (114 km²)</td>
+</tr>
+<tr>
+<td>Vištytis upland, oblast side, 54.382 N, 22.771 E</td>
+<td>240 m</td>
+<td>2.3% (28 km²)</td>
+</tr>
+<tr>
+<td>Curonian Spit dunes, 55.230 N, 20.912 E</td>
+<td>60 m</td>
+<td>16.9% (15 km²; sees mainly across water)</td>
+</tr>
+<tr>
+<td>Vištytis heights, outside oblast (LT/PL), 54.353 N, 22.886 E</td>
+<td>296 m</td>
+<td>8.2% (99 km²)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Flat relief with forest masking.</strong> Even from the best high ground, a ground-level observer sees only about 2–17% of the land within 20 km. Long views exist mainly over water (lagoons, sea) and across the large open fields of the east (A4) and south (A2); tree lines, ditches and villages cut sight lines repeatedly.</li>
+<li><strong>Sambian upland</strong> (DSM top ~110 m) is the oblast's best observation platform, looking over the north coast, Zelenogradsk and the western approaches to Kaliningrad. Elevated sensors (masts, towers) are not modelled.</li>
+<li><strong>SE corner:</strong> the Vištytis moraine is the highest ground but hummocky and partly wooded; higher ground (~296 m) lies across the border.</li>
+<li><strong>Concealment</strong> comes mainly from forest blocks: the Neman-lowland forests, the Sambian woods, the southern belt along the Polish border, and the forested Curonian Spit (58.8% tree cover in the A6 strip).</li>
+</ul>
+<p><strong>Optical-concealment snapshot, evening of December 18, 2026</strong> (NOAA Aviation Weather Center METAR observations 10:00–11:00 PM ET; MET Norway Locationforecast 2.0 updated 10:29 PM ET). The index (0–100) combines visibility, ceiling, fog/precipitation and canopy; it models optical visibility only.</p>
+<div class="tscroll"><table class="srctable">
+<thead>
+<tr>
+<th>Station</th>
+<th>Obs. time (ET)</th>
+<th>Visibility</th>
+<th>Ceiling</th>
+<th>Weather</th>
+<th>Concealment score / tier</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kaliningrad/Khrabrovo (UMKK)</td>
+<td>10:46 PM</td>
+<td>3.8 km</td>
+<td>500 ft</td>
+<td>light drizzle, mist</td>
+<td><strong>73 · High</strong></td>
+</tr>
+<tr>
+<td>Gdańsk (EPGD)</td>
+<td>10:30 PM</td>
+<td>1.5 km</td>
+<td>100 ft</td>
+<td>light drizzle, mist</td>
+<td><strong>90 · High</strong></td>
+</tr>
+<tr>
+<td>Szymany (EPSY)</td>
+<td>10:30 PM</td>
+<td>9 km</td>
+<td>3,000 ft</td>
+<td>overcast</td>
+<td>18 · Low</td>
+</tr>
+<tr>
+<td>Kaunas (EYKA)</td>
+<td>11:00 PM</td>
+<td>8 km</td>
+<td>700 ft</td>
+<td>overcast</td>
+<td>48 · Moderate</td>
+</tr>
+<tr>
+<td>Palanga (EYPA)</td>
+<td>11:00 PM</td>
+<td>≥10 km</td>
+<td>600 ft</td>
+<td>overcast</td>
+<td>38 · Moderate</td>
+</tr>
+<tr>
+<td>Vilnius (EYVI)</td>
+<td>11:00 PM</td>
+<td>9 km</td>
+<td>400 ft</td>
+<td>overcast</td>
+<td>45 · Moderate</td>
+</tr>
+<tr>
+<td>Hrodna (UMMG)</td>
+<td>10:00 PM</td>
+<td>3.7 km</td>
+<td>4,800 ft</td>
+<td>mist</td>
+<td>45 · Moderate</td>
+</tr>
+</tbody>
+</table></div>
+<p>Region grid (19.6–24.0° E, 53.8–55.3° N): mean concealment index <strong>40.9</strong>; <strong>1.9%</strong> of the area High (≥65); <strong>39.8%</strong> Moderate (45–64). This is a single night-time snapshot in low cloud, drizzle and mist; it is not a climatology.</p>
+<figure class="ktfig"><a href="maps/04_visibility_viewsheds.png" target="_blank" rel="noopener"><img src="maps/04_visibility_viewsheds.png" width="2095" height="1045" loading="lazy" alt="Visibility and line-of-sight viewsheds from high ground"></a><figcaption>Map 4. Computed line-of-sight viewsheds from four high vantage points (2 m observer, 20 km radius). Select the map to open it full size.</figcaption></figure>
+
+<hr />
+<h2 id="key-terrain">4. Key Terrain</h2>
+<ol>
+<li><strong>Sovetsk–Panemunė Neman crossings.</strong> The only major road and rail bridges across the Neman on the oblast border (computed) [S17]; the northern gate.</li>
+<li><strong>Kaliningrad–Baltiysk sea canal and port.</strong> The Strait of Baltiysk is the only deep-water entry to Kaliningrad port [S11]. Poland's Vistula Spit canal, opened 17 Sep 2022, gives Elbląg its own exit from the lagoon [S15]. Rail ferries link Ust-Luga and Baltiysk [S13].</li>
+<li><strong>Chernyakhovsk (Insterburg) hub.</strong> Road and rail hub where the A4 and A3 corridors meet, at the head of the Pregolya; the Pregolya crossings at Chernyakhovsk, Znamensk, Gvardeysk and Kaliningrad control movement across the oblast.</li>
+<li><strong>Suwałki–Gołdap–Kybartai tri-border ridge (Vištytis upland).</strong> The oblast's highest ground (Gora Dozor 230 m [S2]; ~240 m open ground, computed), overlooked by ~296 m ground across the border; it sits at the north-west end of the Suwałki Gap.</li>
+<li><strong>Sambian upland.</strong> The dominant high ground in the west, overlooking the city, the sea canal and both coasts.</li>
+<li><strong>Kybartai–Chernyshevskoye crossing.</strong> Eastern gate of the A4 corridor and main transit road crossing with Lithuania [S2]. After 2022 transit restrictions, the European Commission guidance limited road transit of sanctioned goods by Russian operators while rail transit continued under volume checks [S12].</li>
+</ol>
+<figure class="ktfig"><a href="maps/01_overview.png" target="_blank" rel="noopener"><img src="maps/01_overview.png" width="1828" height="1208" loading="lazy" alt="Regional setting and key terrain of Kaliningrad Oblast and border approaches"></a><figcaption>Map 5. Regional setting and key terrain: Kaliningrad Oblast, its border approaches and the Suwałki Gap. Select the map to open it full size.</figcaption></figure>
+
+<hr />
+<h2 id="seasonal">5. Environmental &amp; Seasonal Shifts</h2>
+<ul>
+<li><strong>Baltic coastal fog and low ceilings.</strong> The Dec 18, 2026 snapshot shows drizzle, mist and ceilings of 100–700 ft at most stations, which sharply reduces optical visibility near the coast.</li>
+<li><strong>Drainage and mud.</strong> Autumn and spring wetness softens the clay and peat lowlands and the polder belt; off-road movement there degrades, while roads and embankments carry traffic. Not quantified (no soil or seasonal model).</li>
+<li><strong>Winter freeze-thaw.</strong> Hard frost firms wet ground and can freeze shallow water and ditches; thaws reverse this. Baltiysk is described as an ice-free port [S11].</li>
+<li><strong>Leaf-off canopy.</strong> Winter leaf-off reduces concealment in the deciduous and mixed stands that make up much of the 35% forest cover, and slightly opens sight lines.</li>
+<li><strong>Water levels.</strong> Spring snowmelt raises the Neman and Pregolya; polder flooding depends on dikes and pumps.</li>
+</ul>
+<p><em>These seasonal points are qualitative assessments; this brief does not model soils, hydrology or climate.</em></p>
+<hr />
+<h2 id="sources">6. Data Sources, Methodology &amp; Limits</h2>
+<div class="ktopen"><p><span class="ktpill">Open Source</span> <b>Built entirely with open-source data and open-source GIS tools.</b> Every dataset in this brief is openly licensed, commercial-safe open data: Copernicus GLO-30 DSM, ESA WorldCover 2021 (CC BY 4.0), Copernicus Sentinel-1 and Sentinel-2 (Copernicus open licence), OpenStreetMap (ODbL), Natural Earth (public domain), NOAA Aviation Weather Center METAR (US public domain) and MET Norway Locationforecast 2.0 (CC BY 4.0). All processing and maps were made with open-source software: Python, GDAL, rasterio and matplotlib. Each figure is labelled as computed by GeoKnight GIS or linked to its public source, so every number can be traced.</p></div>
+
+<div class="tscroll"><table class="srctable">
+<thead>
+<tr>
+<th>Source</th>
+<th>Use</th>
+<th>Licence</th>
+<th>Link</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copernicus GLO-30 DSM</td>
+<td>Elevation, slope, viewsheds, coastal cliffs</td>
+<td>Copernicus / ESA free licence</td>
+<td>https://copernicus-dem-30m.s3.amazonaws.com/readme.html</td>
+</tr>
+<tr>
+<td>ESA WorldCover 10 m 2021 v200</td>
+<td>Land cover, land mask, mobility classes</td>
+<td>CC BY 4.0</td>
+<td>https://esa-worldcover.org/en/data-access</td>
+</tr>
+<tr>
+<td>OpenStreetMap</td>
+<td>Oblast boundary, rivers, roads, rail, places, peaks, crossings</td>
+<td>ODbL</td>
+<td>https://www.openstreetmap.org/copyright</td>
+</tr>
+<tr>
+<td>Natural Earth 10 m</td>
+<td>Other state borders, locator inset</td>
+<td>Public domain</td>
+<td>https://www.naturalearthdata.com/about/terms-of-use/</td>
+</tr>
+<tr>
+<td>Copernicus Sentinel-2 L2A</td>
+<td>Optical change detection, 2024–2026</td>
+<td>Copernicus open licence (via Element84 Earth Search)</td>
+<td>https://dataspace.copernicus.eu/</td>
+</tr>
+<tr>
+<td>Copernicus Sentinel-1 RTC</td>
+<td>Winter SAR change detection, Nov–Dec 2025 → Nov–Dec 2026</td>
+<td>Copernicus open licence (via Microsoft Planetary Computer)</td>
+<td>https://dataspace.copernicus.eu/</td>
+</tr>
+<tr>
+<td>NOAA Aviation Weather Center METAR</td>
+<td>Station weather for concealment snapshot</td>
+<td>US public domain</td>
+<td>https://aviationweather.gov/data/api/</td>
+</tr>
+<tr>
+<td>MET Norway Locationforecast 2.0</td>
+<td>Gridded weather for concealment snapshot</td>
+<td>CC BY 4.0</td>
+<td>https://api.met.no/weatherapi/locationforecast/2.0/documentation</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Public reference sources (verified in the earlier GeoKnight GIS Kaliningrad analysis):</strong>
+[S2] Wikipedia, Kaliningrad Oblast — https://en.wikipedia.org/wiki/Kaliningrad_Oblast ·
+[S3] Wikipedia, Suwałki Gap — https://en.wikipedia.org/wiki/Suwa%C5%82ki_Gap ·
+[S9] Wikipedia, Neman River — https://en.wikipedia.org/wiki/Neman_River ·
+[S10] Wikipedia, Curonian Spit — https://en.wikipedia.org/wiki/Curonian_Spit ·
+[S11] Wikipedia, Baltiysk — https://en.wikipedia.org/wiki/Baltiysk ·
+[S12] European Commission IP/22/4507 (13 Jul 2022) — https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_22_4507/IP_22_4507_EN.pdf ·
+[S13] Rosmorport, Ust-Luga–Baltiysk ferry — https://www.rosmorport.com/filials/spb_serv_ferry/ ·
+[S14] Wikipedia, Vistula Lagoon — https://en.wikipedia.org/wiki/Vistula_Lagoon ·
+[S15] Wikipedia, Vistula Spit canal — https://en.wikipedia.org/wiki/Vistula_Spit_canal ·
+[S17] Wikipedia, Queen Louise Bridge — https://en.wikipedia.org/wiki/Queen_Louise_Bridge ·
+[S18] Wikipedia, Pregolya — https://en.wikipedia.org/wiki/Pregolya ·
+[S19] Wikipedia, Battle of Königsberg — https://en.wikipedia.org/wiki/Battle_of_K%C3%B6nigsberg</p>
+<p><strong>Method.</strong> All rasters resampled to a 50 m grid in UTM 34N; slope by central differences. Viewsheds: custom radial line-of-sight. Corridor strips: ±5 km buffers. Crossings: OSM motorway/trunk/primary or rail lines intersecting the river, merged within 1 km. Change detection: Sentinel-2 NDVI/bare-earth deltas between baseline and target scenes, and Sentinel-1 RTC backscatter change (±3.5 dB) between winter composites; polygons tagged by WorldCover context. Maps prepared by GeoKnight GIS with open-source Python tools.</p>
+<p><strong>Limits and caveats</strong>
+1. <strong>DSM canopy bias.</strong> GLO-30 is a surface model including canopy and buildings. The 256 m maximum and steep-slope shares are inflated at forest edges and towns; open-interior slope is reported separately. For viewsheds the DSM is appropriate because canopy really masks.
+2. <strong>Analyst-defined mobility thresholds.</strong> GO/SLOW-GO/NO-GO are GeoKnight GIS generalized rules, not a vehicle-specific trafficability survey.
+3. <strong>Resolution.</strong> 50 m cells hide small ditches, hedgerows and banks.
+4. <strong>WorldCover 2021</strong> has classification error; "grassland" likely includes abandoned farmland.
+5. <strong>OSM polygon</strong> includes territorial sea and lagoon waters; land areas use the WorldCover land mask.
+6. <strong>Corridor lines</strong> join town points and are not routed along the actual roads.
+7. <strong>Change detection</strong> is automated; detections are surface changes, not confirmed earthworks, and require visual verification.
+8. <strong>Weather snapshot timestamp.</strong> The concealment figures are a single snapshot from the evening of Dec 18, 2026 (10–11 PM ET) and describe optical concealment only.
+9. <strong>No soil, hydrology or climate dataset</strong> was used; seasonal statements are qualitative.</p>
+<p class="ktactions"><a class="ktbtn" href="Kaliningrad_Terrain_Analysis_Brief.pdf" download>Download the brief (PDF)</a> <a class="ktlink" href="../">Back to all analyses</a></p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+/* Kaliningrad Terrain Analysis Brief (extends losses.css and the analysis breadcrumb) */
+.ktbadges{margin:0 0 .5rem;display:flex;flex-wrap:wrap;gap:6px}
+.ktpill{display:inline-block;font:700 .7rem/1 var(--ui,Inter,sans-serif);letter-spacing:.08em;text-transform:uppercase;padding:.45em .7em;border-radius:999px;background:#2f5a24;color:#fff}
+.ktpill-lg{font-size:.82rem;padding:.5em .9em}
+.ktpill2{display:inline-block;font:700 .7rem/1 var(--ui,Inter,sans-serif);letter-spacing:.08em;text-transform:uppercase;padding:.45em .7em;border-radius:999px;background:#e7f0e3;color:#2f5a24;border:1px solid #bcd4b3}
+.ktmeta{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:8px 18px;margin:.9rem 0;padding:.7rem 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ktmeta dt{font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--mu)}
+.ktmeta dd{margin:.15rem 0 0;font-weight:600}
+.ktactions{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:.8rem 0}
+.ktbtn{display:inline-block;background:#0b1f3a;color:#fff;font-weight:600;padding:.6em 1.1em;border-radius:6px;text-decoration:none;border-bottom:3px solid #c9a227}
+.ktbtn:hover{background:#16345c}
+.ktlink{font-weight:600;text-decoration:underline;text-decoration-color:#c9a227}
+.ktnote{background:#fff8e1;border-left:4px solid #c9a227;padding:.7rem .9rem;font-size:.92rem;margin:.8rem 0;color:#1b2433}
+.ktsteps{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.86rem;margin:.6rem 0 0;padding:0;list-style:none}
+.ktsteps a{color:inherit;text-decoration:underline;text-decoration-color:#c9a227}
+.ktbody{max-width:1040px}
+.ktbody h2{margin-top:1.6rem;scroll-margin-top:80px}
+figure.ktfig{margin:1.2rem 0;background:#fff;border:1px solid var(--line);border-radius:8px;padding:10px}
+figure.ktfig img{display:block;width:100%;height:auto;border-radius:4px}
+figure.ktfig figcaption{font-size:.88rem;color:var(--mu);margin:.5rem .2rem 0}
+figure.ktfig a{display:block}
+.ktcallout{background:#fff8e1;border:1px solid #e6d28a;border-left:5px solid #c9a227;border-radius:8px;padding:12px 16px;margin:1rem 0}
+.ktcallout p:last-child{margin-bottom:0}
+.ktopen{background:#eef6ea;border:1px solid #bcd4b3;border-left:5px solid #2f5a24;border-radius:8px;padding:12px 16px;margin:1rem 0}
+.ktopen p{margin:0}
+.ktbody hr{border:0;border-top:1px solid var(--line);margin:1.4rem 0}
+.abadges{display:flex;flex-wrap:wrap;gap:6px}
+@media (max-width:640px){figure.ktfig{padding:6px}}

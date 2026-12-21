@@ -18,3 +18,6 @@ a.acard.live:focus-visible{outline:3px solid #c9a227;outline-offset:2px}
 .astats dd{margin:.15rem 0 0;font:700 1.3rem/1.1 var(--display,"Space Grotesk",sans-serif);color:var(--navy)}
 .amore{margin-top:auto;font-weight:600;color:var(--navy)}
 @media (max-width:480px){.astats{grid-template-columns:1fr 1fr}}
+/* Open Source pill (Kaliningrad terrain brief card) */
+.abadges{display:flex;flex-wrap:wrap;gap:6px}
+.ktpill{display:inline-block;font:700 .68rem/1 var(--ui,Inter,sans-serif);letter-spacing:.08em;text-transform:uppercase;padding:.4em .65em;border-radius:999px;background:#2f5a24;color:#fff}
