@@ -1,0 +1,557 @@
+{
+ "aoi_utm17n": {
+  "xmin": 468900.0,
+  "ymin": 3305740.0,
+  "xmax": 471820.0,
+  "ymax": 3308640.0
+ },
+ "noaa": {
+  "station_id": "8720587",
+  "station_name": "St. Augustine Beach, FL",
+  "epoch": "1983-2001",
+  "mhhw_stnd_m": 2.485,
+  "navd88_stnd_m": 1.872,
+  "mhhw_above_navd88_m": 0.613,
+  "mhhw_above_navd88_ft": 2.0112
+ },
+ "dem": {
+  "source": "USGS 3DEP 1 m, project FL_Peninsular_FDEM_2018_D19_DRRA (tiles USGS_1M_17_x46y331 and x47y331)",
+  "grid": [
+   2920,
+   2900
+  ],
+  "pixel_m": 1.0,
+  "nodata_cells": 0,
+  "navd88_m": {
+   "min": -1.127777099609375,
+   "max": 7.783357620239258,
+   "percentiles": {
+    "1": -1.1277621984481812,
+    "5": -1.1277621984481812,
+    "25": -1.1277621984481812,
+    "50": 0.9071254730224609,
+    "75": 1.7974969446659088,
+    "95": 2.3549368381500244,
+    "99": 2.8075998401641833
+   }
+  },
+  "mhhw_ft": {
+   "min": -5.7112109567236695,
+   "max": 23.524795341992316,
+   "percentiles": {
+    "1": -5.711162068399543,
+    "5": -5.711162068399543,
+    "25": -5.711162068399543,
+    "50": 0.9649785860316966,
+    "75": 3.886144831581066,
+    "95": 5.715015873195618,
+    "99": 7.200130709200077
+   }
+  }
+ },
+ "aoi_lonlat_corners": [
+  [
+   -81.322073,
+   29.881877
+  ],
+  [
+   -81.29191,
+   29.908118
+  ],
+  [
+   -81.322157,
+   29.908048
+  ],
+  [
+   -81.291834,
+   29.881947
+  ]
+ ],
+ "permanent_water": {
+  "definition": "cells <= 0.0 ft MHHW belonging to the single largest 8-connected component of (DEM <= 0 ft MHHW) in the 1.5 km buffered domain",
+  "buffer_m": 1500,
+  "aoi_cells": 4031302,
+  "aoi_acres": 996.1564185193465,
+  "isolated_le0_cells_in_aoi": 68753
+ },
+ "land_acres_above_mhhw": 1079.3427154525975,
+ "buildings_total": 3110,
+ "overwater_structures": 10,
+ "land_buildings_total": 3100,
+ "building_height_sources": {
+  "default by type": 2831,
+  "levels x 3.2 m + 0.6 m": 276,
+  "height tag": 3
+ },
+ "roads_total_miles": 63.56247634960345,
+ "stats": [
+  {
+   "step": 0,
+   "level_ft": 0.0,
+   "flooded_land_acres": 0.0,
+   "bathtub_land_acres": 0.0,
+   "connected_water_acres_total": 996.16,
+   "affected_buildings": 0,
+   "overwater_structures_reached": 9,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 0,
+   "buildings_ge3ft": 0,
+   "flooded_road_miles": 0.0
+  },
+  {
+   "step": 1,
+   "level_ft": 0.5,
+   "flooded_land_acres": 17.38,
+   "bathtub_land_acres": 23.2,
+   "connected_water_acres_total": 1014.63,
+   "affected_buildings": 0,
+   "overwater_structures_reached": 9,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 0,
+   "buildings_ge3ft": 0,
+   "flooded_road_miles": 0.0
+  },
+  {
+   "step": 2,
+   "level_ft": 1.0,
+   "flooded_land_acres": 24.05,
+   "bathtub_land_acres": 33.87,
+   "connected_water_acres_total": 1021.34,
+   "affected_buildings": 0,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 0,
+   "buildings_ge3ft": 0,
+   "flooded_road_miles": 0.001
+  },
+  {
+   "step": 3,
+   "level_ft": 1.5,
+   "flooded_land_acres": 32.85,
+   "bathtub_land_acres": 50.04,
+   "connected_water_acres_total": 1030.52,
+   "affected_buildings": 0,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 0,
+   "buildings_ge3ft": 0,
+   "flooded_road_miles": 0.111
+  },
+  {
+   "step": 4,
+   "level_ft": 2.0,
+   "flooded_land_acres": 64.38,
+   "bathtub_land_acres": 91.4,
+   "connected_water_acres_total": 1072.81,
+   "affected_buildings": 1,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 1,
+   "buildings_1to3ft": 0,
+   "buildings_ge3ft": 0,
+   "flooded_road_miles": 2.207
+  },
+  {
+   "step": 5,
+   "level_ft": 2.5,
+   "flooded_land_acres": 144.29,
+   "bathtub_land_acres": 171.98,
+   "connected_water_acres_total": 1152.72,
+   "affected_buildings": 27,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 27,
+   "buildings_1to3ft": 0,
+   "buildings_ge3ft": 0,
+   "flooded_road_miles": 11.735
+  },
+  {
+   "step": 6,
+   "level_ft": 3.0,
+   "flooded_land_acres": 272.11,
+   "bathtub_land_acres": 294.61,
+   "connected_water_acres_total": 1284.02,
+   "affected_buildings": 146,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 144,
+   "buildings_1to3ft": 2,
+   "buildings_ge3ft": 0,
+   "flooded_road_miles": 22.746
+  },
+  {
+   "step": 7,
+   "level_ft": 3.5,
+   "flooded_land_acres": 424.47,
+   "bathtub_land_acres": 440.09,
+   "connected_water_acres_total": 1436.37,
+   "affected_buildings": 537,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 508,
+   "buildings_1to3ft": 29,
+   "buildings_ge3ft": 0,
+   "flooded_road_miles": 33.005
+  },
+  {
+   "step": 8,
+   "level_ft": 4.0,
+   "flooded_land_acres": 575.25,
+   "bathtub_land_acres": 589.99,
+   "connected_water_acres_total": 1587.32,
+   "affected_buildings": 1110,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 959,
+   "buildings_1to3ft": 151,
+   "buildings_ge3ft": 0,
+   "flooded_road_miles": 40.705
+  },
+  {
+   "step": 9,
+   "level_ft": 4.5,
+   "flooded_land_acres": 712.43,
+   "bathtub_land_acres": 727.14,
+   "connected_water_acres_total": 1725.44,
+   "affected_buildings": 1620,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 1080,
+   "buildings_1to3ft": 539,
+   "buildings_ge3ft": 1,
+   "flooded_road_miles": 47.815
+  },
+  {
+   "step": 10,
+   "level_ft": 5.0,
+   "flooded_land_acres": 840.19,
+   "bathtub_land_acres": 847.13,
+   "connected_water_acres_total": 1853.2,
+   "affected_buildings": 2104,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 988,
+   "buildings_1to3ft": 1113,
+   "buildings_ge3ft": 3,
+   "flooded_road_miles": 54.604
+  },
+  {
+   "step": 11,
+   "level_ft": 5.5,
+   "flooded_land_acres": 939.0,
+   "bathtub_land_acres": 943.68,
+   "connected_water_acres_total": 1952.01,
+   "affected_buildings": 2539,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 912,
+   "buildings_1to3ft": 1597,
+   "buildings_ge3ft": 30,
+   "flooded_road_miles": 58.811
+  },
+  {
+   "step": 12,
+   "level_ft": 6.0,
+   "flooded_land_acres": 1004.22,
+   "bathtub_land_acres": 1007.98,
+   "connected_water_acres_total": 2017.23,
+   "affected_buildings": 2832,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 726,
+   "buildings_1to3ft": 1954,
+   "buildings_ge3ft": 152,
+   "flooded_road_miles": 62.097
+  },
+  {
+   "step": 13,
+   "level_ft": 6.5,
+   "flooded_land_acres": 1037.83,
+   "bathtub_land_acres": 1041.32,
+   "connected_water_acres_total": 2050.84,
+   "affected_buildings": 3011,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 471,
+   "buildings_1to3ft": 2000,
+   "buildings_ge3ft": 540,
+   "flooded_road_miles": 63.036
+  },
+  {
+   "step": 14,
+   "level_ft": 7.0,
+   "flooded_land_acres": 1055.31,
+   "bathtub_land_acres": 1055.34,
+   "connected_water_acres_total": 2068.46,
+   "affected_buildings": 3069,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 235,
+   "buildings_1to3ft": 1716,
+   "buildings_ge3ft": 1118,
+   "flooded_road_miles": 63.475
+  },
+  {
+   "step": 15,
+   "level_ft": 7.5,
+   "flooded_land_acres": 1061.61,
+   "bathtub_land_acres": 1061.66,
+   "connected_water_acres_total": 2074.75,
+   "affected_buildings": 3086,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 73,
+   "buildings_1to3ft": 1384,
+   "buildings_ge3ft": 1629,
+   "flooded_road_miles": 63.641
+  },
+  {
+   "step": 16,
+   "level_ft": 8.0,
+   "flooded_land_acres": 1064.88,
+   "bathtub_land_acres": 1064.98,
+   "connected_water_acres_total": 2078.03,
+   "affected_buildings": 3096,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 27,
+   "buildings_1to3ft": 961,
+   "buildings_ge3ft": 2108,
+   "flooded_road_miles": 63.677
+  },
+  {
+   "step": 17,
+   "level_ft": 8.5,
+   "flooded_land_acres": 1066.77,
+   "bathtub_land_acres": 1066.94,
+   "connected_water_acres_total": 2079.92,
+   "affected_buildings": 3099,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 13,
+   "buildings_1to3ft": 544,
+   "buildings_ge3ft": 2542,
+   "flooded_road_miles": 63.711
+  },
+  {
+   "step": 18,
+   "level_ft": 9.0,
+   "flooded_land_acres": 1068.33,
+   "bathtub_land_acres": 1068.36,
+   "connected_water_acres_total": 2081.47,
+   "affected_buildings": 3099,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 3,
+   "buildings_1to3ft": 262,
+   "buildings_ge3ft": 2834,
+   "flooded_road_miles": 63.74
+  },
+  {
+   "step": 19,
+   "level_ft": 9.5,
+   "flooded_land_acres": 1069.64,
+   "bathtub_land_acres": 1069.66,
+   "connected_water_acres_total": 2082.79,
+   "affected_buildings": 3099,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 86,
+   "buildings_ge3ft": 3013,
+   "flooded_road_miles": 63.771
+  },
+  {
+   "step": 20,
+   "level_ft": 10.0,
+   "flooded_land_acres": 1071.06,
+   "bathtub_land_acres": 1071.08,
+   "connected_water_acres_total": 2084.2,
+   "affected_buildings": 3100,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 1,
+   "buildings_1to3ft": 30,
+   "buildings_ge3ft": 3069,
+   "flooded_road_miles": 63.806
+  },
+  {
+   "step": 21,
+   "level_ft": 10.5,
+   "flooded_land_acres": 1072.19,
+   "bathtub_land_acres": 1072.27,
+   "connected_water_acres_total": 2085.33,
+   "affected_buildings": 3100,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 1,
+   "buildings_1to3ft": 13,
+   "buildings_ge3ft": 3086,
+   "flooded_road_miles": 63.816
+  },
+  {
+   "step": 22,
+   "level_ft": 11.0,
+   "flooded_land_acres": 1073.33,
+   "bathtub_land_acres": 1073.42,
+   "connected_water_acres_total": 2086.47,
+   "affected_buildings": 3100,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 4,
+   "buildings_ge3ft": 3096,
+   "flooded_road_miles": 63.826
+  },
+  {
+   "step": 23,
+   "level_ft": 11.5,
+   "flooded_land_acres": 1074.72,
+   "bathtub_land_acres": 1074.75,
+   "connected_water_acres_total": 2087.86,
+   "affected_buildings": 3100,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 1,
+   "buildings_ge3ft": 3099,
+   "flooded_road_miles": 63.827
+  },
+  {
+   "step": 24,
+   "level_ft": 12.0,
+   "flooded_land_acres": 1076.04,
+   "bathtub_land_acres": 1076.04,
+   "connected_water_acres_total": 2089.18,
+   "affected_buildings": 3100,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 1,
+   "buildings_ge3ft": 3099,
+   "flooded_road_miles": 63.828
+  },
+  {
+   "step": 25,
+   "level_ft": 12.5,
+   "flooded_land_acres": 1076.96,
+   "bathtub_land_acres": 1076.96,
+   "connected_water_acres_total": 2090.1,
+   "affected_buildings": 3100,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 1,
+   "buildings_ge3ft": 3099,
+   "flooded_road_miles": 63.83
+  },
+  {
+   "step": 26,
+   "level_ft": 13.0,
+   "flooded_land_acres": 1077.67,
+   "bathtub_land_acres": 1077.68,
+   "connected_water_acres_total": 2090.82,
+   "affected_buildings": 3100,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 0,
+   "buildings_ge3ft": 3100,
+   "flooded_road_miles": 63.83
+  },
+  {
+   "step": 27,
+   "level_ft": 13.5,
+   "flooded_land_acres": 1078.23,
+   "bathtub_land_acres": 1078.23,
+   "connected_water_acres_total": 2091.37,
+   "affected_buildings": 3100,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 0,
+   "buildings_ge3ft": 3100,
+   "flooded_road_miles": 63.83
+  },
+  {
+   "step": 28,
+   "level_ft": 14.0,
+   "flooded_land_acres": 1078.62,
+   "bathtub_land_acres": 1078.62,
+   "connected_water_acres_total": 2091.77,
+   "affected_buildings": 3100,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 0,
+   "buildings_ge3ft": 3100,
+   "flooded_road_miles": 63.832
+  },
+  {
+   "step": 29,
+   "level_ft": 14.5,
+   "flooded_land_acres": 1078.86,
+   "bathtub_land_acres": 1078.86,
+   "connected_water_acres_total": 2092.0,
+   "affected_buildings": 3100,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 0,
+   "buildings_ge3ft": 3100,
+   "flooded_road_miles": 63.832
+  },
+  {
+   "step": 30,
+   "level_ft": 15.0,
+   "flooded_land_acres": 1078.99,
+   "bathtub_land_acres": 1078.99,
+   "connected_water_acres_total": 2092.13,
+   "affected_buildings": 3100,
+   "overwater_structures_reached": 10,
+   "buildings_lt1ft": 0,
+   "buildings_1to3ft": 0,
+   "buildings_ge3ft": 3100,
+   "flooded_road_miles": 63.832
+  }
+ ],
+ "dem_encoding": {
+  "file": "dem_mhhw_ft_rg16.png",
+  "formula": "ft_MHHW = ((R*256 + G) / 100) - 10",
+  "precision_ft": 0.01
+ },
+ "first_flood_step_encoding": {
+  "file": "first_flood_step.png",
+  "formula": "grey value = first connected step 0..30; 255 = never reached at or below +15 ft"
+ },
+ "mesh": {
+  "grid": [
+   2920,
+   2900
+  ],
+  "max_error_m": 0.28,
+  "vertices": 71987,
+  "triangles": 143478,
+  "grid_cells": 8468000,
+  "reduction": "99.15% fewer triangles than a full grid mesh",
+  "measured_max_abs_error_m": 0.2799999912579949,
+  "measured_rmse_m": 0.0716036521180973,
+  "file_bytes": 3161492
+ },
+ "building_roof_triangles": 14543,
+ "local_origin_utm17n": [
+  470360.0,
+  3307190.0
+ ],
+ "levels_ft": [
+  0.0,
+  0.5,
+  1.0,
+  1.5,
+  2.0,
+  2.5,
+  3.0,
+  3.5,
+  4.0,
+  4.5,
+  5.0,
+  5.5,
+  6.0,
+  6.5,
+  7.0,
+  7.5,
+  8.0,
+  8.5,
+  9.0,
+  9.5,
+  10.0,
+  10.5,
+  11.0,
+  11.5,
+  12.0,
+  12.5,
+  13.0,
+  13.5,
+  14.0,
+  14.5,
+  15.0
+ ],
+ "grid": {
+  "width": 2920,
+  "height": 2900
+ }
+}
