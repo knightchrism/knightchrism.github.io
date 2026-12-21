@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-18",
+  "updated": "2026-12-21",
   "categories": [
     {
       "key": "desktop",
@@ -894,7 +894,8 @@
         {"label": "Homepage", "url": "https://overturemaps.org"},
         {"label": "Schema source", "url": "https://github.com/OvertureMaps/schema"},
         {"label": "Docs", "url": "https://docs.overturemaps.org"},
-        {"label": "Explorer", "url": "https://explore.overturemaps.org"}
+        {"label": "Explorer", "url": "https://explore.overturemaps.org"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/grocery-gaps-with-overture/"}
       ],
       "credit": {"maintainer": "Overture Maps Foundation", "license": "Mixed by theme. Several themes derived from OpenStreetMap are ODbL 1.0. Other sources include CDLA-Permissive-2.0. The attribution page lists each theme."},
       "added": "2026-12-08"
