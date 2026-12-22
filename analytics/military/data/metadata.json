@@ -5,7 +5,7 @@
   "dataAsOf": "2026-12-02",
   "counts": {
     "events": 2506,
-    "withWeather": 2071,
+    "withWeather": 1581,
     "withConflictLabel": 2186,
     "countryPrecision": 127,
     "sources": 10
@@ -45,10 +45,10 @@
       "type": "government_release"
     },
     {
-      "name": "ERA5 via Open-Meteo",
-      "cite": "Hersbach et al. 2020 / Open-Meteo",
-      "url": "https://open-meteo.com/en/docs/historical-weather-api",
-      "license": "CC-BY-4.0",
+      "name": "NASA POWER MERRA-2",
+      "cite": "NASA POWER / MERRA-2",
+      "url": "https://power.larc.nasa.gov/",
+      "license": "NASA open data (U.S. government work / public domain with attribution requested)",
       "type": "tool"
     },
     {
@@ -98,7 +98,7 @@
     "Event identity, dates and points: Wikidata (CC0).",
     "Terrain elevation and slope: Copernicus DEM GLO-90 (Copernicus licence, free use with attribution).",
     "Land cover: ESA WorldCover 2021 v200 (CC BY 4.0).",
-    "Weather: ERA5 via Open-Meteo (CC BY 4.0; Hersbach et al. 2020).",
+    "Weather: NASA POWER daily meteorology, MERRA-2 (NASA Langley Research Center).",
     "UCDP GED nearby-death matches (CC BY 4.0) are stored in the database as corroboration only and are not included in this public extract.",
     "Takur Ghar / Operation Anaconda casualty figures: official U.S. government public-domain releases (DoD Executive Summary, 24 May 2002; AFPS / Garamone, 23 May 2002; NMUSAF fact sheet; ADA495248).",
     "Basemap: OpenFreeMap, map data © OpenStreetMap contributors (ODbL).",
@@ -107,7 +107,7 @@
   ],
   "caveats": [
     "Terrain, slope and land cover are sampled from modern layers (Copernicus DEM GLO-90, ESA WorldCover 2021). They describe today's surface, not the battlefield of the day, and are flagged is_period_accurate = false in the database.",
-    "ERA5 weather is a period-window reanalysis, not a station observation at the point of contact.",
+    "NASA POWER MERRA-2 weather is a period-window reanalysis, not a station observation at the point of contact.",
     "Locations are single points. Many are locality or even country centroids (see the location-precision chart). They are not footprints or front lines.",
     "Dates come mainly from Wikidata and have mixed precision (day, month, year). A small number of inherited coarse end dates that fell before a day-precision start were repaired in the loader by moving end_date to the end of the stated period.",
     "Conflict labels are inherited Wikidata “part of” (P361) strings. They are uneven, sometimes several conflicts joined by semicolons. Charts use the first segment (conflictPrimary) for grouping.",

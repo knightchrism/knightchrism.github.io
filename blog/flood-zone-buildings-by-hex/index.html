@@ -50,6 +50,7 @@
 <p>The same cell rolls up. Resolution 8 is the neighborhood view. Its parent at resolution 7 is seven of those hexes, and that is the wider view. I can go the other way, to resolution 9, when I want something closer to a block. The index does not change. Only the resolution does.</p>
 <p>I ran it on the same laptop, on the same free data, from the tables in <a href="/blog/flood-zone-buildings-with-duckdb/">the DuckDB flood-zone post</a>. I re-counted before I binned. The county still has 361,363 footprints, and 15,325 of them still touch a high-risk zone. Nothing in the source files had moved.</p>
 <p>A footprint is not a parcel and it is not a household. The centroid puts the whole building in one hex, so a building that straddles a hex line is counted on one side only. Twenty-one centroids fall outside the county polygon even though the footprint touches it, and five of those are in a high-risk zone. This is not a flood determination.</p>
+<p class="note">These maps and visualizations are for informational and visualization purposes only. They are not for official flood-insurance determinations, evacuation, engineering, or navigation.</p>
 
 <h2>What you need</h2>
 <ul>
