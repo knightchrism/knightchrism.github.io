@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-19",
+ "as_of": "2026-12-22",
  "title": "Daily War Update - Weapons & Capabilities library",
  "note": "Every spec is a reported claim, attributed to its claimant and source. Values from different claimants are kept side by side.",
  "entries": [
@@ -4747,6 +4747,77 @@
     }
    ],
    "last_updated": "2026-12-19",
+   "images": []
+  },
+  {
+   "id": "fp-7",
+   "name": "FP-7",
+   "aliases": [
+    "FP-7 ballistic missile"
+   ],
+   "family": "Fire Point long-range weapons",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Ukraine (Fire Point)",
+   "first_combat_use": "Reported by President Zelensky on Oct 1, 2026; first '100% effective' strike claimed on Dec 22, 2026",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "up to 250",
+      "unit": "km",
+      "claimant_group": "ukraine_milblogger",
+      "claimant": "DeepState (Ukrainian monitoring project), text post",
+      "source_name": "DeepState (Telegram), text post on FP-7, Dec 22 2026",
+      "url": "https://t.me/DeepStateUA/24288",
+      "date": "2026-12-22",
+      "accessed": "2026-12-22",
+      "confidence": "low"
+     },
+     {
+      "value": "up to 300",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "Fire Point director Iryna Terekh, as cited by Russian milblogger Military Informant",
+      "source_name": "Military Informant (Telegram), Dec 22 2026",
+      "url": "https://t.me/milinfolive/185242",
+      "date": "2026-12-22",
+      "accessed": "2026-12-22",
+      "confidence": "low",
+      "note": "relayed by a Russian milblogger"
+     }
+    ],
+    "payload": [
+     {
+      "value": "up to 200",
+      "unit": "kg",
+      "claimant_group": "ukraine_milblogger",
+      "claimant": "DeepState (Ukrainian monitoring project), text post",
+      "source_name": "DeepState (Telegram), text post on FP-7, Dec 22 2026",
+      "url": "https://t.me/DeepStateUA/24288",
+      "date": "2026-12-22",
+      "accessed": "2026-12-22",
+      "confidence": "low"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A Ukrainian ballistic missile developed by Fire Point. President Zelensky said on Dec 22, 2026 that it had been used against a Russian military target, calling it the first fully effective strike with a Ukrainian ballistic missile; Ukrainian open-source projects said the target was a Russian troop site in occupied Kherson Oblast.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-22-ukr-09",
+     "note": "Zelensky claims first fully effective FP-7 strike on a Russian military target"
+    }
+   ],
+   "last_updated": "2026-12-22",
    "images": []
   }
  ]
