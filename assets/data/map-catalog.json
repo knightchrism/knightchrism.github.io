@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "floridas-power-grid",
+      "title": "Florida's Power Grid & Solar Boom",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia, resvg) with Python data prep from U.S. EIA Power Plants (EIA-860M, Feb 2025; layer updated Aug 2026), HIFLD U.S. Electric Power Transmission Lines (May 2026), U.S. Census TIGER/Line 2024 boundaries, and Natural Earth 10m lakes, rivers, and bathymetry.",
+      "tags": [
+        "#florida",
+        "#energy",
+        "#solar",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/floridas-power-grid-thumb-800.webp",
+      "link": "/assets/img/map-catalog/floridas-power-grid-1600.webp",
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/floridas-power-grid.dzi"
+    },
+    {
       "id": "floridas-railroads",
       "title": "Florida's Railroads: Active & Ghost Lines",
       "series": "",
