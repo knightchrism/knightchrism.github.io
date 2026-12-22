@@ -66,6 +66,13 @@
     var wr = wrap.getBoundingClientRect(), W = wr.width, H = wr.height;
     var obstacles = [];
     ['fbBtn', 'card', 'frontPop', 'pickMenu'].forEach(function (id) { var e = document.getElementById(id); if (visible(e)) obstacles.push(rect(e, wr)); });
+    // Phone bottom sheet (brief panel) floats over the lower part of the map: keep every arrow/handle above it.
+    var sheet = document.getElementById('panel');
+    if (sheet && getComputedStyle(sheet).position === 'fixed') {
+      var sr = rect(sheet, wr);
+      if (sr.t < H && sr.b > 0 && sr.w > W * 0.8) obstacles.push({ l: 0, t: sr.t - 2, r: W, b: H + 50, w: W, h: H - sr.t });
+    }
+    ['.gk-home'].forEach(function (q) { var e = document.querySelector(q); if (visible(e)) obstacles.push(rect(e, wr)); });
     var shownBoxes = [];
     items.forEach(function (it) { if (!it.hidden && visible(it.el)) shownBoxes.push({ id: it.cfg.id, r: rect(it.el, wr) }); });
     var placed = [];
@@ -97,6 +104,14 @@
       if (compact && b.id === 'changes') side = r.l < W / 2 ? 'right' : 'left';
       if (compact && b.id === 'viewopts') side = 'below-right';
       if (compact && b.id === 'filters') side = (r.r - (btn.offsetWidth || 26) < (shownBoxes.filter(function (s) { return s.id === 'changes'; })[0] || { r: { r: 1e9 } }).r.r + GAP) ? 'below-changes' : 'below-right';
+      var voOpen = compact && document.body.classList.contains('vo-open');
+      var voBox = shownBoxes.filter(function (s) { return s.id === 'viewopts'; })[0];
+      // Phone with "Layers & legend" expanded: the layers panel covers the right side from the top down to the legends.
+      if (voOpen && voBox && b.id === 'filters') side = 'below-left';
+      // Phone, default view: if the chip row ends far enough left of the "Layers & legend" button, put the filters arrow
+      // right beside the chips (otherwise it stays stacked beside "Since yesterday").
+      var phoneMQ = window.matchMedia('(max-width:700px)');
+      if (compact && phoneMQ.matches && !voOpen && b.id === 'filters' && voBox && r.r + GAP + (btn.offsetWidth || 26) <= voBox.r.l - GAP) side = 'right-mid';
       var hideDir = b.hide;
       if (b.id === 'changes') hideDir = side === 'left' ? 'right' : 'left';
       if (compact && (b.id === 'filters' || b.id === 'viewopts')) hideDir = 'up';
@@ -122,11 +137,31 @@
         var vmid = r.t + Math.max(0, (r.h - bh) / 2);
         if (side === 'below') cands.push(box(r.l, r.b + GAP), box(r.r + GAP, vmid), box(r.l, r.t - bh - GAP));
         else if (side === 'below-changes') { var cb = shownBoxes.filter(function (s) { return s.id === 'changes'; })[0]; if (cb && cb.r.r + GAP + bw <= W - M) cands.push(box(cb.r.r + GAP, cb.r.b - bh));
+          if (cb) cands.push(box(cb.r.r + GAP, cb.r.t));
           cands.push(box(r.l, cb ? cb.r.b + GAP : r.b + GAP), box(r.l, r.b + GAP)); }
+        else if (side === 'right-mid') cands.push(box(r.r + GAP, vmid), box(r.r + GAP, r.b + GAP));
+        else if (side === 'below-left') cands.push(box(r.l, r.b + GAP), box(r.l, (voBox ? voBox.r.b : r.b) + GAP));
         else if (side === 'below-right') cands.push(box(r.r - bw, r.b + GAP), box(r.r + GAP, vmid), box(r.l, r.b + GAP));
         else if (side === 'above-right') cands.push(box(r.r - bw, r.t - bh - GAP), box(r.l, r.t - bh - GAP), box(r.r + GAP, r.t), box(r.l - bw - GAP, r.t));
         else if (side === 'left') cands.push(box(r.l - bw - GAP, midT), box(r.l, r.t - bh - GAP), box(r.r - bw, r.t - bh - GAP), box(r.l - bw - GAP, r.b + GAP), box(r.r + GAP, midT));
         else cands.push(box(r.r + GAP, midT), box(r.l - bw - GAP, midT), box(r.l, r.b + GAP), box(r.r - bw, r.b + GAP), box(r.r - bw, r.t - bh - GAP));
+        if (compact && b.id === 'viewopts') {
+          if (voOpen) {
+            // expanded: arrow in the strip left of the layers panel, just under the chips
+            var fl = shownBoxes.filter(function (s) { return s.id === 'filters'; })[0];
+            var top0 = fl ? fl.r.b + GAP : r.t;
+            cands = [box(r.l - bw - GAP, top0), box(r.l - bw - GAP, top0 + bh + GAP + 26 + GAP), box(r.l - bw - GAP, r.t), box(r.l, r.b + GAP)];
+          }
+        }
+        if (compact && voOpen && b.id === 'legend') {
+          // left of the event legend's text block is the front-line legend; put the arrow above the legends on the left strip
+          cands = [box(M + 2, r.t - bh - GAP - 34), box(r.l, r.t - bh - GAP), box(M + 2, r.t - bh - GAP)];
+          var flg = shownBoxes.filter(function (s) { return s.id === 'flLegend'; })[0];
+          if (flg) cands.unshift(box(M + 2, Math.min(r.t, flg.r.t) - bh - GAP - bh - GAP));
+        }
+        if (compact && voOpen && b.id === 'flLegend') {
+          cands = [box(r.l, r.t - bh - GAP), box(r.r + GAP, r.t), box(r.l - bw - GAP, r.t)];
+        }
         if (b.id === 'viewopts' && !compact) { cands = [box(r.r + GAP, r.t + Math.min(6, Math.max(0, (r.h - bh) / 2)))];
           var ch = shownBoxes.filter(function (s) { return s.id === 'changes'; })[0];
           if (ch) cands.push(box(r.r + GAP, ch.r.b + GAP));
@@ -140,11 +175,18 @@
         else if (anchor === 'bl') { hl = r.l; ht = r.b - bh; }
         else { hl = r.r - bw; ht = r.b - bh; }
         if (b.id === 'legend') { hl = r.r - bw; ht = r.t - bh - GAP; }   // just above the legend's right end, clear of the attribution lines
+        if (compact && b.id === 'flLegend') { hl = r.l; ht = r.t - bh - GAP; }
+        if (compact && b.id === 'legend') { hl = r.r - bw; ht = r.t - bh - GAP; }
         cands.push(box(hl, ht), box(hl, ht - bh - GAP), box(hl, ht + bh + GAP), box(hl - bw - GAP, ht), box(hl + bw + GAP, ht));
       }
       var pick = null;
       for (var i = 0; i < cands.length && !pick; i++) if (fits(cands[i])) pick = cands[i];
-      if (!pick) { pick = cands[0]; pick.l = clamp(pick.l, M, W - bw - M); pick.t = clamp(pick.t, M, H - bh - M); pick.r = pick.l + bw; pick.b = pick.t + bh; }
+      if (!pick) {
+        pick = cands[0]; pick.l = clamp(pick.l, M, W - bw - M); pick.t = clamp(pick.t, M, H - bh - M);
+        var sheetObs = obstacles.filter(function (o) { return o.l === 0 && o.r === W && o.b > H; })[0];
+        if (sheetObs && pick.t + bh > sheetObs.t - GAP) pick.t = Math.max(M, sheetObs.t - GAP - bh);
+        pick.r = pick.l + bw; pick.b = pick.t + bh;
+      }
       var l = pick.l, t = pick.t;
       btn.style.left = Math.round(l) + 'px'; btn.style.top = Math.round(t) + 'px';
       placed.push(pick);
@@ -155,12 +197,14 @@
     var ro = new ResizeObserver(schedule); ro.observe(wrap);
     items.forEach(function (it) { ro.observe(it.el); });
     ['fbBtn', 'card'].forEach(function (id) { var e = document.getElementById(id); if (e) ro.observe(e); });
+    var sheetEl = document.getElementById('panel'); if (sheetEl) ro.observe(sheetEl);
   }
   if (window.MutationObserver) {
     var mo = new MutationObserver(schedule);
     items.forEach(function (it) { mo.observe(it.el, { attributes: true, attributeFilter: ['hidden', 'style', 'class'], childList: true }); });
     ['fbBtn', 'card', 'frontPop'].forEach(function (id) { var e = document.getElementById(id); if (e) mo.observe(e, { attributes: true, attributeFilter: ['hidden'] }); });
     mo.observe(document.body, { attributes: true, attributeFilter: ['class'] });
+    var sheetEl2 = document.getElementById('panel'); if (sheetEl2) mo.observe(sheetEl2, { attributes: true, attributeFilter: ['style', 'class', 'data-h'] });
     mo.observe(wrap, { childList: true });
   }
   window.addEventListener('resize', schedule);
