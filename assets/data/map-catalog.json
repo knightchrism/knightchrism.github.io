@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "floridas-railroads",
+      "title": "Florida's Railroads: Active & Ghost Lines",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia, resvg) with Python data prep from FRA North American Rail Network Lines (Oct 2026), FDOT Rail System Layers (2024: Amtrak, Brightline, SunRail, Tri-Rail), OpenStreetMap abandoned, disused, and razed railways and Florida Keys coastline, U.S. Census TIGER/Line 2024 state and county boundaries, and Natural Earth 10m rivers, lakes, and bathymetry.",
+      "tags": [
+        "#florida",
+        "#railroads",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/floridas-railroads-thumb-800.webp",
+      "link": "/assets/img/map-catalog/floridas-railroads-1600.webp",
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/floridas-railroads.dzi"
+    },
+    {
       "id": "florida-evacuation-routes",
       "title": "Florida Hurricane Evacuation Routes",
       "series": "",
