@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-21",
+  "updated": "2026-12-22",
   "categories": [
     {
       "key": "desktop",
@@ -409,7 +409,8 @@
       "description": "A Python application that serves map tiles and metadata from Cloud Optimized GeoTIFFs and STAC items. It is used to publish raster data on demand instead of pre-rendering every tile.",
       "links": [
         {"label": "Homepage", "url": "https://developmentseed.org/titiler/"},
-        {"label": "Source", "url": "https://github.com/developmentseed/titiler"}
+        {"label": "Source", "url": "https://github.com/developmentseed/titiler"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/cog-tiles-with-titiler/"}
       ],
       "credit": {"maintainer": "Development Seed", "license": "MIT"},
       "added": "2026-12-08"

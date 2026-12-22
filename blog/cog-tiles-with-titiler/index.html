@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cloud-Optimized GeoTIFFs: serving Jacksonville elevation tiles with rio-cogeo and TiTiler | GeoKnight GIS</title>
+<meta name="description" content="Turn a 1 m USGS elevation tile over downtown Jacksonville into a Cloud-Optimized GeoTIFF with rio-cogeo, measure the HTTP Range bytes one map tile costs, and serve elevation, hillshade, and low-ground views on the fly with TiTiler.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Cloud-Optimized GeoTIFFs: serving Jacksonville elevation tiles with rio-cogeo and TiTiler | GeoKnight GIS">
+<meta property="og:description" content="Turn a 1 m USGS elevation tile over downtown Jacksonville into a Cloud-Optimized GeoTIFF with rio-cogeo, measure the HTTP Range bytes one map tile costs, and serve elevation, hillshade, and low-ground views on the fly with TiTiler.">
+<meta property="og:url" content="https://geoknightgis.com/blog/cog-tiles-with-titiler/">
+<meta property="og:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GeoKnight GIS logo over a night-lights map.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="Cloud-Optimized GeoTIFFs: serving Jacksonville elevation tiles with rio-cogeo and TiTiler | GeoKnight GIS">
+<meta name="twitter:description" content="Turn a 1 m USGS elevation tile over downtown Jacksonville into a Cloud-Optimized GeoTIFF with rio-cogeo, measure the HTTP Range bytes one map tile costs, and serve elevation, hillshade, and low-ground views on the fly with TiTiler.">
+<meta name="twitter:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<link rel="canonical" href="https://geoknightgis.com/blog/cog-tiles-with-titiler/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="post.css">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap">
+<p class="eyebrow gold">Tutorial</p>
+<h1>Cloud-Optimized GeoTIFFs: serving Jacksonville elevation tiles with rio-cogeo and TiTiler</h1>
+<p class="lead">A raster that is too large to download is still useful on a web map if the reader can fetch only the piece it needs. A Cloud-Optimized GeoTIFF stores elevation or imagery so that happens over ordinary HTTP, and TiTiler turns those pieces into styled map tiles on request. This tutorial converts a USGS 1 m elevation tile over downtown Jacksonville and the St. Johns River into a COG, measures how many bytes one tile costs compared with a plain GeoTIFF, and renders three views from the same file.</p>
+<p class="muted">Christopher Michael Knight, GeoKnight GIS · <time datetime="2026-12-22">22 December 2026</time></p>
+</div></section>
+<section class="band"><div class="wrap tut prose">
+<p>A lidar elevation model, a drone orthomosaic, or a season of aerial imagery often arrives as one GeoTIFF of hundreds of megabytes or several gigabytes. Putting that file on a web map usually means loading it into a map server, or cutting it into thousands of small image tiles ahead of time. A Cloud-Optimized GeoTIFF (COG) takes a different route. It is an ordinary GeoTIFF, readable by any GIS, but written so that a program can fetch just the piece it needs over plain HTTP. TiTiler is a small open-source service that reads a COG this way and turns each map tile into a PNG on request, with the colors, stretch, or hillshade chosen in the URL.</p>
+<p>This tutorial converts one USGS 1 m elevation tile over downtown Jacksonville, the St. Johns River, Riverside, and Avondale into a COG with <code>rio-cogeo</code>. It then measures, byte by byte, how much data a single map tile costs to read from the COG and from a plain GeoTIFF of the same pixels, and serves three different views of the COG through TiTiler.</p>
+
+<h2>Why serve rasters this way</h2>
+<ul>
+<li><strong>Share heavy imagery from cheap storage, without a map server stack.</strong> Drone orthomosaics, lidar elevation models, and aerial photos can sit as COG files in ordinary object storage such as Amazon S3, Cloudflare R2, or Google Cloud Storage. The storage only has to answer HTTP Range requests, which return part of a file. There is no GeoServer or ArcGIS Server to install, patch, and keep running, and no copy of the data loaded into a server's own format.</li>
+<li><strong>Change the picture without rebuilding tiles.</strong> A stored tile pyramid is a set of PNG or JPEG images in one fixed style. If you want a different color ramp, a different stretch, a hillshade, or a vegetation index, you render and store the tiles again. TiTiler renders each tile when it is asked for, so the style is part of the URL. In this post, one elevation COG produced an elevation color map, a hillshade, and a highlight of land below 3 m, with no extra files.</li>
+<li><strong>Keep one authoritative file for every tool.</strong> A COG is still a GeoTIFF. QGIS can open it from a URL, Python can read windows from it with <code>rasterio</code>, and a web map built with MapLibre or Leaflet can show it through TiTiler. Everyone works from the same file, instead of a master copy plus exported tiles that drift out of date.</li>
+<li><strong>Send less data.</strong> Because the file is tiled internally and stores smaller overview images, a reader can fetch the few blocks that cover the requested area at the requested zoom. The measurements below show how large that difference is for one tile.</li>
+</ul>
+<p>It is not a fully static setup. Unlike PMTiles, which a browser can read straight from storage, TiTiler is a service that has to run somewhere. The tradeoffs are listed near the end.</p>
+
+<h2>What you need</h2>
+<ul>
+<li>Python with <code>rio-cogeo</code>, <code>titiler.application</code>, <code>uvicorn</code>, <code>rasterio</code>, <code>morecantile</code>, and <code>httpx</code>. This machine ran Python 3.13.5, rio-cogeo 7.0.4, TiTiler 2.5.0, rasterio 1.5.2 with GDAL 3.12.2, and uvicorn 0.58.0.</li>
+<li>No account and no API key. The elevation tile is a public download from USGS.</li>
+</ul>
+<pre><code>python -m venv .venv
+. .venv/bin/activate
+python -m pip install rio-cogeo "titiler.application" uvicorn rasterio morecantile httpx</code></pre>
+<p>The scripts are <a href="build_cog.sh">build_cog.sh</a>, which downloads the tile and builds the plain GeoTIFF and the COGs, and <a href="cog_benchmark.py">cog_benchmark.py</a>, which runs the Range-request benchmark. The benchmark also uses <a href="range_server.py">range_server.py</a>, <a href="alt_read.py">alt_read.py</a>, <a href="bench_rasterio.py">bench_rasterio.py</a>, and <a href="bench_titiler.py">bench_titiler.py</a>. Put them in one folder and run <code>bash build_cog.sh</code>, then <code>python cog_benchmark.py</code>.</p>
+
+<h2>The data</h2>
+<ul>
+<li><strong>Elevation:</strong> USGS 3D Elevation Program (3DEP) 1 m bare-earth DEM, tile <code>USGS 1 Meter 17 x43y336 FL_Peninsular_FDEM_2018_D19_DRRA</code>, from project FL_Peninsular_FDEM_2018_D19_DRRA.</li>
+<li><strong>Download:</strong> <code>https://prd-tnm.s3.amazonaws.com/StagedProducts/Elevation/1m/Projects/FL_Peninsular_FDEM_2018_D19_DRRA/TIFF/USGS_1M_17_x43y336_FL_Peninsular_FDEM_2018_D19_DRRA.tif</code></li>
+<li><strong>Dates:</strong> the metadata gives lidar collection dates of 25 November 2018 to 25 January 2020, and a publication date of 10 February 2023.</li>
+<li><strong>Grid:</strong> NAD83 / UTM zone 17N (EPSG:26917), 1 m pixels, 10,012 by 10,012 pixels, one band of 32-bit floating point elevation in meters, referenced to NAVD88. NoData is -999999. The tile spans about 81.729°W to 81.624°W and 30.280°N to 30.370°N.</li>
+<li><strong>File:</strong> 361,835,015 bytes as downloaded. The raw pixels alone are 100,240,144 values of 4 bytes, or 400,960,576 bytes. The USGS download is already a valid COG, compressed with LZW and predictor 3, with 512 by 512 internal tiles and overviews at 2, 4, 8, 16, and 32.</li>
+</ul>
+<p>Because the USGS file is already optimized, it cannot show what a plain GeoTIFF costs. For a fair before-and-after comparison, I wrote the same pixels out as a plain GeoTIFF first.</p>
+<p>Elevations in this tile run from -2.93 m to 30.30 m. The median is 5.78 m, and 28.6% of pixels are below 3 m, including the river and creek surfaces.</p>
+
+<ol>
+<li>
+<h2>Make a plain GeoTIFF baseline</h2>
+<p>The baseline keeps every pixel exactly as downloaded, but stores it the old way: striped, with one image row per strip, no compression, and no overviews. <a href="build_cog.sh">build_cog.sh</a> writes it with rasterio:</p>
+<pre><code>import rasterio
+
+with rasterio.open("data/dem_src.tif") as s:
+    prof = s.profile.copy()
+    for k in ("blockxsize", "blockysize", "compress", "tiled", "interleave", "predictor"):
+        prof.pop(k, None)
+    prof.update(driver="GTiff", tiled=False, compress="NONE", interleave="band",
+                BIGTIFF="IF_SAFER")
+    with rasterio.open("data/jacksonville_dem_plain.tif", "w", **prof) as d:
+        for _, win in s.block_windows(1):
+            d.write(s.read(1, window=win), 1, window=win)
+        d.update_tags(**s.tags())</code></pre>
+<p>The plain file is 401,081,488 bytes. <code>rio cogeo info</code> reports <code>COG: False</code>, and the pixels match the download exactly.</p>
+<pre><code>rio cogeo info data/jacksonville_dem_plain.tif</code></pre>
+</li>
+<li>
+<h2>Convert to COG with rio-cogeo and compare compression</h2>
+<p>A COG stores the image in internal tiles, usually 512 by 512 pixels, adds overview images at lower resolution, and arranges the file so the header and tile index come first. I built five COGs from the plain baseline:</p>
+<pre><code>rio cogeo create data/jacksonville_dem_plain.tif data/cog_deflate.tif -p deflate
+rio cogeo create data/jacksonville_dem_plain.tif data/cog_lzw.tif -p lzw
+rio cogeo create data/jacksonville_dem_plain.tif data/cog_zstd.tif -p zstd
+rio cogeo create data/jacksonville_dem_plain.tif data/cog_lerc_deflate.tif -p lerc_deflate
+rio cogeo create data/jacksonville_dem_plain.tif data/cog_deflate_pred3.tif -p deflate --co PREDICTOR=3
+
+rio cogeo validate data/cog_deflate_pred3.tif</code></pre>
+<div class="tablewrap">
+<table>
+<thead><tr><th>File</th><th>Compression</th><th class="num">Size (bytes)</th><th class="num">Size vs plain</th><th class="num">Creation time</th><th>Valid COG</th></tr></thead>
+<tbody>
+<tr><td>Plain baseline</td><td>None, striped</td><td class="num">401,081,488</td><td class="num">100%</td><td class="num">n/a</td><td>No</td></tr>
+<tr><td>COG, deflate</td><td>DEFLATE</td><td class="num">368,383,978</td><td class="num">91.8%</td><td class="num">4.97 s</td><td>Yes</td></tr>
+<tr><td>COG, lzw</td><td>LZW</td><td class="num">461,877,366</td><td class="num">115.2%</td><td class="num">4.55 s</td><td>Yes</td></tr>
+<tr><td>COG, zstd</td><td>ZSTD</td><td class="num">368,767,187</td><td class="num">91.9%</td><td class="num">4.32 s</td><td>Yes</td></tr>
+<tr><td>COG, lerc_deflate</td><td>LERC + DEFLATE</td><td class="num">368,004,823</td><td class="num">91.8%</td><td class="num">5.21 s</td><td>Yes</td></tr>
+<tr><td>COG, deflate + predictor 3</td><td>DEFLATE, floating-point predictor</td><td class="num">276,624,315</td><td class="num">69.0%</td><td class="num">5.63 s</td><td>Yes</td></tr>
+<tr><td>USGS download, for reference</td><td>LZW, predictor 3</td><td class="num">361,835,015</td><td class="num">90.2%</td><td class="num">n/a</td><td>Yes</td></tr>
+</tbody>
+</table>
+</div>
+<p>Creation time is the median of three runs on this machine. Every COG has 512 by 512 internal tiles and five overview levels (2, 4, 8, 16, and 32), every one passed <code>rio cogeo validate</code>, and every one holds exactly the same pixel values as the baseline, including LERC + DEFLATE.</p>
+<p>Two results stand out. Plain LZW made the file larger than the uncompressed baseline, because LZW does poorly on 32-bit float elevation values and the overviews add data. Adding the floating-point predictor (predictor 3) to DEFLATE cut the file to 276.6 MB, about a quarter smaller than the USGS download. rio-cogeo warns that ZSTD and LERC are newer TIFF compression schemes that older software may not read, so DEFLATE with predictor 3 is the safer choice for a float DEM that many tools will open. I used <code>cog_deflate_pred3.tif</code> for the rest of the post.</p>
+</li>
+<li>
+<h2>Measure what one map tile costs over HTTP</h2>
+<p>To see the difference, I ran a small local HTTP server that supports Range requests and logs every request it receives: the method, the path, the <code>Range</code> header, the response status (200 for a whole file, 206 for a byte range), and the bytes sent. Both files were served from it at <code>http://127.0.0.1:18765/</code>. Because everything runs on one machine, the times show processing and local transfer, not internet latency.</p>
+<pre><code>python range_server.py 18765 data range.log</code></pre>
+<p>I asked for the same three 256 pixel Web Mercator tiles from each file:</p>
+<ul>
+<li>z12, tile <code>12/1118/1685</code>, an overview of the west side of Jacksonville, which reaches slightly past the west edge of the DEM tile.</li>
+<li>z15, tile <code>15/8951/13484</code>, downtown Jacksonville.</li>
+<li>z16, tile <code>16/17903/26968</code>, downtown at full detail.</li>
+</ul>
+<h3>Reading the tile with rasterio</h3>
+<p>First, rasterio read each tile directly, reprojecting to Web Mercator through a warped VRT. Each read ran in a fresh Python process so GDAL's caches started empty.</p>
+<pre><code>import rasterio
+from rasterio.enums import Resampling
+from rasterio.vrt import WarpedVRT
+from rasterio.windows import from_bounds
+
+with rasterio.Env(GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR",
+                  CPL_VSIL_CURL_ALLOWED_EXTENSIONS=".tif"):
+    with rasterio.open("http://127.0.0.1:18765/data/cog_deflate_pred3.tif") as src:
+        with WarpedVRT(src, crs="EPSG:3857", resampling=Resampling.bilinear) as vrt:
+            win = from_bounds(left, bottom, right, top, vrt.transform)
+            tile = vrt.read(1, window=win, out_shape=(256, 256),
+                            resampling=Resampling.bilinear)</code></pre>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Tile</th><th>File</th><th class="num">Requests</th><th class="num">Bytes read</th><th class="num">Time</th></tr></thead>
+<tbody>
+<tr><td>z12 overview</td><td>Plain</td><td class="num">115</td><td class="num">335,250,576</td><td class="num">4.45 s</td></tr>
+<tr><td>z12 overview</td><td>COG</td><td class="num">4</td><td class="num">2,621,440</td><td class="num">0.11 s</td></tr>
+<tr><td>z15 downtown</td><td>Plain</td><td class="num">19</td><td class="num">54,838,416</td><td class="num">0.52 s</td></tr>
+<tr><td>z15 downtown</td><td>COG</td><td class="num">4</td><td class="num">2,670,592</td><td class="num">0.11 s</td></tr>
+<tr><td>z16 downtown</td><td>Plain</td><td class="num">10</td><td class="num">26,756,240</td><td class="num">0.30 s</td></tr>
+<tr><td>z16 downtown</td><td>COG</td><td class="num">6</td><td class="num">8,421,376</td><td class="num">0.14 s</td></tr>
+</tbody>
+</table>
+</div>
+<p>Requests include the opening HEAD request. Byte and request counts were identical across three repeats. Times are medians.</p>
+<h3>Rendering the tile with TiTiler</h3>
+<p>Then TiTiler rendered the same tiles as PNG images, colored with <code>colormap_name=terrain&amp;rescale=-1,12</code>. TiTiler was restarted before each tile, so the first request is a cold start. The same URL was then requested three more times to measure warm responses.</p>
+<pre><code>uvicorn titiler.application.main:app --host 127.0.0.1 --port 8000
+
+curl -o tile.png "http://127.0.0.1:8000/cog/tiles/WebMercatorQuad/15/8951/13484.png?url=http://127.0.0.1:18765/data/cog_deflate_pred3.tif&amp;colormap_name=terrain&amp;rescale=-1,12"</code></pre>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Tile</th><th>File</th><th class="num">Requests</th><th class="num">Bytes read</th><th class="num">Cold time</th><th class="num">PNG bytes</th></tr></thead>
+<tbody>
+<tr><td>z12 overview</td><td>Plain</td><td class="num">197</td><td class="num">327,386,256</td><td class="num">2.50 s</td><td class="num">103,805</td></tr>
+<tr><td>z12 overview</td><td>COG</td><td class="num">3</td><td class="num">278,528</td><td class="num">0.16 s</td><td class="num">103,760</td></tr>
+<tr><td>z15 downtown</td><td>Plain</td><td class="num">19</td><td class="num">44,024,976</td><td class="num">0.46 s</td><td class="num">74,542</td></tr>
+<tr><td>z15 downtown</td><td>COG</td><td class="num">4</td><td class="num">1,308,537</td><td class="num">0.17 s</td><td class="num">74,365</td></tr>
+<tr><td>z16 downtown</td><td>Plain</td><td class="num">8</td><td class="num">31,458,448</td><td class="num">0.29 s</td><td class="num">51,387</td></tr>
+<tr><td>z16 downtown</td><td>COG</td><td class="num">4</td><td class="num">2,820,956</td><td class="num">0.17 s</td><td class="num">51,444</td></tr>
+</tbody>
+</table>
+</div>
+<p>Compared with the plain GeoTIFF, the COG cut the data read for one tile by about 1,175 times at z12, 34 times at z15, and 11 times at z16.</p>
+<p>These are cold-start figures. TiTiler was started with <code>GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR</code> and <code>CPL_VSIL_CURL_ALLOWED_EXTENSIONS=.tif</code>, which stop GDAL from looking for sidecar files such as <code>.aux.xml</code> and <code>.ovr</code>. Without those settings, GDAL also sent 13 sidecar checks for the plain file and 11 for the COG on a cold open. They return 404 and carry no data, but each is still a request.</p>
+<ul>
+<li><strong>The overview zoom is where the COG wins most.</strong> At z12, the plain file has no overview, so GDAL reads almost the whole 401 MB file to make one 256 pixel tile: 327 MB in 197 requests. The COG reads one overview image: 278,528 bytes in 3 requests.</li>
+<li><strong>Warm requests stay expensive for the plain file.</strong> Repeating the z12 tile from the plain file still read 327,386,256 bytes and took about 2.3 s. Repeating the z12 tile from the COG read 0 bytes, because TiTiler still had it cached, and took about 0.07 s. At z15 and z16, warm COG requests still read 1,292,153 and 2,804,572 bytes and took about 0.08 s.</li>
+<li><strong>The PNG is small either way.</strong> The rendered tiles were 103,805 bytes (plain) and 103,760 bytes (COG) at z12, about 74.5 kB at z15, and about 51.4 kB at z16. Almost all the cost is reading the source file, not sending the image.</li>
+<li><strong>At high zoom the gap narrows but stays large.</strong> At z16 both files read full-resolution pixels, but the plain file stores each row as a full-width strip of 10,012 pixels, so every row it touches brings the whole width of the tile. The COG reads only the 512 by 512 blocks that cover the area.</li>
+</ul>
+</li>
+<li>
+<h2>Serve different views from one COG with TiTiler</h2>
+<p>Start TiTiler, then ask it about the file:</p>
+<pre><code>uvicorn titiler.application.main:app --host 127.0.0.1 --port 8000
+
+curl "http://127.0.0.1:8000/cog/info?url=http://127.0.0.1:18765/data/cog_deflate_pred3.tif"
+curl "http://127.0.0.1:8000/cog/statistics?url=http://127.0.0.1:18765/data/cog_deflate_pred3.tif"</code></pre>
+<p><code>/cog/info</code> returned the size, CRS, data type, NoData value, and overview levels. <code>/cog/statistics</code> returned a minimum of -2.92 m, a maximum of 29.78 m, and 2nd and 98th percentiles of -0.61 m and 8.50 m, from a sampled overview of 1,024 by 1,024 pixels. Those percentiles are a good starting point for <code>rescale</code>.</p>
+<p>These three preview requests render the whole tile, each with a different style:</p>
+<pre><code># 1. Elevation colors
+curl -o elevation.png "http://127.0.0.1:8000/cog/preview.png?url=COG&amp;width=1024&amp;height=1024&amp;colormap_name=terrain&amp;rescale=-1,12"
+
+# 2. Hillshade
+curl -o hillshade.png "http://127.0.0.1:8000/cog/preview.png?url=COG&amp;width=1024&amp;height=1024&amp;algorithm=hillshade"
+
+# 3. Land below 3 m: an interval colormap, URL-encoded
+curl -o low.png "http://127.0.0.1:8000/cog/preview.png?url=COG&amp;width=1024&amp;height=1024&amp;colormap=%5B%5B%5B-100%2C2%5D%2C%5B8%2C81%2C156%2C255%5D%5D%2C%5B%5B2%2C3%5D%2C%5B107%2C174%2C214%2C255%5D%5D%2C%5B%5B3%2C100%5D%2C%5B222%2C222%2C222%2C255%5D%5D"</code></pre>
+<p>In the commands, <code>COG</code> stands for the URL-encoded address of the COG. The colormap in the third request is this JSON, before URL encoding:</p>
+<pre><code>[[[-100, 2], [8, 81, 156, 255]],
+ [[2, 3],    [107, 174, 214, 255]],
+ [[3, 100],  [222, 222, 222, 255]]]</code></pre>
+<figure>
+<img src="jacksonville-cog-titiler.png" width="2340" height="1640" alt="Three panels of the same USGS 1 m elevation tile over downtown Jacksonville, the St. Johns River, Riverside, and Avondale, each rendered by TiTiler from one COG: elevation colored with the terrain colormap, a gray hillshade showing streets and bridges, and a blue highlight of land below 3 m. Below, a bar chart shows that TiTiler read 327.4 MB from the plain GeoTIFF but 279 kB from the COG for one z12 tile, 44.0 MB versus 1.31 MB at z15, and 31.5 MB versus 2.82 MB at z16.">
+<figcaption>Three views rendered by TiTiler from one 276.6 MB COG of the USGS 3DEP 1 m DEM, and the bytes TiTiler read over HTTP to render one 256 pixel tile from the plain GeoTIFF and from the COG.</figcaption>
+</figure>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Request (<code>/cog/...</code>)</th><th class="num">Response bytes</th><th class="num">Cold time</th><th class="num">Warm time</th><th class="num">COG bytes read, cold</th></tr></thead>
+<tbody>
+<tr><td>info</td><td class="num">404</td><td class="num">0.060 s</td><td class="num">0.006 s</td><td class="num">16,384</td></tr>
+<tr><td>statistics</td><td class="num">669</td><td class="num">0.226 s</td><td class="num">0.134 s</td><td class="num">3,833,856</td></tr>
+<tr><td>preview, elevation</td><td class="num">1,277,627</td><td class="num">0.390 s</td><td class="num">0.321 s</td><td class="num">3,833,856</td></tr>
+<tr><td>preview, hillshade</td><td class="num">764,995</td><td class="num">0.467 s</td><td class="num">0.367 s</td><td class="num">3,833,856</td></tr>
+<tr><td>preview, below 3 m</td><td class="num">43,715</td><td class="num">0.182 s</td><td class="num">0.110 s</td><td class="num">3,833,856</td></tr>
+</tbody>
+</table>
+</div>
+<p>Each preview reads the same overview data, about 3.8 MB, and warm repeats read nothing more from the file. The hillshade takes the longest because it computes slope and shading. TiTiler can also render slope, contours, and terrain-RGB tiles for 3D terrain with the <code>algorithm</code> parameter. On the z15 downtown tile, the elevation PNG was 74,365 bytes, the hillshade 45,193 bytes, the below-3 m view 3,736 bytes, slope 111,458 bytes, terrain-RGB 31,800 bytes, and contours 2,107 bytes.</p>
+<div class="note"><strong>Below 3 m is not a flood zone.</strong> The third panel colors elevation, not flood risk. It includes the river and creeks, it ignores levees, drainage, and storm surge, and the lidar is from 2018 to 2020. Use it as a quick look at low ground, then compare with official flood maps and local studies.</div>
+</li>
+<li>
+<h2>Add the tiles to a web map</h2>
+<p>Ask TiTiler for a TileJSON document, which gives the tile URL template, zoom range, and bounds:</p>
+<pre><code>curl "http://127.0.0.1:8000/cog/WebMercatorQuad/tilejson.json?url=COG"</code></pre>
+<p>For this COG, TiTiler reported zoom levels 11 to 17. A MapLibre map can use the tile template directly. Change the style parameters to switch views:</p>
+<pre><code>map.addSource("elevation", {
+  type: "raster",
+  tiles: [
+    "https://tiles.example.com/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png" +
+    "?url=https%3A%2F%2Fstorage.example.com%2Fjacksonville_dem_cog.tif" +
+    "&amp;colormap_name=terrain&amp;rescale=-1,12"
+  ],
+  tileSize: 256,
+  minzoom: 11,
+  maxzoom: 17
+});
+map.addLayer({ id: "elevation", type: "raster", source: "elevation" });</code></pre>
+<p><code>tiles.example.com</code> and <code>storage.example.com</code> are placeholders. In Leaflet, the same template goes into <code>L.tileLayer(url)</code>.</p>
+</li>
+</ol>
+
+<h2>Tradeoffs and limits</h2>
+<h3>TiTiler is a service, not a static site</h3>
+<p>The COG can sit in static storage, but something still has to read it and render tiles. That is TiTiler running as a Python FastAPI service, on a small server, or as a serverless function such as AWS Lambda or Google Cloud Run. PMTiles vector maps can skip that step; dynamic raster tiles cannot, unless every style is rendered ahead of time.</p>
+<h3>Compression and block size matter</h3>
+<p>The compression table shows a range from 276.6 MB to 461.9 MB for the same pixels. A poor choice makes every Range request larger. Smaller internal tiles mean fewer extra pixels per request but more index entries; 512 by 512 is the usual default and worked well here.</p>
+<h3>Busy maps want a cache</h3>
+<p>Every uncached tile costs CPU time to read, warp, and render. For public traffic, put a CDN cache such as Cloudflare in front of TiTiler so repeated requests for the same tile and style are served from the cache.</p>
+<h3>Warping on the fly costs CPU</h3>
+<p>This DEM is in UTM, while web map tiles are in Web Mercator, so each tile is reprojected as it is rendered. For a statewide mosaic made of many COGs, a mosaic service or a pre-warped copy in Web Mercator can reduce that work.</p>
+<h3>Local measurements</h3>
+<p>The file server, TiTiler, and the client were on the same machine. Over the internet, each request also pays network latency, so the number of requests matters as well as the bytes. Timings vary with machine load.</p>
+
+<h2>Credits</h2>
+<ul>
+<li>Elevation: U.S. Geological Survey, 3D Elevation Program (3DEP) 1 meter DEM, tile USGS 1 Meter 17 x43y336 FL_Peninsular_FDEM_2018_D19_DRRA. Public domain U.S. government work; the USGS metadata asks that derived products acknowledge the originating agencies and describe any modifications. The styling, COG conversion, and measurements here are modifications of the original file.</li>
+<li><a href="https://cogeotiff.github.io/rio-cogeo/">rio-cogeo</a> 7.0.4, BSD-3-Clause.</li>
+<li><a href="https://developmentseed.org/titiler/">TiTiler</a> 2.5.0, MIT license, by Development Seed.</li>
+<li><a href="https://rasterio.readthedocs.io">Rasterio</a> 1.5.2, BSD-3-Clause, built with GDAL 3.12.2.</li>
+</ul>
+<p>TiTiler, GDAL, and Rasterio are in the <a href="/open-source-gis/">Open-Source GIS feed</a>. The files, benchmarks, and images are from the run on 22 December 2026. The scripts are <a href="build_cog.sh">build_cog.sh</a> and <a href="cog_benchmark.py">cog_benchmark.py</a>, with <a href="range_server.py">range_server.py</a>, <a href="alt_read.py">alt_read.py</a>, <a href="bench_rasterio.py">bench_rasterio.py</a>, and <a href="bench_titiler.py">bench_titiler.py</a>.</p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>
