@@ -1,0 +1,182 @@
+{
+  "title": "St. Augustine 3D Subsurface Geological Model",
+  "subtitle": "GeoKnight GIS \u2022 GemPy 3D Implicit Hydrogeologic Framework",
+  "gempy_version": "2026.2.0",
+  "grid": {
+    "nx": 80,
+    "ny": 80,
+    "nz": 64,
+    "width_m": 14000.0,
+    "height_m": 14000.0,
+    "width_km": 14.0,
+    "height_km": 14.0,
+    "area_km2": 196.0,
+    "z_min_ft": -1000.0,
+    "z_max_ft": 120.0,
+    "horizons_count": 6
+  },
+  "bounds": {
+    "utm17n_epsg": 26917,
+    "xmin_m": 461000.0,
+    "ymin_m": 3300000.0,
+    "xmax_m": 475000.0,
+    "ymax_m": 3314000.0,
+    "wgs84_sw": [
+      29.82985,
+      -81.40368
+    ],
+    "wgs84_ne": [
+      29.95656,
+      -81.25909
+    ]
+  },
+  "datum": {
+    "vertical": "NAVD88 (feet)",
+    "source_subsurface_datum": "NGVD29 (feet, USGS DS-926)",
+    "ngvd29_to_navd88_shift_ft": -1.043,
+    "shift_uncertainty_ft": 0.165,
+    "shift_source": "NOAA VDatum / NGS VERTCON at 29.89322\u00b0N, 81.33143\u00b0W"
+  },
+  "control_points_per_horizon": 34,
+  "gempy_rmse_ft": {
+    "Surficial_Aquifer": 7.87,
+    "Hawthorn_ICU": 10.03,
+    "Upper_Floridan": 5.4,
+    "Middle_Confining": 4.02
+  },
+  "borehole_count": 31,
+  "units": [
+    {
+      "id": "surficial",
+      "name": "Surficial Aquifer System (SAS)",
+      "shortName": "Surficial Aquifer",
+      "lithology": "Pleistocene\u2013Holocene coastal sands, Anastasia Fm. coquina & shell beds",
+      "age": "Quaternary",
+      "hydroRole": "Unconfined coastal water-table aquifer",
+      "color": "#d9b978",
+      "topIndex": 0,
+      "botIndex": 1,
+      "stats": {
+        "top_min_ft": -7.6,
+        "top_mean_ft": 17.9,
+        "top_max_ft": 81.2,
+        "bot_mean_ft": -61.2,
+        "thick_min_ft": 14.5,
+        "thick_mean_ft": 79.1,
+        "thick_max_ft": 191.3,
+        "volume_km3": 4.73,
+        "volume_mcy": 6180.7
+      }
+    },
+    {
+      "id": "hawthorn",
+      "name": "Intermediate Confining Unit (Hawthorn Group)",
+      "shortName": "Hawthorn ICU",
+      "lithology": "Miocene phosphatic clays, dolosilts & low-permeability confining beds",
+      "age": "Miocene",
+      "hydroRole": "Regional confining layer protecting Upper Floridan from surface recharge",
+      "color": "#6b7d64",
+      "topIndex": 1,
+      "botIndex": 2,
+      "stats": {
+        "top_min_ft": -110.1,
+        "top_mean_ft": -61.2,
+        "top_max_ft": -14.5,
+        "bot_mean_ft": -188.1,
+        "thick_min_ft": 115.6,
+        "thick_mean_ft": 126.9,
+        "thick_max_ft": 142.7,
+        "volume_km3": 7.58,
+        "volume_mcy": 9919.1
+      }
+    },
+    {
+      "id": "upper_floridan",
+      "name": "Upper Floridan Aquifer (Ocala Limestone & Upper Avon Park)",
+      "shortName": "Upper Floridan Aquifer",
+      "lithology": "Eocene karstic, highly permeable marine limestone & dolomitic limestone",
+      "age": "Late\u2013Middle Eocene",
+      "hydroRole": "Primary regional potable water-supply aquifer (artesian)",
+      "color": "#7aa8c7",
+      "topIndex": 2,
+      "botIndex": 3,
+      "stats": {
+        "top_min_ft": -236.8,
+        "top_mean_ft": -188.1,
+        "top_max_ft": -144.9,
+        "bot_mean_ft": -509.9,
+        "thick_min_ft": 293.0,
+        "thick_mean_ft": 321.8,
+        "thick_max_ft": 361.5,
+        "volume_km3": 19.22,
+        "volume_mcy": 25141.2
+      }
+    },
+    {
+      "id": "middle_confining",
+      "name": "Middle Confining Unit (Middle Avon Park)",
+      "shortName": "Middle Confining Unit",
+      "lithology": "Middle Eocene dense, low-permeability evaporitic dolostone & limestone",
+      "age": "Middle Eocene",
+      "hydroRole": "Semi-confining barrier separating fresh Upper from brackish Lower Floridan",
+      "color": "#8b735b",
+      "topIndex": 3,
+      "botIndex": 4,
+      "stats": {
+        "top_min_ft": -559.4,
+        "top_mean_ft": -509.9,
+        "top_max_ft": -475.4,
+        "bot_mean_ft": -692.1,
+        "thick_min_ft": 166.0,
+        "thick_mean_ft": 182.2,
+        "thick_max_ft": 204.4,
+        "volume_km3": 10.88,
+        "volume_mcy": 14235.0
+      }
+    },
+    {
+      "id": "lower_floridan",
+      "name": "Lower Floridan Aquifer (Lower Avon Park & Oldsmar Fm.)",
+      "shortName": "Lower Floridan Aquifer",
+      "lithology": "Lower Eocene\u2013Paleocene fractured dolostone & limestone (modeled to -1,000 ft)",
+      "age": "Early Eocene",
+      "hydroRole": "Deep brackish/saline carbonate aquifer system (below 10,000 mg/L TDS interface)",
+      "color": "#455a73",
+      "topIndex": 4,
+      "botIndex": 5,
+      "stats": {
+        "top_min_ft": -743.7,
+        "top_mean_ft": -692.1,
+        "top_max_ft": -662.5,
+        "bot_mean_ft": -1000.0,
+        "thick_min_ft": 256.3,
+        "thick_mean_ft": 307.9,
+        "thick_max_ft": 337.5,
+        "volume_km3": 18.4,
+        "volume_mcy": 24060.6
+      }
+    }
+  ],
+  "sources": [
+    {
+      "name": "USGS Data Series 926 / Professional Paper 1807 (Williams & Dixon, 2015)",
+      "role": "1 km regional hydrogeologic structural surfaces & thicknesses (SAS, Hawthorn ICU, UFA, MCU, LFA)",
+      "url": "https://pubs.usgs.gov/ds/0926/"
+    },
+    {
+      "name": "Florida Geological Survey (FGS) Borehole Inventory (FDEP Open Data)",
+      "role": "31 real boreholes inside study area (including deep historical & SJRWMD monitor wells)",
+      "url": "https://ca.dep.state.fl.us/arcgis/rest/services/OpenData/FGS_WELLS/MapServer/0"
+    },
+    {
+      "name": "USGS 3DEP Elevation & National Map ImageryOnly",
+      "role": "10 m NAVD88 surface topography and draped coastal aerial imagery",
+      "url": "https://elevation.nationalmap.gov/arcgis/rest/services/3DEPElevation/ImageServer"
+    },
+    {
+      "name": "NOAA VDatum / NGS VERTCON",
+      "role": "NGVD29 to NAVD88 vertical datum conversion (-1.043 ft at St. Augustine)",
+      "url": "https://vdatum.noaa.gov/"
+    }
+  ]
+}
