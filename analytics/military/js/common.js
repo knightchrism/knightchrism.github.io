@@ -101,7 +101,7 @@ function renderFooter(meta, sources) {
         <a href="/solutions/data-analytics.html#military">Data Analytics</a>
         <a href="index.html">All military dashboards</a>
       </nav>
-      <p>Sources: ${escapeHtml(sources || "Wikidata, Copernicus DEM, ESA WorldCover, ERA5 via Open-Meteo")}. Basemap ${escapeHtml(basemap)}.</p>
+      <p>Sources: ${escapeHtml(sources || "Wikidata, Copernicus DEM, ESA WorldCover, NASA POWER")}. Basemap ${escapeHtml(basemap)}.</p>
       <p>Example dashboards by GeoKnight GIS · data as of ${escapeHtml(meta.exportedAtLabel || meta.dataAsOf)}. Not an official U.S. Department of Defense product.</p>
     </div>`;
 }

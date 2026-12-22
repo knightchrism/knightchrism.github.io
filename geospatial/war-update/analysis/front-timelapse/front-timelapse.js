@@ -26,9 +26,9 @@
     viewer = new C.Viewer('globe', { baseLayer: false, baseLayerPicker: false, geocoder: false, homeButton: false, sceneModePicker: false,
       navigationHelpButton: false, animation: false, timeline: false, fullscreenButton: false, infoBox: false, selectionIndicator: false,
       terrainProvider: new C.EllipsoidTerrainProvider() });
-    const eox = new C.UrlTemplateImageryProvider({ url: 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg', maximumLevel: 13,
-      credit: 'Sentinel-2 cloudless 2016 (EOxCloudless) by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0' });
-    viewer.imageryLayers.addImageryProvider(eox);
+    const gibs = new C.UrlTemplateImageryProvider({ url: 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_ShadedRelief_Bathymetry/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg', maximumLevel: 8,
+      credit: 'NASA GIBS / Blue Marble: shaded relief and bathymetry. We acknowledge the use of imagery provided by services from NASA\'s Global Imagery Browse Services (GIBS), part of NASA\'s Earth Science Data and Information System (ESDIS).' });
+    viewer.imageryLayers.addImageryProvider(gibs);
     dayDS = new C.CustomDataSource('day'); viewer.dataSources.add(dayDS);
     chgDS = new C.CustomDataSource('chg'); viewer.dataSources.add(chgDS);
     ghostDS = new C.CustomDataSource('ghost'); viewer.dataSources.add(ghostDS);

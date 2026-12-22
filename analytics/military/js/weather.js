@@ -6,11 +6,11 @@
       fetchJSON("data/analysis/weather_anomalies.json")
     ]);
     await fontsReady();
-    renderFooter(meta, "Wikidata, ERA5 via Open-Meteo (Hersbach et al. 2020)");
+    renderFooter(meta, "Wikidata, NASA POWER MERRA-2");
     const s = wx.summary || {};
     const partial = wx.status === "partial";
     $("sample-note").innerHTML = partial
-      ? `<b>Partial results.</b> ${fmt(wx.nWithClimatology)} of ${fmt(wx.nSampleTarget)} planned events are included so far; ${fmt(wx.nPendingOrSkipped || 0)} are still pending or skipped. Figures will be refreshed when the data fetch finishes.`
+      ? `<b>${fmt(wx.nWithClimatology)} events</b> from the documented sample have NASA POWER climatology. ${fmt(wx.nPendingOrSkipped || 0)} sampled events fall before 1981, when MERRA-2 daily coverage begins, and are left out.`
       : `<b>${fmt(wx.nWithClimatology)} events</b> sampled from ${fmt(wx.nPool)} day-precise events.`;
 
     setKpi("kpi-n", fmt(wx.nWithClimatology) + (partial ? " of " + fmt(wx.nSampleTarget) : ""));
@@ -19,6 +19,9 @@
 
     const zT = (wx.events || []).map((e) => e.zTemp).filter((v) => v != null);
     const zP = (wx.events || []).map((e) => e.zPrecip).filter((v) => v != null);
+    const nearShare = (arr) => arr.length ? arr.filter((v) => v >= -1 && v < 1).length / arr.length : 0;
+    if (zT.length) setText("temp-headline", nearShare(zT) >= 0.5 ? "Most events were fought in near-normal temperatures" : "Event temperatures compared with the 1991–2020 normal");
+    if (zP.length) setText("precip-headline", nearShare(zP) >= 0.5 ? "Most events were fought in near-normal rainfall" : "Event rainfall compared with the 1991–2020 normal");
     zBandsChart("chart-ztemp", zT, ["Much\ncolder", "Colder", "Near\nnormal", "Warmer", "Much\nwarmer"], { color: "#c9a227" });
     zBandsChart("chart-zprecip", zP, ["Much\ndrier", "Drier", "Near\nnormal", "Wetter", "Much\nwetter"], { color: "#c9a227" });
     setText("temp-n", "n = " + fmt(zT.length) + " events. " + (s.shareTempAbsZgt2 ? pct(s.shareTempAbsZgt2.share) + " were unusually hot or cold." : ""));

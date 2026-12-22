@@ -21,9 +21,9 @@
       "landcover": "bare/sparse vegetation",
       "terrainMethod": "tool_dem",
       "weather": "cold, some rain",
-      "tempC": 4.2,
-      "precipMm": 9.3,
-      "weatherMethod": "tool_era5",
+      "tempC": 5.2,
+      "precipMm": 21.8,
+      "weatherMethod": "tool_nasa_power",
       "lon": 69.1833,
       "lat": 33.3667
     },
@@ -45,10 +45,10 @@
       "slopeDeg": 13.8,
       "landcover": "grassland",
       "terrainMethod": "tool_dem",
-      "weather": "freezing, dry",
-      "tempC": -5.2,
+      "weather": "cold, dry",
+      "tempC": 3.8,
       "precipMm": 0.0,
-      "weatherMethod": "tool_era5",
+      "weatherMethod": "tool_nasa_power",
       "lon": 69.2136,
       "lat": 33.3428
     }
@@ -284,10 +284,10 @@
   "notes": [
     "Official fight at Takur Ghar: about 01:00 to 20:15 local (Asia/Kabul) on 4 March 2002 (NMUSAF). The inherited Wikidata start of 3 March is retained in the database as start_earliest only.",
     "US KIA 7 and WIA 11 at Takur Ghar from official releases (DoD Executive Summary; AFPS/Garamone). Operation Anaconda totals are 8 dead and 80 wounded (ADA495248); 7 of the 8 deaths were on 4 March at Takur Ghar.",
-    "DoD: “secured the mountain top…”. Ground held is recorded as true from that sentence. objective_met is left null because Roberts was not recovered alive.",
-    "No official precise enemy strength or enemy KIA total is stored. A widely repeated “40–50 enemy killed” figure is a commander estimate and is not in this extract.",
+    "DoD: \u201csecured the mountain top\u2026\u201d. Ground held is recorded as true from that sentence. objective_met is left null because Roberts was not recovered alive.",
+    "No official precise enemy strength or enemy KIA total is stored. A widely repeated \u201c40\u201350 enemy killed\u201d figure is a commander estimate and is not in this extract.",
     "UCDP nearby-death counts exist in the database as corroboration only and are omitted here so they cannot be mistaken for battle KIA.",
-    "Terrain and weather on the map are tool-computed modern / ERA5 values, shown beside the official narrative, not as period-accurate OAKOC."
+    "Terrain and weather on the map are tool-computed modern / NASA POWER MERRA-2 values, shown beside the official narrative, not as period-accurate OAKOC."
   ],
   "sourceLinks": [
     {

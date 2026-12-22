@@ -4,9 +4,10 @@
   const C = Cesium;
   C.Ion.defaultAccessToken = '';   // never use Cesium ion
 
-  const EOX_URL = 'https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg';
-  const EOX_CREDIT = '<a href="https://cloudless.eox.at" target="_blank" rel="noopener">Sentinel-2 cloudless 2016 (EOxCloudless)</a> by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2016 &amp; 2017), <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>';
-  const OSM_CREDIT = '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors (ODbL)';
+  const GIBS_URL = 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_ShadedRelief_Bathymetry/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg';
+  const GIBS_FALLBACK_URL = 'https://gibs.earthdata.nasa.gov/wmts/epsg3857/best/BlueMarble_NextGeneration/default/GoogleMapsCompatible_Level8/{z}/{y}/{x}.jpeg';
+  const GIBS_CREDIT = 'NASA GIBS / Blue Marble: shaded relief and bathymetry. We acknowledge the use of imagery provided by services from NASA\'s Global Imagery Browse Services (GIBS), part of NASA\'s Earth Science Data and Information System (ESDIS).';
+  const GIBS_FALLBACK_CREDIT = 'NASA GIBS / Blue Marble Next Generation. We acknowledge the use of imagery provided by services from NASA\'s Global Imagery Browse Services (GIBS), part of NASA\'s Earth Science Data and Information System (ESDIS).';
   const TERRAIN_CREDIT = 'Terrain: AWS Terrain Tiles (Mapzen/Tilezen; SRTM, GMTED2010, ETOPO1 and others), resampled';
 
   const CATS = {
@@ -94,27 +95,27 @@
   scene.fog.enabled = true;
   viewer.canvas.setAttribute('aria-label', '3D globe of conflict events');
 
-  // ---------- basemap: EOX Sentinel-2 cloudless 2016, fallback OSM ----------
-  let baseLayer = null, usingOSM = false, eoxErrors = 0;
-  function setOSM(reason) {
-    if (usingOSM) return; usingOSM = true;
+  // ---------- basemap: NASA GIBS Blue Marble, fallback Blue Marble Next Generation ----------
+  let baseLayer = null, usingFallback = false, gibsErrors = 0;
+  function setFallback(reason) {
+    if (usingFallback) return; usingFallback = true;
     if (baseLayer) viewer.imageryLayers.remove(baseLayer, true);
     baseLayer = viewer.imageryLayers.addImageryProvider(new C.UrlTemplateImageryProvider({
-      url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', maximumLevel: 18, credit: new C.Credit(OSM_CREDIT, true) }), 0);
-    toast('Satellite basemap unavailable (' + reason + '); using OpenStreetMap.');
+      url: GIBS_FALLBACK_URL, maximumLevel: 8, tileWidth: 256, tileHeight: 256, credit: new C.Credit(GIBS_FALLBACK_CREDIT, true) }), 0);
+    toast('Primary satellite basemap unavailable (' + reason + '); using NASA Blue Marble Next Generation.');
   }
-  function setEOX() {
-    const p = new C.UrlTemplateImageryProvider({ url: EOX_URL, maximumLevel: 13, tileWidth: 256, tileHeight: 256, credit: new C.Credit(EOX_CREDIT, true) });
-    p.errorEvent.addEventListener(() => { if (++eoxErrors > 12) setOSM('tile errors'); });
+  function setGIBS() {
+    const p = new C.UrlTemplateImageryProvider({ url: GIBS_URL, maximumLevel: 8, tileWidth: 256, tileHeight: 256, credit: new C.Credit(GIBS_CREDIT, true) });
+    p.errorEvent.addEventListener(() => { if (++gibsErrors > 12) setFallback('tile errors'); });
     baseLayer = viewer.imageryLayers.addImageryProvider(p, 0);
   }
   (function preflight() {
     const img = new Image(); let done = false;
-    const to = setTimeout(() => { if (!done) { done = true; setOSM('timeout'); } }, 9000);
-    img.onload = () => { if (!done) { done = true; clearTimeout(to); setEOX(); } };
-    img.onerror = () => { if (!done) { done = true; clearTimeout(to); setOSM('unreachable'); } };
+    const to = setTimeout(() => { if (!done) { done = true; setFallback('timeout'); } }, 9000);
+    img.onload = () => { if (!done) { done = true; clearTimeout(to); setGIBS(); } };
+    img.onerror = () => { if (!done) { done = true; clearTimeout(to); setFallback('unreachable'); } };
     img.crossOrigin = 'anonymous';
-    img.src = EOX_URL.replace('{z}', 3).replace('{y}', 2).replace('{x}', 4);
+    img.src = GIBS_URL.replace('{z}', 3).replace('{y}', 2).replace('{x}', 4);
   })();
 
   // ---------- terrain: baked same-origin rasters (no CORS / key needed), via CustomHeightmapTerrainProvider ----------
@@ -640,7 +641,7 @@
       '<h3>Military sectors (GeoKnight, approximate)</h3><p class="kicker">The &ldquo;Sectors&rdquo; chip shows each side&rsquo;s own way of dividing the front: Russia&rsquo;s six Groups of Forces (Sever, Zapad, Yug, Tsentr, Vostok, Dnepr) as named in every Russian MoD briefing, and the Ukrainian General Staff&rsquo;s named directions with the force grouping and corps reported in each. Zones are drawn by GeoKnight as bands behind our own front line, split where text sources place the seams; each carries a B&ndash;D grade, its claimants and source links. They are approximations, not official boundaries, and nothing is traced from ISW, DeepState or any other map. Method: <a href="methodology.html#sectors">methodology</a>.</p>' +
       '<h3>Task organization (pilot)</h3><p class="kicker">The Pokrovsk and Huliaipole sector cards have a &ldquo;Task organization&rdquo; tab, and the <a href="orbat/">Task org</a> page lists the brigades and regiments each side is <b>reported</b> to have there, with claimant, grade and last-reported date. Sector-level only (never plotted at a place), brigade/regiment minimum, and nothing newer than 72 hours. Method: <a href="methodology.html#orbat">methodology</a>.</p>' +
       '<h3>Satellite evidence (pilot sector)</h3><p class="kicker">Under &ldquo;Satellite evidence&rdquo;: Sentinel-1 radar change (both polarisations, &ge;3&nbsp;dB local change), a Sentinel-2 before/after image with a swipe, a Sentinel-2 burn signal (dNBR) and NASA FIRMS fire hotspots from the last 7 days. An &ldquo;S&rdquo; on a settlement or segment means one of these lies within 1.5&nbsp;km. It is supporting context only, never proof of control: 10&ndash;20&nbsp;m pixels show no troops or vehicles, and rain, frost and farm work also change the signal. Contains modified Copernicus Sentinel data 2026. We acknowledge the use of data from NASA FIRMS, part of NASA ESDIS.</p>' +
-      '<h3>Data licences &amp; credits</h3><p class="kicker">Imagery: EOxCloudless (Sentinel-2, 2016) &ndash; CC BY 4.0, &copy; EOX IT Services GmbH, contains modified Copernicus Sentinel data 2016 &amp; 2017. Fallback: ' + OSM_CREDIT + '. Terrain: AWS Terrain Tiles. Boundaries and place names: Made with Natural Earth (public domain). Site coordinates: Wikidata (CC0). Globe engine: CesiumJS (Apache 2.0). Prototype by GeoKnight GIS.</p>';
+      '<h3>Data licences &amp; credits</h3><p class="kicker">Imagery: NASA GIBS Blue Marble (shaded relief and bathymetry). Fallback: NASA GIBS Blue Marble Next Generation. We acknowledge the use of imagery provided by services from NASA\'s Global Imagery Browse Services (GIBS), part of NASA\'s Earth Science Data and Information System (ESDIS). Terrain: AWS Terrain Tiles. Boundaries and place names: Made with Natural Earth (public domain). Site coordinates: Wikidata (CC0). Globe engine: CesiumJS (Apache 2.0). Prototype by GeoKnight GIS.</p>';
   }
 
   // ---------- event card ----------
