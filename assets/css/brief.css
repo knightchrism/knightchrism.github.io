@@ -113,3 +113,8 @@ figure figcaption{font-size:.8rem;color:#5b6678;line-height:1.45}
 .lib-topic.wu-label{display:inline-block;background:#0b1f3a;color:#c9a227;border:1px solid #c9a227;letter-spacing:.16em;font-size:.7rem;font-weight:700;text-transform:uppercase;border-radius:3px;padding:.2em .6em;margin:0 0 .55em}
 /* Daily War Update card: the thumbnail carries its own title and dark gradient, so switch off the site's generic bottom fade on this card only */
 .shot.wu-shot:after{display:none}
+
+/* Recent work: Data and Method lines on newly added cards */
+.la-dm{display:flex;flex-direction:column;gap:6px;margin-top:4px;padding-top:8px;border-top:1px solid #e3e7ee}
+.la-dm-row{display:block;font-size:.8rem;line-height:1.45;color:#3d4a5c}
+.la-dm-row b{display:inline-block;margin-right:6px;padding:.05em .45em;background:#0b1f3a;color:#c9a227;border-radius:3px;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;vertical-align:1px}
