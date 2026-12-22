@@ -246,6 +246,25 @@
    "gray_km2": 3087.5,
    "gray_method": "v3-continuous-slim-corridors",
    "gray_method_label": "continuous + slim corridors to held settlements with infiltration/attack notes (both sides)"
+  },
+  {
+   "date": "2026-12-22",
+   "run_time_et": "18:13 ET",
+   "archive_front": "front_2026-12-22_1813.geojson",
+   "archive_settlements": "settlements_2026-12-22_1813.geojson",
+   "source_commit": "d404817 (site before this run)",
+   "runs_archived": 1,
+   "front_km": 1540,
+   "settlements": 1027,
+   "by_status": {
+    "UA-held": 634,
+    "RU-held": 271,
+    "infiltrated": 15,
+    "contested": 107
+   },
+   "gray_km2": 3105.1,
+   "gray_method": "v3-continuous-slim-corridors",
+   "gray_method_label": "continuous + slim corridors to held settlements with infiltration/attack notes (both sides)"
   }
  ]
 }

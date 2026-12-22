@@ -1,9 +1,9 @@
 {
  "id": "n-sloboz",
  "name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
- "as_of": "2026-12-21",
- "newest_allowed": "2026-12-18",
- "newest_shown": "2026-12-16",
+ "as_of": "2026-12-22",
+ "newest_allowed": "2026-12-19",
+ "newest_shown": "2026-12-19",
  "ua_direction": "ua-n-sloboz",
  "sector_ids": [
   "ru-sever",
@@ -14,6 +14,7 @@
    "ru-sever"
   ],
   "ua": [
+   "ua-68aab",
    "ua-47mb",
    "ua-106asb",
    "ua-17mb"
@@ -62,8 +63,8 @@
     "basis": "tg-mod_ru-68713-ru-41mrr",
     "date": "2026-11-02",
     "pos": [
-     35.19,
-     51.09
+     35.14,
+     51.11
     ],
     "depth_km": 3.0,
     "shift_km": 0.0
@@ -151,8 +152,8 @@
     "basis": "tg-mod_ru-68713-ru-44c",
     "date": "2026-11-02",
     "pos": [
-     35.33,
-     51.23
+     35.3,
+     51.24
     ],
     "depth_km": 22.0,
     "shift_km": 0.0
@@ -249,11 +250,11 @@
     "basis": "gs42982-106asb",
     "date": "2026-11-23",
     "pos": [
-     34.09,
-     51.51
+     34.19,
+     51.42
     ],
-    "depth_km": 13.5,
-    "shift_km": 10.2
+    "depth_km": 4.5,
+    "shift_km": 7.0
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -295,11 +296,11 @@
     "basis": "gs43111-17mb",
     "date": "2026-12-07",
     "pos": [
-     34.22,
-     51.48
+     34.09,
+     51.51
     ],
-    "depth_km": 3.0,
-    "shift_km": 0.0
+    "depth_km": 13.5,
+    "shift_km": 10.2
    },
    "last_reported": "2026-12-07",
    "status": "current",
@@ -341,17 +342,66 @@
     "basis": "gs42982-47mb",
     "date": "2026-11-23",
     "pos": [
-     34.2,
-     51.42
+     34.05,
+     51.39
     ],
-    "depth_km": 3.0,
-    "shift_km": 6.8
+    "depth_km": 15.0,
+    "shift_km": 16.1
    },
    "last_reported": "2026-11-23",
    "status": "current",
    "grade": "C",
    "groups": [
     "ukraine_official"
+   ]
+  },
+  "ua-68aab": {
+   "id": "ua-68aab",
+   "name": "68th Separate Airmobile Brigade",
+   "short": "68 OABr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "airassault",
+   "aliases": [
+    "68th OABr",
+    "68 OABr"
+   ],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "kot1219-68aab",
+     "date": "2026-12-19",
+     "group": "russia_milblogger",
+     "source": "KOT1219-68",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Russian milblogger Voenkor Kotenok posts video it says shows a strike by four FAB-500 glide bombs on a strongpoint of Ukraine's 68th Separate Airmobile Brigade in the village of Olshanka, Sumy Oblast (Northern Slobozhanskyi direction; Olshanka is not in the orbat gazetteer, so the sighting is logged by direction). Single milblogger report."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     34.275,
+     51.45
+    ],
+    "precision": "axis",
+    "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+    "basis": "kot1219-68aab",
+    "date": "2026-12-19",
+    "pos": [
+     34.22,
+     51.48
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-19",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "russia_milblogger"
    ]
   }
  },
@@ -366,29 +416,36 @@
   }
  ],
  "counts_by_group": {
+  "russia_milblogger": 1,
   "russia_official": 6,
   "ukraine_official": 3
  },
  "counts_by_side": {
   "ru": 6,
-  "ua": 3
+  "ua": 4
  },
  "counts_by_family": {
   "ru": {
    "ru_official": 6
   },
   "ua": {
+   "ru_milblogger": 1,
    "ua_official": 3
   }
  },
- "held": {
-  "ua": 1
- },
+ "held": {},
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
  ],
  "sources": {
+  "KOT1219-68": {
+   "publisher": "Voenkor Kotenok (Telegram, voenkorKotenok)",
+   "title": "Strike by four FAB-500 with UMPK on a strongpoint of the 68th Separate Airmobile Brigade in Olshanka, Sumy Oblast",
+   "date": "2026-12-19",
+   "url": "https://t.me/voenkorKotenok/79028",
+   "claimant": "A Russian milblogger (Voenkor Kotenok)"
+  },
   "MOD1216-SEVER": {
    "publisher": "Russian MoD (Telegram, mod_russia_en)",
    "title": "Sever Group's drones are in (Sumy region)",

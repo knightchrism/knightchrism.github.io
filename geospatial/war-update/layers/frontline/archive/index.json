@@ -209,7 +209,23 @@
    "front_km": 1538,
    "settlements": 1025,
    "archived_at_et": "2026-12-21T18:20:22-05:00"
+  },
+  {
+   "date": "2026-12-22",
+   "hhmm": "1813",
+   "run_time_et": "2026-12-22 18:13 ET",
+   "kind": "evening run",
+   "source_commit": "d404817 (site before this run)",
+   "front_file": "front_2026-12-22_1813.geojson",
+   "settlements_file": "settlements_2026-12-22_1813.geojson",
+   "front_sha1": "d05516f403c52ebcb0eb4409ea81fa36d0a2985b",
+   "settlements_sha1": "8498fda6280b52c534d35f7f90a4d1a036bda0f9",
+   "grey_method": "v3-continuous-slim-corridors",
+   "grey_method_label": "continuous + slim corridors to held settlements with infiltration/attack notes (both sides)",
+   "front_km": 1540,
+   "settlements": 1027,
+   "archived_at_et": "2026-12-22T18:13:31-05:00"
   }
  ],
- "updated_et": "2026-12-21T18:20:22-05:00"
+ "updated_et": "2026-12-22T18:13:31-05:00"
 }
