@@ -500,3 +500,13 @@ ul.locev li{margin:.15rem 0}
 .fb-addr{color:var(--ink);font-weight:600;user-select:all}
 .fb-copy{background:var(--navy2);color:var(--gold);border:1px solid var(--line);border-radius:5px;font-size:.74rem;padding:.2rem .5rem;cursor:pointer;margin:.15rem .1rem}
 .fb-copied{color:#7ee2a8}
+
+/* Ukraine pipelines (Open Source, OpenStreetMap ODbL) - toggle off by default */
+.osbadge{display:inline-block;border:1px solid #4ade80;color:#86efac;border-radius:999px;padding:0 .4rem;font-size:.66rem;letter-spacing:.04em;text-transform:uppercase}
+.pipelegend{display:flex;flex-wrap:wrap;gap:.15rem .6rem;margin:.1rem 0 .25rem 1.3rem;font-size:.72rem;max-width:250px}
+.pipelegend[hidden]{display:none}
+.pipelegend span{display:inline-flex;align-items:center;gap:.3rem}
+.pipelegend .kicker{flex-basis:100%}
+.psw{display:inline-block;width:18px;height:3px;border-radius:2px}
+.pipelegend .pipesrc{display:block;line-height:1.35}
+.pxdot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid #ff4a4a}

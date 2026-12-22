@@ -36,7 +36,7 @@
   const toast = (m) => { const t = $('toast'); t.textContent = m; t.hidden = false; clearTimeout(toast._t); toast._t = setTimeout(() => t.hidden = true, 7000); };
 
   const state = { dates: [], idx: 0, theater: 'ukraine', cats: new Set(Object.keys(CATS)), days: {}, selected: null, prevDays: true, tab: 'brief', briefOpen: false, onlyMedia: false, groups: null };
-  let warLayers = null, warFront = null, warSat = null, warLoc = null, warSectors = null, warOrbatMap = null;
+  let warLayers = null, warFront = null, warSat = null, warLoc = null, warPipelines = null, warSectors = null, warOrbatMap = null;
   // ---------- "Claimed by" source groups (js/sourcegroups.js) ----------
   const SG = window.WarSG, SG_KEY = 'wu.claimedBy';
   function loadGroups() {
@@ -644,11 +644,12 @@
   }
 
   // ---------- event card ----------
-  function closeCard() { $('card').hidden = true; state.selected = null; ring.show = false; refreshSelectedIcon(); document.querySelectorAll('.ev.sel').forEach((b) => b.classList.remove('sel')); if (warLayers) warLayers.clearSite(); if (warLoc) warLoc.clear(); writeHashSoon(); }
+  function closeCard() { $('card').hidden = true; state.selected = null; ring.show = false; refreshSelectedIcon(); document.querySelectorAll('.ev.sel').forEach((b) => b.classList.remove('sel')); if (warLayers) warLayers.clearSite(); if (warLoc) warLoc.clear(); if (warPipelines) warPipelines.clear(); writeHashSoon(); }
   function selectEvent(ev, fly) {
     if (!ev) return;
     if (warLayers) warLayers.clearSite();
     if (warLoc) warLoc.clear();
+    if (warPipelines) warPipelines.clear();
     state.selected = ev;
     if (ev.theater !== state.theater) { state.theater = ev.theater; document.querySelectorAll('.tbtn').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.theater === ev.theater))); }
     const ct = CLAIM[ev.claim_type] || CLAIM.media_report, cat = CATS[ev.category] || CATS.ground;
@@ -686,6 +687,7 @@
     const sh = warSat && warSat.pick(p);
     if (sh) return { type: 'sat', hit: sh };
     if (p.__loc) return { type: 'loc', hit: p.__loc };
+    if (p.__pipe) return { type: 'pipe', hit: p.__pipe };
     if (p.__sec) return { type: 'sector', hit: p.__sec };
     const lh = warLoc && warLoc.pick(p);
     if (lh) return { type: 'loc', hit: lh };
@@ -705,6 +707,8 @@
   function openHit(hit) {
     hideChooser();
     if (warLoc && hit.type !== 'loc' && hit.type !== 'cluster') warLoc.clear();
+    if (warPipelines && hit.type !== 'pipe') warPipelines.clear();
+    if (hit.type === 'pipe') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); if (warLoc) warLoc.clear(); warPipelines.open(hit.hit); return; }
     if (hit.type === 'cluster') { openCluster(hit); return; }
     if (hit.type === 'loc') { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); warLoc.open(hit.hit); return; }
     if (hit.type === 'event') { if (warLayers) warLayers.clearSite(); selectEvent(hit.ev, false); }
@@ -731,6 +735,7 @@
     if (h.type === 'site') return 'site:' + h.site.id;
     if (h.type === 'sat') return warSat.hitKey(h.hit);
     if (h.type === 'loc') return warLoc.hitKey(h.hit);
+    if (h.type === 'pipe') return warPipelines.hitKey(h.hit);
     if (h.type === 'sector') return warSectors.hitKey(h.hit);
     if (h.type === 'orbat') return warOrbatMap.hitKey(h.hit);
     return 'fr:' + (warFront ? warFront.hitKey(h.hit) : '');
@@ -741,6 +746,7 @@
     if (h.type === 'site') return 'Site: ' + h.site.name;
     if (h.type === 'sat') return warSat.hitLabel(h.hit);
     if (h.type === 'loc') return warLoc.hitLabel(h.hit);
+    if (h.type === 'pipe') return warPipelines.hitLabel(h.hit);
     if (h.type === 'sector') return warSectors.hitLabel(h.hit);
     if (h.type === 'orbat') return warOrbatMap.hitLabel(h.hit);
     return warFront ? warFront.hitLabel(h.hit) : 'Front line';
@@ -759,6 +765,7 @@
     const picks = scene.drillPick(click.position, 6, 6, 6);
     const all = [], seen = new Set();
     if (warLoc && warLoc.pickAt) warLoc.pickAt(click.position).forEach((f) => picks.push({ __loc: f }));
+    if (warPipelines && warPipelines.pickAt) warPipelines.pickAt(click.position).forEach((h) => picks.push({ __pipe: h }));
     if (warFront && warFront.pickAt) warFront.pickAt(click.position).forEach((h) => picks.push({ __front: h }));
     if (warSectors && warSectors.pickAt) warSectors.pickAt(click.position).forEach((h) => picks.push({ __sec: h }));
     picks.forEach((p) => { const h = pickId(p); if (!h) return; const k = hitKey(h); if (seen.has(k)) return; seen.add(k); all.push(h); });
@@ -983,6 +990,10 @@
     }
     if (window.WarOrbatMap) {
       warOrbatMap = window.WarOrbatMap.init(viewer, { toast: toast, onOpen: () => { if (warLoc) warLoc.clear(); writeHashSoon(); } });
+    }
+    if (window.WarPipelines) {
+      warPipelines = window.WarPipelines.init(viewer, { toast: toast,
+        onOpen: () => { state.selected = null; ring.show = false; refreshSelectedIcon(); if (warLayers) warLayers.clearSite(); writeHashSoon(); } });
     }
     if (window.WarLOC) {
       warLoc = window.WarLOC.init(viewer, { toast: toast, events: allEvents, curDate: () => state.dates[state.idx],
