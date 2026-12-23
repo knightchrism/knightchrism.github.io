@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "floridas-airports",
+      "title": "Florida's Airports & Passenger Flows",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia, resvg) with Python data prep from U.S. DOT/BTS Air Carrier Statistics T-100 Domestic Segment (CY 2025), U.S. DOT International Report Passengers (CY 2025), FAA ADDS Class B/C/D Airspace and US Airport layers, U.S. Census TIGER/Line 2024 state and county boundaries, Natural Earth 10m lakes and bathymetry and 50m world countries, and OurAirports coordinates.",
+      "tags": [
+        "#florida",
+        "#aviation",
+        "#airports",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/floridas-airports-thumb-800.webp",
+      "link": "/assets/img/map-catalog/floridas-airports-1600.webp",
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/floridas-airports.dzi"
+    },
+    {
       "id": "floridas-power-grid",
       "title": "Florida's Power Grid & Solar Boom",
       "series": "",
