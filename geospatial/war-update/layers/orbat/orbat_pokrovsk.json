@@ -1,8 +1,8 @@
 {
  "id": "pokrovsk",
  "name": "Pokrovsk direction (incl. Dobropillia)",
- "as_of": "2026-12-22",
- "newest_allowed": "2026-12-19",
+ "as_of": "2026-12-23",
+ "newest_allowed": "2026-12-20",
  "newest_shown": "2026-12-19",
  "ua_direction": "ua-pokrovsk",
  "sector_ids": [
@@ -64,7 +64,7 @@
     "shift_km": 4.7
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -112,7 +112,7 @@
     "shift_km": 12.7
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -153,7 +153,7 @@
     }
    ],
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -201,7 +201,7 @@
     "shift_km": 7.9
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -343,7 +343,7 @@
     "shift_km": 14.5
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -450,7 +450,7 @@
     "shift_km": 30.4
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -498,7 +498,7 @@
     "shift_km": 19.7
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -546,7 +546,7 @@
     "shift_km": 21.0
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -594,7 +594,7 @@
     "shift_km": 29.6
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -642,7 +642,7 @@
     "shift_km": 24.6
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -668,7 +668,7 @@
     "ru-589mrr"
    ],
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": null,
    "groups": []
   },
@@ -757,7 +757,7 @@
     "shift_km": 12.5
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "B",
    "groups": [
     "russia_official",
@@ -806,7 +806,7 @@
     "shift_km": 20.4
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -939,7 +939,7 @@
     "ru-74smrb"
    ],
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": null,
    "groups": []
   },
@@ -994,7 +994,7 @@
     "shift_km": 37.1
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -1051,7 +1051,7 @@
     "shift_km": 36.0
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -1149,7 +1149,7 @@
     "shift_km": 7.6
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "russia_official"
@@ -1197,7 +1197,7 @@
     "shift_km": 25.6
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -1245,7 +1245,7 @@
     "shift_km": 40.8
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -1339,7 +1339,7 @@
     "shift_km": 20.4
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -1420,7 +1420,7 @@
     "shift_km": 35.4
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -1516,7 +1516,7 @@
     }
    ],
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -1561,7 +1561,7 @@
     }
    ],
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "russia_official"
@@ -1609,7 +1609,7 @@
     "shift_km": 23.1
    },
    "last_reported": "2026-11-22",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -1735,11 +1735,11 @@
     "basis": "vv1110-12",
     "date": "2026-11-10",
     "pos": [
-     36.79,
-     48.35
+     36.9,
+     48.32
     ],
-    "depth_km": 13.5,
-    "shift_km": 11.2
+    "depth_km": 4.5,
+    "shift_km": 5.3
    },
    "last_reported": "2026-11-10",
    "status": "likely",
@@ -1782,11 +1782,11 @@
     "basis": "gs42982-14ngu",
     "date": "2026-11-23",
     "pos": [
-     36.79,
-     48.4
+     36.82,
+     48.41
     ],
-    "depth_km": 15.0,
-    "shift_km": 12.1
+    "depth_km": 13.5,
+    "shift_km": 10.2
    },
    "last_reported": "2026-11-23",
    "status": "current",
@@ -1992,11 +1992,11 @@
     "basis": "gs42769-32mb",
     "date": "2026-11-02",
     "pos": [
-     36.92,
-     48.44
+     36.77,
+     48.35
     ],
-    "depth_km": 7.5,
-    "shift_km": 7.0
+    "depth_km": 15.0,
+    "shift_km": 13.8
    },
    "last_reported": "2026-11-02",
    "status": "likely",
@@ -2038,11 +2038,11 @@
     "basis": "gs42921-414uasb",
     "date": "2026-11-16",
     "pos": [
-     36.93,
-     48.34
+     36.83,
+     48.46
     ],
-    "depth_km": 3.0,
-    "shift_km": 4.7
+    "depth_km": 15.0,
+    "shift_km": 12.6
    },
    "last_reported": "2026-11-16",
    "status": "likely",
@@ -2142,11 +2142,11 @@
     "basis": "gs42769-427uasb",
     "date": "2026-11-02",
     "pos": [
-     36.89,
-     48.49
+     36.99,
+     48.45
     ],
-    "depth_km": 12.0,
-    "shift_km": 13.0
+    "depth_km": 3.0,
+    "shift_km": 8.3
    },
    "last_reported": "2026-11-02",
    "status": "likely",
@@ -2188,11 +2188,11 @@
     "basis": "gs43036-8ab",
     "date": "2026-11-30",
     "pos": [
-     36.92,
-     48.39
+     36.95,
+     48.38
     ],
-    "depth_km": 6.0,
-    "shift_km": 2.5
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-30",
    "status": "current",

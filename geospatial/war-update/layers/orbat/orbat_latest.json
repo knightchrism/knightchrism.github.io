@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-22",
- "newest_allowed": "2026-12-19",
+ "as_of": "2026-12-23",
+ "newest_allowed": "2026-12-20",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
@@ -173,28 +173,29 @@
    "ua_direction": "ua-kramatorsk",
    "units": {
     "ru": 13,
-    "ua": 1
+    "ua": 2
    },
-   "sightings": 13,
+   "sightings": 16,
    "held": {
-    "ua": 2,
-    "ru": 5
+    "ru": 4,
+    "ua": 1
    },
    "sightings_by_side": {
-    "ru": 12,
-    "ua": 1
+    "ru": 14,
+    "ua": 2
    },
    "by_family": {
     "ru": {
-     "ru_milblogger": 2,
+     "ru_milblogger": 4,
      "ru_official": 4,
      "ua_milblogger_osint": 6
     },
     "ua": {
+     "ru_official": 1,
      "ua_milblogger_osint": 1
     }
    },
-   "newest_shown": "2026-12-17"
+   "newest_shown": "2026-12-20"
   },
   {
    "id": "kostiantynivka",
@@ -349,7 +350,7 @@
    },
    "sightings": 19,
    "held": {
-    "ua": 1
+    "ua": 2
    },
    "sightings_by_side": {
     "ru": 14,
@@ -405,7 +406,7 @@
   "lon_step": 0.075
  },
  "method": "methodology.html#orbat",
- "sources_total": 167,
+ "sources_total": 170,
  "placement": {
   "band_km": 40.0,
   "gap_km": 2.5,
@@ -439,8 +440,8 @@
    9.0,
    5.0
   ],
-  "units": 160,
-  "displaced": 122,
+  "units": 161,
+  "displaced": 123,
   "max_shift_km": 45.1,
   "crowded": [],
   "tight": []
@@ -449,6 +450,6 @@
  "unlocated_rows": 86,
  "map": {
   "file": "orbat_map.json",
-  "symbols": 160
+  "symbols": 161
  }
 }

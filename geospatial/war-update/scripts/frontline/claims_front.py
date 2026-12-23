@@ -88,6 +88,7 @@ SOURCES = {
  "R7": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="Sever Group units established control over Malakhovo, Kharkov region", date="2026-12-22", url="https://t.me/mod_russia_en/31320", claimant="Russian MoD (claim)", kind="official_statement"),
  "R8": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="Vostok Group units established control over Starokasyanovskoye, Dnepropetrovsk region", date="2026-12-22", url="https://t.me/mod_russia_en/31321", claimant="Russian MoD (claim)", kind="official_statement"),
  "G16": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Operational update as of 22:00 on 22 December 2026 (88 clashes)", date="2026-12-22", url="https://t.me/GeneralStaffZSU/43258", claimant="Ukrainian General Staff", kind="official_statement"),
+ "G17": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Operational update as of 22:00 on 23 December 2026 (123 clashes)", date="2026-12-23", url="https://t.me/GeneralStaffZSU/43266", claimant="Ukrainian General Staff", kind="official_statement"),
 }
 # Detailed sectors: inside these circles the grid is finer (250 m, sigma 0.75 km) and segments are flagged detail=<name>.
 DETAIL = [
@@ -337,4 +338,8 @@ CLAIMS = [
  ("Sviatohorivka", "Donetska", (37.0399, 48.4856), CT, "C", ["G16"], "2026-12-22", "General Staff says (Dec 22, 22:00) Russian forces tried to advance in the area of Sviatohorivka on the Pokrovsk direction (fighting at the village). New place."),
  ("Sadky", "Sumska", (35.0933, 51.0986), CT, "C", ["G16"], "2026-12-22", "General Staff says (Dec 22, 22:00) Russian forces attacked Ukrainian positions in the area of Sadky on the Northern-Slobozhanskyi direction. New place."),
  ("Bochkove", "Kharkivska", (37.1434, 50.3246), CT, "C", ["G16"], "2026-12-22", "General Staff says (Dec 22, 22:00) one clash took place in the area of Bochkove on the Southern-Slobozhanskyi direction. New place."),
+ # --- evening routine 2026-12-23 ---
+ ("Tykhonivka", "Donetska", (37.7841, 48.7180), CT, "C", ["G17"], "2026-12-23", "General Staff says (Dec 23, 22:00) there was one Russian attack near Tykhonivka on the Kramatorsk direction (fighting at the village). New place."),
+ ("Toretske", "Donetska", (37.3650, 48.4961), CT, "C", ["G17"], "2026-12-23", "General Staff says (Dec 23, 22:00) Russian forces tried to advance in the area of Toretske on the Pokrovsk direction (fighting at the village). New place."),
+ ("Vodianske", "Donetska", (37.1049, 48.4107), CT, "C", ["G17"], "2026-12-23", "General Staff says (Dec 23, 22:00) Russian forces tried to advance in the area of Vodianske on the Pokrovsk direction (fighting at the village). New place."),
 ]

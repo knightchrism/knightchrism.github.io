@@ -1,9 +1,9 @@
 {
  "id": "kramatorsk",
  "name": "Kramatorsk direction (Chasiv Yar)",
- "as_of": "2026-12-22",
- "newest_allowed": "2026-12-19",
- "newest_shown": "2026-12-17",
+ "as_of": "2026-12-23",
+ "newest_allowed": "2026-12-20",
+ "newest_shown": "2026-12-20",
  "ua_direction": "ua-kramatorsk",
  "sector_ids": [
   "ru-yug",
@@ -13,11 +13,12 @@
  "roots": {
   "ru": [
    "ru-yug",
-   "ru-72mrb",
    "ru-33mrr",
-   "ru-dnepr"
+   "ru-dnepr",
+   "ru-72mrb"
   ],
   "ua": [
+   "ua-56mpb",
    "ua-93mb"
   ]
  },
@@ -55,11 +56,11 @@
     "basis": "mz07-17tr",
     "date": "2026-11-07",
     "pos": [
-     37.8,
-     48.6
+     37.76,
+     48.56
     ],
-    "depth_km": 3.0,
-    "shift_km": 0.0
+    "depth_km": 6.0,
+    "shift_km": 5.3
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -82,8 +83,8 @@
    "children": [
     "ru-70mrd"
    ],
-   "last_reported": "2026-11-07",
-   "status": "likely",
+   "last_reported": "2026-12-20",
+   "status": "current",
    "grade": null,
    "groups": []
   },
@@ -120,11 +121,11 @@
     "basis": "mz07-24mrr",
     "date": "2026-11-07",
     "pos": [
-     37.77,
-     48.55
+     37.8,
+     48.48
     ],
-    "depth_km": 7.5,
-    "shift_km": 6.0
+    "depth_km": 15.0,
+    "shift_km": 13.3
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -145,6 +146,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "dm1220-26mrr",
+     "date": "2026-12-20",
+     "group": "russia_milblogger",
+     "source": "DM1220-26",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Russian milblogger Two Majors posts video it credits to UAV operators of the 26th Motorized Rifle Regiment on the Kramatorsk direction, showing a strike on a Ukrainian armoured vehicle."
+    },
+    {
      "id": "mz07-26mrr",
      "date": "2026-11-07",
      "group": "ukraine_milblogger",
@@ -159,23 +169,24 @@
    "map": {
     "anchor": [
      37.8,
-     48.6
+     48.65
     ],
-    "precision": "locality",
-    "area": "Chasiv Yar",
-    "basis": "mz07-26mrr",
-    "date": "2026-11-07",
+    "precision": "axis",
+    "area": "Kramatorsk direction (Chasiv Yar)",
+    "basis": "dm1220-26mrr",
+    "date": "2026-12-20",
     "pos": [
-     37.8,
-     48.48
+     37.96,
+     48.63
     ],
-    "depth_km": 15.0,
-    "shift_km": 13.3
+    "depth_km": 13.5,
+    "shift_km": 10.9
    },
-   "last_reported": "2026-11-07",
-   "status": "likely",
-   "grade": "D",
+   "last_reported": "2026-12-20",
+   "status": "current",
+   "grade": "B",
    "groups": [
+    "russia_milblogger",
     "ukraine_milblogger"
    ]
   },
@@ -212,11 +223,11 @@
     "basis": "mz07-28mrr",
     "date": "2026-11-07",
     "pos": [
-     37.98,
+     38.0,
      48.48
     ],
-    "depth_km": 22.0,
-    "shift_km": 18.9
+    "depth_km": 23.5,
+    "shift_km": 19.9
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -236,6 +247,15 @@
    "parent": null,
    "direct": true,
    "sightings": [
+    {
+     "id": "dm1220-33mrr",
+     "date": "2026-12-20",
+     "group": "russia_milblogger",
+     "source": "DM1220-33",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Russian milblogger Two Majors posts video it credits to UAV operators of the 33rd Motorized Rifle Regiment on the Druzhkivka direction, showing strikes on Ukrainian vehicles."
+    },
     {
      "id": "dm1214-33mrr",
      "date": "2026-12-14",
@@ -264,16 +284,16 @@
     ],
     "precision": "axis",
     "area": "Kramatorsk direction (Chasiv Yar)",
-    "basis": "dm1214-33mrr",
-    "date": "2026-12-14",
+    "basis": "dm1220-33mrr",
+    "date": "2026-12-20",
     "pos": [
-     37.96,
-     48.63
+     37.83,
+     48.61
     ],
-    "depth_km": 13.5,
-    "shift_km": 10.2
+    "depth_km": 9.0,
+    "shift_km": 5.6
    },
-   "last_reported": "2026-12-14",
+   "last_reported": "2026-12-20",
    "status": "current",
    "grade": "D",
    "groups": [
@@ -381,14 +401,14 @@
     "basis": "mz07-70mrd",
     "date": "2026-11-07",
     "pos": [
-     37.9,
+     37.91,
      48.53
     ],
     "depth_km": 14.0,
     "shift_km": 0.0
    },
-   "last_reported": "2026-11-07",
-   "status": "likely",
+   "last_reported": "2026-12-20",
+   "status": "current",
    "grade": "D",
    "groups": [
     "ukraine_milblogger"
@@ -427,7 +447,7 @@
     "basis": "tg-mod_ru-68680-ru-72mrb",
     "date": "2026-11-01",
     "pos": [
-     37.83,
+     37.82,
      48.66
     ],
     "depth_km": 3.0,
@@ -473,11 +493,11 @@
     "basis": "mz07-81spar",
     "date": "2026-11-07",
     "pos": [
-     38.05,
+     38.07,
      48.43
     ],
-    "depth_km": 29.5,
-    "shift_km": 26.5
+    "depth_km": 31.0,
+    "shift_km": 27.5
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -502,8 +522,8 @@
    "children": [
     "ru-18a"
    ],
-   "last_reported": "2026-11-07",
-   "status": "likely",
+   "last_reported": "2026-12-20",
+   "status": "current",
    "grade": null,
    "groups": []
   },
@@ -557,6 +577,55 @@
     "russia_official"
    ]
   },
+  "ua-56mpb": {
+   "id": "ua-56mpb",
+   "name": "56th Separate Motorized Infantry Brigade",
+   "short": "56 OMPBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mot",
+   "aliases": [
+    "56th OMBr",
+    "56 OMPBr"
+   ],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mod1220-56mpb",
+     "date": "2026-12-20",
+     "group": "russia_official",
+     "source": "MOD1220-56",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim (video post): FAB-1500 aerial bombs struck a UAV command post of Ukraine's 56th Separate Motorised Infantry Brigade in Kramatorsk. Not confirmed by Ukraine in the reports reviewed."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     37.8,
+     48.65
+    ],
+    "precision": "axis",
+    "area": "Kramatorsk direction (Chasiv Yar)",
+    "basis": "mod1220-56mpb",
+    "date": "2026-12-20",
+    "pos": [
+     37.73,
+     48.69
+    ],
+    "depth_km": 4.5,
+    "shift_km": 1.9
+   },
+   "last_reported": "2026-12-20",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
   "ua-93mb": {
    "id": "ua-93mb",
    "name": "93rd Separate Mechanized Brigade \"Kholodnyi Yar\"",
@@ -599,27 +668,28 @@
   }
  ],
  "counts_by_group": {
-  "russia_milblogger": 2,
-  "russia_official": 4,
+  "russia_milblogger": 4,
+  "russia_official": 5,
   "ukraine_milblogger": 7
  },
  "counts_by_side": {
-  "ru": 12,
-  "ua": 1
+  "ru": 14,
+  "ua": 2
  },
  "counts_by_family": {
   "ru": {
-   "ru_milblogger": 2,
+   "ru_milblogger": 4,
    "ru_official": 4,
    "ua_milblogger_osint": 6
   },
   "ua": {
+   "ru_official": 1,
    "ua_milblogger_osint": 1
   }
  },
  "held": {
-  "ua": 2,
-  "ru": 5
+  "ru": 4,
+  "ua": 1
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
@@ -640,11 +710,32 @@
    "url": "https://t.me/dva_majors/103427",
    "claimant": "A Russian milblogger (Two Majors)"
   },
+  "DM1220-26": {
+   "publisher": "Two Majors (Telegram, dva_majors)",
+   "title": "Kramatorsk direction: 26th Motorized Rifle Regiment UAV operators",
+   "date": "2026-12-20",
+   "url": "https://t.me/dva_majors/103731",
+   "claimant": "A Russian milblogger (Two Majors)"
+  },
+  "DM1220-33": {
+   "publisher": "Two Majors (Telegram, dva_majors)",
+   "title": "Druzhkivka direction: 33rd Motorized Rifle Regiment UAV operators",
+   "date": "2026-12-20",
+   "url": "https://t.me/dva_majors/103711",
+   "claimant": "A Russian milblogger (Two Majors)"
+  },
   "MOD1217-YUG": {
    "publisher": "Russian MoD (Telegram, mod_russia_en)",
    "title": "Yuzhnaya Group of Forces drone pilots in the vicinity of Kramatorsk",
    "date": "2026-12-17",
    "url": "https://t.me/mod_russia_en/31152",
+   "claimant": "Russian MoD (claim)"
+  },
+  "MOD1220-56": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "FAB-1500 strike on a UAV command post of the 56th Separate Motorised Infantry Brigade in Kramatorsk",
+   "date": "2026-12-20",
+   "url": "https://t.me/mod_russia_en/31296",
    "claimant": "Russian MoD (claim)"
   },
   "MZ1107": {

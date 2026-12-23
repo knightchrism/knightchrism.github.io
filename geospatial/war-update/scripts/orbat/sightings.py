@@ -900,3 +900,11 @@ S.append(("wg1222-72mrb", "ru-72mrb", None, None, "kramatorsk", "2026-12-22", "r
 S.append(("but1222-225osp", "ua-225osp", None, None, "huliaipole", "2026-12-22", "ukraine_milblogger", "BUT1222-225", "D", None, "Butusov Plus says the 225th Separate Assault Regiment, with two unmanned systems regiments, in the 7th Air Assault Corps sector stopped a Russian mechanised assault near the village of Zelene on the Huliaipole direction (Zelene is not in the orbat gazetteer, so the sighting is logged by direction)."))
 SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
 # <<< FRONT-WIDE <<<
+# --- evening routine 2026-12-23 ---
+SOURCES.update({
+  "UKI1223-118": dict(publisher="Ukrinform (citing Operational Command South)", title="Ukrainian forces repel Russian assault on Mala Tokmachka", date="2026-12-23", url="https://www.ukrinform.net/rubric-ato/4198391-ukrainian-forces-repel-russian-assault-on-mala-tokmachka.html", claimant="Operational Command South (Ukrainian military command)"),
+  "DM1223-33": dict(publisher="Two Majors (Telegram, dva_majors)", title="Druzhkivka direction: 33rd Motorized Rifle Regiment UAV operators", date="2026-12-23", url="https://t.me/dva_majors/103858", claimant="A Russian milblogger (Two Majors)"),
+})
+S.append(("uki1223-118mb", "ua-118mb", "Mala Tokmachka", None, None, "2026-12-23", "ukraine_official", "UKI1223-118", "C", None, "Operational Command South says (Dec 23, via Ukrinform) a Russian armoured column attacked Mala Tokmachka in the area of responsibility of Ukraine's 118th Separate Mechanized Brigade and was repelled."))
+S.append(("dm1223-33mrr", "ru-33mrr", None, None, "kramatorsk", "2026-12-23", "russia_milblogger", "DM1223-33", "D", None, "Russian milblogger Two Majors posts video it credits to UAV operators of the 33rd Motorised Rifle Regiment on the Druzhkivka direction; logged under the Kramatorsk direction."))
+SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
