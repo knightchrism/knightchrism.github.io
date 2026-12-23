@@ -42,7 +42,7 @@
     const scene = viewer.scene;
     const ds = new C.CustomDataSource('frontline');
     viewer.dataSources.add(ds);
-    const st = { on: true, ready: false, sources: {}, segs: {}, pts: {}, selected: null, meta: null, layer: null, sets: {} };
+    const st = { on: true, gzGeneric: true, gzDetailed: false, gzApproaches: false, ready: false, sources: {}, segs: {}, pts: {}, apps: {}, selected: null, meta: null, layer: null, grayLayer: null, detailedLayer: null, approachesLayer: null, sets: {} };
     const dots = [];   // entities culled per frame
     const occ = new C.EllipsoidalOccluder(C.Ellipsoid.WGS84, C.Cartesian3.ZERO);
 
@@ -55,6 +55,15 @@
         const p = f.properties; const c = f.geometry.coordinates;   // already smoothed (Chaikin, 2 passes) by the build script
         (parts[p.style] || parts.dashed).push({ c: c, id: p.id });
       });
+      const polyRings = (gj, prefix) => {
+        const out = [];
+        (gj.features || []).forEach((f, fi) => {
+          const g = f.geometry; if (!g) return;
+          const polys = g.type === 'Polygon' ? [g.coordinates] : g.type === 'MultiPolygon' ? g.coordinates : [];
+          polys.forEach((rs, pi) => rs.forEach((r) => out.push({ c: r, id: prefix + ':' + fi + ':' + pi })));
+        });
+        return out;
+      };
       const gray = WL.makeSet({ id: 'fl-gray', fill: true, style: (l) => ({ fill: 'rgba(201,206,214,' + (l >= 7 ? 0.34 : 0.42) + ')', width: 0 }) });
       const rings = [];
       if (grayFeat) {
@@ -62,13 +71,38 @@
         polys.forEach((rs, i) => rs.forEach((r) => rings.push({ c: r, id: 'gray:' + i })));
       }
       gray.setParts(rings);
+      const detailed = WL.makeSet({
+        id: 'fl-detailed', fill: true, visible: false,
+        url: BASE + 'detailed_gray_zone.geojson',
+        parse: (gj) => polyRings(gj, 'det'),
+        style: (l) => ({ fill: 'rgba(250,204,21,' + (l >= 8 ? 0.44 : 0.52) + ')', color: 'rgba(250,204,21,' + (l >= 8 ? 0.95 : 0.88) + ')', width: l >= 8 ? 1.5 : 1.0 })
+      });
+      const approaches = WL.makeSet({
+        id: 'fl-approaches', dash: true, visible: false,
+        url: BASE + 'possible_gray_zone_approaches.geojson',
+        parse: (gj) => {
+          const out = [];
+          (gj.features || []).forEach((f) => {
+            const p = f.properties || {}, g = f.geometry; if (!g) return;
+            st.apps[p.id] = p;
+            const ls = g.type === 'LineString' ? [g.coordinates] : g.type === 'MultiLineString' ? g.coordinates : [];
+            ls.forEach((c) => out.push({ c: c, id: p.id }));
+          });
+          return out;
+        },
+        style: (l) => ({ color: 'rgba(249,115,22,0.96)', width: w(l, 3.0, 2.2), dash: [7, 5], casing: { color: navy(0.75), extra: 2.0 } })
+      });
       const solid = WL.makeSet({ id: 'fl-solid', style: (l) => ({ color: gold(1), width: w(l, 4.5, 3.4), casing: { color: navy(0.8), extra: 3.5 } }) });
       const dashed = WL.makeSet({ id: 'fl-dash', dash: true, style: (l) => ({ color: gold(1), width: w(l, 3.8, 3), dash: [11, 7], casing: { color: navy(0.8), extra: 3.2 } }) });
       const faint = WL.makeSet({ id: 'fl-faint', dash: true, style: (l) => ({ color: gold(0.5), width: w(l, 3, 2.6), dash: [3, 7], casing: { color: navy(0.35), extra: 2.5 } }) });
       solid.setParts(parts.solid); dashed.setParts(parts.dashed); faint.setParts(parts.faint);
-      st.sets = { gray: gray, solid: solid, dashed: dashed, faint: faint };
-      const r = WL.addLayer(viewer, [gray, faint, dashed, solid], { maxLevel: 16, tileSize: 256 });
-      st.layer = r.layer; st.prov = r.provider;
+      st.sets = { gray: gray, detailed: detailed, approaches: approaches, solid: solid, dashed: dashed, faint: faint };
+      const rGray = WL.addLayer(viewer, [gray], { maxLevel: 16, tileSize: 256 });
+      const rLine = WL.addLayer(viewer, [faint, dashed, solid], { maxLevel: 16, tileSize: 256 });
+      st.grayLayer = rGray.layer; st.grayProv = rGray.provider;
+      st.detailedLayer = null; st.detailedProv = null;
+      st.approachesLayer = null; st.approachesProv = null;
+      st.layer = rLine.layer; st.prov = rLine.provider;
     }
     function addPoint(f) {
       const p = f.properties, c = f.geometry.coordinates;
@@ -125,10 +159,52 @@
     }
     scene.preRender.addEventListener(cull);
 
+    function syncGzLayers() {
+      if (st.grayLayer) st.grayLayer.show = st.on && st.gzGeneric;
+      if (st.sets.gray) st.sets.gray.visible = st.on && st.gzGeneric;
+      if (st.detailedLayer) st.detailedLayer.show = st.on && st.gzDetailed;
+      if (st.sets.detailed) st.sets.detailed.visible = st.on && st.gzDetailed;
+      if (st.approachesLayer) st.approachesLayer.show = st.on && st.gzApproaches;
+      if (st.sets.approaches) st.sets.approaches.visible = st.on && st.gzApproaches;
+      scene.requestRender();
+    }
     function setOn(on) {
       st.on = on; ds.show = on; if (st.layer) st.layer.show = on;
+      syncGzLayers();
       if (!on) dots.forEach((d) => { d.show = false; });
-      const lg = $('flLegend'); if (lg) lg.hidden = !on; if (!on) close();
+      const lg = $('flLegend'); if (lg) lg.hidden = !on;
+      const sub = $('gzSub'); if (sub) sub.style.opacity = on ? '1' : '0.45';
+      if (!on) close();
+    }
+    function setGzGeneric(on) { st.gzGeneric = !!on; syncGzLayers(); }
+    function mountBelowLine(setObj) {
+      const prov = new WL.Provider({ viewer: viewer, sets: [setObj], maxLevel: 16, tileSize: 256 });
+      const layer = new C.ImageryLayer(prov, { alpha: 1 });
+      const idx = st.layer ? viewer.imageryLayers.indexOf(st.layer) : -1;
+      if (idx >= 0) viewer.imageryLayers.add(layer, idx); else viewer.imageryLayers.add(layer);
+      return { layer: layer, provider: prov };
+    }
+    function setGzDetailed(on) {
+      st.gzDetailed = !!on;
+      if (st.gzDetailed && st.sets.detailed) {
+        st.sets.detailed.visible = true;
+        st.sets.detailed.ensure().then(() => {
+          if (!st.detailedLayer) { const r = mountBelowLine(st.sets.detailed); st.detailedLayer = r.layer; st.detailedProv = r.provider; }
+          syncGzLayers();
+        }).catch((e) => console.warn('detailed gz failed', e));
+      }
+      syncGzLayers();
+    }
+    function setGzApproaches(on) {
+      st.gzApproaches = !!on;
+      if (st.gzApproaches && st.sets.approaches) {
+        st.sets.approaches.visible = true;
+        st.sets.approaches.ensure().then(() => {
+          if (!st.approachesLayer) { const r = mountBelowLine(st.sets.approaches); st.approachesLayer = r.layer; st.approachesProv = r.provider; }
+          syncGzLayers();
+        }).catch((e) => console.warn('approaches failed', e));
+      }
+      syncGzLayers();
     }
 
     function srcList(ids) {
@@ -192,8 +268,20 @@
       showCard(h);
     }
     function openGray() {
-      showCard(head() + '<h2>Gray zone</h2>' +
-        '<p>Band where neither side&rsquo;s sourced evidence dominates, plus a buffer around contested and infiltrated settlements. Small groups move through it; it is not held by either side.</p>');
+      showCard(head() + '<h2>Generic gray zone</h2>' +
+        '<p>Broad contact-line band where neither side&rsquo;s sourced evidence dominates, covering all 107 contested and 15 infiltrated settlements.</p>');
+    }
+    function openDetailedGray() {
+      showCard(head() + '<h2>Detailed gray zone (terrain-guided)</h2>' +
+        '<p>Terrain-guided gray zone anchored from the contact line along treelines/windbreaks (55 m edge buffer), roads/tracks/rail (60 m major / 45 m minor), built-up cover (40 m), and 2026 Sentinel-2 drained Kakhovka Reservoir willow/reed regrowth. Open fields, active water, and held settlement perimeters (550 m) are excluded.</p>');
+    }
+    function openApproach(a) {
+      st.selected = a.id;
+      const kindLabel = a.kind === 'contested_approach' ? 'Contested settlement approach' : a.kind === 'infiltrated_approach' ? 'Infiltrated settlement approach' : 'Forward tactical cover avenue';
+      showCard(head() + '<h2>Possible gray zone approach</h2>' +
+        '<div class="meta"><span class="pill" style="background:#f97316;color:#07152a">' + esc(kindLabel) + '</span><span>Sector: <b>' + esc(a.sector || '') + '</b></span></div>' +
+        '<p><b>Target:</b> ' + esc(a.target || '') + '<br><b>Length:</b> ' + esc(a.length_km) + ' km &middot; <b>Cover/LOC share:</b> ' + esc(a.cover_pct) + '%</p>' +
+        '<p class="kicker">Least-cost cover and line-of-communication corridor branching from the contact line while avoiding open fields and held settlement perimeters.</p>');
     }
 
     // entity picks (settlement dots, change markers)
@@ -219,11 +307,16 @@
         ['solid', 'dashed', 'faint'].forEach((k) => { const r = st.sets[k].pickNear(X, Y, tol); if (r && (!best || r.d < best.d)) best = r; });
         const out = [];
         if (best && st.segs[best.id]) out.push({ kind: 'seg', data: st.segs[best.id] });
-        if (st.sets.gray.inside(X, Y)) out.push({ kind: 'gray', id: 'gray' });
+        if (st.gzApproaches && st.sets.approaches && st.sets.approaches.chunks) {
+          const ar = st.sets.approaches.pickNear(X, Y, tol);
+          if (ar && st.apps[ar.id]) out.push({ kind: 'app', data: st.apps[ar.id] });
+        }
+        if (st.gzDetailed && st.sets.detailed && st.sets.detailed.chunks && st.sets.detailed.inside(X, Y)) out.push({ kind: 'detailed', id: 'detailed' });
+        if (st.gzGeneric && st.sets.gray && st.sets.gray.inside(X, Y)) out.push({ kind: 'gray', id: 'gray' });
         return out;
       } catch (e) { return []; }
     }
-    function open(hit) { if (!hit) return; if (hit.kind === 'pt' && hit.data) openPoint(hit.data); else if (hit.kind === 'seg' && hit.data) openSeg(hit.data); else if (hit.kind === 'gray') openGray(); }
+    function open(hit) { if (!hit) return; if (hit.kind === 'pt' && hit.data) openPoint(hit.data); else if (hit.kind === 'seg' && hit.data) openSeg(hit.data); else if (hit.kind === 'app' && hit.data) openApproach(hit.data); else if (hit.kind === 'detailed') openDetailedGray(); else if (hit.kind === 'gray') openGray(); }
 
     function flyTo(range, opts) {
       const o = opts || {};
@@ -233,7 +326,11 @@
 
     // UI: toggle + methodology popover
     const tog = $('frontOn'), info = $('frontInfo'), pop = $('frontPop');
+    const togGen = $('gzGenericOn'), togDet = $('gzDetailedOn'), togApp = $('gzApproachesOn');
     if (tog) tog.onchange = () => setOn(tog.checked);
+    if (togGen) togGen.onchange = () => setGzGeneric(togGen.checked);
+    if (togDet) togDet.onchange = () => setGzDetailed(togDet.checked);
+    if (togApp) togApp.onchange = () => setGzApproaches(togApp.checked);
     if (info && pop) {
       info.onclick = (e) => { e.preventDefault(); pop.hidden = !pop.hidden; info.setAttribute('aria-expanded', String(!pop.hidden)); };
       const xb = pop.querySelector('.x'); if (xb) xb.onclick = () => { pop.hidden = true; info.setAttribute('aria-expanded', 'false'); };
@@ -259,12 +356,16 @@
     function hitLabel(h) {
       if (h.kind === 'pt') return 'Settlement: ' + (h.data.name_en || h.data.name_uk) + (h.data.confidence ? ' (' + h.data.confidence + ')' : '');
       if (h.kind === 'seg') return 'Front line: ' + (h.data.sector || h.data.id) + ' (' + h.data.confidence + ')';
-      if (h.kind === 'gray') return 'Gray zone';
+      if (h.kind === 'app') return 'Approach: ' + (h.data.target || h.data.id);
+      if (h.kind === 'detailed') return 'Detailed gray zone';
+      if (h.kind === 'gray') return 'Generic gray zone';
       return 'Front line';
     }
-    function isBackground(h) { return h.kind === 'gray'; }
-    return { layer: () => st.layer, pick: pick, pickAt: pickAt, open: open, hitKey: hitKey, hitLabel: hitLabel, isBackground: isBackground, close: close, setOn: setOn, flyTo: flyTo, ready: ready,
-      debug: () => ({ ready: st.ready, on: st.on, segs: Object.keys(st.segs).length, pts: Object.keys(st.pts).length, shownDots: dots.filter((d) => d.show).length,
+    function isBackground(h) { return h.kind === 'gray' || h.kind === 'detailed'; }
+    return { layer: () => st.layer, pick: pick, pickAt: pickAt, open: open, hitKey: hitKey, hitLabel: hitLabel, isBackground: isBackground, close: close, setOn: setOn, setGzGeneric: setGzGeneric, setGzDetailed: setGzDetailed, setGzApproaches: setGzApproaches, flyTo: flyTo, ready: ready,
+      debug: () => ({ ready: st.ready, on: st.on, gzGeneric: st.gzGeneric, gzDetailed: st.gzDetailed, gzApproaches: st.gzApproaches,
+        detailedLoaded: !!(st.sets.detailed && st.sets.detailed.chunks), approachesLoaded: !!(st.sets.approaches && st.sets.approaches.chunks),
+        segs: Object.keys(st.segs).length, pts: Object.keys(st.pts).length, apps: Object.keys(st.apps).length, shownDots: dots.filter((d) => d.show).length,
         drawn: st.prov ? st.prov.drawn : 0, failed: st.prov ? st.prov.failed : 0, meta: st.meta }),
       openById: (id) => { if (st.pts[id]) openPoint(st.pts[id]); else if (st.segs[id]) openSeg(st.segs[id]); } };
   }

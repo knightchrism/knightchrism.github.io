@@ -587,3 +587,13 @@ ul.locev li{margin:.15rem 0}
   #filters{max-width:calc(100% - 12.4rem)}
   .changes{max-width:calc(100% - 8rem)}
 }
+
+/* 3-layer gray-zone controls & legend swatches */
+.gzsub{display:flex;flex-direction:column;gap:4px;margin:-2px 0 4px 16px;padding-left:8px;border-left:2px solid rgba(250,204,21,.35)}
+.gzsub label{font-size:12px;display:flex;align-items:center;gap:5px}
+.gzsw{display:inline-block;width:13px;height:9px;border-radius:2px;flex:0 0 auto;vertical-align:middle}
+.gzsw.gz-gray{background:rgba(201,206,214,.55);border:1px solid rgba(201,206,214,.85)}
+.gzsw.gz-yellow{background:rgba(250,204,21,.50);border:1.5px solid #facc15}
+.gzsw.gz-app{height:0;border-top:2.5px dashed #f97316;border-radius:0}
+.fllegend .sw.gz-yellow{height:9px;border:1px solid #facc15;background:rgba(250,204,21,.48)}
+.fllegend .sw.gz-app{height:0;border-top:2.5px dashed #f97316;background:none}
