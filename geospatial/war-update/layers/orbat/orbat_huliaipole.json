@@ -1,9 +1,9 @@
 {
  "id": "huliaipole",
  "name": "Huliaipole direction",
- "as_of": "2026-12-09",
- "newest_allowed": "2026-12-06",
- "newest_shown": "2026-12-06",
+ "as_of": "2026-12-22",
+ "newest_allowed": "2026-12-19",
+ "newest_shown": "2026-12-18",
  "ua_direction": "ua-huliaipole",
  "sector_ids": [
   "ru-vostok",
@@ -21,6 +21,7 @@
   "ru-104aar": {
    "id": "ru-104aar",
    "name": "104th Guards Air Assault Regiment",
+   "short": "104 Rgt",
    "side": "ru",
    "echelon": "regiment",
    "type": "airassault",
@@ -41,6 +42,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-104aar",
+    "date": "2026-11-29",
+    "pos": [
+     36.69,
+     47.65
+    ],
+    "depth_km": 15.0,
+    "shift_km": 38.0
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -51,6 +69,7 @@
   "ru-114mrr": {
    "id": "ru-114mrr",
    "name": "114th Guards Motorized Rifle Regiment",
+   "short": "114 Rgt",
    "side": "ru",
    "echelon": "regiment",
    "type": "mot",
@@ -71,6 +90,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-114mrr",
+    "date": "2026-11-29",
+    "pos": [
+     36.54,
+     47.7
+    ],
+    "depth_km": 3.0,
+    "shift_km": 26.2
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -81,6 +117,7 @@
   "ru-120nid": {
    "id": "ru-120nid",
    "name": "120th Naval Infantry Division",
+   "short": "120 Div",
    "side": "ru",
    "echelon": "division",
    "type": "naval",
@@ -101,6 +138,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-120nid",
+    "date": "2026-11-29",
+    "pos": [
+     36.05,
+     47.62
+    ],
+    "depth_km": 18.5,
+    "shift_km": 4.5
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -111,6 +165,7 @@
   "ru-127mrd": {
    "id": "ru-127mrd",
    "name": "127th Motorized Rifle Division",
+   "short": "127 Div",
    "side": "ru",
    "echelon": "division",
    "type": "mot",
@@ -135,6 +190,7 @@
   "ru-143mrr": {
    "id": "ru-143mrr",
    "name": "143rd Motorized Rifle Regiment",
+   "short": "143 Rgt",
    "side": "ru",
    "echelon": "regiment",
    "type": "mot",
@@ -155,6 +211,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-143mrr",
+    "date": "2026-11-29",
+    "pos": [
+     36.05,
+     47.54
+    ],
+    "depth_km": 3.0,
+    "shift_km": 22.5
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -165,6 +238,7 @@
   "ru-14sof": {
    "id": "ru-14sof",
    "name": "14th Separate Special Purpose (Spetsnaz) Brigade",
+   "short": "14 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "sof",
@@ -185,6 +259,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-14sof",
+    "date": "2026-11-29",
+    "pos": [
+     36.15,
+     47.69
+    ],
+    "depth_km": 7.5,
+    "shift_km": 4.5
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -195,6 +286,7 @@
   "ru-165ab": {
    "id": "ru-165ab",
    "name": "165th Artillery Brigade",
+   "short": "165 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "art",
@@ -215,6 +307,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-165ab",
+    "date": "2026-11-29",
+    "pos": [
+     36.22,
+     47.64
+    ],
+    "depth_km": 15.0,
+    "shift_km": 9.1
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -225,6 +334,7 @@
   "ru-218tr": {
    "id": "ru-218tr",
    "name": "218th Tank Regiment",
+   "short": "218 Rgt",
    "side": "ru",
    "echelon": "regiment",
    "type": "armor",
@@ -245,6 +355,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-218tr",
+    "date": "2026-11-29",
+    "pos": [
+     36.08,
+     47.49
+    ],
+    "depth_km": 9.0,
+    "shift_km": 26.7
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -255,6 +382,7 @@
   "ru-234aar": {
    "id": "ru-234aar",
    "name": "234th Guards Air Assault Regiment",
+   "short": "234 Rgt",
    "side": "ru",
    "echelon": "regiment",
    "type": "airassault",
@@ -275,6 +403,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-234aar",
+    "date": "2026-11-29",
+    "pos": [
+     36.11,
+     47.44
+    ],
+    "depth_km": 15.0,
+    "shift_km": 31.5
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -285,6 +430,7 @@
   "ru-29caa": {
    "id": "ru-29caa",
    "name": "29th Combined Arms Army",
+   "short": "29 Army",
    "side": "ru",
    "echelon": "army",
    "type": "combat",
@@ -297,7 +443,7 @@
    "children": [
     "ru-36smrb"
    ],
-   "last_reported": "2026-11-17",
+   "last_reported": "2026-12-14",
    "status": "current",
    "grade": null,
    "groups": []
@@ -305,6 +451,7 @@
   "ru-305ab": {
    "id": "ru-305ab",
    "name": "305th Artillery Brigade",
+   "short": "305 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "art",
@@ -325,6 +472,40 @@
     }
    ],
    "children": [],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-69220-ru-305ab",
+     "date": "2026-11-21",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69220",
+     "grade": "C",
+     "note": "Russian MoD post names the 305th Artillery Brigade (Vostok grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-69221-ru-305ab",
+     "date": "2026-11-21",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69221",
+     "grade": "C",
+     "note": "Russian MoD post names the 305th Artillery Brigade (Vostok grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-305ab",
+    "date": "2026-11-29",
+    "pos": [
+     36.19,
+     47.59
+    ],
+    "depth_km": 13.5,
+    "shift_km": 14.4
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -335,6 +516,7 @@
   "ru-338rab": {
    "id": "ru-338rab",
    "name": "338th Guards Rocket Artillery Brigade",
+   "short": "338 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "rocket",
@@ -355,6 +537,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-338rab",
+    "date": "2026-11-29",
+    "pos": [
+     36.27,
+     47.54
+    ],
+    "depth_km": 15.0,
+    "shift_km": 20.8
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -365,6 +564,7 @@
   "ru-35caa": {
    "id": "ru-35caa",
    "name": "35th Combined Arms Army",
+   "short": "35 Army",
    "side": "ru",
    "echelon": "army",
    "type": "combat",
@@ -388,6 +588,7 @@
   "ru-36smrb": {
    "id": "ru-36smrb",
    "name": "36th Guards Separate Motorized Rifle Brigade",
+   "short": "36 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "mot",
@@ -397,6 +598,15 @@
    "parent": "ru-29caa",
    "direct": true,
    "sightings": [
+    {
+     "id": "mod1214-36smrb",
+     "date": "2026-12-14",
+     "group": "russia_official",
+     "source": "MOD1214-36",
+     "grade": "C",
+     "claimed_parent": "ru-29caa",
+     "note": "Russian MoD claim (video interview): a 36th Guards SMRB (Vostok group) assault soldier describes the 'liberation' of Zelenaya Dolina (Dnipropetrovsk region). Unconfirmed by Ukraine."
+    },
     {
      "id": "vd1117-36",
      "date": "2026-11-17",
@@ -408,7 +618,24 @@
     }
    ],
    "children": [],
-   "last_reported": "2026-11-17",
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.075,
+     47.95
+    ],
+    "precision": "locality",
+    "area": "Zelena Dolyna",
+    "basis": "mod1214-36smrb",
+    "date": "2026-12-14",
+    "pos": [
+     36.16,
+     47.74
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-14",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -418,6 +645,7 @@
   "ru-38smrb": {
    "id": "ru-38smrb",
    "name": "38th Guards Separate Motorized Rifle Brigade",
+   "short": "38 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "mot",
@@ -438,6 +666,7 @@
     }
    ],
    "children": [],
+   "unlocated": [],
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -448,6 +677,7 @@
   "ru-394mrr": {
    "id": "ru-394mrr",
    "name": "394th Guards Motorized Rifle Regiment",
+   "short": "394 Rgt",
    "side": "ru",
    "echelon": "regiment",
    "type": "mot",
@@ -468,6 +698,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-394mrr",
+    "date": "2026-11-29",
+    "pos": [
+     36.68,
+     47.7
+    ],
+    "depth_km": 13.5,
+    "shift_km": 36.6
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -478,6 +725,7 @@
   "ru-40nib": {
    "id": "ru-40nib",
    "name": "40th Separate Naval Infantry Brigade",
+   "short": "40 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "naval",
@@ -498,6 +746,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-40nib",
+    "date": "2026-11-29",
+    "pos": [
+     36.37,
+     47.63
+    ],
+    "depth_km": 3.0,
+    "shift_km": 16.7
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -508,6 +773,7 @@
   "ru-50usb": {
    "id": "ru-50usb",
    "name": "50th Separate Unmanned Systems Brigade \"Varyag\"",
+   "short": "50 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "uav",
@@ -528,6 +794,7 @@
     }
    ],
    "children": [],
+   "unlocated": [],
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -538,6 +805,7 @@
   "ru-57smrb": {
    "id": "ru-57smrb",
    "name": "57th Guards Separate Motorized Rifle Brigade",
+   "short": "57 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "mot",
@@ -558,6 +826,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-57smrb",
+    "date": "2026-11-29",
+    "pos": [
+     36.42,
+     47.58
+    ],
+    "depth_km": 7.5,
+    "shift_km": 23.1
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -568,6 +853,7 @@
   "ru-5caa": {
    "id": "ru-5caa",
    "name": "5th Combined Arms Army",
+   "short": "5 Army",
    "side": "ru",
    "echelon": "army",
    "type": "combat",
@@ -591,6 +877,7 @@
   "ru-60smrb": {
    "id": "ru-60smrb",
    "name": "60th Separate Motorized Rifle Brigade",
+   "short": "60 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "mot",
@@ -611,6 +898,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-60smrb",
+    "date": "2026-11-29",
+    "pos": [
+     36.4,
+     47.53
+    ],
+    "depth_km": 13.5,
+    "shift_km": 26.2
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -621,6 +925,7 @@
   "ru-64smrb": {
    "id": "ru-64smrb",
    "name": "64th Guards Separate Motorized Rifle Brigade",
+   "short": "64 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "mot",
@@ -641,6 +946,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-64smrb",
+    "date": "2026-11-29",
+    "pos": [
+     36.55,
+     47.57
+    ],
+    "depth_km": 10.5,
+    "shift_km": 31.5
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -651,6 +973,7 @@
   "ru-69scb": {
    "id": "ru-69scb",
    "name": "69th Separate Covering Brigade",
+   "short": "69 Bde",
    "side": "ru",
    "echelon": "brigade",
    "type": "mot",
@@ -671,6 +994,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-69scb",
+    "date": "2026-11-29",
+    "pos": [
+     36.56,
+     47.65
+    ],
+    "depth_km": 6.0,
+    "shift_km": 28.6
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -681,6 +1021,7 @@
   "ru-76aad": {
    "id": "ru-76aad",
    "name": "76th Guards Air Assault Division (VDV)",
+   "short": "76 Div",
    "side": "ru",
    "echelon": "division",
    "type": "airassault",
@@ -702,6 +1043,7 @@
   "ru-872spar": {
    "id": "ru-872spar",
    "name": "872nd Self-Propelled Artillery Regiment",
+   "short": "872 Rgt",
    "side": "ru",
    "echelon": "regiment",
    "type": "sp_art",
@@ -722,6 +1064,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mz30-ru-872spar",
+    "date": "2026-11-29",
+    "pos": [
+     36.56,
+     47.75
+    ],
+    "depth_km": 3.0,
+    "shift_km": 27.8
+   },
    "last_reported": "2026-11-29",
    "status": "current",
    "grade": "D",
@@ -732,6 +1091,7 @@
   "ru-vostok": {
    "id": "ru-vostok",
    "name": "Vostok (East) Group of Forces",
+   "short": "Vostok",
    "side": "ru",
    "echelon": "group",
    "type": "combat",
@@ -740,8 +1100,54 @@
     "Восток"
    ],
    "parent": null,
-   "direct": false,
-   "sightings": [],
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mod1218-vostok",
+     "date": "2026-12-18",
+     "group": "russia_official",
+     "source": "MOD1218-VOSTOK",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim (video post): Vostok Group T-80BV tank crews engaged Ukrainian positions in Zaporizhzhia Oblast."
+    },
+    {
+     "id": "tg-modrus-68392-ru-vostok",
+     "date": "2026-10-21",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68392",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post claims units of the Vostok (East) Group of Forces captured Chervonyi Yar (claim, not independently confirmed)."
+    },
+    {
+     "id": "tg-modrus-68369-ru-vostok",
+     "date": "2026-10-20",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68369",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post claims units of the Vostok (East) Group of Forces captured Tymoshivka (claim, not independently confirmed)."
+    },
+    {
+     "id": "tg-modrus-68345-ru-vostok",
+     "date": "2026-10-19",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68345",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post claims units of the Vostok (East) Group of Forces captured Omelnyk (claim, not independently confirmed)."
+    },
+    {
+     "id": "tg-modrus-68134-ru-vostok",
+     "date": "2026-10-12",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68134",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post claims units of the Vostok (East) Group of Forces captured Mykilske (claim, not independently confirmed)."
+    }
+   ],
    "children": [
     "ru-29caa",
     "ru-35caa",
@@ -753,14 +1159,34 @@
     "ru-40nib",
     "ru-50usb"
    ],
-   "last_reported": "2026-11-29",
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "mod1218-vostok",
+    "date": "2026-12-18",
+    "pos": [
+     35.89,
+     47.5
+    ],
+    "depth_km": 36.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-18",
    "status": "current",
-   "grade": null,
-   "groups": []
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
   },
   "ua-102obrtro": {
    "id": "ua-102obrtro",
    "name": "102nd Separate Territorial Defence Brigade",
+   "short": "102 Bde",
    "side": "ua",
    "echelon": "brigade",
    "type": "inf",
@@ -781,6 +1207,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.3,
+     47.65
+    ],
+    "precision": "locality",
+    "area": "Huliaipole",
+    "basis": "nv0923-102",
+    "date": "2026-09-23",
+    "pos": [
+     36.35,
+     47.69
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
    "last_reported": "2026-09-23",
    "status": "likely",
    "grade": "D",
@@ -791,6 +1234,7 @@
   "ua-108obrtro": {
    "id": "ua-108obrtro",
    "name": "108th Separate Territorial Defence Brigade",
+   "short": "108 Bde",
    "side": "ua",
    "echelon": "brigade",
    "type": "inf",
@@ -811,6 +1255,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.3,
+     47.65
+    ],
+    "precision": "locality",
+    "area": "Huliaipole",
+    "basis": "nv0923-108",
+    "date": "2026-09-23",
+    "pos": [
+     36.39,
+     47.74
+    ],
+    "depth_km": 9.0,
+    "shift_km": 6.3
+   },
    "last_reported": "2026-09-23",
    "status": "likely",
    "grade": "D",
@@ -818,9 +1279,58 @@
     "ukraine_milblogger"
    ]
   },
+  "ua-154ombr": {
+   "id": "ua-154ombr",
+   "name": "154th Separate Mechanized Brigade",
+   "short": "154 Bde",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [
+    "154th OMBr"
+   ],
+   "parent": "ua-7rrc",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tv24-154",
+     "date": "2026-12-08",
+     "group": "ukraine_official",
+     "source": "TV24_1208",
+     "grade": "C",
+     "claimed_parent": "ua-7rrc",
+     "note": "7th Corps: drone operators of the 154th Mechanized Brigade provided overhead video of the same operation."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "tv24-154",
+    "date": "2026-12-08",
+    "pos": [
+     36.26,
+     47.77
+    ],
+    "depth_km": 4.5,
+    "shift_km": 1.9
+   },
+   "last_reported": "2026-12-08",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
   "ua-225osp": {
    "id": "ua-225osp",
    "name": "225th Separate Assault Regiment",
+   "short": "225 Rgt",
    "side": "ua",
    "echelon": "regiment",
    "type": "inf",
@@ -859,8 +1369,25 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "up1110-225",
+    "date": "2026-11-10",
+    "pos": [
+     36.19,
+     47.88
+    ],
+    "depth_km": 12.0,
+    "shift_km": 13.8
+   },
    "last_reported": "2026-11-10",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_milblogger",
@@ -870,6 +1397,7 @@
   "ua-31ombr": {
    "id": "ua-31ombr",
    "name": "31st Separate Mechanized Brigade",
+   "short": "31 Bde",
    "side": "ua",
    "echelon": "brigade",
    "type": "mech",
@@ -890,8 +1418,9 @@
     }
    ],
    "children": [],
+   "unlocated": [],
    "last_reported": "2026-11-17",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "russia_official"
@@ -900,6 +1429,7 @@
   "ua-33ombr": {
    "id": "ua-33ombr",
    "name": "33rd Separate Mechanized Brigade",
+   "short": "33 Bde",
    "side": "ua",
    "echelon": "brigade",
    "type": "mech",
@@ -920,6 +1450,23 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.3,
+     47.65
+    ],
+    "precision": "locality",
+    "area": "Huliaipole",
+    "basis": "nv0923-33",
+    "date": "2026-09-23",
+    "pos": [
+     36.46,
+     47.79
+    ],
+    "depth_km": 15.0,
+    "shift_km": 13.8
+   },
    "last_reported": "2026-09-23",
    "status": "likely",
    "grade": "D",
@@ -930,6 +1477,7 @@
   "ua-5oshbr": {
    "id": "ua-5oshbr",
    "name": "5th Separate Assault Kyiv Brigade",
+   "short": "5 Bde",
    "side": "ua",
    "echelon": "brigade",
    "type": "inf",
@@ -939,6 +1487,15 @@
    "parent": "ua-7rrc",
    "direct": true,
    "sightings": [
+    {
+     "id": "tv24-5",
+     "date": "2026-12-08",
+     "group": "ukraine_official",
+     "source": "TV24_1208",
+     "grade": "C",
+     "claimed_parent": "ua-7rrc",
+     "note": "7th Corps: two kamikaze ground robots of the 5th Assault Brigade struck a Russian dugout on the Huliaipole direction."
+    },
     {
      "id": "up1110-5",
      "date": "2026-11-10",
@@ -959,7 +1516,24 @@
     }
    ],
    "children": [],
-   "last_reported": "2026-11-10",
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "tv24-5",
+    "date": "2026-12-08",
+    "pos": [
+     36.33,
+     47.82
+    ],
+    "depth_km": 12.0,
+    "shift_km": 9.4
+   },
+   "last_reported": "2026-12-08",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -969,6 +1543,7 @@
   "ua-7rrc": {
    "id": "ua-7rrc",
    "name": "7th Rapid Reaction Corps (Air Assault Forces)",
+   "short": "7 Corps",
    "side": "ua",
    "echelon": "corps",
    "type": "airassault",
@@ -1026,11 +1601,13 @@
     }
    ],
    "children": [
+    "ua-154ombr",
     "ua-5oshbr",
     "ua-92oshbr",
     "ua-225osp"
    ],
-   "last_reported": "2026-12-06",
+   "unlocated": [],
+   "last_reported": "2026-12-08",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -1040,6 +1617,7 @@
   "ua-82odshbr": {
    "id": "ua-82odshbr",
    "name": "82nd Separate Air Assault Brigade",
+   "short": "82 Bde",
    "side": "ua",
    "echelon": "brigade",
    "type": "airassault",
@@ -1060,8 +1638,25 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.925,
+     47.9
+    ],
+    "precision": "locality",
+    "area": "Tersianka",
+    "basis": "vd1117-82",
+    "date": "2026-11-17",
+    "pos": [
+     36.06,
+     47.76
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
    "last_reported": "2026-11-17",
-   "status": "current",
+   "status": "likely",
    "grade": "D",
    "groups": [
     "russia_milblogger"
@@ -1070,6 +1665,7 @@
   "ua-92oshbr": {
    "id": "ua-92oshbr",
    "name": "92nd Separate Assault Brigade (named after Ivan Sirko)",
+   "short": "92 Bde",
    "side": "ua",
    "echelon": "brigade",
    "type": "inf",
@@ -1099,8 +1695,25 @@
     }
    ],
    "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     36.225,
+     47.75
+    ],
+    "precision": "axis",
+    "area": "Huliaipole direction",
+    "basis": "up1110-92",
+    "date": "2026-11-10",
+    "pos": [
+     36.18,
+     47.82
+    ],
+    "depth_km": 6.0,
+    "shift_km": 8.0
+   },
    "last_reported": "2026-11-10",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_official"
@@ -1109,6 +1722,7 @@
   "ua-south-grp": {
    "id": "ua-south-grp",
    "name": "\"South\" Group of Forces",
+   "short": "\"South\" Group of Forces",
    "side": "ua",
    "echelon": "group",
    "type": "combat",
@@ -1126,7 +1740,7 @@
     "ua-33ombr",
     "ua-82odshbr"
    ],
-   "last_reported": "2026-12-06",
+   "last_reported": "2026-12-08",
    "status": "current",
    "grade": null,
    "groups": []
@@ -1161,21 +1775,35 @@
  ],
  "counts_by_group": {
   "russia_milblogger": 1,
-  "russia_official": 2,
+  "russia_official": 8,
   "ukraine_milblogger": 23,
-  "ukraine_official": 11
+  "ukraine_official": 13
  },
  "counts_by_side": {
-  "ru": 20,
-  "ua": 17
+  "ru": 26,
+  "ua": 19
+ },
+ "counts_by_family": {
+  "ru": {
+   "ru_official": 7,
+   "ua_milblogger_osint": 19
+  },
+  "ua": {
+   "ru_milblogger": 1,
+   "ru_official": 1,
+   "ua_milblogger_osint": 4,
+   "ua_official": 13
+  }
  },
  "held": {
-  "ua": 2
+  "ua": 1
  },
  "gaps": [
   "Only six Ukrainian formations are named; the Zaporizhzhia city award (6 Dec) speaks of ten brigades and regiments under the 7th Corps without naming them.",
   "Russian MoD capture claims for the Vostok group name units only for some villages; Russian milblogger reporting was limited to one war correspondent remark.",
-  "No geolocated footage (grade A) write-ups by named geolocators were found for this pilot."
+  "No geolocated footage (grade A) write-ups by named geolocators were found for this direction.",
+  "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+  "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
  ],
  "sources": {
   "ISW1112": {
@@ -1199,6 +1827,20 @@
    "url": "https://militarnyi.com/uk/news/7-j-korpus-dshv-zajshov-na-gulyajpilskyj-napryamok/",
    "claimant": "Ukrainian 7th Rapid Reaction Corps (Air Assault Forces)"
   },
+  "MOD1214-36": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "'We cut their power and they were plunged into chaos' (36th SMRB, Zelenaya Dolina)",
+   "date": "2026-12-14",
+   "url": "https://t.me/mod_russia_en/31107",
+   "claimant": "Russian MoD (claim)"
+  },
+  "MOD1218-VOSTOK": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "Vostok Group T-80BV tank crews in Zaporozhye region",
+   "date": "2026-12-18",
+   "url": "https://t.me/mod_russia_en/31267",
+   "claimant": "Russian MoD (claim)"
+  },
   "MZ1130": {
    "publisher": "Tverezo (Kostiantyn Mashovets)",
    "title": "News from the fronts. 30.11.2026 (Huliaipole direction, as of 29.11)",
@@ -1219,6 +1861,55 @@
    "date": "2026-12-06",
    "url": "https://ria-m.tv/ua/news/419973/u-zaporijji-nagorodili-viyskovih-desyati-brigad-i-polkiv-yaki-trimayut-oboronu-na-gulyaypilskomu-napryamku.html",
    "claimant": "Zaporizhzhia City Council (awards)"
+  },
+  "TG-mod_russia-68134": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Подразделения группировки войск «Восток» освободили населенный пункт Никольское Запорожской области.",
+   "date": "2026-10-12",
+   "url": "https://t.me/mod_russia/68134",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68345": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Подразделения группировки войск «Восток» освободили населенный пункт Омельник Запорожской области.",
+   "date": "2026-10-19",
+   "url": "https://t.me/mod_russia/68345",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68369": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Подразделения группировки войск «Восток» освободили населенный пункт Тимошевка Запорожской области.",
+   "date": "2026-10-20",
+   "url": "https://t.me/mod_russia/68369",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68392": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Подразделения группировки войск «Восток» освободили населенный пункт Червоный Яр Запорожской области.",
+   "date": "2026-10-21",
+   "url": "https://t.me/mod_russia/68392",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69220": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "«Эта награда займет почетное место на знамени бригады»",
+   "date": "2026-11-21",
+   "url": "https://t.me/mod_russia/69220",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69221": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Главное за день",
+   "date": "2026-11-21",
+   "url": "https://t.me/mod_russia/69221",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TV24_1208": {
+   "publisher": "24 Kanal",
+   "title": "Kamikaze ground robots drove Russian infantry out of a dugout in Zaporizhzhia region",
+   "date": "2026-12-08",
+   "url": "https://24tv.ua/nrk-gulyaypilskomu-napryamku-roboti-vibili-rosiyan-iz-blindazha_n3222346",
+   "claimant": "Ukrainian 7th Rapid Reaction Corps (via 24 Kanal)"
   },
   "UP1110": {
    "publisher": "Ukrainska Pravda",

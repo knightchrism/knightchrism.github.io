@@ -1,0 +1,534 @@
+{
+ "id": "n-sloboz",
+ "name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+ "as_of": "2026-12-22",
+ "newest_allowed": "2026-12-19",
+ "newest_shown": "2026-12-19",
+ "ua_direction": "ua-n-sloboz",
+ "sector_ids": [
+  "ru-sever",
+  "ua-n-sloboz"
+ ],
+ "roots": {
+  "ru": [
+   "ru-sever"
+  ],
+  "ua": [
+   "ua-68aab",
+   "ua-47mb",
+   "ua-106asb",
+   "ua-17mb"
+  ]
+ },
+ "units": {
+  "ru-41mrr": {
+   "id": "ru-41mrr",
+   "name": "41st Motorized Rifle Regiment",
+   "short": "41 MRR",
+   "side": "ru",
+   "echelon": "regiment",
+   "type": "mot",
+   "aliases": [],
+   "parent": "ru-44c",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68713-ru-41mrr",
+     "date": "2026-11-02",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68713",
+     "grade": "C",
+     "claimed_parent": "ru-sever",
+     "note": "Russian MoD post names the 41st Motorized Rifle Regiment (Sever grouping) in connection with Barylivka."
+    },
+    {
+     "id": "tg-mod_ru-68720-ru-41mrr",
+     "date": "2026-11-02",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68720",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 41st Motorized Rifle Regiment in connection with Barylivka."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     35.025,
+     51.0
+    ],
+    "precision": "locality",
+    "area": "Barylivka",
+    "basis": "tg-mod_ru-68713-ru-41mrr",
+    "date": "2026-11-02",
+    "pos": [
+     35.14,
+     51.11
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-11-02",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-44c": {
+   "id": "ru-44c",
+   "name": "44th Army Corps",
+   "short": "44 AC",
+   "side": "ru",
+   "echelon": "corps",
+   "type": "combat",
+   "aliases": [],
+   "parent": "ru-sever",
+   "direct": true,
+   "sightings": [
+    {
+     "id": "tg-mod_ru-68713-ru-44c",
+     "date": "2026-11-02",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68713",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post names the 44th Army Corps (Sever grouping) in connection with Barylivka."
+    }
+   ],
+   "children": [
+    "ru-41mrr"
+   ],
+   "unlocated": [
+    {
+     "id": "tg-mod_ru-69637-ru-44c",
+     "date": "2026-12-06",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69637",
+     "grade": "C",
+     "note": "Russian MoD post names the 44th Army Corps (Sever grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-69314-ru-44c",
+     "date": "2026-11-25",
+     "group": "russia_official",
+     "source": "TG-mod_russia-69314",
+     "grade": "C",
+     "note": "Russian MoD post names the 44th Army Corps (Sever grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-68900-ru-44c",
+     "date": "2026-11-10",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68900",
+     "grade": "C",
+     "note": "Russian MoD post names the 44th Army Corps (Sever grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-68774-ru-44c",
+     "date": "2026-11-05",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68774",
+     "grade": "C",
+     "note": "Russian MoD post names the 44th Army Corps (Sever grouping) without a location (supporting row; not used for placement)."
+    },
+    {
+     "id": "tg-mod_ru-68407-ru-44c",
+     "date": "2026-10-21",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68407",
+     "grade": "C",
+     "note": "Russian MoD post names the 44th Army Corps (Sever grouping) without a location (supporting row; not used for placement)."
+    }
+   ],
+   "map": {
+    "anchor": [
+     35.025,
+     51.0
+    ],
+    "precision": "locality",
+    "area": "Barylivka",
+    "basis": "tg-mod_ru-68713-ru-44c",
+    "date": "2026-11-02",
+    "pos": [
+     35.3,
+     51.24
+    ],
+    "depth_km": 22.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-11-02",
+   "status": "likely",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ru-sever": {
+   "id": "ru-sever",
+   "name": "Sever (North) Group of Forces",
+   "short": "Sever",
+   "side": "ru",
+   "echelon": "group",
+   "type": "combat",
+   "aliases": [
+    "Sever"
+   ],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "mod1216-sever",
+     "date": "2026-12-16",
+     "group": "russia_official",
+     "source": "MOD1216-SEVER",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim (video post): Sever Group attack UAVs destroyed ground robotic systems, antennas and UAV control posts in Sumy region; no settlement named."
+    },
+    {
+     "id": "tg-modrus-68902-ru-sever",
+     "date": "2026-11-10",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68902",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post claims units of the Sever (North) Group of Forces captured Mykilske (claim, not independently confirmed)."
+    },
+    {
+     "id": "tg-modrus-68601-ru-sever",
+     "date": "2026-10-28",
+     "group": "russia_official",
+     "source": "TG-mod_russia-68601",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD post claims units of the Sever (North) Group of Forces captured Barylivka (claim, not independently confirmed)."
+    }
+   ],
+   "children": [
+    "ru-44c"
+   ],
+   "unlocated": [],
+   "last_reported": "2026-12-16",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "russia_official"
+   ]
+  },
+  "ua-106asb": {
+   "id": "ua-106asb",
+   "name": "106th Separate Territorial Defense Brigade",
+   "short": "106 OBrTrO",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "inf",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42982-106asb",
+     "date": "2026-11-23",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42982",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 106th Separate Territorial Defense Brigade cited on the North Slobozhanshchyna direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     34.275,
+     51.45
+    ],
+    "precision": "axis",
+    "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+    "basis": "gs42982-106asb",
+    "date": "2026-11-23",
+    "pos": [
+     34.19,
+     51.42
+    ],
+    "depth_km": 4.5,
+    "shift_km": 7.0
+   },
+   "last_reported": "2026-11-23",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-17mb": {
+   "id": "ua-17mb",
+   "name": "17th Separate Heavy Mechanized Brigade",
+   "short": "17 OVMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs43111-17mb",
+     "date": "2026-12-07",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-43111",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 17th Separate Heavy Mechanized Brigade cited on the North Slobozhanshchyna direction (strikes into Bryansk region)."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     34.275,
+     51.45
+    ],
+    "precision": "axis",
+    "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+    "basis": "gs43111-17mb",
+    "date": "2026-12-07",
+    "pos": [
+     34.09,
+     51.51
+    ],
+    "depth_km": 13.5,
+    "shift_km": 10.2
+   },
+   "last_reported": "2026-12-07",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-47mb": {
+   "id": "ua-47mb",
+   "name": "47th Separate Mechanized Brigade \"Magura\"",
+   "short": "47 OMBr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "mech",
+   "aliases": [],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "gs42982-47mb",
+     "date": "2026-11-23",
+     "group": "ukraine_official",
+     "source": "TG-GeneralStaffZSU-42982",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Ukrainian General Staff weekly recognition: the 47th Separate Mechanized Brigade \"Magura\" cited on the North Slobozhanshchyna direction."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     34.275,
+     51.45
+    ],
+    "precision": "axis",
+    "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+    "basis": "gs42982-47mb",
+    "date": "2026-11-23",
+    "pos": [
+     34.05,
+     51.39
+    ],
+    "depth_km": 15.0,
+    "shift_km": 16.1
+   },
+   "last_reported": "2026-11-23",
+   "status": "current",
+   "grade": "C",
+   "groups": [
+    "ukraine_official"
+   ]
+  },
+  "ua-68aab": {
+   "id": "ua-68aab",
+   "name": "68th Separate Airmobile Brigade",
+   "short": "68 OABr",
+   "side": "ua",
+   "echelon": "brigade",
+   "type": "airassault",
+   "aliases": [
+    "68th OABr",
+    "68 OABr"
+   ],
+   "parent": null,
+   "direct": true,
+   "sightings": [
+    {
+     "id": "kot1219-68aab",
+     "date": "2026-12-19",
+     "group": "russia_milblogger",
+     "source": "KOT1219-68",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Russian milblogger Voenkor Kotenok posts video it says shows a strike by four FAB-500 glide bombs on a strongpoint of Ukraine's 68th Separate Airmobile Brigade in the village of Olshanka, Sumy Oblast (Northern Slobozhanskyi direction; Olshanka is not in the orbat gazetteer, so the sighting is logged by direction). Single milblogger report."
+    }
+   ],
+   "children": [],
+   "unlocated": [],
+   "map": {
+    "anchor": [
+     34.275,
+     51.45
+    ],
+    "precision": "axis",
+    "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+    "basis": "kot1219-68aab",
+    "date": "2026-12-19",
+    "pos": [
+     34.22,
+     51.48
+    ],
+    "depth_km": 3.0,
+    "shift_km": 0.0
+   },
+   "last_reported": "2026-12-19",
+   "status": "current",
+   "grade": "D",
+   "groups": [
+    "russia_milblogger"
+   ]
+  }
+ },
+ "disagreements": [
+  {
+   "unit": "ru-41mrr",
+   "kind": "parent",
+   "text": "41st Motorized Rifle Regiment: sources attribute it to 44th Army Corps / Sever (North) Group of Forces.",
+   "sightings": [
+    "tg-mod_ru-68713-ru-41mrr"
+   ]
+  }
+ ],
+ "counts_by_group": {
+  "russia_milblogger": 1,
+  "russia_official": 6,
+  "ukraine_official": 3
+ },
+ "counts_by_side": {
+  "ru": 6,
+  "ua": 4
+ },
+ "counts_by_family": {
+  "ru": {
+   "ru_official": 6
+  },
+  "ua": {
+   "ru_milblogger": 1,
+   "ua_official": 3
+  }
+ },
+ "held": {},
+ "gaps": [
+  "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
+  "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
+ ],
+ "sources": {
+  "KOT1219-68": {
+   "publisher": "Voenkor Kotenok (Telegram, voenkorKotenok)",
+   "title": "Strike by four FAB-500 with UMPK on a strongpoint of the 68th Separate Airmobile Brigade in Olshanka, Sumy Oblast",
+   "date": "2026-12-19",
+   "url": "https://t.me/voenkorKotenok/79028",
+   "claimant": "A Russian milblogger (Voenkor Kotenok)"
+  },
+  "MOD1216-SEVER": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "Sever Group's drones are in (Sumy region)",
+   "date": "2026-12-16",
+   "url": "https://t.me/mod_russia_en/31142",
+   "claimant": "Russian MoD (claim)"
+  },
+  "TG-GeneralStaffZSU-42982": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "Тиждень, який тримали всі: дякуємо підрозділам Сил оборони",
+   "date": "2026-11-23",
+   "url": "https://t.me/GeneralStaffZSU/42982",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-GeneralStaffZSU-43111": {
+   "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+   "title": "514 збитих дронів і зачистка Добропілля. Вдячність підрозділам Сил оборони",
+   "date": "2026-12-07",
+   "url": "https://t.me/GeneralStaffZSU/43111",
+   "claimant": "General Staff of the Armed Forces of Ukraine"
+  },
+  "TG-mod_russia-68407": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Настоящие ангелы-хранители",
+   "date": "2026-10-21",
+   "url": "https://t.me/mod_russia/68407",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68601": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Подразделения группировки войск «Север» освободили населенный пункт Бариловка в Сумской области.",
+   "date": "2026-10-28",
+   "url": "https://t.me/mod_russia/68601",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68713": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Сработали по красоте!",
+   "date": "2026-11-02",
+   "url": "https://t.me/mod_russia/68713",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68720": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Главное за день",
+   "date": "2026-11-02",
+   "url": "https://t.me/mod_russia/68720",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68774": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Всегда начеку: разведподразделения встретили профессиональный праздник на передовой",
+   "date": "2026-11-05",
+   "url": "https://t.me/mod_russia/68774",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68900": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "В «гнездо» врага ударила «Молния»",
+   "date": "2026-11-10",
+   "url": "https://t.me/mod_russia/68900",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-68902": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Подразделения группировки войск «Север» освободили населенный пункт Никольское Сумской области.",
+   "date": "2026-11-10",
+   "url": "https://t.me/mod_russia/68902",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69314": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "В яблочко: «Скат» корректирует артиллерийский огонь",
+   "date": "2026-11-25",
+   "url": "https://t.me/mod_russia/69314",
+   "claimant": "Russian Ministry of Defence"
+  },
+  "TG-mod_russia-69637": {
+   "publisher": "Russian Ministry of Defence (Telegram)",
+   "title": "Зачистили «гнезда» вражеских беспилотников",
+   "date": "2026-12-06",
+   "url": "https://t.me/mod_russia/69637",
+   "claimant": "Russian Ministry of Defence"
+  }
+ }
+}

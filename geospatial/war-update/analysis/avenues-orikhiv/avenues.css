@@ -1,0 +1,39 @@
+/* Avenues of approach page (extends losses.css) */
+.avnote{background:#fff8e1;border-left:4px solid #c9a227;padding:.7rem .9rem;font-size:.92rem;margin:.8rem 0}
+.avctl{display:flex;flex-wrap:wrap;gap:10px;margin:.6rem 0}
+.avmapwrap{position:relative;display:grid;grid-template-columns:1fr 240px;gap:12px}
+.avmap{height:620px;background:#e9ece4;border:1px solid var(--line);border-radius:6px}
+.avlayers{border:1px solid var(--line);border-radius:6px;background:#fff;padding:.6rem .8rem;font-size:.86rem;margin:0}
+.avlayers legend{font-weight:700;padding:0 .3rem}
+.avlayers label{display:flex;gap:.45rem;align-items:flex-start;margin:.35rem 0;line-height:1.25;cursor:pointer}
+.avlegend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:.8rem;margin:.6rem 0;color:var(--mu)}
+.avlegend .lg{display:inline-block;width:22px;height:6px;border-radius:3px;margin-right:6px;vertical-align:middle}
+.lg.g1{background:#2f9e44}.lg.g2{background:#f2c12e}.lg.g3{background:#f08c00}.lg.g4{background:#d6336c}
+.lg.fl{background:repeating-linear-gradient(90deg,#111 0 6px,#ffd400 6px 10px);height:5px}
+.lg.bua{background:rgba(42,100,168,.35);height:12px}.lg.bru{background:rgba(166,61,50,.35);height:12px}
+.avlab span{display:inline-block;color:#fff;font:700 12px/18px system-ui,sans-serif;padding:0 5px;border-radius:4px;border:1.5px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.35)}
+.avcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(420px,1fr));gap:18px}
+.avcard{background:#fff;border:1px solid var(--line);border-radius:8px;padding:16px 18px;font-size:.93rem}
+.avcard h3{margin:0 0 .4rem;font-size:1.08rem}
+.avcard p{margin:.45rem 0}
+.avmeta{font-size:.82rem;color:var(--mu);border-bottom:1px solid var(--line);padding-bottom:.5rem}
+.avid{display:inline-block;color:#fff;border-radius:4px;padding:0 .4em;margin-right:.3em;font-size:.9em}
+.avid.c1{background:#d7263d}.avid.c2{background:#1b998b}.avid.c3{background:#2e86ab}.avid.c4{background:#f46036}.avid.c5{background:#7b2cbf}.avid.c6{background:#222}
+.avdot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:middle}
+.avtable td,.avtable th{white-space:nowrap}
+.sref{font-size:.78em;vertical-align:super;text-decoration:none;color:#2a64a8;font-weight:600}
+.s2grid{display:flex;flex-direction:column;gap:16px;margin:.8rem 0}
+.s2row{margin:0}
+.s2row figcaption{font-size:.88rem;margin:0 0 .4rem}
+.s2imgs{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.s2imgs img{width:100%;height:auto;display:block;border-radius:4px;border:1px solid var(--line)}
+.hist li{margin:.45rem 0}
+.srctable td.q{font-style:italic;color:#4c5666;min-width:220px}
+.srctable tr:target{background:#fff3c4}
+#avpick{margin:.3rem 0 .4rem}
+@media (max-width:900px){.avmapwrap{grid-template-columns:1fr}.avmap{height:460px}.avcards{grid-template-columns:1fr}}
+@media (max-width:640px){.s2imgs{grid-template-columns:1fr}.avmap{height:320px}}
+.pagehead .avnote{color:#1b2433}
+.pagehead .kcard{color:#1b2433}
+.pagehead .kcard span{color:#4c5666}
+.pagehead .kcard small{color:#5b6678}

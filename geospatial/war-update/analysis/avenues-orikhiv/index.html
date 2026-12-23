@@ -1,0 +1,250 @@
+---
+layout: null
+permalink: /geospatial/war-update/analysis/avenues-orikhiv/
+title: "Avenues of approach in the drone era: Orikhiv–Stepnohirsk – Daily War Update | GeoKnight GIS"
+description: "Military geography of the Orikhiv–Stepnohirsk sector in Zaporizhzhia: six avenues of approach scored for open ground, line of sight and crossings, with approximate drone reach bands, weather windows, Sentinel-2 ground evidence and the 2023–2026 history. Open data, source-transparent, by GeoKnight GIS."
+image: /geospatial/war-update/og/war-globe-og.png
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.geoknightgis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'self'; connect-src 'self' https://stats.geoknightgis.com">
+<meta name="theme-color" content="#0b1f3a">
+{% include head-meta.html %}
+<meta property="og:type" content="article">
+<meta name="robots" content="noindex">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<link rel="stylesheet" href="/styles.css?v=20261208cat">
+<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">
+<link rel="stylesheet" href="/geospatial/war-update/analysis/losses/losses.css?v=20261215c"><link rel="stylesheet" href="/geospatial/war-update/vendor/leaflet-1.9.4/leaflet.css"><link rel="stylesheet" href="/geospatial/war-update/analysis/avenues-orikhiv/avenues.css?v=20261216b">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main" class="lpage"><section class="band pagehead"><div class="wrap"><nav class="crumb" aria-label="Breadcrumb"><a href="/geospatial/war-update/">Daily War Update</a> <span aria-hidden="true">&rsaquo;</span> <a href="/geospatial/war-update/analysis/">Analysis</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">Avenues of approach: Orikhiv</span></nav>
+<h1>Avenues of approach in the drone era: Orikhiv&ndash;Stepnohirsk sector</h1>
+<p class="lead">A military-geography reading of the Zaporizhzhia front between the drained Kakhovka reservoir and Orikhiv: which corridors the terrain offers, how exposed each one is to observation, and how drone reach changes the picture. Every layer is built from open data on this page, and every claim links to its source. Source-transparent: the exposure score is our analytical model, not a measurement, and reports from each side are labelled as claims.</p>
+<p class="avnote"><b>What this is not.</b> This is terrain and route analysis at the scale of a 64 &times; 38 km sector. It shows no unit positions, gives no strike or weapon-employment advice, and does not use fortification features. The front line is our own coarse line (confidence C/D here) and can lag events by days.</p>
+<p id="loaderr" class="lerr" hidden>The map or chart data could not be loaded. Try reloading the page.</p>
+<div class="kcards" id="kfind">
+<div class="kcard"><span class="ktier t2">Sector</span><b>35.10&ndash;35.95&deg;E</b><span>47.37&ndash;47.71&deg;N: from the old reservoir shore to just east of Orikhiv, about 15&ndash;19 km either side of the line</span><small id="k-front"></small></div>
+<div class="kcard"><span class="ktier t3">Model &middot; N&rarr;S</span><b id="k-n2s">&ndash;</b><span>Least-exposed avenue for movement from north to south (towards the Russian-held side)</span><small id="k-n2s-d"></small></div>
+<div class="kcard"><span class="ktier t3">Model &middot; S&rarr;N</span><b id="k-s2n">&ndash;</b><span>Least-exposed avenue for movement from south to north (towards the Ukrainian-held side)</span><small id="k-s2n-d"></small></div>
+<div class="kcard"><span class="ktier t2">Sentinel-2</span><b id="k-bed">&ndash;</b><span>of the drained reservoir-bed route counts as cover: dense vegetation in August 2026 (NDVI &ge; 0.5) or mapped wetland/woodland. It was open water in 2021</span><small>Copernicus Sentinel-2, 13&ndash;17 Aug 2026</small></div>
+</div>
+</div></section>
+
+<section class="band alt" id="map-sec"><div class="wrap">
+<h2>Map: avenues, exposure and drone reach</h2>
+<p>Each avenue is split into 1 km segments coloured by the drone-era exposure index for the chosen direction of movement (green = less exposed, red = more). Switch layers on and off with the panel; click a segment for its numbers. Everything on the map is drawn from data hosted on this site; no outside map tiles are loaded.</p>
+<div class="avctl">
+<div class="seg" role="group" aria-label="Direction of movement"><button type="button" data-dir="n2s" class="on">North &rarr; South (serves Ukraine)</button><button type="button" data-dir="s2n">South &rarr; North (serves Russia)</button></div>
+<div class="seg" role="group" aria-label="Background"><button type="button" data-base="terrain" class="on">Terrain + OSM</button><button type="button" data-base="s2">Sentinel-2, Aug 2026</button></div>
+</div>
+<div class="avmapwrap"><div id="avmap" class="avmap" role="region" aria-label="Map of the Orikhiv–Stepnohirsk sector with avenues of approach"></div>
+<fieldset class="avlayers" id="avlayers"><legend>Layers</legend>
+<label><input type="checkbox" data-l="bands" checked> Drone reach bands (approx.)</label>
+<label><input type="checkbox" data-l="seenS"> Seen from south (RU-side high ground)</label>
+<label><input type="checkbox" data-l="seenN"> Seen from north (UA-side high ground)</label>
+<label><input type="checkbox" data-l="lowhigh"> Low ground / ridges (TPI)</label>
+<label><input type="checkbox" data-l="res2021" checked> Reservoir shoreline, Sep 2021</label>
+<label><input type="checkbox" data-l="cross" checked> Stream and bridge crossings</label>
+<label><input type="checkbox" data-l="sett" checked> Settlements (our control data)</label>
+<label><input type="checkbox" data-l="front" checked> Front line (GeoKnight)</label>
+</fieldset></div>
+<div class="avlegend" aria-hidden="true"><span><i class="lg g1"></i>Exposure &lt; 35</span><span><i class="lg g2"></i>35&ndash;55</span><span><i class="lg g3"></i>55&ndash;75</span><span><i class="lg g4"></i>&ge; 75</span><span><i class="lg fl"></i>Front line</span><span><i class="lg bua"></i>UA-held side bands</span><span><i class="lg bru"></i>RU-held side bands</span></div>
+<p class="small muted">Bounds 35.10&ndash;35.95&deg;E, 47.37&ndash;47.71&deg;N. Front line: GeoKnight Daily War Update, <span id="m-asof"></span>, contact-line pieces <span id="m-ids"></span>. Download the <a href="img/overview_map.png">static overview map (PNG)</a>. Map data &copy; <a href="https://www.openstreetmap.org/copyright" rel="noopener" target="_blank">OpenStreetMap contributors</a> (ODbL); Copernicus DEM GLO-30; contains modified Copernicus Sentinel data 2021&ndash;2026.</p>
+</div></section>
+
+<section class="band" id="exposure"><div class="wrap">
+<h2>Exposure by avenue and direction</h2>
+<p>The index runs from 0 to 100 and combines three terrain terms (open ground, line of sight from the other side&rsquo;s high ground, and crossings that funnel movement), then weights them by how far each segment lies from the front line. Higher means more exposed. The formula is in the methods panel below.</p>
+<article class="lchart">
+<header><h3>Drone-era exposure index, length-weighted average per avenue</h3></header>
+<p class="measure"><b>Measures:</b> the analytical exposure index for moving <span class="swatch ua"></span> north to south and <span class="swatch ru"></span> south to north along each avenue. It is not a count of strikes or losses.</p>
+<div id="c-exp" class="cbox" role="img" aria-label="Bar chart of the exposure index for six avenues in both directions"></div>
+</article>
+<article class="lchart">
+<header><h3>Along one avenue: elevation, cover and exposure per kilometre</h3></header>
+<div class="seg" role="group" aria-label="Choose avenue" id="avpick"></div>
+<div id="c-prof" class="cbox" role="img" aria-label="Elevation profile and per-kilometre exposure for the selected avenue"></div>
+<p class="small muted">Distance runs from the southern end (or western end for A6). The shaded band marks where the route crosses our front line. Bars are the per-kilometre exposure index for the direction chosen above the map.</p>
+</article>
+<h3 class="vsh">Comparison table</h3>
+<div class="tscroll"><table class="vstable avtable"><thead><tr><th>Avenue</th><th>Length</th><th>Open ground</th><th>Seen from S</th><th>Seen from N</th><th>Crossings</th><th>Low ground</th><th>Elev. range</th><th>Index N&rarr;S</th><th>Index S&rarr;N</th></tr></thead><tbody id="av-rows"></tbody></table></div>
+<p class="small muted">&ldquo;Seen from S/N&rdquo;: share of the route in line of sight of at least one generic high point on that side (see methods). &ldquo;Low ground&rdquo;: share of the route more than 5 m below the average ground within 1.5 km. N&rarr;S movement is scored against observation from the south and S&rarr;N against observation from the north.</p>
+</div></section>
+
+<section class="band alt" id="avenues"><div class="wrap">
+<h2>The six avenues</h2>
+<p>The avenues were traced on OpenStreetMap roads where a road axis exists (A1, A4, A5, A6) and as straight cross-country legs where movement would follow field tracks and shelterbelts or an off-road area (A2, A3). North-to-south movement would serve Ukraine and south-to-north movement would serve Russia, because the Ukrainian-held side is to the north in this sector.</p>
+<div class="avcards">
+<article class="avcard" id="av-A1"><h3><span class="avid c1">A1</span> M-18 highway along the Dnipro bank</h3>
+<p class="avmeta" data-id="A1"></p>
+<p><b>Character.</b> The main highway runs on the terrace between the old reservoir shore and the steppe edge, through an almost continuous chain of villages: Vasylivka, Kamianske, Plavni, Stepnohirsk, Prymorske and Malokaterynivka. It is the shortest road from the front to Zaporizhzhia; Stepnohirsk is about 30 km south of the city <a class="sref" href="#src-R28">[R28]</a>.</p>
+<p><b>Advantages.</b> The best road in the sector and the most built-up cover of any avenue: about 40% of the route is inside villages, woodland or treelines. In the model it is the least exposed avenue for south-to-north movement, because most generic high ground on the Ukrainian side is set back from the shore.</p>
+<p><b>Disadvantages and obstacles.</b> It is canalised between the former reservoir and the higher steppe, so there is little room to bypass. It crosses the mouths of the side valleys (Karachokrak, Yanchekrak and others; 7 crossings), which are natural chokepoints. As the obvious axis, it is the one most likely to be watched.</p>
+<p><b>Key terrain.</b> Stepnohirsk and the Kamianske&ndash;Plavni stretch, where the road, the shore and the valley mouths meet.</p>
+<p><b>How drones change it.</b> Ukrainian officials described Russian groups approaching Stepnohirsk from the west through Kamianske, Plavni and Prymorske in October 2025 <a class="sref" href="#src-R26">[R26]</a> and infiltrating along the main road into the village in December 2025 <a class="sref" href="#src-R27">[R27]</a>; in May 2026 Ukraine&rsquo;s military intelligence (HUR) said such groups had regularly crept in from Kamianske, 5 km south along the highway, and claimed control of Stepnohirsk <a class="sref" href="#src-R28">[R28]</a>. Movement is in small groups using buildings, not columns: villages give the cover that open highway does not.</p></article>
+
+<article class="avcard" id="av-A2"><h3><span class="avid c2">A2</span> Drained Kakhovka reservoir bed (off-road)</h3>
+<p class="avmeta" data-id="A2"></p>
+<p><b>Character.</b> A new avenue that did not exist before June 2023. After the Kakhovka dam was destroyed on 6 June 2023 the reservoir drained, and the exposed bed grew willow and poplar thickets, marsh, and sand and shell flats; willows averaged about 3 m tall by May 2024 <a class="sref" href="#src-R36">[R36]</a>. On our Sentinel-2 images the route was open water in September 2021 and densely vegetated in August 2026 (see Ground evidence).</p>
+<p><b>Advantages.</b> Concealment. Thickets, ravines and berms &ldquo;complicate visual observation and the use of drones&rdquo; <a class="sref" href="#src-R32">[R32]</a>, and humidity and autumn/winter fog make reconnaissance of the bed difficult <a class="sref" href="#src-R34">[R34]</a>. It flanks the villages of A1 instead of running through them.</p>
+<p><b>Disadvantages and obstacles.</b> No roads; old channels and side-river mouths (8 mapped crossings) and soft ground. Our inference is that it suits dismounted groups far better than vehicles. It is narrow between the river channel and the shore.</p>
+<p><b>Key terrain.</b> The strip of thicket between the Prymorske&ndash;Stepnohirsk shore and the main channel, and the shoreline itself where the bed meets A1.</p>
+<p class="a2rs"><b>Rescored for foot and vehicles.</b> <span id="a2-rescore">The deep-dive page scores A2 separately for infantry under thicket cover and for vehicles.</span> <a href="a2/">Open the A2 deep dive: former reservoir bed, drained since June 2023 &rsaquo;</a></p>
+<p><b>How drones change it.</b> Reporting from late 2025 and 2026 describes Russian groups infiltrating through the overgrown bed near Prymorske and towards Zaporizhzhia, and sabotage-group fighting on the bed <a class="sref" href="#src-R32">[R32]</a> <a class="sref" href="#src-R33">[R33]</a> <a class="sref" href="#src-R35">[R35]</a>. The model scores the bed as highly exposed (open to line of sight from both shores), but that is an artefact: the elevation model records the 2011&ndash;2015 water surface as a flat plain and does not know about the new trees. Treat the A2 index as an upper bound.</p></article>
+
+<article class="avcard" id="av-A3"><h3><span class="avid c3">A3</span> Central village chain, cross-country</h3>
+<p class="avmeta" data-id="A3"></p>
+<p><b>Character.</b> The open plateau between the reservoir and Orikhiv: a grid of large fields and shelterbelts, crossed by the Konka (Kinska) valley at Mali Shcherbaky and cut by many shallow ravines (balkas). The corridor links Myrne, Konovalova, Mali Shcherbaky, Pavlivka and Mahdalynivka. OpenStreetMap has no continuous road across the line here, so movement would use field tracks.</p>
+<p><b>Advantages.</b> Little line of sight from the south (about 37% of the route; only A5 is lower), because the balkas and the Konka valley create dead ground.</p>
+<p><b>Disadvantages and obstacles.</b> The most open ground (more than 80%) and the most crossings: 16 streams and ravines in 37 km, each a place where movement slows and bunches. Few villages between the line and Pavlivka.</p>
+<p><b>Key terrain.</b> The Konka valley crossing at Mali Shcherbaky and the rise north of it towards Pavlivka.</p>
+<p><b>How drones change it.</b> Open fields between shelterbelts are where radio and fibre-optic FPV drones are most effective. An analysis of the Orikhiv salient in November 2026 describes groups of one to five soldiers using treelines and a network of deep ravines to get through the grey zone, with vehicles rarely entering the low ground <a class="sref" href="#src-R30">[R30]</a> <a class="sref" href="#src-R46">[R46]</a>.</p></article>
+
+<article class="avcard" id="av-A4"><h3><span class="avid c4">A4</span> Tokmak&ndash;Robotyne&ndash;Orikhiv road (T-04-08), then N-08 north</h3>
+<p class="avmeta" data-id="A4"></p>
+<p><b>Character.</b> The axis of Ukraine&rsquo;s 2023 counteroffensive. From the Tokmak plateau the road crosses the highest ground in the sector south of Robotyne (above 150 m on the elevation model), drops to Orikhiv and the Konka valley, then follows the N-08 north-west towards Zaporizhzhia. Robotyne is about 15 km south of Orikhiv <a class="sref" href="#src-R25">[R25]</a>.</p>
+<p><b>Advantages.</b> A paved road the whole way and the most low ground of the north&ndash;south road avenues (about 28%), mostly in the valleys around Orikhiv.</p>
+<p><b>Disadvantages and obstacles.</b> Long open stretches on the plateau, 10 crossings, and the town of Orikhiv itself as a bottleneck where roads converge.</p>
+<p><b>Key terrain.</b> The high ground between Robotyne and Verbove, and Orikhiv with its Konka crossings.</p>
+<p><b>How drones change it.</b> In June 2023 Ukrainian columns breaching minefields south of Mala Tokmachka lost Bradleys, a Leopard 2A6 and a mine-clearing vehicle in one place <a class="sref" href="#src-R15">[R15]</a> <a class="sref" href="#src-R16">[R16]</a>. RUSI&rsquo;s 2023 study of the counteroffensive (case study further east) describes minefields up to 500 m deep and Lancet and FPV drones striking lead elements <a class="sref" href="#src-R21">[R21]</a> <a class="sref" href="#src-R22">[R22]</a>. Ukraine shifted to small dismounted groups along treelines <a class="sref" href="#src-R23">[R23]</a>, liberated Robotyne on 28 August 2023 <a class="sref" href="#src-R18">[R18]</a> and announced a breach at Verbove on 23 September <a class="sref" href="#src-R20">[R20]</a>. Russia&rsquo;s MoD claimed Robotyne in May 2024, which Ukraine denied, and ISW assessed in July 2024 that Russia had likely seized it (both claims) <a class="sref" href="#src-R24">[R24]</a> <a class="sref" href="#src-R25">[R25]</a>. By July 2025 the threat reached the rear: Zaporizhzhia oblast built a 6.5 km anti-drone net tunnel on the Orikhiv highway <a class="sref" href="#src-R31">[R31]</a>.</p></article>
+
+<article class="avcard" id="av-A5"><h3><span class="avid c5">A5</span> Mala Tokmachka&ndash;Orikhiv&ndash;Omelnyk (eastern flank)</h3>
+<p class="avmeta" data-id="A5"></p>
+<p><b>Character.</b> From the south-east the road reaches Orikhiv through Mala Tokmachka along the Tokmachka valley, then turns north-east across the plateau towards Omelnyk. Most of it lies on the Ukrainian-held side.</p>
+<p><b>Advantages.</b> For movement from north to south it is the least exposed avenue in the model, because the Russian-held high ground to the south has little line of sight into it.</p>
+<p><b>Disadvantages and obstacles.</b> For movement from south to north it is among the most exposed: the higher ground north and east of Orikhiv looks down on more than three-quarters of the route. Few crossings (4), but Orikhiv is again the bottleneck.</p>
+<p><b>Key terrain.</b> Mala Tokmachka and the ground between it and Novodanylivka, and the high ground north-east of Orikhiv.</p>
+<p><b>How drones change it.</b> In November 2026 a Ukrainian observer said Ukrainian forces had cleared most of Mala Tokmachka, which Moscow had declared captured nearly a year earlier, and that Russia keeps trying to work around Orikhiv from both flanks <a class="sref" href="#src-R29">[R29]</a>. Infiltrators use dirt bikes and quads to cross the roughly 5 km zone quickly <a class="sref" href="#src-R30">[R30]</a>, a way to shorten exposure in the band where most FPV kills happen <a class="sref" href="#src-R10">[R10]</a>.</p></article>
+
+<article class="avcard" id="av-A6"><h3><span class="avid c6">A6</span> Konka valley lateral road (T-08-12)</h3>
+<p class="avmeta" data-id="A6"></p>
+<p><b>Character.</b> Not an approach but a rocade: the road that runs east&ndash;west along the Konka (Kinska) valley from Kamianske through Stepove and Mali Shcherbaky to Orikhiv. It has the most low ground of any avenue (about 45%) and dips across our contact line near Lobkove.</p>
+<p><b>Advantages.</b> Valley floor, villages and riverside trees; it links every north&ndash;south avenue and so lets either side shift forces along the front.</p>
+<p><b>Disadvantages and obstacles.</b> The whole route lies within about 5 km of the line, inside the radio-FPV band. Much of it is overlooked from the higher ground on the northern side of the valley.</p>
+<p><b>Key terrain.</b> Stepove and Mali Shcherbaky, where the north&ndash;south corridors cross the valley.</p>
+<p><b>How drones change it.</b> A road this close to the line is effectively unusable for vehicles in daylight; Ukrainian officials described Russian groups approaching Stepnohirsk from the east via Stepove in October 2025 <a class="sref" href="#src-R26">[R26]</a>. For A6 the table shows both directions as &ldquo;seen from&rdquo; each side; the index for south&rarr;north uses the northern viewpoints.</p></article>
+</div>
+</div></section>
+
+<section class="band" id="threat"><div class="wrap">
+<h2>Drone reach: the bands used on the map</h2>
+<p>Reach is measured from the front line into each side. The bands are approximate, based on published ranges, and drones do not stop at a line; they show where each class of drone is commonly reported to work. They are used as weights in the index: <span id="bandtxt"></span>.</p>
+<div class="tscroll"><table class="srctable"><thead><tr><th>Band from the line</th><th>What works there (reported)</th><th>Electronic warfare</th><th>Sources</th></tr></thead><tbody>
+<tr><td>0&ndash;3 km</td><td>Where most FPV kills happen, according to RUSI (Nov 2026).</td><td>Both radio and fibre-optic FPV.</td><td><a class="sref" href="#src-R10">[R10]</a></td></tr>
+<tr><td>0&ndash;10 km</td><td>Radio-controlled FPV: a usual range of about 7 km in 2023. Ukraine&rsquo;s commander-in-chief put the &ldquo;kill zone&rdquo; at 10 km deep in October 2025.</td><td>Radio FPV can be jammed; jamming coverage changes which routes are usable for them.</td><td><a class="sref" href="#src-R05">[R05]</a> <a class="sref" href="#src-R07">[R07]</a></td></tr>
+<tr><td>10&ndash;20 km</td><td>Fibre-optic FPV: spools mostly 10 km, some 15 km, 20 km in testing (May 2025); typically up to 20 km, longest reported 41 km. Heavy bomber multicopters (e.g. &ldquo;Vampire&rdquo;/&ldquo;Baba Yaga&rdquo;): 15 kg over 20 km, day and night. A grey area of about 20 km; Ukraine&rsquo;s Drone Line engages at 10&ndash;15 km depth.</td><td><b>Fibre-optic FPV cannot be jammed</b>, so jamming does not protect a route from them.</td><td><a class="sref" href="#src-R04">[R04]</a> <a class="sref" href="#src-R00">[R00]</a> <a class="sref" href="#src-R03">[R03]</a> <a class="sref" href="#src-R11">[R11]</a> <a class="sref" href="#src-R06">[R06]</a> <a class="sref" href="#src-R08">[R08]</a> <a class="sref" href="#src-R01">[R01]</a> <a class="sref" href="#src-R02">[R02]</a></td></tr>
+<tr><td>20&ndash;40 km</td><td>Loitering munitions such as Lancet (40&ndash;70 km reported); RUSI describes a &ldquo;middle battle area&rdquo; up to about 30 km beyond a 15 km contested zone and an attrition belt of about 30 km.</td><td>Mixed; depends on the system.</td><td><a class="sref" href="#src-R14">[R14]</a> <a class="sref" href="#src-R09">[R09]</a></td></tr>
+<tr><td>Beyond 40 km</td><td>Reconnaissance drones such as Orlan-10 (declared 120 km datalink) and Supercam S350 (100 km), which find targets for longer-range fires.</td><td>Mixed.</td><td><a class="sref" href="#src-R12">[R12]</a> <a class="sref" href="#src-R13">[R13]</a></td></tr>
+</tbody></table></div>
+<p class="small muted">The whole sector lies within 20 km of the line, so every avenue sits inside the radio or fibre-optic FPV bands. That is why the terrain terms, not distance, separate the avenues here. Ranges are as published by the sources; manufacturer and official figures are claims.</p>
+</div></section>
+
+<section class="band alt" id="weather"><div class="wrap">
+<h2>Time and weather: when movement is less exposed</h2>
+<p>Fog, wind and rain degrade drones and are used for movement and infiltration <a class="sref" href="#src-R37">[R37]</a> <a class="sref" href="#src-R39">[R39]</a>; in November 2025 fog at Pokrovsk hid assaults from aerial reconnaissance for days <a class="sref" href="#src-R38">[R38]</a>. But many small drones now carry thermal cameras that see through fog <a class="sref" href="#src-R40">[R40]</a>, heavy bomber drones mostly fly at night <a class="sref" href="#src-R41">[R41]</a>, and assaults are timed for thermal crossover, when thermal contrast is low <a class="sref" href="#src-R41">[R41]</a>. Leaves matter too: summer foliage hid positions in treelines in 2023, and &ldquo;once the leaves fall, the protection vanishes&rdquo; <a class="sref" href="#src-R42">[R42]</a>.</p>
+<article class="lchart">
+<header><h3>Night length, fog and low cloud by month</h3></header>
+<p class="measure"><b>Measures:</b> hours from civil dusk to civil dawn (computed); share of 3-hourly reports with fog (visibility under 1 km) and with a cloud ceiling under 300 m at Zaporizhzhia airport, 2012&ndash;2021 (NOAA); and average cloud amount (NASA POWER, 2001&ndash;2025).</p>
+<div id="c-wx" class="cbox" role="img" aria-label="Monthly night length, fog frequency, low ceiling frequency and cloud amount"></div>
+<p class="small muted" id="wx-note"></p>
+</article>
+<p><b>Reading it.</b> December and January bring the longest nights (about 14 hours), fog in about one report in ten and a ceiling under 300 m in about a third of reports: the best cover for movement, though thermal sensors still work. From May to August nights are about 7&ndash;9 hours, fog is almost absent and treelines are in leaf. Leaf-off (roughly November to April) removes shelterbelt concealment just as fog and long nights arrive. The weather station is at Zaporizhzhia airport, 30&ndash;35 km north of the sector, and its reports stop in February 2022.</p>
+</div></section>
+
+<section class="band" id="evidence"><div class="wrap">
+<h2>Ground evidence: Sentinel-2, 2021 vs 2023 vs 2026</h2>
+<p>True-colour Sentinel-2 images (10 m pixels, resampled to about 20 m) for three parts of the sector, before the full-scale invasion, at the end of the 2023 counteroffensive, and in August 2026. Click to enlarge. Craters, trench lines and individual vehicles are generally too small to resolve at this scale; what shows clearly is the change in land use and water.</p>
+<div class="s2grid" id="s2grid"></div>
+<ul class="small">
+<li><b>Robotyne&ndash;Orikhiv:</b> in 2021 a patchwork of cultivated fields. By September 2023 and August 2026 the same fields are uniformly brown and uncultivated, with tracks and disturbed strips along the field boundaries and roads.</li>
+<li><b>Reservoir bed:</b> open water in September 2021; drained and partly vegetated in September 2023; by August 2026 dense dark-green thicket covers much of the bed, especially near the shores and old channels, with pale sand flats in between. A smoke plume is visible on the 2026 image.</li>
+<li><b>Kamianske&ndash;Stepnohirsk&ndash;Plavni:</b> the shore villages along the M-18 and the loss of field cultivation either side of the Konka valley.</li>
+</ul>
+<p class="small muted">Contains modified Copernicus Sentinel data 2021, 2023 and 2026, via Element 84 Earth Search (AWS Open Data). The EOX cloudless mosaic is not used.</p>
+</div></section>
+
+<section class="band alt" id="history"><div class="wrap">
+<h2>Historical case: how drones closed and opened routes here</h2>
+<ul class="hist">
+<li><b>June 2023, south of Mala Tokmachka.</b> The opening of the counteroffensive: a breaching attempt into a minefield south of Mala Tokmachka cost four Bradleys, a Leopard 2A6 and a BMR-2 mine-clearing vehicle in one place <a class="sref" href="#src-R15">[R15]</a> <a class="sref" href="#src-R16">[R16]</a>. Fighting for the heights at Balka Uspenivska began on 8 June <a class="sref" href="#src-R17">[R17]</a>.</li>
+<li><b>Summer 2023, the shift to small groups.</b> RUSI found deep minefields, Lancet and FPV drones flown with reconnaissance drones against lead vehicles, and Ka-52 helicopters as the main threats; Ukrainian infantry moved to small assaults along treelines <a class="sref" href="#src-R21">[R21]</a> <a class="sref" href="#src-R22">[R22]</a> <a class="sref" href="#src-R23">[R23]</a>. (RUSI&rsquo;s case study was further east, near Novodarivka; it is cited for the pattern, not for this sector.)</li>
+<li><b>28 August and 23 September 2023.</b> Robotyne liberated, then a breach reported at Verbove, hampered by layered minefields <a class="sref" href="#src-R18">[R18]</a> <a class="sref" href="#src-R19">[R19]</a> <a class="sref" href="#src-R20">[R20]</a>.</li>
+<li><b>2024.</b> Russian claims to Robotyne (May, denied by Ukraine) and an ISW assessment in July that Russia had likely seized it <a class="sref" href="#src-R24">[R24]</a> <a class="sref" href="#src-R25">[R25]</a>.</li>
+<li><b>2025.</b> Russian infiltration towards Stepnohirsk from the east via Stepove and from the west via Kamianske, Plavni and Prymorske, and a motorcycle assault near Novoandriivka (October); infiltration along the main road into Stepnohirsk (December) <a class="sref" href="#src-R26">[R26]</a> <a class="sref" href="#src-R27">[R27]</a>. Anti-drone net tunnels on the Orikhiv highway (July) <a class="sref" href="#src-R31">[R31]</a>.</li>
+<li><b>2026.</b> HUR claimed control of Stepnohirsk in May <a class="sref" href="#src-R28">[R28]</a>; the drained reservoir bed became an infiltration route and a place of sabotage-group fighting <a class="sref" href="#src-R33">[R33]</a> <a class="sref" href="#src-R34">[R34]</a> <a class="sref" href="#src-R35">[R35]</a>; in November most of Mala Tokmachka was reported cleared by Ukraine and Russian pressure on Orikhiv came through its flanks with small groups <a class="sref" href="#src-R29">[R29]</a> <a class="sref" href="#src-R30">[R30]</a>.</li>
+</ul>
+<p>The pattern: in 2023 the decisive filter was mines plus observation, with drones striking whatever was stopped. By 2025&ndash;2026 drones extend that filter 10&ndash;20 km deep, so the usable avenues are the ones that offer concealment at walking pace (villages, thickets, ravines) and the hours and seasons when sensors are degraded, rather than the fastest roads.</p>
+</div></section>
+
+<section class="band" id="methods"><div class="wrap"><div class="methods">
+<h2>Methods &amp; caveats</h2>
+<ul>
+<li><b>Sector bounds.</b> 35.10&ndash;35.95&deg;E, 47.37&ndash;47.71&deg;N (about 64 &times; 38 km). The front line runs at about 47.52&ndash;47.54&deg;N here, so the box reaches about 15&ndash;17 km south and 17&ndash;19 km north of it. West: the old reservoir shore and bed; east: just past Orikhiv and Mala Tokmachka.</li>
+<li><b>Exposure index (analytical model, not a measurement).</b> For each 1 km segment: <code id="formula"></code>. <i>Open</i> = share of 100 m samples not within 25 m of OSM woodland, scrub, wetland, tree rows or built-up areas (in the former reservoir bed, Sentinel-2 NDVI &ge; 0.5 in August 2026 also counts as cover). <i>Seen</i> = share of samples in line of sight of at least one generic high point on the other side. <i>Crossing</i> = 1 if the segment crosses an OSM river, stream, canal or ditch, or passes within 30 m of an OSM bridge or culvert. <i>B(d)</i> = drone-reach weight by distance from the front line: <span id="bandw"></span>. Avenue scores are length-weighted means.</li>
+<li><b>Line of sight.</b> Copernicus DEM GLO-30 resampled to 60 m (UTM 36N). Observers are generic terrain high points, not known positions: local maxima with positive prominence, 1.5&ndash;10 km behind each side&rsquo;s line, at least 3 km apart, up to 30 per side (<span id="obsn"></span>). Eye height 5 m, target height 3 m, range 12 km, Earth curvature with standard refraction. The DEM is a surface model, so trees and buildings from about 2011&ndash;2015 are partly included and later changes are not. Drones overhead see almost everything; this term measures ground observation and dead ground only.</li>
+<li><b>Weights and sensitivity.</b> The 0.4 / 0.4 / 0.2 weights are a judgement. With equal weights or with the crossing term removed, the least and most exposed avenues in each direction stay the same; mid-table avenues within about 2 points swap places. <span id="sens"></span></li>
+<li><b>Routes.</b> Road avenues are least-cost paths on OSM roads (trunk to track) between waypoints; A2 and A3 are straight legs between waypoints. Direction labels follow which side holds the ground at each end.</li>
+<li><b>Known gaps.</b> No open, commercial-safe data on minefields, obstacles, jamming coverage or current positions was used, and none is shown. Soil trafficability and wet-season mud are not modelled. OSM in a war zone may be out of date (destroyed bridges may still be mapped). The front line is coarse here (confidence C, the reservoir stretch D). ERA5 was not used (no account); the fog and ceiling statistics come from one airport station outside the sector and end in 2021. The DEM does not show the drained reservoir bed&rsquo;s real surface.</li>
+<li><b>Excluded on purpose.</b> ACLED, DeepState or ISW geometry, the EOX Sentinel-2 cloudless mosaic, Open-Meteo, Maxar Open Data, OSM military and fortification features, and third-party photos. ISW and Russian MoD statements appear only as labelled claims.</li>
+<li><b>Reproduce.</b> <code>scripts/avenues/build_avenues.py</code>, <code>render_avenues.py</code>, <code>build_weather.py</code> and <code>export_overview.py</code> in this site&rsquo;s repository rebuild every file in <code>data/</code> and <code>img/</code> from the cached inputs listed in the source table.</li>
+<li><b>Corrections.</b> Email <a href="mailto:info@geoknightgis.com">info@geoknightgis.com</a>. See also <a href="/geospatial/war-update/methodology.html">how the Daily War Update sources claims</a>.</li>
+</ul></div></div></section>
+
+<section class="band alt" id="sources"><div class="wrap">
+<h2>Sources</h2>
+<h3 class="vsh">Data and software</h3>
+<div class="tscroll"><table class="srctable"><thead><tr><th>Used for</th><th>Source</th><th>Licence</th></tr></thead><tbody id="data-rows"></tbody></table></div>
+<h3 class="vsh">Reporting and analysis</h3>
+<div class="tscroll"><table class="srctable"><thead><tr><th>Ref</th><th>Topic</th><th>Claim or figure</th><th>Kind</th><th>Publisher, date</th><th>Quote</th></tr></thead><tbody id="src-rows"></tbody></table></div>
+<p class="small muted">Every item was opened and its quote checked against the page on 16 December 2026. Pages that would not load (some Reuters, Guardian and ISW pages) are not cited.</p>
+</div></section>
+</main><footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+<script src="/geospatial/war-update/vendor/echarts-5.6.0/echarts.min.js" defer></script>
+<script src="/geospatial/war-update/vendor/leaflet-1.9.4/leaflet.js" defer></script>
+<script src="/geospatial/war-update/analysis/avenues-orikhiv/avenues.js?v=20261216b" defer></script>
+</body>
+</html>

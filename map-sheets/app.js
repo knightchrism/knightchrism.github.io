@@ -56,8 +56,8 @@
 
   // map
   map = L.map("ms-map", { minZoom: 3, maxBounds: [[10, -140], [60, -50]] }).setView([38.5, -96], 4);
-  L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
-    maxZoom: 15, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
+  L.tileLayer("https://basemap.nationalmap.gov/arcgis/rest/services/USGSTopo/MapServer/tile/{z}/{y}/{x}", {
+    maxZoom: 15, attribution: 'Map services and data available from U.S. Geological Survey, National Geospatial Program.'
   }).addTo(map);
   map.on("click", function (e) {
     if (busy) return;

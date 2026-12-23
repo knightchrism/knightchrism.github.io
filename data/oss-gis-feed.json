@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-10",
+  "updated": "2026-12-22",
   "categories": [
     {
       "key": "desktop",
@@ -311,7 +311,8 @@
       "description": "A DuckDB extension that adds a GEOMETRY type and spatial functions for querying spatial data in process. The repository still describes the extension as early-stage.",
       "links": [
         {"label": "Source", "url": "https://github.com/duckdb/duckdb-spatial"},
-        {"label": "Docs", "url": "https://duckdb.org/docs/stable/core_extensions/spatial/overview.html"}
+        {"label": "Docs", "url": "https://duckdb.org/docs/stable/core_extensions/spatial/overview.html"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/flood-zone-buildings-with-duckdb/"}
       ],
       "credit": {"maintainer": "DuckDB contributors", "license": "MIT"},
       "added": "2026-12-08"
@@ -325,7 +326,8 @@
       "links": [
         {"label": "Homepage", "url": "https://sedona.apache.org/"},
         {"label": "Source", "url": "https://github.com/apache/sedona"},
-        {"label": "Docs", "url": "https://sedona.apache.org/latest/"}
+        {"label": "Docs", "url": "https://sedona.apache.org/latest/"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/nearest-hospital-with-sedona/"}
       ],
       "credit": {"maintainer": "Apache Software Foundation", "license": "Apache-2.0"},
       "added": "2026-12-08"
@@ -339,7 +341,8 @@
       "links": [
         {"label": "Homepage", "url": "https://h3geo.org"},
         {"label": "Source", "url": "https://github.com/uber/h3"},
-        {"label": "Docs", "url": "https://h3geo.org/docs"}
+        {"label": "Docs", "url": "https://h3geo.org/docs"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/flood-zone-buildings-by-hex/"}
       ],
       "credit": {"maintainer": "Uber Technologies", "license": "Apache-2.0"},
       "added": "2026-12-08"
@@ -406,7 +409,8 @@
       "description": "A Python application that serves map tiles and metadata from Cloud Optimized GeoTIFFs and STAC items. It is used to publish raster data on demand instead of pre-rendering every tile.",
       "links": [
         {"label": "Homepage", "url": "https://developmentseed.org/titiler/"},
-        {"label": "Source", "url": "https://github.com/developmentseed/titiler"}
+        {"label": "Source", "url": "https://github.com/developmentseed/titiler"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/cog-tiles-with-titiler/"}
       ],
       "credit": {"maintainer": "Development Seed", "license": "MIT"},
       "added": "2026-12-08"
@@ -676,7 +680,8 @@
       "links": [
         {"label": "Homepage", "url": "https://pdal.io"},
         {"label": "Source", "url": "https://github.com/PDAL/PDAL"},
-        {"label": "Docs", "url": "https://pdal.io/en/latest/"}
+        {"label": "Docs", "url": "https://pdal.io/en/latest/"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/tree-canopy-with-pdal/"}
       ],
       "credit": {"maintainer": "Hobu, Inc.", "license": "BSD-3-Clause"},
       "added": "2026-12-08"
@@ -890,7 +895,8 @@
         {"label": "Homepage", "url": "https://overturemaps.org"},
         {"label": "Schema source", "url": "https://github.com/OvertureMaps/schema"},
         {"label": "Docs", "url": "https://docs.overturemaps.org"},
-        {"label": "Explorer", "url": "https://explore.overturemaps.org"}
+        {"label": "Explorer", "url": "https://explore.overturemaps.org"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/grocery-gaps-with-overture/"}
       ],
       "credit": {"maintainer": "Overture Maps Foundation", "license": "Mixed by theme. Several themes derived from OpenStreetMap are ODbL 1.0. Other sources include CDLA-Permissive-2.0. The attribution page lists each theme."},
       "added": "2026-12-08"

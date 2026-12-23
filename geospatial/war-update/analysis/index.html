@@ -1,0 +1,171 @@
+---
+layout: null
+permalink: /geospatial/war-update/analysis/
+title: "Analysis – Daily War Update | GeoKnight GIS"
+description: "Analyses from the Daily War Update: manpower losses and drone production for Russia and Ukraine, and a drone-era avenues-of-approach study of the Orikhiv sector, with more to come. Every number labelled by who published it and linked to its source."
+image: /geospatial/war-update/og/war-globe-og.png
+---
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.geoknightgis.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; base-uri 'self'; form-action 'self'; connect-src 'self' https://stats.geoknightgis.com">
+<meta name="theme-color" content="#0b1f3a">
+{% include head-meta.html %}
+<meta property="og:type" content="article">
+<meta name="robots" content="noindex">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<link rel="stylesheet" href="/styles.css?v=20261208cat">
+<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">
+<link rel="stylesheet" href="/geospatial/war-update/analysis/losses/losses.css?v=20261215c"><link rel="stylesheet" href="/geospatial/war-update/analysis/analysis.css?v=20261220k">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main" class="lpage"><section class="band pagehead"><div class="wrap">
+<nav class="crumb" aria-label="Breadcrumb"><a href="/geospatial/war-update/">Daily War Update</a> <span aria-hidden="true">&rsaquo;</span> <span aria-current="page">Analysis</span></nav>
+<h1>Analysis</h1>
+<p class="lead">Charts and summaries that go beyond the day&rsquo;s map: how losses, equipment and the front line change over time. Every number is labelled by who published it and links to its source. Source-transparent: claims, confirmed counts and estimates are kept apart.</p>
+</div></section>
+<section class="band alt"><div class="wrap">
+<div class="acards">
+<a class="acard live" href="losses/">
+<span class="abadge on">Available</span>
+<h2>Manpower losses</h2>
+<p>Russia&rsquo;s and Ukraine&rsquo;s personnel losses, month by month, with claims, confirmed named deaths and independent estimates kept in separate charts.</p>
+<dl class="astats">
+<div><dt>Russian named dead (Mediazona/BBC, minimum)</dt><dd id="a-mz">&ndash;</dd></div>
+<div><dt>Ukrainian named dead (UALosses, minimum)</dt><dd id="a-ul">&ndash;</dd></div>
+<div><dt>Russian casualties claimed by Ukraine&rsquo;s General Staff</dt><dd id="a-gs">&ndash;</dd></div>
+<div><dt>Ukrainian casualties claimed by Russia&rsquo;s MoD (latest week)</dt><dd id="a-mod">&ndash;</dd></div>
+</dl>
+<span class="amore">Open manpower losses &rarr;</span>
+</a>
+<a class="acard live" href="drones/">
+<span class="abadge on">Available</span>
+<h2>Drone production</h2>
+<p>How many drones Ukraine and Russia say they build, year by year: FPV, long-range strike drones and interceptors, with official claims, targets, capacity and independent estimates kept apart, plus Shahed-type launches as a proxy.</p>
+<dl class="astats">
+<div><dt>Ukrainian FPV drones assembled in 2024 (Smetanin)</dt><dd id="d-ua24">&ndash;</dd></div>
+<div><dt>Ukrainian FPV drones expected for the army in 2025 (Shmyhal)</dt><dd id="d-ua25">&ndash;</dd></div>
+<div><dt>Drones delivered to Russian troops in 2024 (Putin)</dt><dd id="d-ru24">&ndash;</dd></div>
+<div><dt>Shahed/Geran-type drones launched, latest full month (launches, not production)</dt><dd id="d-launch">&ndash;</dd></div>
+</dl>
+<span class="amore">Open drone production &rarr;</span>
+</a>
+<a class="acard live" href="avenues-orikhiv/">
+<span class="abadge on">Available</span>
+<h2>Avenues of approach: Orikhiv</h2>
+<p>Military geography of the Orikhiv&ndash;Stepnohirsk sector in the drone era: six avenues scored for open ground, line of sight and crossings, with approximate drone reach bands, weather windows, Sentinel-2 ground evidence and the 2023&ndash;2026 history.</p>
+<dl class="astats">
+<div><dt>Avenues analysed (both directions)</dt><dd id="v-n">&ndash;</dd></div>
+<div><dt>Least exposed north&rarr;south (model index)</dt><dd id="v-n2s">&ndash;</dd></div>
+<div><dt>Least exposed south&rarr;north (model index)</dt><dd id="v-s2n">&ndash;</dd></div>
+<div><dt>Drained reservoir-bed route under cover, Aug 2026 (Sentinel-2)</dt><dd id="v-bed">&ndash;</dd></div>
+</dl>
+<span class="amore">Open avenues of approach &rarr;</span>
+</a>
+<a class="acard live" href="drone-concealment/">
+<span class="abadge on">Available</span>
+<h2>Drone concealment: Orikhiv</h2>
+<p>An attempt to map drone concealment for dismounted avenues of approach in the Orikhiv sector: a dynamic fog, darkness and wind map, static cover and concealment layers for January at 05:00 Kyiv time, the former Kakhovka reservoir bed, and the data still missing for a better read.</p>
+<dl class="astats">
+<div><dt>January fog at 05:00 Kyiv (share of airport reports, yearly maximum)</dt><dd>16.5%</dd></div>
+<div><dt>Mapped vegetation on low ground: strongest concealment strips</dt><dd>5.3%</dd></div>
+<div><dt>Open ground with no fog tendency or mapped vegetation</dt><dd>48.6%</dd></div>
+<div><dt>Former reservoir bed shaded as locally low (lowest ground in the sector)</dt><dd>42.9%</dd></div>
+</dl>
+<span class="amore">Open drone concealment &rarr;</span>
+</a>
+<a class="acard live" href="air-launches/">
+<span class="abadge on">Available</span>
+<h2>Daily drone &amp; missile launches</h2>
+<p>Russian strike drones and missiles launched at Ukraine every night, as reported by Ukraine&rsquo;s Air Force, next to the Ukrainian drone interceptions Russia&rsquo;s MoD claims. Two different measures, kept apart, with every day linked to its source post.</p>
+<dl class="astats">
+<div><dt>Russian drones + missiles launched, latest night (UA Air Force)</dt><dd id="l-ua">&ndash;</dd></div>
+<div><dt>Average per night, last 7 nights (UA Air Force)</dt><dd id="l-avg">&ndash;</dd></div>
+<div><dt>Ukrainian drones Russia claims it intercepted, latest day (RU MoD)</dt><dd id="l-ru">&ndash;</dd></div>
+<div><dt>Strike drones launched at Ukraine since 1 Jan 2026 (UA Air Force)</dt><dd id="l-tot">&ndash;</dd></div>
+</dl>
+<span class="amore">Open daily launches &rarr;</span>
+</a>
+<div class="acard soon" aria-disabled="true">
+<span class="abadge">Coming soon</span>
+<h2>Equipment losses</h2>
+<p>Tanks, armoured vehicles, artillery, aircraft and drones lost by each side over time, with photo-verified counts and each side&rsquo;s claims kept separate.</p>
+</div>
+<a class="acard live" href="front-timelapse/">
+<span class="abadge on">Available</span>
+<h2>Front-line time-lapse</h2>
+<p>Day-by-day playback of our sourced front line, gray zone and settlement control, with a gained / lost overlay that shows where ground changed hands between two saved days, in km&sup2; by sector, and which settlements changed status.</p>
+<dl class="astats">
+<div><dt>Daily snapshots (evening rebuilds)</dt><dd id="t-n">&ndash;</dd></div>
+<div><dt>Latest snapshot</dt><dd id="t-latest">&ndash;</dd></div>
+<div><dt>Russian side gained, last 7 days (km&sup2;)</dt><dd id="t-ru">&ndash;</dd></div>
+<div><dt>Ukrainian side gained, last 7 days (km&sup2;)</dt><dd id="t-ua">&ndash;</dd></div>
+</dl>
+<span class="amore">Open front-line time-lapse &rarr;</span>
+</a>
+<a class="acard live" href="./kaliningrad-terrain/">
+<span class="abadges"><span class="abadge on">Available</span> <span class="ktpill">Open Source</span></span>
+<h2>Kaliningrad Terrain Analysis Brief</h2>
+<p>Open-source, source-transparent terrain analysis of Kaliningrad Oblast and its border approaches: movement corridors and choke points, natural and built obstacles, visibility and concealment, key terrain, and weather, 30-year climatology and seasonal effects, built only from openly licensed data and open-source GIS tools.</p>
+<dl class="astats">
+<div><dt>Oblast land area (km&sup2;, excl. water)</dt><dd>13,342</dd></div>
+<div><dt>Generalized mobility: GO / SLOW-GO / NO-GO (% of land)</dt><dd>59.5 / 37.9 / 2.6</dd></div>
+<div><dt>Suwa&#322;ki Gap width, oblast to Belarus (km)</dt><dd>65.4</dd></div>
+<div><dt>Daylight at 54.7°N, Dec / Jun solstice</dt><dd>7 h 14 min / 17 h 18 min</dd></div>
+</dl>
+<span class="amore">Open Kaliningrad terrain brief &rarr;</span>
+</a>
+<div class="acard soon" aria-disabled="true">
+<span class="abadge">Coming soon</span>
+<h2>Strike tempo</h2>
+<p>Monthly counts of reported missile, drone and air strikes, grouped by who reported them.</p>
+</div>
+</div>
+<p class="small muted">More analyses will be added here as they are reviewed.</p>
+</div></section>
+</main><footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+<script src="/geospatial/war-update/analysis/analysis.js?v=20261218t" defer></script>
+</body>
+</html>

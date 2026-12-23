@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>GeoKnight GIS · St. Augustine 3D Subsurface Geological Model</title>
+  <meta name="theme-color" content="#0b1f3a" />
+  <link rel="canonical" href="https://geoknightgis.com/geospatial/st-augustine-gempy-3d/" />
+  <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico?v=3" sizes="any" />
+  <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "./vendor/three/three.module.js",
+      "three/addons/": "./vendor/three/addons/"
+    }
+  }
+  </script>
+</head>
+<body>
+  <canvas id="view"></canvas>
+
+  <header id="topbar" class="glass">
+    <div class="brand">
+      <div class="logo">GK</div>
+      <div>
+        <div class="brand-name">GeoKnight GIS • GemPy 3D Subsurface</div>
+        <div class="title">St. Augustine 3D Subsurface Geological Model</div>
+      </div>
+    </div>
+    <div class="top-right">
+      <span class="badge" id="badge-grid">14 × 14 km • NAVD88 (ft)</span>
+      <span class="badge" id="badge-wells">31 FGS Boreholes</span>
+      <button class="btn" id="btn-about">Methodology &amp; Sources</button>
+    </div>
+  </header>
+
+  <aside id="left-panel" class="glass">
+    <div class="section-title">Camera Presets</div>
+    <div class="btn-grid">
+      <button class="btn active" data-preset="overview">Overview Block</button>
+      <button class="btn" data-preset="cutaway">Cross-Section Cut</button>
+      <button class="btn" data-preset="coastal">Coastal Profile</button>
+      <button class="btn" data-preset="exploded">Exploded Stack</button>
+    </div>
+
+    <div class="section-title">Cross-Section Cutaway</div>
+    <div class="control-row">
+      <div class="control-header">
+        <span>East–West Slice (W → E)</span>
+        <span class="control-val" id="val-cutx">14.0 km (100%)</span>
+      </div>
+      <input type="range" id="sl-cutx" min="15" max="100" step="1" value="100" />
+    </div>
+    <div class="control-row">
+      <div class="control-header">
+        <span>North–South Slice (N → S)</span>
+        <span class="control-val" id="val-cuty">14.0 km (100%)</span>
+      </div>
+      <input type="range" id="sl-cuty" min="15" max="100" step="1" value="100" />
+    </div>
+
+    <div class="section-title">Vertical &amp; Layer Controls</div>
+    <div class="control-row">
+      <div class="control-header">
+        <span>Vertical Exaggeration</span>
+        <span class="control-val" id="val-vexag">12×</span>
+      </div>
+      <input type="range" id="sl-vexag" min="5" max="30" step="1" value="12" />
+    </div>
+    <div class="control-row">
+      <div class="control-header">
+        <span>Exploded Stack Separation</span>
+        <span class="control-val" id="val-explode">0%</span>
+      </div>
+      <input type="range" id="sl-explode" min="0" max="100" step="1" value="0" />
+    </div>
+    <div class="control-row">
+      <div class="control-header">
+        <span>Layer Opacity</span>
+        <span class="control-val" id="val-opacity">100%</span>
+      </div>
+      <input type="range" id="sl-opacity" min="30" max="100" step="5" value="100" />
+    </div>
+
+    <div class="section-title">Top Surface Basemap</div>
+    <div class="btn-row3">
+      <button class="btn active" data-surface="aerial">Aerial</button>
+      <button class="btn" data-surface="relief">Relief</button>
+      <button class="btn" data-surface="strat">Geology</button>
+    </div>
+
+    <div class="section-title">Hydrogeologic Units (GemPy)</div>
+    <div class="layer-list" id="layer-list"></div>
+
+    <label class="check-row">
+      <input type="checkbox" id="chk-wells" checked />
+      <span>Show Real FGS Boreholes (31)</span>
+    </label>
+    <label class="check-row">
+      <input type="checkbox" id="chk-wire" checked />
+      <span>Show Horizon Contact Lines</span>
+    </label>
+  </aside>
+
+  <aside id="right-panel" class="glass">
+    <div class="section-title">Model Summary</div>
+    <div class="stat-grid">
+      <div class="stat-card">
+        <div class="stat-label">Study Block</div>
+        <div class="stat-num" id="st-area">196 km²</div>
+        <div class="stat-sub">14 × 14 km • 0 to −1,000 ft</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">GemPy Grid</div>
+        <div class="stat-num" id="st-grid">409.6k</div>
+        <div class="stat-sub">80 × 80 × 64 voxels</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Upper Floridan Top</div>
+        <div class="stat-num" id="st-ufa">−188 ft</div>
+        <div class="stat-sub">Mean NAVD88 (322 ft thick)</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-label">Fit RMSE</div>
+        <div class="stat-num" id="st-rmse">4–10 ft</div>
+        <div class="stat-sub">vs. USGS DS-926 controls</div>
+      </div>
+    </div>
+
+    <div class="section-title">Stratigraphic Column / Borehole Probe</div>
+    <div id="probe-box">
+      <div class="probe-header">
+        <div>
+          <div class="probe-title" id="probe-title">Click block or gold FGS well pin</div>
+          <div class="probe-coords" id="probe-coords">Inspects exact GemPy horizons &amp; FGS well records</div>
+        </div>
+      </div>
+      <div id="probe-body">
+        <p style="margin:6px 0 0 0;color:var(--muted);font-size:11.5px;">
+          Click anywhere on the 3D surface for a live stratigraphic column, or click any gold borehole pin (e.g., <strong>W-236 Ponce de Leon Hotel</strong> or <strong>W-19458 Anastasia</strong>) to inspect its real Florida Geological Survey record.
+        </p>
+      </div>
+    </div>
+
+    <div class="section-title">Notable FGS Boreholes</div>
+    <div class="btn-grid" id="quick-wells"></div>
+  </aside>
+
+
+  <a class="gk-home" href="https://geoknightgis.com/" title="Home" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M3 11.5 12 4l9 7.5M5.5 10v10h4.5v-5.5h4V20h4.5V10" fill="none" stroke="#c9a227" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></svg></a>
+
+  <button id="mobile-toggle" class="btn" type="button" aria-expanded="false" aria-controls="left-panel">Show controls</button>
+
+  <div id="compass" class="glass">
+    <span><b>N</b> ↑ Back</span>
+    <span><b>E</b> → Atlantic</span>
+    <span><b>Depth</b> 0 to −1,000 ft NAVD88</span>
+  </div>
+
+  <div id="bottom-hint" class="glass">
+    <strong>Drag</strong> to orbit • <strong>Right-drag</strong> to pan • <strong>Scroll</strong> to zoom • <strong>Click</strong> terrain or gold well pin to probe
+  </div>
+
+  <div id="modal-backdrop">
+    <div id="modal" class="glass">
+      <div style="display:flex;justify-content:space-between;align-items:center;">
+        <h2>Methodology, Data Sources &amp; Caveats</h2>
+        <button class="btn gold" id="btn-close-modal">Close</button>
+      </div>
+      <div id="modal-content"></div>
+    </div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+  <script>
+  (function(){
+    var b=document.getElementById('mobile-toggle');
+    b.addEventListener('click',function(){
+      var hidden=!document.body.classList.toggle('m-show');
+      b.textContent=hidden?'Show controls':'Hide controls';
+      b.setAttribute('aria-expanded', hidden?'false':'true');
+    });
+  })();
+  </script>
+</body>
+</html>

@@ -15,7 +15,7 @@ Quoted before work begins. GeoKnight GIS keeps its code; the client receives the
 | Service | Quote |
 |---|---|
 | Custom maps & dashboards | By project |
-| Data preparation & automation | By project. Integrations with existing systems are quoted with this work. |
+| Data preparation & automation | By project. |
 | Managed hosting & maintenance | Custom quote, based on scope |
 
 ## Work samples
@@ -40,6 +40,12 @@ The home hero is the 3D night globe restored from the live site (MapLibre GL 5.2
 
 ## Change log
 
+- 2026-12-22: Blog post, Jacksonville elevation tiles from a Cloud-Optimized GeoTIFF with rio-cogeo and TiTiler. AI-assisted; no secrets.
+- 2026-12-21: Blog post, grocery access across Duval County with Overture Maps Places and DuckDB. AI-assisted; no secrets.
+- 2026-12-18: Blog post, tree canopy over Avondale and Riverside in Jacksonville from USGS lidar with PDAL. AI-assisted; no secrets.
+- 2026-12-17: Blog post, straight-line distance from each Duval tract to the nearest hospital, with Apache Sedona. AI-assisted; no secrets.
+- 2026-12-16: Blog post, which Jacksonville hexes have the most buildings in flood zones, with H3. AI-assisted; no secrets.
+- 2026-12-16: Blog post, which Duval County buildings sit in a FEMA flood zone, with DuckDB spatial. AI-assisted; no secrets.
 - 2026-12-10: Rewrote the opening of the TorchGeo NAIP roads post so it says why a GIS reader would run it. AI-assisted; no secrets.
 - 2026-12-10: Blog post, Mark roads on a NAIP tile with TorchGeo (Arlington Hills, Jacksonville). AI-assisted; no secrets.
 - 2026-12-09: Blog post, Host a vector map with no server (PMTiles, Florida counties). AI-assisted; no secrets.

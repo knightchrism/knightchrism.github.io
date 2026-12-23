@@ -1,9 +1,234 @@
 {
- "as_of": "2026-12-09",
- "newest_allowed": "2026-12-06",
+ "as_of": "2026-12-22",
+ "newest_allowed": "2026-12-19",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
+  {
+   "id": "n-sloboz",
+   "name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
+   "file": "orbat_n-sloboz.json",
+   "sector_ids": [
+    "ru-sever",
+    "ua-n-sloboz"
+   ],
+   "ua_direction": "ua-n-sloboz",
+   "units": {
+    "ru": 3,
+    "ua": 4
+   },
+   "sightings": 10,
+   "held": {},
+   "sightings_by_side": {
+    "ru": 6,
+    "ua": 4
+   },
+   "by_family": {
+    "ru": {
+     "ru_official": 6
+    },
+    "ua": {
+     "ru_milblogger": 1,
+     "ua_official": 3
+    }
+   },
+   "newest_shown": "2026-12-19"
+  },
+  {
+   "id": "s-sloboz",
+   "name": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
+   "file": "orbat_s-sloboz.json",
+   "sector_ids": [
+    "ru-sever",
+    "ua-s-sloboz"
+   ],
+   "ua_direction": "ua-s-sloboz",
+   "units": {
+    "ru": 4,
+    "ua": 2
+   },
+   "sightings": 10,
+   "held": {
+    "ua": 1
+   },
+   "sightings_by_side": {
+    "ru": 5,
+    "ua": 5
+   },
+   "by_family": {
+    "ru": {
+     "ru_official": 4,
+     "ua_milblogger_osint": 1
+    },
+    "ua": {
+     "ua_official": 5
+    }
+   },
+   "newest_shown": "2026-12-18"
+  },
+  {
+   "id": "kupiansk",
+   "name": "Kupiansk direction (Oskil, Borova)",
+   "file": "orbat_kupiansk.json",
+   "sector_ids": [
+    "ru-sever",
+    "ru-zapad",
+    "ua-kupiansk"
+   ],
+   "ua_direction": "ua-kupiansk",
+   "units": {
+    "ru": 15,
+    "ua": 3
+   },
+   "sightings": 18,
+   "held": {},
+   "sightings_by_side": {
+    "ru": 14,
+    "ua": 4
+   },
+   "by_family": {
+    "ru": {
+     "ru_official": 1,
+     "ua_milblogger_osint": 13
+    },
+    "ua": {
+     "ua_milblogger_osint": 1,
+     "ua_official": 3
+    }
+   },
+   "newest_shown": "2026-12-13"
+  },
+  {
+   "id": "lyman",
+   "name": "Lyman direction",
+   "file": "orbat_lyman.json",
+   "sector_ids": [
+    "ru-zapad",
+    "ua-lyman"
+   ],
+   "ua_direction": "ua-lyman",
+   "units": {
+    "ru": 2,
+    "ua": 3
+   },
+   "sightings": 8,
+   "held": {},
+   "sightings_by_side": {
+    "ru": 4,
+    "ua": 4
+   },
+   "by_family": {
+    "ru": {
+     "ru_official": 4
+    },
+    "ua": {
+     "ua_milblogger_osint": 1,
+     "ua_official": 3
+    }
+   },
+   "newest_shown": "2026-12-17"
+  },
+  {
+   "id": "sloviansk",
+   "name": "Sloviansk direction (Siversk)",
+   "file": "orbat_sloviansk.json",
+   "sector_ids": [
+    "ru-yug",
+    "ru-zapad",
+    "ua-lyman",
+    "ua-sloviansk"
+   ],
+   "ua_direction": "ua-sloviansk",
+   "units": {
+    "ru": 8,
+    "ua": 2
+   },
+   "sightings": 23,
+   "held": {},
+   "sightings_by_side": {
+    "ru": 21,
+    "ua": 2
+   },
+   "by_family": {
+    "ru": {
+     "ru_milblogger": 15,
+     "ua_milblogger_osint": 6
+    },
+    "ua": {
+     "ru_official": 1,
+     "ua_official": 1
+    }
+   },
+   "newest_shown": "2026-12-06"
+  },
+  {
+   "id": "kramatorsk",
+   "name": "Kramatorsk direction (Chasiv Yar)",
+   "file": "orbat_kramatorsk.json",
+   "sector_ids": [
+    "ru-yug",
+    "ua-kostiantynivka",
+    "ua-kramatorsk"
+   ],
+   "ua_direction": "ua-kramatorsk",
+   "units": {
+    "ru": 13,
+    "ua": 1
+   },
+   "sightings": 13,
+   "held": {
+    "ua": 2,
+    "ru": 5
+   },
+   "sightings_by_side": {
+    "ru": 12,
+    "ua": 1
+   },
+   "by_family": {
+    "ru": {
+     "ru_milblogger": 2,
+     "ru_official": 4,
+     "ua_milblogger_osint": 6
+    },
+    "ua": {
+     "ua_milblogger_osint": 1
+    }
+   },
+   "newest_shown": "2026-12-17"
+  },
+  {
+   "id": "kostiantynivka",
+   "name": "Kostiantynivka direction (Toretsk)",
+   "file": "orbat_kostiantynivka.json",
+   "sector_ids": [
+    "ru-yug",
+    "ua-kostiantynivka",
+    "ua-pokrovsk"
+   ],
+   "ua_direction": "ua-kostiantynivka",
+   "units": {
+    "ru": 9,
+    "ua": 4
+   },
+   "sightings": 13,
+   "held": {},
+   "sightings_by_side": {
+    "ru": 7,
+    "ua": 6
+   },
+   "by_family": {
+    "ru": {
+     "ru_milblogger": 3,
+     "ru_official": 2,
+     "ua_milblogger_osint": 2
+    },
+    "ua": {
+     "ua_milblogger_osint": 4,
+     "ua_official": 2
+    }
+   },
+   "newest_shown": "2026-12-17"
+  },
   {
    "id": "pokrovsk",
    "name": "Pokrovsk direction (incl. Dobropillia)",
@@ -14,15 +239,65 @@
    ],
    "ua_direction": "ua-pokrovsk",
    "units": {
-    "ru": 29,
-    "ua": 6
+    "ru": 33,
+    "ua": 11
    },
-   "sightings": 30,
+   "sightings": 48,
    "held": {
-    "ru": 1,
-    "ua": 2
+    "ru": 1
    },
-   "newest_shown": "2026-12-04"
+   "sightings_by_side": {
+    "ru": 34,
+    "ua": 14
+   },
+   "by_family": {
+    "ru": {
+     "independent": 1,
+     "ru_official": 11,
+     "ua_milblogger_osint": 22
+    },
+    "ua": {
+     "ua_milblogger_osint": 2,
+     "ua_official": 12
+    }
+   },
+   "newest_shown": "2026-12-19"
+  },
+  {
+   "id": "oleksandrivka",
+   "name": "Oleksandrivka direction (Velyka Novosilka)",
+   "file": "orbat_oleksandrivka.json",
+   "sector_ids": [
+    "ru-tsentr",
+    "ru-vostok",
+    "ua-oleksandrivka"
+   ],
+   "ua_direction": "ua-oleksandrivka",
+   "units": {
+    "ru": 28,
+    "ua": 13
+   },
+   "sightings": 43,
+   "held": {
+    "ua": 1,
+    "ru": 1
+   },
+   "sightings_by_side": {
+    "ru": 29,
+    "ua": 14
+   },
+   "by_family": {
+    "ru": {
+     "ru_official": 18,
+     "ua_milblogger_osint": 11
+    },
+    "ua": {
+     "ru_official": 1,
+     "ua_milblogger_osint": 3,
+     "ua_official": 10
+    }
+   },
+   "newest_shown": "2026-12-18"
   },
   {
    "id": "huliaipole",
@@ -35,17 +310,145 @@
    "ua_direction": "ua-huliaipole",
    "units": {
     "ru": 26,
-    "ua": 10
+    "ua": 11
    },
-   "sightings": 37,
+   "sightings": 45,
    "held": {
+    "ua": 1
+   },
+   "sightings_by_side": {
+    "ru": 26,
+    "ua": 19
+   },
+   "by_family": {
+    "ru": {
+     "ru_official": 7,
+     "ua_milblogger_osint": 19
+    },
+    "ua": {
+     "ru_milblogger": 1,
+     "ru_official": 1,
+     "ua_milblogger_osint": 4,
+     "ua_official": 13
+    }
+   },
+   "newest_shown": "2026-12-18"
+  },
+  {
+   "id": "orikhiv",
+   "name": "Orikhiv direction (Zaporizhzhia)",
+   "file": "orbat_orikhiv.json",
+   "sector_ids": [
+    "ru-dnepr",
+    "ua-orikhiv"
+   ],
+   "ua_direction": "ua-orikhiv",
+   "units": {
+    "ru": 17,
+    "ua": 5
+   },
+   "sightings": 19,
+   "held": {
+    "ua": 1
+   },
+   "sightings_by_side": {
+    "ru": 14,
+    "ua": 5
+   },
+   "by_family": {
+    "ru": {
+     "ru_milblogger": 2,
+     "ru_official": 8,
+     "ua_milblogger_osint": 3,
+     "ua_official": 1
+    },
+    "ua": {
+     "ru_official": 1,
+     "ua_official": 4
+    }
+   },
+   "newest_shown": "2026-12-18"
+  },
+  {
+   "id": "prydniprovske",
+   "name": "Prydniprovske direction (Dnipro river, Kherson)",
+   "file": "orbat_prydniprovske.json",
+   "sector_ids": [
+    "ru-dnepr",
+    "ua-prydniprovske"
+   ],
+   "ua_direction": "ua-prydniprovske",
+   "units": {
+    "ru": 2,
     "ua": 2
    },
-   "newest_shown": "2026-12-06"
+   "sightings": 4,
+   "held": {},
+   "sightings_by_side": {
+    "ru": 2,
+    "ua": 2
+   },
+   "by_family": {
+    "ru": {
+     "ru_milblogger": 2
+    },
+    "ua": {
+     "ua_official": 2
+    }
+   },
+   "newest_shown": "2026-12-07"
   }
  ],
- "coming": "More sectors coming: the pilot covers two Ukrainian General Staff directions.",
+ "coming": null,
+ "grid": {
+  "lat_step": 0.05,
+  "lon_step": 0.075
+ },
  "method": "methodology.html#orbat",
- "sources_total": 12,
- "outside_pilot": 2
+ "sources_total": 167,
+ "placement": {
+  "band_km": 40.0,
+  "gap_km": 2.5,
+  "depth_km": {
+   "regiment": [
+    3.0,
+    16.0
+   ],
+   "brigade": [
+    3.0,
+    16.0
+   ],
+   "division": [
+    14.0,
+    26.0
+   ],
+   "corps": [
+    22.0,
+    33.0
+   ],
+   "army": [
+    30.0,
+    38.0
+   ],
+   "group": [
+    36.0,
+    39.5
+   ]
+  },
+  "box_km": [
+   9.0,
+   5.0
+  ],
+  "units": 160,
+  "displaced": 122,
+  "max_shift_km": 45.1,
+  "crowded": [],
+  "tight": []
+ },
+ "outside_sectors": 0,
+ "unlocated_rows": 86,
+ "map": {
+  "file": "orbat_map.json",
+  "symbols": 160
+ }
 }

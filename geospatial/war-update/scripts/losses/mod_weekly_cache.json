@@ -1,0 +1,352 @@
+{
+ "2026-01-02": {
+  "start": "2025-12-27",
+  "end": "2026-01-02",
+  "value": null,
+  "url": null,
+  "status": 404
+ },
+ "2026-01-09": {
+  "start": "2026-01-03",
+  "end": "2026-01-09",
+  "value": null,
+  "url": null,
+  "status": 404
+ },
+ "2026-01-16": {
+  "start": "2026-01-10",
+  "end": "2026-01-16",
+  "value": null,
+  "url": null,
+  "status": 404
+ },
+ "2026-01-23": {
+  "start": "2026-01-17",
+  "end": "2026-01-23",
+  "value": 8810,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-17-po-23-yanvarya-2026-goda",
+  "status": 200
+ },
+ "2026-01-30": {
+  "start": "2026-01-24",
+  "end": "2026-01-30",
+  "value": 8580,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-24-po-30-yanvarya-2026-goda",
+  "status": 200
+ },
+ "2026-02-06": {
+  "start": "2026-01-31",
+  "end": "2026-02-06",
+  "value": null,
+  "url": null,
+  "status": 200
+ },
+ "2026-02-13": {
+  "start": "2026-02-07",
+  "end": "2026-02-13",
+  "value": 8485,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-7-po-13-fevralya-2026-goda",
+  "status": 200
+ },
+ "2026-02-20": {
+  "start": "2026-02-14",
+  "end": "2026-02-20",
+  "value": 8305,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-14-po-20-fevralya-2026-goda",
+  "status": 200
+ },
+ "2026-02-27": {
+  "start": "2026-02-21",
+  "end": "2026-02-27",
+  "value": null,
+  "url": null,
+  "status": 200
+ },
+ "2026-03-06": {
+  "start": "2026-02-28",
+  "end": "2026-03-06",
+  "value": 8800,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-28-fevralya-po-6-marta-2026-goda",
+  "status": 200
+ },
+ "2026-03-13": {
+  "start": "2026-03-07",
+  "end": "2026-03-13",
+  "value": 9145,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-7-po-13-marta-2026-goda",
+  "status": 200
+ },
+ "2026-03-20": {
+  "start": "2026-03-14",
+  "end": "2026-03-20",
+  "value": 8440,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-14-po-20-marta-2026-goda",
+  "status": 200
+ },
+ "2026-03-27": {
+  "start": "2026-03-21",
+  "end": "2026-03-27",
+  "value": 8880,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-21-po-27-marta-2026-goda",
+  "status": 200
+ },
+ "2026-04-03": {
+  "start": "2026-03-28",
+  "end": "2026-04-03",
+  "value": 8840,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-28-marta-po-3-aprelya-2026-goda",
+  "status": 200
+ },
+ "2026-04-10": {
+  "start": "2026-04-04",
+  "end": "2026-04-10",
+  "value": 7260,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-4-po-10-aprelya-2026-goda",
+  "status": 200
+ },
+ "2026-04-17": {
+  "start": "2026-04-11",
+  "end": "2026-04-17",
+  "value": 7260,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-11-po-17-aprelya-2026-goda",
+  "status": 200
+ },
+ "2026-04-24": {
+  "start": "2026-04-18",
+  "end": "2026-04-24",
+  "value": 8225,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-18-po-24-aprelya-2026-goda",
+  "status": 200
+ },
+ "2026-05-01": {
+  "start": "2026-04-25",
+  "end": "2026-05-01",
+  "value": null,
+  "url": null,
+  "status": 404
+ },
+ "2026-05-08": {
+  "start": "2026-05-02",
+  "end": "2026-05-08",
+  "value": null,
+  "url": null,
+  "status": 200
+ },
+ "2026-05-15": {
+  "start": "2026-05-09",
+  "end": "2026-05-15",
+  "value": 6785,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-9-po-15-maya-2026-goda",
+  "status": 200
+ },
+ "2026-05-22": {
+  "start": "2026-05-16",
+  "end": "2026-05-22",
+  "value": 7830,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-16-po-22-maya-2026-goda",
+  "status": 200
+ },
+ "2026-05-29": {
+  "start": "2026-05-23",
+  "end": "2026-05-29",
+  "value": 8130,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-23-po-29-maya-2026-goda",
+  "status": 200
+ },
+ "2026-06-05": {
+  "start": "2026-05-30",
+  "end": "2026-06-05",
+  "value": null,
+  "url": null,
+  "status": 200
+ },
+ "2026-06-12": {
+  "start": "2026-06-06",
+  "end": "2026-06-12",
+  "value": null,
+  "url": null,
+  "status": 404
+ },
+ "2026-06-19": {
+  "start": "2026-06-13",
+  "end": "2026-06-19",
+  "value": 9525,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-13-po-19-iyunya-2026-goda",
+  "status": 200
+ },
+ "2026-06-26": {
+  "start": "2026-06-20",
+  "end": "2026-06-26",
+  "value": 10075,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-20-po-26-iyunya-2026-goda",
+  "status": 200
+ },
+ "2026-07-03": {
+  "start": "2026-06-27",
+  "end": "2026-07-03",
+  "value": 10105,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-27-iyunya-po-3-iyulya-2026-goda",
+  "status": 200
+ },
+ "2026-07-10": {
+  "start": "2026-07-04",
+  "end": "2026-07-10",
+  "value": 9940,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-4-po-10-iyulya-2026-goda",
+  "status": 200
+ },
+ "2026-07-17": {
+  "start": "2026-07-11",
+  "end": "2026-07-17",
+  "value": 10155,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-11-po-17-iyulya-2026-goda",
+  "status": 200
+ },
+ "2026-07-24": {
+  "start": "2026-07-18",
+  "end": "2026-07-24",
+  "value": 10165,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-18-po-24-iyulya-2026-goda",
+  "status": 200
+ },
+ "2026-07-31": {
+  "start": "2026-07-25",
+  "end": "2026-07-31",
+  "value": 9635,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-25-po-31-iyulya-2026-goda",
+  "status": 200
+ },
+ "2026-08-07": {
+  "start": "2026-08-01",
+  "end": "2026-08-07",
+  "value": 9600,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-1-po-7-avgusta-2026-goda",
+  "status": 200
+ },
+ "2026-08-14": {
+  "start": "2026-08-08",
+  "end": "2026-08-14",
+  "value": 9585,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-8-po-14-avgusta-2026-goda",
+  "status": 200
+ },
+ "2026-08-21": {
+  "start": "2026-08-15",
+  "end": "2026-08-21",
+  "value": 9850,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-15-po-21-avgusta-2026-goda",
+  "status": 200
+ },
+ "2026-08-28": {
+  "start": "2026-08-22",
+  "end": "2026-08-28",
+  "value": 9610,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-22-po-28-avgusta-2026-goda",
+  "status": 200
+ },
+ "2026-09-04": {
+  "start": "2026-08-29",
+  "end": "2026-09-04",
+  "value": 9685,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-29-avgusta-po-4-sentyabrya-2026-goda",
+  "status": 200
+ },
+ "2026-09-11": {
+  "start": "2026-09-05",
+  "end": "2026-09-11",
+  "value": 9480,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-5-po-11-sentyabrya-2026-goda",
+  "status": 200
+ },
+ "2026-09-18": {
+  "start": "2026-09-12",
+  "end": "2026-09-18",
+  "value": 9325,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-12-po-18-sentyabrya-2026-goda",
+  "status": 200
+ },
+ "2026-09-25": {
+  "start": "2026-09-19",
+  "end": "2026-09-25",
+  "value": 9440,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-19-po-25-sentyabrya-2026-goda",
+  "status": 200
+ },
+ "2026-10-02": {
+  "start": "2026-09-26",
+  "end": "2026-10-02",
+  "value": 9955,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-26-sentyabrya-po-2-oktyabrya-2026-goda",
+  "status": 200
+ },
+ "2026-10-09": {
+  "start": "2026-10-03",
+  "end": "2026-10-09",
+  "value": null,
+  "url": null,
+  "status": 200
+ },
+ "2026-10-16": {
+  "start": "2026-10-10",
+  "end": "2026-10-16",
+  "value": 9055,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-10-po-16-oktyabrya-2026-goda",
+  "status": 200
+ },
+ "2026-10-23": {
+  "start": "2026-10-17",
+  "end": "2026-10-23",
+  "value": 8340,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-17-po-23-oktyabrya-2026-goda",
+  "status": 200
+ },
+ "2026-10-30": {
+  "start": "2026-10-24",
+  "end": "2026-10-30",
+  "value": 8310,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-24-po-30-oktyabrya-2026-goda",
+  "status": 200
+ },
+ "2026-11-06": {
+  "start": "2026-10-31",
+  "end": "2026-11-06",
+  "value": 7920,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-31-oktyabrya-po-6-noyabrya-2026-goda",
+  "status": 200
+ },
+ "2026-11-13": {
+  "start": "2026-11-07",
+  "end": "2026-11-13",
+  "value": null,
+  "url": null,
+  "status": 404
+ },
+ "2026-11-20": {
+  "start": "2026-11-14",
+  "end": "2026-11-20",
+  "value": 7675,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-14-po-20-noyabrya-2026-goda",
+  "status": 200
+ },
+ "2026-11-27": {
+  "start": "2026-11-21",
+  "end": "2026-11-27",
+  "value": 7715,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-21-po-27-noyabrya-2026-goda",
+  "status": 200
+ },
+ "2026-12-04": {
+  "start": "2026-11-28",
+  "end": "2026-12-04",
+  "value": 7895,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-28-noyabrya-po-4-dekabrya-2026-goda",
+  "status": 200
+ },
+ "2026-12-11": {
+  "start": "2026-12-05",
+  "end": "2026-12-11",
+  "value": 7565,
+  "url": "https://aif.ru/politics/world/poteri-vsu-za-nedelyu-s-5-po-11-dekabrya-2026-goda",
+  "status": 200
+ }
+}

@@ -1,0 +1,1142 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T18:05:00-05:00",
+ "briefs": {
+  "ukraine": {
+   "headline": "Ukraine strikes Seshcha airfield and reports Dobropillia cleared as Russia claims Lviv substation and Chornomorsk ship hits",
+   "text": [
+    "Overnight on December 17–18, Russia launched 192 attack drones (including 131 jet-powered Shahed-type UAVs); Ukraine's Air Force reported downing or suppressing 153 by 07:30, with impacts at 19 locations and five civilians killed and at least 46 injured nationwide over the prior 24 hours. In the afternoon, Ukraine's General Staff reported striking Russia's Seshcha military airfield in Bryansk Oblast (home to Il-76/An-124 transport aviation and drone infrastructure) as well as Russian troop concentrations near Verkhnokamianka and Troitske in occupied Luhansk Oblast.",
+    "On the ground, Ukrainian National Guard Commander Oleksandr Pivnenko told journalists that Ukrainian forces cleared Dobropillia in Donetsk Oblast of Russian troops after months of small-group infiltration. By 22:00, Ukraine's General Staff logged 100 combat engagements nationwide, led by Kostiantynivka (11 clashes), Pokrovsk (7), Huliaipole (6), and South Slobozhanskyi (5), while Ukrainian OSINT monitor DeepState stated in a text update that Russian forces advanced near Maiske north of Chasiv Yar.",
+    "Russian side: In addition to overnight strike claims in Lutsk, Mykolaiv, Zaporizhzhia, and Pavlohrad and 344 Ukrainian UAVs claimed intercepted across the day (341 overnight plus 3 daytime), Russia's Defense Ministry claimed afternoon UAV strikes hit a 110 kV substation in Sheptytskyi (Lviv Oblast) and two dry cargo ships in the port of Chornomorsk. Chief of the General Staff Valery Gerasimov told foreign attachés Russian forces hold the strategic initiative and claimed a 30-km-deep security belt in northeastern Kharkiv Oblast, while milblogger Two Majors posted video claiming a jet-powered Geran strike in Nerubaiske, Odesa Oblast."
+   ],
+   "sources": [
+    {
+     "name": "Ukrainian Air Force (Telegram), Dec 18 2026",
+     "url": "https://t.me/kpszsu/105874"
+    },
+    {
+     "name": "Kyiv Independent, Dec 18 2026",
+     "url": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/"
+    },
+    {
+     "name": "Ukrinform (General Staff 08:00), Dec 18 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4196579-war-update-113-clashes-on-front-lines-over-past-day-pokrovsk-sector-hottest.html"
+    },
+    {
+     "name": "ISW / Critical Threats, Dec 17 2026",
+     "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-17-2026"
+    },
+    {
+     "name": "AP News (Kerch Bridge), Dec 18 2026",
+     "url": "https://apnews.com/article/russia-ukraine-war-crimea-kerch-bridge-67b475736dba82ecbfade32f78d77e52"
+    },
+    {
+     "name": "Russian MoD (Telegram), Dec 18 2026",
+     "url": "https://t.me/mod_russia_en/31228"
+    },
+    {
+     "name": "Rybar (Telegram), Dec 18 2026",
+     "url": "https://t.me/rybar/85424"
+    },
+    {
+     "name": "Ukrainian General Staff (Seshcha/22:00), Dec 18 2026",
+     "url": "https://t.me/GeneralStaffZSU/43229"
+    },
+    {
+     "name": "Kyiv Independent (Dobropillia), Dec 18 2026",
+     "url": "https://kyivindependent.com/ukraine-war-latest-dobropillia-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukraine-says/"
+    },
+    {
+     "name": "Russian MoD (Sheptytskyi/Chornomorsk), Dec 18 2026",
+     "url": "https://t.me/mod_russia_en/31262"
+    },
+    {
+     "name": "DeepStateUA (text update), Dec 18 2026",
+     "url": "https://t.me/DeepStateUA/24270"
+    }
+   ]
+  },
+  "middle_east": {
+   "headline": "Hormuz traffic plunges 80% amid record tanker hits; Houthis strike Jazan power plant and UN backs UNIFIL withdrawal",
+   "text": [
+    "Maritime hostilities around the Strait of Hormuz deepened on December 18: Al Jazeera and The New Arab reported at least eight oil tankers struck in a record single-day toll, and UKMTO said shipping traffic through Hormuz fell 80% below pre-war levels over the past week. In southern Saudi Arabia, Yemen's Houthi movement claimed strikes on Saudi energy facilities, and Saudi Arabia's Energy Ministry confirmed an attack on a Jazan power plant caused a small fire with no injuries and limited disruption.",
+    "In Israel and the Levant, Prime Minister Gadi Eisenkot vowed to maintain Israel's presence in Gaza and reportedly weighed a four-month disarmament deadline for Hamas; Palestinian sources reported two teenagers killed in a Gaza strike, while the IDF said it struck suspects who crossed the ceasefire line. At the United Nations, the Security Council backed a resolution setting out a phased withdrawal of UNIFIL peacekeepers from southern Lebanon next year.",
+    "Other voices: Iran's IRGC Navy and Army claimed via IRNA and Tasnim that violating oil tankers caught fire after striking naval mines in the Strait of Hormuz as part of a 'new phase' of maritime control, while Yemeni Houthis claimed wider strikes against Saudi energy infrastructure."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera liveblog, Dec 18 2026",
+     "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll"
+    },
+    {
+     "name": "The New Arab, Dec 18 2026",
+     "url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz"
+    },
+    {
+     "name": "IRNA (IRGC Navy), Dec 18 2026",
+     "url": "https://www2.irna.ir/en/news/86352964/"
+    },
+    {
+     "name": "The Times of Israel, Dec 18 2026",
+     "url": "https://www.timesofisrael.com/liveblog_entry/defense-ministry-conducts-pre-planned-rocket-propulsion-system-test-in-central-israel/"
+    },
+    {
+     "name": "India Today (CENTCOM talks), Dec 18 2026",
+     "url": "https://www.indiatoday.in/world/story/israel-us-military-coordination-iran-lebanon-gaza-plan-eisenkot-trump-talks-3063708-2026-12-18"
+    },
+    {
+     "name": "The Times of Israel liveblog, Dec 18 2026",
+     "url": "https://www.timesofisrael.com/liveblog-december-18-2026/"
+    },
+    {
+     "name": "The New Arab (UNIFIL/UKMTO), Dec 18 2026",
+     "url": "https://www.newarab.com/news/un-backs-unifil-lebanon-withdrawal-iran-steps-tanker-attacks"
+    }
+   ]
+  },
+  "europe": {
+   "headline": "Sweden pledges $68M for Ukraine, Europe accelerates 'Freyja' air-defense shield, and EU adopts 22nd Russia sanctions package",
+   "text": [
+    "Alongside the EU's adoption of its 22nd Russia sanctions package (163 new listings and a 36-month extension through 2029) and NATO Secretary General Mark Rutte's statement that allies have nearly reached their $75 billion (€70 billion) 2026 aid target for Ukraine, Sweden announced an additional $68 million (715 million SEK) package on December 18—primarily for Gripen C/D ammunition via the Czech initiative and NATO's NSATU Trust Fund.",
+    "In European defense industry and security, the Associated Press reported that Ukraine and European allies are speed-building 'Freyja,' a modular anti-ballistic missile alternative to U.S.-made Patriots. Germany's Bundesrat approved expanded counter-sabotage and cyber powers for the BND and BfV as the Bundeswehr ordered over €1 billion in 155mm shells from Rheinmetall, while Polish energy group Orlen dealt with a major cyberattack and Russia's leadership announced new barracks towns and strategic missile rearmament."
+   ],
+   "sources": [
+    {
+     "name": "Council of the EU, Dec 17 2026",
+     "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/"
+    },
+    {
+     "name": "The New Voice of Ukraine, Dec 18 2026",
+     "url": "https://english.nv.ua/nation/nato-nears-2026-ukraine-military-aid-target-rutte-says-50669157.html"
+    },
+    {
+     "name": "TVP World (Orlen cyberattack), Dec 17 2026",
+     "url": "https://tvpworld.com/97088461/polish-energy-giant-orlen-hit-by-major-cyberattack"
+    },
+    {
+     "name": "The Guardian, Dec 18 2026",
+     "url": "https://www.theguardian.com/world/2026/dec/18/ukraine-war-briefing-russia-ai-battlefield-new-submarines-bombers"
+    },
+    {
+     "name": "Baltic Monitor, Dec 18 2026",
+     "url": "https://baltic-monitor.com/en/issues/2026-12-18/"
+    },
+    {
+     "name": "Kyiv Independent (Sweden aid), Dec 18 2026",
+     "url": "https://kyivindependent.com/sweden-pledges-additional-68-million-in-military-aid-to-ukraine/"
+    },
+    {
+     "name": "Associated Press (Freyja), Dec 18 2026",
+     "url": "https://apnews.com/article/france-ukraine-russia-missiles-patriots-technology-d87a393e58ba82c6035168ad49519d41"
+    }
+   ]
+  }
+ },
+ "events": [
+  {
+   "id": "2026-12-18-ukr-01",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "location_precision": "country",
+   "place": "Ukraine nationwide (marker at Kyiv)",
+   "summary": "Ukraine's Air Force reported that Russia launched 192 attack drones overnight on Dec 17–18 (from 18:00), including 131 jet-powered Shahed-type UAVs, Gerbera, and Parodiya decoys from Primorsko-Akhtarsk, Oryol, Millerovo, and Chauda and Hvardiiske in Crimea. As of 07:30, air defenses had downed or suppressed 153 drones (99 jet-powered), with hits recorded at 19 locations and falling debris at nine.",
+   "claimed_by": [
+    "Ukrainian Air Force (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian Air Force (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/kpszsu/105874",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-18-ukr-02",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8388,
+   "lon": 35.1396,
+   "location_precision": "region",
+   "place": "Zaporizhzhia Oblast (24-hour strike & casualty report)",
+   "summary": "Ukrainian regional authorities reported via the Kyiv Independent that Russian strikes killed five civilians and injured at least 46 across Ukraine over the past 24 hours, including 20 wounded (two children and five rescue workers hit in a Dec 17 double-tap strike) in Zaporizhzhia Oblast, where 57 settlements came under 801 attacks. Fatalities were also reported in Donetsk, Dnipropetrovsk, Kharkiv, and Sumy oblasts. Russia's MoD separately claimed strikes on railway locomotives in Zaporizhzhia.",
+   "claimed_by": [
+    "Ukrainian regional authorities (via Kyiv Independent)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Kyiv Independent, Dec 18 2026",
+   "source_url": "https://kyivindependent.com/russian-attacks-kill-5-injure-at-least-46-across-ukraine-over-past-day-as-zaporizhzhia-oblast-reports-20-wounded-including-children/",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-18-ukr-07"
+   ],
+   "elev_m": 62
+  },
+  {
+   "id": "2026-12-18-ukr-03",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.282,
+   "lon": 37.1758,
+   "location_precision": "town",
+   "place": "Pokrovsk sector, Donetsk Oblast",
+   "summary": "Ukraine's General Staff reported at 08:00 on Dec 18 that 113 combat engagements occurred along the front line over the past 24 hours alongside 196 Russian guided aerial bombs, 7,499 kamikaze drones, and 1,704 shellings. Pokrovsk was the hottest sector, with Ukrainian forces reporting 16 repelled Russian attacks near Vilne and Chernihivka and toward Kucheriv Yar, Hannivka, Dobropillia, Myrne, and Serhiivka, plus six attacks repelled in the Kostiantynivka sector.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform (General Staff 08:00), Dec 18 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4196579-war-update-113-clashes-on-front-lines-over-past-day-pokrovsk-sector-hottest.html",
+   "confidence": "medium",
+   "terrain_note": "Pokrovsk anchors road and rail logistics across western Donetsk Oblast toward Dnipropetrovsk Oblast.",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 196
+  },
+  {
+   "id": "2026-12-18-ukr-04",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.0315,
+   "lon": 36.898,
+   "location_precision": "town",
+   "place": "Dachne, southeast of Novopavlivka",
+   "summary": "In its Dec 17 evening assessment, ISW assessed that Russian forces recently advanced in Dachne southeast of Novopavlivka, citing Dec 16 geolocated footage of Ukrainian strikes on a Russian motorized assault north of the settlement. ISW also assessed recent Ukrainian advances in northern Kharkiv Oblast and said Russian Defense Minister Belousov's MoD board claim of 8,352 sq km seized in 2026 was roughly 74 times greater than ISW's assessed gains.",
+   "claimed_by": [
+    "Institute for the Study of War (ISW)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW / Critical Threats, Dec 17 2026",
+   "source_url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-17-2026",
+   "confidence": "high",
+   "source_groups": [
+    "independent"
+   ],
+   "elev_m": 155
+  },
+  {
+   "id": "2026-12-18-ukr-05",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.7472,
+   "lon": 25.3254,
+   "location_precision": "city",
+   "place": "Lutsk, Volyn Oblast (Russian MoD claim)",
+   "summary": "Russia's Ministry of Defence claimed overnight UAV strikes hit a 330 kV electrical substation in Lutsk that it said supports Ukrainian military enterprises. Ukrainian officials had not independently confirmed damage to that substation in the sources consulted.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/mod_russia_en/31228",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "elev_m": 180
+  },
+  {
+   "id": "2026-12-18-ukr-06",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 46.8685,
+   "lon": 32.0495,
+   "location_precision": "exact",
+   "place": "Mykolaiv, Bohoiavlenska CHP plant (Russian MoD claim)",
+   "summary": "Russia's Ministry of Defence claimed overnight UAV strikes hit the Bohoiavlenska combined heat and power plant in Mykolaiv, which it said supports defense industry enterprises in Mykolaiv Oblast. Ukrainian officials had not independently confirmed damage at the plant in the sources consulted.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/mod_russia_en/31228",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "elev_m": 49
+  },
+  {
+   "id": "2026-12-18-ukr-07",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8435,
+   "lon": 35.144,
+   "location_precision": "city",
+   "place": "Zaporizhzhia & Pavlohrad rail yards (Russian MoD claim; marker at Zaporizhzhia)",
+   "summary": "Russia's Ministry of Defence claimed overnight UAV strikes hit two railway locomotives in Zaporizhzhia and one railway locomotive in Pavlohrad (Dnipropetrovsk Oblast) allegedly used to move military cargo. Ukrainian regional authorities separately reported widespread Russian strikes injuring 20 in Zaporizhzhia Oblast and five overnight in Dnipropetrovsk Oblast.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/mod_russia_en/31228",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-18-ukr-02"
+   ],
+   "elev_m": 62
+  },
+  {
+   "id": "2026-12-18-ukr-08",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "naval",
+   "lat": 46.15,
+   "lon": 31.1,
+   "location_precision": "sea_area",
+   "place": "Black Sea south-east of Odesa (Russian MoD claim; placeholder marker)",
+   "summary": "Russia's Ministry of Defence claimed overnight UAV strikes hit a dry cargo ship carrying military cargo in Black Sea waters south-east of Odesa, and in its Dec 12–18 weekly summary claimed 15 dry cargo vessels delivering military or dual-use cargo to Ukraine were hit over the week.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/mod_russia_en/31228",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD weekly summary (Dec 12–18)",
+     "url": "https://t.me/mod_russia_en/31233"
+    }
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-18-ukr-09",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 47.2357,
+   "lon": 39.7015,
+   "location_precision": "region",
+   "place": "Western Russia, Crimea, Black & Azov seas (Russian MoD claim; marker at Rostov-on-Don)",
+   "summary": "Russia's Ministry of Defence claimed its air defenses intercepted and destroyed 341 fixed-wing Ukrainian UAVs overnight across Belgorod, Bryansk, Kursk, Lipetsk, and Rostov oblasts, Krasnodar Krai, occupied Crimea, and over the Black and Azov seas.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/mod_russia/70045",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "elev_m": 70
+  },
+  {
+   "id": "2026-12-18-ukr-10",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 45.301,
+   "lon": 36.506,
+   "location_precision": "exact",
+   "place": "Kerch (Crimean) Bridge",
+   "summary": "Russia-appointed Crimea head Sergei Aksyonov said Ukraine launched another overnight air attack on the Kerch Bridge linking Russia to occupied Crimea, suspending traffic while emergency services worked at the scene; Russia's Transport Ministry said rail traffic would resume after inspection. Ukrainian officials had not commented in the AP report, while Russian milbloggers described a multi-wave, six-hour UAV raid.",
+   "claimed_by": [
+    "Sergei Aksyonov (Russia-appointed Crimea head)",
+    "Russian Transport Ministry"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "AP News, Dec 18 2026",
+   "source_url": "https://apnews.com/article/russia-ukraine-war-crimea-kerch-bridge-67b475736dba82ecbfade32f78d77e52",
+   "confidence": "medium",
+   "terrain_note": "The 19 km road-and-rail bridge across the Kerch Strait is a critical Russian logistics artery into occupied Crimea.",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-18-ukr-11"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-18-ukr-11",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 45.3055,
+   "lon": 36.5105,
+   "location_precision": "exact",
+   "place": "Kerch Bridge approach (Russian milblogger claims)",
+   "summary": "Russian milbloggers Rybar and Two Majors claimed the overnight Ukrainian UAV raid on the Crimean Bridge lasted more than six hours in waves from both the Black Sea (Odesa Oblast) and Sea of Azov (Dnipropetrovsk Oblast) directions, claiming over 100 drones were downed on that axis; Voenkor Kotenok later reported rail traffic had resumed after the suspension.",
+   "claimed_by": [
+    "Rybar (Russian milblogger)",
+    "Two Majors (Russian milblogger)",
+    "Voenkor Kotenok (Russian milblogger)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Rybar (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/rybar/85424",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "Two Majors post",
+     "url": "https://t.me/dva_majors/103612"
+    },
+    {
+     "name": "Voenkor Kotenok post",
+     "url": "https://t.me/voenkorKotenok/78998"
+    }
+   ],
+   "related": [
+    "2026-12-18-ukr-10"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-18-ukr-12",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.574,
+   "lon": 39.3078,
+   "location_precision": "city",
+   "place": "Luhansk city center (Russian milblogger claims)",
+   "summary": "Russian milbloggers Rybar and Voenkor Kotenok posted video claiming a Ukrainian drone struck a civilian minibus in central Luhansk during morning rush hour, killing three people and injuring eight, and also claimed strikes caused fires in an industrial zone. Ukrainian officials had not commented in the sources consulted.",
+   "claimed_by": [
+    "Rybar (Russian milblogger)",
+    "Voenkor Kotenok (Russian milblogger)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Rybar (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/rybar/85426",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "Voenkor Kotenok post",
+     "url": "https://t.me/voenkorKotenok/78997"
+    }
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/rybar/85426",
+     "kind": "video",
+     "label": "Rybar (Russian milblogger): footage claimed to show aftermath of a drone strike in Luhansk"
+    },
+    {
+     "platform": "telegram",
+     "url": "https://t.me/voenkorKotenok/78997",
+     "kind": "video",
+     "label": "Voenkor Kotenok (Russian milblogger): video claimed from the Luhansk minibus strike site"
+    }
+   ],
+   "elev_m": 63
+  },
+  {
+   "id": "2026-12-18-ukr-13",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.5675,
+   "lon": 35.7885,
+   "location_precision": "town",
+   "place": "Orikhiv, Zaporizhzhia Oblast (Russian MoD claim)",
+   "summary": "Russia's Ministry of Defence published video featuring soldiers of the 42nd Guards Motorised Rifle Division (Dnepr Group of Forces) recounting their claimed 'liberation' of Orikhiv. Ukraine's General Staff 08:00 Dec 18 update separately reported no Russian assault operations in the Orikhiv sector over the past day and did not acknowledge the town's loss.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/mod_russia_en/31232",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Ukrinform (General Staff 08:00)",
+     "url": "https://www.ukrinform.net/rubric-ato/4196579-war-update-113-clashes-on-front-lines-over-past-day-pokrovsk-sector-hottest.html"
+    }
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/mod_russia_en/31232",
+     "kind": "video",
+     "label": "Russian MoD: 42nd Guards Motorised Rifle Division soldiers discussing claimed Orikhiv assault"
+    }
+   ],
+   "elev_m": 68
+  },
+  {
+   "id": "2026-12-18-ukr-14",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.0159,
+   "lon": 37.8028,
+   "location_precision": "region",
+   "place": "Eastern front, Donetsk Oblast (Ukrainian milblogger report; placeholder marker)",
+   "summary": "Ukrainian journalist and milblogger Yurii Butusov (ButusovPlus) posted Dec 18 imagery depicting a Ukrainian drone raid on a group of Russian troops, while Ukrainian monitoring project DeepState's late-Dec 17 digest highlighted the new EU–Ukraine defense-industrial partnership memorandum targeting up to €1 billion for air defense and drones.",
+   "claimed_by": [
+    "Yurii Butusov / ButusovPlus (Ukrainian milblogger)",
+    "DeepState (Ukrainian monitoring project) - text statement only"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "ButusovPlus (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/ButusovPlus/35607",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "DeepState Dec 17 digest",
+     "url": "https://t.me/DeepStateUA/24268"
+    }
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/ButusovPlus/35607",
+     "kind": "photo",
+     "label": "ButusovPlus (Ukrainian milblogger): photo of a Ukrainian drone raid on Russian infantry"
+    }
+   ],
+   "elev_m": 204
+  },
+  {
+   "id": "2026-12-18-mea-01",
+   "date": "2026-12-18",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.35,
+   "lon": 56.25,
+   "location_precision": "sea_area",
+   "place": "Strait of Hormuz, north of Khasab, Oman (Iranian official claim)",
+   "summary": "Iran's IRGC Navy and Iranian Army announced via IRNA and Tasnim on Dec 18 that four oil tankers caught fire after striking naval mines in the eastern Strait of Hormuz and north of Oman's Khasab port while attempting unauthorized transit despite what Iran described as US air support, announcing a new phase of 'smart monitoring.' Regional media separately reported at least eight oil tankers struck across the Gulf.",
+   "claimed_by": [
+    "IRGC Navy (claim)",
+    "Iranian Army (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "IRNA, Dec 18 2026",
+   "source_url": "https://www2.irna.ir/en/news/86352964/",
+   "confidence": "low",
+   "terrain_note": "The Strait of Hormuz is a narrow 33 km maritime chokepoint carrying a major share of global seaborne crude oil.",
+   "source_groups": [
+    "iran_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Tasnim News Agency",
+     "url": "https://www.tasnimnews.ir/en/news/2026/12/18/3775451/three-more-vessels-hit-by-sea-mines-in-strait-of-hormuz"
+    }
+   ],
+   "related": [
+    "2026-12-18-mea-02"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-18-mea-02",
+   "date": "2026-12-18",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.355,
+   "lon": 56.255,
+   "location_precision": "sea_area",
+   "place": "Strait of Hormuz, Omani side (media report)",
+   "summary": "Al Jazeera and The New Arab reported on Dec 18 that Iran struck at least eight oil tankers across the Gulf in a record single-day wave targeting vessels on the Omani side of the Strait of Hormuz in retaliation for the US naval blockade. Iranian Foreign Minister Abbas Araghchi said any agreement with the US must guarantee Iran's national interests and prevent further war.",
+   "claimed_by": [
+    "Al Jazeera",
+    "The New Arab",
+    "Iranian Foreign Minister Abbas Araghchi"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al Jazeera, Dec 18 2026",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+   "confidence": "medium",
+   "source_groups": [
+    "independent",
+    "iran_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "The New Arab liveblog",
+     "url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz"
+    }
+   ],
+   "related": [
+    "2026-12-18-mea-01"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-18-mea-03",
+   "date": "2026-12-18",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 11.78,
+   "lon": 43.52,
+   "location_precision": "sea_area",
+   "place": "Gulf of Aden, northeast of Djibouti near Zeila",
+   "summary": "UKMTO issued a revised advisory reported by The New Arab on Dec 18 stating the Dominica-flagged, Saudi-linked oil tanker Lilac remained afloat and on fire after an unidentified projectile strike about 61 km northeast of Djibouti, correcting earlier reports that it had sunk. Nineteen of 26 people aboard were rescued by a passing yacht, with four to seven reported missing as Djibouti's navy and French helicopters searched the area.",
+   "claimed_by": [
+    "UKMTO",
+    "Djibouti Presidency (via The New Arab)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "The New Arab, Dec 18 2026",
+   "source_url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz",
+   "confidence": "high",
+   "source_groups": [
+    "western_official",
+    "other_official"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-18-mea-04",
+   "date": "2026-12-18",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 31.8978,
+   "lon": 34.6906,
+   "location_precision": "region",
+   "place": "Central Israel (Palmachim area)",
+   "summary": "Israel's Defense Ministry announced on the morning of Dec 18 that it conducted a pre-planned test launch of a rocket propulsion system from a base in central Israel after a rocket trail was spotted overhead.",
+   "claimed_by": [
+    "Israeli Defense Ministry"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "The Times of Israel, Dec 18 2026",
+   "source_url": "https://www.timesofisrael.com/liveblog_entry/defense-ministry-conducts-pre-planned-rocket-propulsion-system-test-in-central-israel/",
+   "confidence": "high",
+   "source_groups": [
+    "israel_official"
+   ],
+   "elev_m": 23
+  },
+  {
+   "id": "2026-12-18-mea-05",
+   "date": "2026-12-18",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 32.0853,
+   "lon": 34.7818,
+   "location_precision": "city",
+   "place": "Tel Aviv, Israel",
+   "summary": "Israeli Defense Minister Avigdor Liberman held his first working meeting with US Central Command (CENTCOM) chief Admiral Brad Cooper to discuss Israel–US military coordination on Iran, Lebanon, and Gaza ahead of Prime Minister Gadi Eisenkot's scheduled Dec 22 meeting with US President Donald Trump in Florida.",
+   "claimed_by": [
+    "Israeli Defense Ministry (via India Today)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "India Today, Dec 18 2026",
+   "source_url": "https://www.indiatoday.in/world/story/israel-us-military-coordination-iran-lebanon-gaza-plan-eisenkot-trump-talks-3063708-2026-12-18",
+   "confidence": "medium",
+   "source_groups": [
+    "israel_official"
+   ],
+   "elev_m": 22
+  },
+  {
+   "id": "2026-12-18-mea-06",
+   "date": "2026-12-18",
+   "theater": "middle_east",
+   "category": "ground",
+   "lat": 13.52,
+   "lon": 44.08,
+   "location_precision": "region",
+   "place": "Southeast of Taiz, Yemen",
+   "summary": "The New Arab reported on Dec 18 that major fighting continued between Yemeni government forces and Houthi (Ansar Allah) fighters southeast of Taiz.",
+   "claimed_by": [
+    "The New Arab"
+   ],
+   "claim_type": "media_report",
+   "source_name": "The New Arab, Dec 18 2026",
+   "source_url": "https://www.newarab.com/news/8-oil-tankers-hit-hormuz-fighting-centres-yemens-taiz",
+   "confidence": "medium",
+   "source_groups": [
+    "independent"
+   ],
+   "elev_m": 1586
+  },
+  {
+   "id": "2026-12-18-eur-01",
+   "date": "2026-12-18",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 50.8419,
+   "lon": 4.3816,
+   "location_precision": "city",
+   "place": "Brussels, Council of the European Union",
+   "summary": "The Council of the EU adopted its 22nd sanctions package against Russia, adding 163 listings targeting finance, military industry, and energy, activating a visa ban for Russian current and former combatants, and extending EU economic sanctions for 36 months through the end of December 2029.",
+   "claimed_by": [
+    "Council of the European Union"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Council of the EU, Dec 17 2026",
+   "source_url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/17/22nd-package-of-sanctions-eu-extends-sanctions-for-three-more-years-and-cuts-off-russia-s-financial-networks-revenue-streams-and-access-to-the-eu/",
+   "confidence": "high",
+   "source_groups": [
+    "western_official"
+   ],
+   "elev_m": 78
+  },
+  {
+   "id": "2026-12-18-eur-02",
+   "date": "2026-12-18",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 50.8768,
+   "lon": 4.4258,
+   "location_precision": "exact",
+   "place": "Brussels, NATO Headquarters",
+   "summary": "NATO Secretary General Mark Rutte said NATO allies had nearly fulfilled their 2026 Ukraine military aid target at just under $75 billion (€70 billion), including over $10 billion delivered through the PURL initiative, as President Zelenskyy urged accelerated deliveries of air-defense interceptors against Russian ballistic missiles.",
+   "claimed_by": [
+    "NATO Secretary General Mark Rutte",
+    "Ukrainian President Volodymyr Zelenskyy (via NV)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "The New Voice of Ukraine, Dec 18 2026",
+   "source_url": "https://english.nv.ua/nation/nato-nears-2026-ukraine-military-aid-target-rutte-says-50669157.html",
+   "confidence": "high",
+   "source_groups": [
+    "western_official",
+    "ukraine_official"
+   ],
+   "elev_m": 48
+  },
+  {
+   "id": "2026-12-18-eur-03",
+   "date": "2026-12-18",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "location_precision": "city",
+   "place": "Warsaw & Lithuania (Orlen cyberattack; marker at Warsaw)",
+   "summary": "Polish energy group Orlen suffered a major cyberattack it said likely originated 'from the east,' forcing temporary IT shutdowns, disrupting fuel card payments in Poland, and shutting all 30 Orlen filling stations in Lithuania for several hours; Polish Energy Minister Miłosz Motyka said initial findings pointed toward Moscow.",
+   "claimed_by": [
+    "Orlen",
+    "Polish Energy Minister Miłosz Motyka (via TVP World)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "TVP World, Dec 17 2026",
+   "source_url": "https://tvpworld.com/97088461/polish-energy-giant-orlen-hit-by-major-cyberattack",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Baltic Monitor Dec 18 digest",
+     "url": "https://baltic-monitor.com/en/issues/2026-12-18/"
+    }
+   ],
+   "elev_m": 107
+  },
+  {
+   "id": "2026-12-18-eur-04",
+   "date": "2026-12-18",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 54.7104,
+   "lon": 20.4522,
+   "location_precision": "region",
+   "place": "Kaliningrad direction / Russian MoD board posture (marker at Kaliningrad)",
+   "summary": "At the Russian Defense Ministry board meeting, President Putin ordered barracks towns built for new military formations and pledged new nuclear-capable missiles, submarines, bombers, and expanded battlefield AI, citing NATO's newer eastern members, while Defense Minister Belousov listed preventing a blockade of Kaliningrad among Russia's priorities.",
+   "claimed_by": [
+    "Russian President Vladimir Putin",
+    "Russian Defense Minister Andrei Belousov"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "The Guardian, Dec 18 2026",
+   "source_url": "https://www.theguardian.com/world/2026/dec/18/ukraine-war-briefing-russia-ai-battlefield-new-submarines-bombers",
+   "confidence": "high",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Baltic Monitor Dec 18 digest",
+     "url": "https://baltic-monitor.com/en/issues/2026-12-18/"
+    }
+   ],
+   "elev_m": 11
+  },
+  {
+   "id": "2026-12-18-ukr-15",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 53.719,
+   "lon": 33.344,
+   "location_precision": "exact",
+   "place": "Seshcha military airfield, Bryansk Oblast, Russia",
+   "summary": "Ukraine's General Staff reported on Dec 18 that Ukrainian Defense Forces struck the Seshcha military airfield in Bryansk Oblast, Russia, stating the base hosts a Russian military transport aviation regiment operating Il-76 and An-124 aircraft as well as drone-launch infrastructure.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43229",
+   "extra_sources": [
+    {
+     "name": "Kyiv Independent, Dec 18 2026",
+     "url": "https://kyivindependent.com/ukraine-strikes-russian-military-airfield-in-bryansk-oblast-troop-concentrations-in-occupied-territories-general-staff-says/"
+    }
+   ],
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43229",
+     "kind": "photo",
+     "label": "Ukrainian General Staff post announcing strike on Seshcha airfield"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-ukr-16",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.842,
+   "lon": 38.288,
+   "location_precision": "town",
+   "place": "Verkhnokamianka & Troitske, occupied Luhansk Oblast (marker at Verkhnokamianka)",
+   "summary": "Ukraine's General Staff reported on Dec 18 that Ukrainian Defense Forces struck Russian troop concentration areas near Verkhnokamianka and Troitske in Russian-occupied Luhansk Oblast.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43229",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_official"
+   ]
+  },
+  {
+   "id": "2026-12-18-ukr-17",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.4689,
+   "lon": 37.0828,
+   "location_precision": "town",
+   "place": "Dobropillia, Donetsk Oblast",
+   "summary": "Ukrainian National Guard Commander Oleksandr Pivnenko told journalists on Dec 18 (reported by the Kyiv Independent) that Ukrainian forces cleared Dobropillia of Russian troops and brought the situation under control after months of small-group Russian infiltration, despite being outnumbered roughly four to one.",
+   "claimed_by": [
+    "Ukrainian National Guard (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Kyiv Independent, Dec 18 2026",
+   "source_url": "https://kyivindependent.com/ukraine-war-latest-dobropillia-cleared-of-russian-troops-despite-being-outnumbered-4-to-1-ukraine-says/",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ]
+  },
+  {
+   "id": "2026-12-18-ukr-18",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.526,
+   "lon": 37.707,
+   "location_precision": "region",
+   "place": "Kostiantynivka & eastern front (22:00 General Staff update; marker at Kostiantynivka)",
+   "summary": "In its 22:00 Dec 18 operational update, Ukraine's General Staff reported 100 combat engagements nationwide since midnight, alongside 51 Russian airstrikes (158 guided aerial bombs), 3,781 kamikaze drones, and 1,235 shellings. Fighting was heaviest on the Kostiantynivka direction (11 engagements near Kostiantynivka, Vilne, and toward Mykolaipillia, three ongoing), Pokrovsk (7 attacks repelled), Huliaipole (6), and South Slobozhanskyi (5); no offensive actions were reported in Kupiansk, Kramatorsk, Orikhiv, or Prydniprovia.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram, 22:00), Dec 18 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43230",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43230",
+     "kind": "photo",
+     "label": "Ukrainian General Staff 22:00 operational summary graphic"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-ukr-19",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.3867,
+   "lon": 24.2289,
+   "location_precision": "town",
+   "place": "Sheptytskyi (Chervonohrad), Lviv Oblast (Russian MoD claim)",
+   "summary": "Russia's Ministry of Defence claimed on Dec 18 that Russian UAV strikes hit a 110 kV electrical substation in Sheptytskyi ('Sheptitsky'), Lviv Oblast, alleging it supported Ukrainian military enterprises.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/mod_russia_en/31262",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ]
+  },
+  {
+   "id": "2026-12-18-ukr-20",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "naval",
+   "lat": 46.295,
+   "lon": 30.665,
+   "location_precision": "exact",
+   "place": "Port of Chornomorsk, Black Sea south-west of Odesa (Russian MoD claim)",
+   "summary": "Russia's Ministry of Defence claimed on Dec 18 that Russian UAV strikes hit two dry cargo ships delivering military cargo in the port of Chornomorsk ('Chernomorsk') in Black Sea waters south-west of Odesa.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/mod_russia_en/31262",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ]
+  },
+  {
+   "id": "2026-12-18-ukr-21",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 50.28,
+   "lon": 36.93,
+   "location_precision": "region",
+   "place": "Northeastern Kharkiv & Sumy border belt (Russian General Staff briefing; placeholder marker)",
+   "summary": "Briefing foreign military attachés on Dec 18, Russian Chief of the General Staff Valery Gerasimov claimed Russian forces hold the strategic initiative across all directions and asserted that the Sever Group of Forces expanded a 30-km-deep security belt in northeastern Kharkiv Oblast after 'neutralizing' a 2,000-strong Ukrainian group across 460 sq km. Independent assessments (ISW, Dec 17) have documented large exaggerations in recent senior Russian territorial claims.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram, Gerasimov briefing), Dec 18 2026",
+   "source_url": "https://t.me/mod_russia_en/31253",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ]
+  },
+  {
+   "id": "2026-12-18-ukr-22",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 46.5447,
+   "lon": 30.6317,
+   "location_precision": "town",
+   "place": "Nerubaiske, Odesa Oblast (Russian milblogger claim)",
+   "summary": "Russian milblogger Two Majors (Dva Majors) posted video on Dec 18 claiming a Russian jet-powered Geran attack drone cut its engine in a terminal dive and struck a truck parking area in Nerubaiske, Odesa Oblast, that morning.",
+   "claimed_by": [
+    "Two Majors (Russian milblogger, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), Dec 18 2026",
+   "source_url": "https://t.me/dva_majors/103642",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/dva_majors/103642",
+     "kind": "video",
+     "label": "Two Majors video claiming jet-powered Geran drone strike in Nerubaiske"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-18-ukr-23",
+   "date": "2026-12-18",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.6633,
+   "lon": 37.8267,
+   "location_precision": "town",
+   "place": "Maiske, Donetsk Oblast (DeepState text report)",
+   "summary": "Ukrainian open-source monitoring project DeepState stated in a Dec 18 text update that Russian forces advanced near Maiske (north of Chasiv Yar, Donetsk Oblast).",
+   "claimed_by": [
+    "DeepState (Ukrainian OSINT, text claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "DeepStateUA (Telegram, text update), Dec 18 2026",
+   "source_url": "https://t.me/DeepStateUA/24270",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ]
+  },
+  {
+   "id": "2026-12-18-mea-07",
+   "date": "2026-12-18",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 16.8892,
+   "lon": 42.5511,
+   "location_precision": "town",
+   "place": "Jazan, Saudi Arabia",
+   "summary": "Yemen's Houthi movement claimed attacks on Saudi energy facilities including Jazan, while Saudi Arabia's Energy Ministry confirmed an attack on a power plant in Jazan caused a small fire with no injuries and limited service disruptions, Al Jazeera reported on Dec 18.",
+   "claimed_by": [
+    "Houthi movement (claim)",
+    "Saudi Energy Ministry (official)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al Jazeera liveblog, Dec 18 2026",
+   "source_url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll",
+   "confidence": "medium",
+   "source_groups": [
+    "houthi_official",
+    "other_official"
+   ]
+  },
+  {
+   "id": "2026-12-18-mea-08",
+   "date": "2026-12-18",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 31.5017,
+   "lon": 34.4668,
+   "location_precision": "town",
+   "place": "Gaza City area, Gaza Strip",
+   "summary": "Palestinian sources reported two teenagers were killed in an Israeli strike in Gaza on Dec 18, while the IDF said it struck suspects who crossed the ceasefire line, The Times of Israel reported.",
+   "claimed_by": [
+    "IDF (claim)",
+    "Palestinian sources"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "The Times of Israel liveblog, Dec 18 2026",
+   "source_url": "https://www.timesofisrael.com/liveblog-december-18-2026/",
+   "confidence": "medium",
+   "source_groups": [
+    "israel_official",
+    "independent"
+   ]
+  },
+  {
+   "id": "2026-12-18-mea-09",
+   "date": "2026-12-18",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 33.1167,
+   "lon": 35.1333,
+   "location_precision": "region",
+   "place": "Southern Lebanon (UNIFIL area of operations)",
+   "summary": "The UN Security Council backed a resolution on Dec 18 setting out how UNIFIL peacekeepers will withdraw from Lebanon next year, The New Arab reported. Separately, UKMTO reported that shipping traffic through the Strait of Hormuz fell 80% below pre-war levels over the past week amid tanker attacks.",
+   "claimed_by": [
+    "UN Security Council",
+    "UKMTO"
+   ],
+   "claim_type": "media_report",
+   "source_name": "The New Arab, Dec 18 2026",
+   "source_url": "https://www.newarab.com/news/un-backs-unifil-lebanon-withdrawal-iran-steps-tanker-attacks",
+   "confidence": "high",
+   "source_groups": [
+    "other_official",
+    "independent"
+   ]
+  },
+  {
+   "id": "2026-12-18-eur-05",
+   "date": "2026-12-18",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 59.3293,
+   "lon": 18.0686,
+   "location_precision": "city",
+   "place": "Stockholm, Sweden",
+   "summary": "Sweden announced an additional 715 million SEK ($68 million) in military aid for Ukraine on Dec 18, including 585 million SEK ($56 million) via the Czech Ammunition Initiative earmarked for Gripen C/D fighter jet ammunition and 80 million SEK ($8 million) for NATO's NSATU Trust Fund, the Kyiv Independent reported.",
+   "claimed_by": [
+    "Swedish Government"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Kyiv Independent, Dec 18 2026",
+   "source_url": "https://kyivindependent.com/sweden-pledges-additional-68-million-in-military-aid-to-ukraine/",
+   "confidence": "high",
+   "source_groups": [
+    "western_official"
+   ]
+  },
+  {
+   "id": "2026-12-18-eur-06",
+   "date": "2026-12-18",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 48.8566,
+   "lon": 2.3522,
+   "location_precision": "city",
+   "place": "Paris, France (European 'Freyja' air-defense program)",
+   "summary": "The Associated Press reported on Dec 18 that Ukraine and European allies are speed-building 'Freyja,' a modular, multi-nation anti-ballistic missile defense system designed as a cheaper, faster-to-produce alternative to U.S.-made Patriot batteries.",
+   "claimed_by": [
+    "Associated Press",
+    "Ukrainian officials"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Associated Press, Dec 18 2026",
+   "source_url": "https://apnews.com/article/france-ukraine-russia-missiles-patriots-technology-d87a393e58ba82c6035168ad49519d41",
+   "confidence": "high",
+   "source_groups": [
+    "western_official",
+    "ukraine_official"
+   ]
+  },
+  {
+   "id": "2026-12-18-eur-07",
+   "date": "2026-12-18",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 52.5092,
+   "lon": 13.3814,
+   "location_precision": "city",
+   "place": "Berlin, Germany",
+   "summary": "Germany's Bundesrat approved expanded counter-sabotage and cyber-response powers for the BND and BfV intelligence agencies on Dec 18, while the Bundeswehr ordered over €1 billion in 155mm artillery ammunition from Rheinmetall for delivery through 2029, according to Dec 18 reporting summarized by DeepState Digest.",
+   "claimed_by": [
+    "German Bundesrat / Bundeswehr (via media reports)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "DeepStateUA (Telegram, citing NYT/media), Dec 18 2026",
+   "source_url": "https://t.me/DeepStateUA/24272",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official"
+   ]
+  }
+ ]
+}

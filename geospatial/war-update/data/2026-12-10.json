@@ -1,13 +1,13 @@
 {
  "date": "2026-12-10",
- "generated_at": "2026-12-10T07:30:00-05:00",
+ "generated_at": "2026-12-10T18:45:00-05:00",
  "briefs": {
   "ukraine": {
-   "headline": "Russian drones hit Ternopil grid and Chernihiv toll rises to 35 injured; Russia repeats Orikhiv claim as Putin touts gains",
+   "headline": "Russia fires 16 ballistic missiles at Kyiv and Dnipro, hits Kyiv's Southern Bridge; Ternopil grid hit overnight; Russia repeats Orikhiv claim",
    "text": [
-    "Ukraine's Air Force said Russia launched 105 drones overnight into Dec 10 and 81 were downed or suppressed, with hits at 14 locations. Ternopil's mayor said strikes on critical infrastructure cut power and water to parts of the city; Ukrenergo reported outages in five oblasts. Chernihiv's toll from the Dec 9 evening attacks rose to 35 injured and one dead, and Zaporizhzhia and Dnipropetrovsk officials reported casualties. Ukraine's General Staff counted 164 engagements on Dec 9, busiest in the Pokrovsk and Kostiantynivka sectors. Ukraine's 7th Air Assault Corps claimed a drone strike on a Russian logistics hub at Berestove, occupied Zaporizhzhia Oblast.",
-    "ISW's Dec 9 assessment called Gerasimov's claim to have seized Orikhiv contrary to all available evidence and assessed recent Russian advances in northern Kharkiv Oblast. DeepState co-founder Roman Pohorilyi said Ukrainian forces had reached 'parity' along the line. US envoy Steve Witkoff described a Dec 9 coordination meeting on security guarantees.",
-    "Russian side: the Russian MoD said it hit substations in Ternopil, Velyka Berezovytsia and Burshtyn, a chemical plant in Ripky, a locomotive in Zaporizhzhia and two cargo ships in Chornomorsk, repeated its Orikhiv, Blakytne and Odarivka claims and claimed Zelena Dolyna. Putin said at his Direct Line that Russia took over 8,000 sq km this year. WarGonzo claimed advances at Kivsharivka near Kupiansk. ISW's Dec 10 assessment and UK Defence Intelligence were not checked for this morning update."
+    "Ukraine's Air Force said Russia launched 105 drones overnight into Dec 10 and 81 were downed or suppressed, with hits at 14 locations. Ternopil's mayor said strikes on critical infrastructure cut power and water to parts of the city; Ukrenergo reported outages in five oblasts. Chernihiv's toll from the Dec 9 evening attacks rose to 35 injured and one dead, and Zaporizhzhia and Dnipropetrovsk officials reported casualties. Ukraine's General Staff counted 164 engagements on Dec 9, busiest in the Pokrovsk and Kostiantynivka sectors. Ukraine's 7th Air Assault Corps claimed a drone strike on a Russian logistics hub at Berestove, occupied Zaporizhzhia Oblast. On the evening of Dec 10, Kyiv's mayor said Russian ballistic missiles hit the Pivdennyi (Southern) Bridge, damaged metro infrastructure and disrupted water supply, injuring at least four; Zelensky said 16 ballistic missiles were fired at Kyiv and Dnipro in under an hour, where an enterprise was damaged. A drone strike injured 16 in central Zaporizhzhia and an attack on Odesa injured five. The General Staff said Ukrainian forces hit the Atlant Aero drone plant in Taganrog on Dec 9.",
+    "ISW's Dec 9 assessment called Gerasimov's claim to have seized Orikhiv contrary to all available evidence and assessed recent Russian advances in northern Kharkiv Oblast. DeepState co-founder Roman Pohorilyi said Ukrainian forces had reached 'parity' along the line. US envoy Steve Witkoff described a Dec 9 coordination meeting on security guarantees. The General Staff's 22:00 report counted 108 engagements on Dec 10, heaviest near Kostiantynivka. DeepState said Russian forces 'occupied' Bilytske and advanced near Svitle. ISW's Dec 10 assessment was not available for this evening update.",
+    "Russian side: the Russian MoD said it hit substations in Ternopil, Velyka Berezovytsia and Burshtyn, a chemical plant in Ripky, a locomotive in Zaporizhzhia and two cargo ships in Chornomorsk, repeated its Orikhiv, Blakytne and Odarivka claims and claimed Zelena Dolyna. Putin said at his Direct Line that Russia took over 8,000 sq km this year. WarGonzo claimed advances at Kivsharivka near Kupiansk. ISW's Dec 10 assessment and UK Defence Intelligence were not checked for this morning update. In the evening, the MoD said daytime drone strikes hit the DniproHES dam crossing in Zaporizhzhia, a locomotive in Dnipro and a Ro-Ro ship south-west of Odesa, and posted video it says shows the 38th Brigade at Blakytne. Russian milbloggers Two Majors and Voenkor Kotenok claimed Zircon missiles hit Kyiv's Southern Bridge and Kh-22 missiles hit the 750 kV substation at Nalyvaikivka; neither showed evidence for the weapon types."
    ],
    "sources": [
     {
@@ -41,14 +41,50 @@
     {
      "name": "Anadolu (Putin Direct Line), Dec 10 2026",
      "url": "https://www.aa.com.tr/en/world/putin-says-russia-will-bolster-military-defenses-in-kaliningrad-region/4154295"
+    },
+    {
+     "name": "Ukrainska Pravda (Kyiv bridge), Dec 10 2026",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067185/"
+    },
+    {
+     "name": "Kyiv Independent (Kyiv attack), Dec 10 2026",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+    },
+    {
+     "name": "Interfax-Ukraine (Zelensky), Dec 10 2026",
+     "url": "https://interfax.com.ua/news/general/1250570.html"
+    },
+    {
+     "name": "Ukrinform (Zaporizhzhia), Dec 10 2026",
+     "url": "https://www.ukrinform.ua/rubric-regions/4193989-u-zaporizzi-kilkist-poranenih-unaslidok-rosijskoi-ataki-zrosla-do-16.html"
+    },
+    {
+     "name": "General Staff 22:00 report, Dec 10 2026",
+     "url": "https://t.me/GeneralStaffZSU/43138"
+    },
+    {
+     "name": "DeepState text update, Dec 10 2026",
+     "url": "https://t.me/DeepStateUA/24190"
+    },
+    {
+     "name": "Russian Defence Ministry (daytime strikes), Dec 10 2026",
+     "url": "https://t.me/mod_russia_en/31042"
+    },
+    {
+     "name": "Voenkor Kotenok, Dec 10 2026",
+     "url": "https://t.me/voenkorKotenok/78754"
+    },
+    {
+     "name": "Two Majors, Dec 10 2026",
+     "url": "https://t.me/dva_majors/103275"
     }
    ]
   },
   "middle_east": {
-   "headline": "Coalition says 133 strikes hit Houthi targets in Sanaa; Israeli drone and artillery fire in south Lebanon as military talks resume",
+   "headline": "Eisenkot government approved as Netanyahu ousted; Houthis say 80 Saudi strikes hit Yemen; Israeli bombing near the Litani",
    "text": [
-    "Yemen's government military said Saudi-led coalition aircraft carried out 133 strikes on Houthi targets in Sanaa over 24 hours after the Houthi attack that damaged Riyadh's Kingdom Tower. Lebanon's National News Agency reported Israeli drone blasts in Nabatieh al-Fawqa and shelling of several southern towns, as Israel and Lebanon prepared to resume US-mediated military talks by video conference on Dec 10.",
-    "Other voices: Iran's army spokesman said another attack on Iran could not be ruled out and that Iran would inflict 'heavier blows'. Iran held a one-day nationwide shutdown on Dec 9 to save fuel. No new IDF statement or Houthi claim was checked for this update (the Times of Israel liveblog could not be opened)."
+    "Yemen's government military said Saudi-led coalition aircraft carried out 133 strikes on Houthi targets in Sanaa over 24 hours after the Houthi attack that damaged Riyadh's Kingdom Tower. Lebanon's National News Agency reported Israeli drone blasts in Nabatieh al-Fawqa and shelling of several southern towns, as Israel and Lebanon prepared to resume US-mediated military talks by video conference on Dec 10. Later on Dec 10, Israel's Knesset approved Gadi Eisenkot's government 58-50, NPR reported, with Avigdor Lieberman as defence minister. Middle East Eye reported Israeli bombing and large explosions at Zawtar al-Sharqiyah near the Litani.",
+    "Other voices: Iran's army spokesman said another attack on Iran could not be ruled out and that Iran would inflict 'heavier blows'. Iran held a one-day nationwide shutdown on Dec 9 to save fuel. No new IDF statement or Houthi claim was checked for this update (the Times of Israel liveblog could not be opened). Houthi spokesman Yahya Saree said Saudi forces carried out 80 strikes in 24 hours across seven provinces and hit civilian sites, a lower figure than the government military's 133."
    ],
    "sources": [
     {
@@ -70,13 +106,25 @@
     {
      "name": "The Guardian, Dec 9 2026",
      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies"
+    },
+    {
+     "name": "NPR, Dec 10 2026",
+     "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+    },
+    {
+     "name": "Tasnim (Saree statement), Dec 10 2026",
+     "url": "https://www.tasnimnews.ir/ar/news/2026/12/10/3769940/"
+    },
+    {
+     "name": "Middle East Eye, Dec 10 2026",
+     "url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-bombing-zawar-al-sharqiyah-southern-lebanon"
     }
    ]
   },
   "europe": {
    "headline": "Putin orders Kaliningrad defences boosted; EU agrees military-mobility rules; Estonia calls Russia-linked threat an info operation",
    "text": [
-    "Putin said Russia would strengthen Kaliningrad's defences and deploy assets there to deter any annexation plans, while saying Russia does not intend to attack Europe. The EU reached a provisional deal on five-day military transport permits and an emergency mobility framework. Witkoff said US, Ukrainian, E5, NATO and EU officials prepared military-level meetings in Brussels this week. Estonia's Kapo said a Russia-linked group's threats against defence firm Threod Systems were an intimidation campaign. No new airspace incidents were confirmed for this update."
+    "Putin said Russia would strengthen Kaliningrad's defences and deploy assets there to deter any annexation plans, while saying Russia does not intend to attack Europe. The EU reached a provisional deal on five-day military transport permits and an emergency mobility framework. Witkoff said US, Ukrainian, E5, NATO and EU officials prepared military-level meetings in Brussels this week. Estonia's Kapo said a Russia-linked group's threats against defence firm Threod Systems were an intimidation campaign. No new airspace incidents were confirmed for this update. Poland's defence minister said Putin's Kaliningrad move was expected and pointed to the East Shield programme. Otherwise quiet in the evening update."
    ],
    "sources": [
     {
@@ -94,6 +142,10 @@
     {
      "name": "Ukrinform (Estonia), Dec 9 2026",
      "url": "https://www.ukrinform.net/rubric-polytics/4193279-kremlinlinked-group-claims-responsibility-for-attack-on-estonian-defense-company.html"
+    },
+    {
+     "name": "Yahoo News (European Pravda), Dec 10 2026",
+     "url": "https://www.yahoo.com/news/world/articles/poland-not-surprised-putins-troop-183000733.html"
     }
    ]
   }
@@ -484,7 +536,8 @@
    "related": [
     "2026-12-10-ukr-15",
     "2026-12-10-ukr-14",
-    "2026-12-10-ukr-01"
+    "2026-12-10-ukr-01",
+    "2026-12-10-ukr-32"
    ],
    "elev_m": 178
   },
@@ -662,7 +715,10 @@
     "other_official",
     "independent"
    ],
-   "elev_m": 2262
+   "elev_m": 2262,
+   "related": [
+    "2026-12-10-mea-06"
+   ]
   },
   {
    "date": "2026-12-10",
@@ -767,7 +823,10 @@
     "russia_official"
    ],
    "terrain_note": "Kaliningrad is Russia's Baltic exclave between Poland and Lithuania, home to the Baltic Fleet at Baltiysk; the Suwałki gap separates it from Belarus.",
-   "elev_m": 13
+   "elev_m": 13,
+   "related": [
+    "2026-12-10-eur-05"
+   ]
   },
   {
    "date": "2026-12-10",
@@ -834,6 +893,480 @@
     "western_official"
    ],
    "elev_m": 17
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-20",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.395,
+   "lon": 30.5871,
+   "location_precision": "neighborhood",
+   "place": "Pivdennyi (Southern) Bridge, Kyiv (marker at bridge; injuries in Desnianskyi district)",
+   "summary": "Kyiv Mayor Vitali Klitschko said Russian ballistic missiles struck the Pivdennyi (Southern) Bridge over the Dnipro on the evening of Dec 10; the bridge was closed to traffic in both directions. The Kyiv City Military Administration said metro infrastructure was damaged, suspending trains between Slavutych and Chervonyi Khutir, and Klitschko reported water supply problems on the left bank. Klitschko said at least four people were injured, in the Desnianskyi district; DTEK reported emergency power cuts there. Zelensky said Russia fired 16 ballistic missiles at Kyiv and Dnipro in less than an hour. Russian milbloggers claimed Zircon missiles hit the bridge (see related).",
+   "claimed_by": [
+    "Kyiv Mayor Vitali Klitschko (as reported by Ukrainska Pravda)",
+    "Kyiv City Military Administration",
+    "President Volodymyr Zelensky"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainska Pravda, Dec 10 2026",
+   "source_url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067185/",
+   "confidence": "high",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Kyiv Independent, Dec 10 2026",
+     "url": "https://kyivindependent.com/russian-ballistic-missiles-rock-kyiv-infrastructure-facility-reportedly-hit/"
+    },
+    {
+     "name": "Interfax-Ukraine (Klitschko), Dec 10 2026",
+     "url": "https://interfax.com.ua/news/general/1250547.html"
+    },
+    {
+     "name": "Volodymyr Zelensky (Telegram), Dec 10 2026",
+     "url": "https://t.me/V_Zelenskiy_official/22166"
+    }
+   ],
+   "related": [
+    "2026-12-10-ukr-22",
+    "2026-12-10-ukr-23"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/V_Zelenskiy_official/22166",
+     "kind": "photo",
+     "label": "Volodymyr Zelensky (official Telegram): photos after the Dec 10 Russian strikes"
+    }
+   ],
+   "terrain_note": "The Pivdennyi Bridge is one of Kyiv's main Dnipro crossings, carrying road traffic and a metro line between the left and right banks.",
+   "elev_m": 95
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-21",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.4647,
+   "lon": 35.0462,
+   "location_precision": "city",
+   "place": "Dnipro (marker at city centre; Ukrainian account)",
+   "summary": "Dnipropetrovsk Regional Governor Oleksandr Hanzha said Russia attacked Dnipro with ballistic missiles on the evening of Dec 10 and an enterprise was damaged; an initial report of a fire in an apartment building was not confirmed. Information on casualties was still being clarified. Zelensky said 16 ballistic missiles were fired at Kyiv and Dnipro in under an hour.",
+   "claimed_by": [
+    "Dnipropetrovsk Governor Oleksandr Hanzha (as reported by DneprNews)",
+    "President Volodymyr Zelensky"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "DneprNews, Dec 10 2026",
+   "source_url": "https://dneprnews.net/news/chotyry-vybuhy-ta-povtorna-raketna-zagroza-rosiya-atakuvala-dnipro-balistykoyu/",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Interfax-Ukraine (Zelensky), Dec 10 2026",
+     "url": "https://interfax.com.ua/news/general/1250570.html"
+    }
+   ],
+   "elev_m": 109
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-22",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.3995,
+   "lon": 30.5925,
+   "location_precision": "neighborhood",
+   "place": "Pivdennyi (Southern) Bridge, Kyiv (marker offset; Russian milblogger claim)",
+   "summary": "Russian milblogger Voenkor Kotenok claimed, citing 'preliminary estimates', that two Zircon missiles hit the area of Kyiv's Southern Bridge; Two Majors said the bridge was attacked and closed in both directions. Neither cited evidence for the missile type. Kyiv's mayor reported a hit on the bridge without naming the weapon (see related).",
+   "claimed_by": [
+    "Voenkor Kotenok (Russian milblogger, claim)",
+    "Two Majors (Russian milblogger, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Voenkor Kotenok (Telegram), Dec 10 2026",
+   "source_url": "https://t.me/voenkorKotenok/78754",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "Two Majors (Telegram), Dec 10 2026",
+     "url": "https://t.me/dva_majors/103275"
+    }
+   ],
+   "related": [
+    "2026-12-10-ukr-20"
+   ],
+   "elev_m": 94
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.4837,
+   "lon": 29.7111,
+   "location_precision": "town",
+   "place": "Nalyvaikivka, Bucha district, Kyiv Oblast (Russian milblogger target claim)",
+   "summary": "Russian milbloggers Two Majors and Voenkor Kotenok claimed that Kh-22 cruise missiles launched from Tu-22M3 bombers struck the 750 kV 'Kyivska' substation at Nalyvaikivka, Kyiv Oblast, on the evening of Dec 10 (Kotenok said up to six missiles). Ukraine's Air Force had warned of Tu-22 take-offs and possible Kh-22/32 launches. No Ukrainian official account of damage at Nalyvaikivka was found for this update.",
+   "claimed_by": [
+    "Two Majors (Russian milblogger, claim)",
+    "Voenkor Kotenok (Russian milblogger, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), Dec 10 2026",
+   "source_url": "https://t.me/dva_majors/103275",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "extra_sources": [
+    {
+     "name": "Voenkor Kotenok (Telegram), Dec 10 2026",
+     "url": "https://t.me/voenkorKotenok/78755"
+    },
+    {
+     "name": "Ukrainian Air Force (Telegram) Tu-22 warning, Dec 10 2026",
+     "url": "https://t.me/kpszsu/103905"
+    }
+   ],
+   "related": [
+    "2026-12-10-ukr-20"
+   ],
+   "elev_m": 171
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-24",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8388,
+   "lon": 35.1396,
+   "location_precision": "neighborhood",
+   "place": "Zaporizhzhia, Voznesenivskyi district (marker approximate; Ukrainian account)",
+   "summary": "Acting Zaporizhzhia regional head Mykhailo Semikin said the number injured in a Russian strike on the city's Voznesenivskyi district on Dec 10 rose to 16 (nine men, seven women). Local police said a Shahed-type drone hit near a shopping centre on the central avenue, setting cars on fire and damaging apartment buildings.",
+   "claimed_by": [
+    "Acting Zaporizhzhia regional head Mykhailo Semikin (as reported by Ukrinform)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform, Dec 10 2026",
+   "source_url": "https://www.ukrinform.ua/rubric-regions/4193989-u-zaporizzi-kilkist-poranenih-unaslidok-rosijskoi-ataki-zrosla-do-16.html",
+   "confidence": "high",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "061.ua (police), Dec 10 2026",
+     "url": "https://www.061.ua/news/4191161/u-zaporizzi-kilkist-poranenih-vnaslidok-ataki-v-centri-mista-zrosla-do-14"
+    }
+   ],
+   "elev_m": 62
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-25",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 46.4825,
+   "lon": 30.7233,
+   "location_precision": "city",
+   "place": "Odesa (marker at city; Ukrainian account)",
+   "summary": "Odesa regional head Oleh Kiper said five people were injured in a Russian attack on Odesa on the evening of Dec 10, three of them hospitalised in moderate condition. He said the facade of a nine-storey apartment building was damaged and a balcony caught fire, and an administrative building of a private company was damaged.",
+   "claimed_by": [
+    "Odesa regional head Oleh Kiper (as reported by Interfax-Ukraine)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Interfax-Ukraine, Dec 10 2026",
+   "source_url": "https://interfax.com.ua/news/general/1250552.html",
+   "confidence": "high",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Ukrainska Pravda, Dec 10 2026",
+     "url": "https://www.pravda.com.ua/eng/news/2026/12/10/8067177/"
+    }
+   ],
+   "elev_m": 56
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-26",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8686,
+   "lon": 35.087,
+   "location_precision": "exact",
+   "place": "Dnipro Hydroelectric Station (DniproHES), Zaporizhzhia (Russian MoD target claim)",
+   "summary": "Russia's Defence Ministry said daytime drone strikes on Dec 10 hit the overpass of the Dnieper Hydroelectric Station in Zaporizhzhia, which it said is used to move troops and military cargo to Ukrainian forces in Donbas. Ukrainian officials reported a drone strike on the city's Voznesenivskyi district the same day but did not mention the dam crossing in the reports seen.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian Defence Ministry (Telegram), Dec 10 2026",
+   "source_url": "https://t.me/mod_russia_en/31042",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "terrain_note": "The DniproHES dam carries a road and rail crossing over the Dnipro in Zaporizhzhia, one of few crossings near the southern front.",
+   "elev_m": 34
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-27",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 48.469,
+   "lon": 35.051,
+   "location_precision": "city",
+   "place": "Dnipro (marker offset in city; Russian MoD target claim)",
+   "summary": "Russia's Defence Ministry said a daytime drone strike on Dec 10 hit a railway locomotive in Dnipro that it said was used to transport military cargo. No Ukrainian official account of that strike was found; Ukrainian officials reported a separate evening ballistic missile attack on the city.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian Defence Ministry (Telegram), Dec 10 2026",
+   "source_url": "https://t.me/mod_russia_en/31042",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "elev_m": 118
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-28",
+   "theater": "ukraine",
+   "category": "naval",
+   "lat": 46.25,
+   "lon": 30.35,
+   "location_precision": "sea_area",
+   "place": "Black Sea south-west of Odesa (placeholder; position not given)",
+   "summary": "Russia's Defence Ministry said drones hit a Ro-Ro vessel at sea south-west of Odesa on Dec 10 that it said had been delivering military cargo. It did not name the ship. No Ukrainian official comment on the claim was found.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian Defence Ministry (Telegram), Dec 10 2026",
+   "source_url": "https://t.me/mod_russia_en/31042",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "elev_m": 0
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-29",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.2392,
+   "lon": 38.8755,
+   "location_precision": "city",
+   "place": "Taganrog, Rostov Oblast, Russia (marker at city; Ukrainian General Staff claim)",
+   "summary": "Ukraine's General Staff said its forces struck the Atlant Aero plant in Taganrog on Dec 9, which it said makes Molniya strike-reconnaissance drones and components for Orion heavy drones; it said three workshops were destroyed and one damaged. No Russian official comment on the plant was found.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), Dec 10 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43133",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43133",
+     "kind": "photo",
+     "label": "Ukrainian General Staff (official Telegram): post on the Taganrog Atlant Aero strike"
+    }
+   ],
+   "elev_m": 46
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-30",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.4078,
+   "lon": 37.1765,
+   "location_precision": "town",
+   "place": "Bilytske, Pokrovsk district, Donetsk Oblast (DeepState text claim)",
+   "summary": "DeepState, a Ukrainian monitoring project, said in a Dec 10 evening text update that Russian forces 'occupied' Bilytske and advanced near Svitle. Ukraine's General Staff did not mention Bilytske in its 22:00 report. Text claim only; no map geometry is used here.",
+   "claimed_by": [
+    "DeepState (Ukrainian monitoring project, claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "DeepState (Telegram), Dec 10 2026",
+   "source_url": "https://t.me/DeepStateUA/24190",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "terrain_note": "Bilytske lies north of Dobropillia on the approaches to the Kramatorsk-Kostiantynivka area.",
+   "elev_m": 189
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-31",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.5349,
+   "lon": 37.6924,
+   "location_precision": "region",
+   "place": "Front-wide (General Staff 22:00 report; marker at Kostiantynivka)",
+   "summary": "Ukraine's General Staff said in its 22:00 Dec 10 report there were 108 combat engagements that day, with 32 airstrikes, 92 guided bombs and 4,258 kamikaze drones. It said the heaviest fighting was on the Kostiantynivka direction (10 attacks near Kostiantynivka and Mykolaipillia), with attacks near Vilne and Serhiivka (Pokrovsk), Yehorivka, Dolynka, Charivne and Huliaipilske (Huliaipole), Chervona Krynytsia (Orikhiv), Yampil, Lyman, and Sopych and Mala Korchakivka (North Slobozhanskyi).",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), Dec 10 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43138",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 127
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-ukr-32",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.7221,
+   "lon": 35.6602,
+   "location_precision": "town",
+   "place": "Blakytne, Zaporizhzhia Oblast (Russian MoD claim; video post)",
+   "summary": "Russia's Defence Ministry published a video it said shows assault detachments of the 38th Separate Guards Motorised Rifle Brigade (35th Combined Arms Army, Vostok Group) that 'took control' of Blakytne, repeating its Dec 9 capture claim. No Ukrainian confirmation; Ukrainian sources have not reported losing Blakytne.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian Defence Ministry (Telegram), Dec 10 2026",
+   "source_url": "https://t.me/mod_russia_en/31044",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-10-ukr-13"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/mod_russia_en/31044",
+     "kind": "video",
+     "label": "Russian Defence Ministry (Telegram): video it says shows the 38th Brigade at Blakytne"
+    }
+   ],
+   "elev_m": 61
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-mea-05",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 31.7767,
+   "lon": 35.2054,
+   "location_precision": "exact",
+   "place": "Knesset, Jerusalem",
+   "summary": "NPR reported that Israel's Knesset approved a new government led by Gadi Eisenkot by 58 votes to 50 on Dec 10, making Benjamin Netanyahu opposition leader. NPR said Avigdor Lieberman is to be defence minister and Yair Lapid foreign minister, and that the government pledged to prevent Iran from developing nuclear capabilities and to abide by the US 20-point Gaza plan.",
+   "claimed_by": [
+    "NPR"
+   ],
+   "claim_type": "media_report",
+   "source_name": "NPR, Dec 10 2026",
+   "source_url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government",
+   "confidence": "high",
+   "source_groups": [
+    "independent"
+   ],
+   "elev_m": 800
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-mea-06",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 15.358,
+   "lon": 44.21,
+   "location_precision": "region",
+   "place": "Yemen (marker offset at Sanaa; Houthi military statement)",
+   "summary": "Houthi military spokesman Yahya Saree said Saudi aircraft and missiles carried out 80 strikes over the previous 24 hours on Sanaa and Taiz, Al-Jawf, Marib, Hajjah, Hodeidah and Saada provinces, and said civilian sites were hit and civilians including women and children killed and injured. He gave a cumulative total of 7,235 strikes since the escalation began. Yemen's government military gave a figure of 133 strikes on Sanaa (see related).",
+   "claimed_by": [
+    "Houthi military spokesman Yahya Saree (claim, as reported by Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Tasnim (Arabic), Dec 10 2026",
+   "source_url": "https://www.tasnimnews.ir/ar/news/2026/12/10/3769940/",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "related": [
+    "2026-12-10-mea-01"
+   ],
+   "elev_m": 2251
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-mea-07",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 33.33,
+   "lon": 35.521,
+   "location_precision": "town",
+   "place": "Zawtar al-Sharqiyah, south Lebanon (marker approximate)",
+   "summary": "Middle East Eye reported that Israel was bombing Zawtar al-Sharqiyah, overlooking the Litani River, on Dec 10, with eyewitnesses reporting large explosions from early morning and through the day. No IDF statement on the area was found for this update.",
+   "claimed_by": [
+    "Middle East Eye (eyewitness reports)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Middle East Eye, Dec 10 2026",
+   "source_url": "https://www.middleeasteye.net/live-blog/live-blog-update/israel-bombing-zawar-al-sharqiyah-southern-lebanon",
+   "confidence": "medium",
+   "source_groups": [
+    "independent"
+   ],
+   "terrain_note": "Zawtar al-Sharqiyah sits above the Litani valley north of the Israel-Lebanon border, a recurrent area of Israel-Hezbollah fighting.",
+   "elev_m": 506
+  },
+  {
+   "date": "2026-12-10",
+   "id": "2026-12-10-eur-05",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 52.2297,
+   "lon": 21.0122,
+   "location_precision": "city",
+   "place": "Warsaw, Poland (marker at capital)",
+   "summary": "Polish Deputy Prime Minister and Defence Minister Wladyslaw Kosiniak-Kamysz said Putin's decision to boost forces in Kaliningrad 'does not surprise us' and was anticipated by the General Staff, and that Poland is building the East Shield and transforming its military (as reported by European Pravda, citing Onet).",
+   "claimed_by": [
+    "Polish Defence Minister Wladyslaw Kosiniak-Kamysz (as reported by European Pravda)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Yahoo News (European Pravda), Dec 10 2026",
+   "source_url": "https://www.yahoo.com/news/world/articles/poland-not-surprised-putins-troop-183000733.html",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official"
+   ],
+   "related": [
+    "2026-12-10-eur-01"
+   ],
+   "elev_m": 107
   }
  ]
 }

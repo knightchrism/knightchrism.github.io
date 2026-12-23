@@ -1,0 +1,23 @@
+
+/* Analysis hub + breadcrumb */
+.crumb{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;font-weight:600;color:var(--mu);margin:0 0 .6rem}
+.crumb a{color:inherit;text-decoration:underline;text-decoration-color:#c9a227}
+.crumb [aria-current]{color:#e6c35c;text-decoration:none}
+.acards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px;margin:0 0 18px}
+.acard{display:flex;flex-direction:column;gap:10px;background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px;color:inherit;text-decoration:none;box-shadow:0 1px 2px rgba(11,31,58,.06)}
+a.acard.live:hover{border-color:#c9a227;box-shadow:0 3px 10px rgba(11,31,58,.1)}
+a.acard.live:focus-visible{outline:3px solid #c9a227;outline-offset:2px}
+.acard.live{border-top:4px solid #c9a227}
+.acard.soon{background:#f3f5f8;border-style:dashed;color:#4c5666}
+.acard h2{font-size:1.2rem;margin:0}
+.acard p{margin:0;font-size:.93rem}
+.abadge{align-self:flex-start;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:.35em .6em;border-radius:4px;background:#e6e9ef;color:#4c5666}
+.abadge.on{background:#e7f0e3;color:#2f5a24}
+.astats{margin:.3rem 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+.astats dt{font-size:.75rem;color:var(--mu);line-height:1.3}
+.astats dd{margin:.15rem 0 0;font:700 1.3rem/1.1 var(--display,"Space Grotesk",sans-serif);color:var(--navy)}
+.amore{margin-top:auto;font-weight:600;color:var(--navy)}
+@media (max-width:480px){.astats{grid-template-columns:1fr 1fr}}
+/* Open Source pill (Kaliningrad terrain brief card) */
+.abadges{display:flex;flex-wrap:wrap;gap:6px}
+.ktpill{display:inline-block;font:700 .68rem/1 var(--ui,Inter,sans-serif);letter-spacing:.08em;text-transform:uppercase;padding:.4em .65em;border-radius:999px;background:#2f5a24;color:#fff}

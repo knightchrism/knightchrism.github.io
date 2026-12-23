@@ -1204,7 +1204,9 @@ a.btn-call:hover {
 .blog-chip:focus-visible{outline:2px solid #c9a227;outline-offset:2px}
 .blog-count{margin:0;color:#3d4d66}
 .blog-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
-.blog-card{margin:0;padding:16px 18px;background:#fff;border:1px solid rgba(11,31,58,.12);border-top:4px solid #c9a227;border-radius:12px}
+.blog-card{margin:0;padding:0;overflow:hidden;background:#fff;border:1px solid rgba(11,31,58,.12);border-top:4px solid #c9a227;border-radius:12px;display:flex;flex-direction:column}
+.blog-card-img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;background:#f5f7fa;border-bottom:1px solid rgba(11,31,58,.12)}
+.blog-card-body{padding:14px 18px 16px;display:flex;flex-direction:column;flex:1}
 .blog-card h2{margin:0 0 8px;font-size:1.15rem;line-height:1.3}
 .blog-card h2 a{color:#0b1f3a;text-decoration:none}
 .blog-card h2 a:hover,.blog-card h2 a:focus-visible{text-decoration:underline;text-decoration-color:#c9a227;text-underline-offset:.15em}
@@ -1215,4 +1217,20 @@ a.btn-call:hover {
 .blog-empty{margin:8px 0 0;color:#0b1f3a}
 @media (max-width:759.98px){
   .blog-list{grid-template-columns:1fr}
+}
+
+/* Five solution cards: 3 on top, 2 centered below (desktop/tablet) */
+@media (min-width:701px){
+.sol-grid-5up{grid-template-columns:repeat(6,1fr)}
+.sol-grid-5up>*{grid-column:span 2}
+.sol-grid-5up>:nth-child(4){grid-column:2/span 2}
+}
+/* Five offering cards on About: 3 on top, 2 centered below */
+@media (min-width:901px){
+.grid3.grid-5up{grid-template-columns:repeat(6,1fr)}
+.grid3.grid-5up>*{grid-column:span 2}
+.grid3.grid-5up>:nth-child(4){grid-column:2/span 2}
+}
+@media (min-width:641px) and (max-width:900px){
+.grid3.grid-5up>:nth-child(5){grid-column:1/-1;justify-self:center;width:calc(50% - 10px)}
 }

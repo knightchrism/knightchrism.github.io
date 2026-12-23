@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Grocery gaps: mapping food access in Duval County with Overture Maps and DuckDB | GeoKnight GIS</title>
+<meta name="description" content="How far each Duval County census tract is from the nearest full-service grocery store, from Overture Maps Places GeoParquet read over S3 with DuckDB, with the cleaning steps and caveats.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Grocery gaps: mapping food access in Duval County with Overture Maps and DuckDB | GeoKnight GIS">
+<meta property="og:description" content="How far each Duval County census tract is from the nearest full-service grocery store, from Overture Maps Places GeoParquet read over S3 with DuckDB, with the cleaning steps and caveats.">
+<meta property="og:url" content="https://geoknightgis.com/blog/grocery-gaps-with-overture/">
+<meta property="og:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GeoKnight GIS logo over a night-lights map.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="Grocery gaps: mapping food access in Duval County with Overture Maps and DuckDB | GeoKnight GIS">
+<meta name="twitter:description" content="How far each Duval County census tract is from the nearest full-service grocery store, from Overture Maps Places GeoParquet read over S3 with DuckDB, with the cleaning steps and caveats.">
+<meta name="twitter:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<link rel="canonical" href="https://geoknightgis.com/blog/grocery-gaps-with-overture/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="post.css">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap">
+<p class="eyebrow gold">Tutorial</p>
+<h1>Grocery gaps: mapping food access in Duval County with Overture Maps and DuckDB</h1>
+<p class="lead">A grocery store that closes, or never opens, changes daily life for the people around it, especially anyone without a car. Overture Maps publishes business locations for the whole country as GeoParquet files you can query over the internet, and DuckDB can read just the piece you need. This tutorial uses both to measure how far each census tract in Jacksonville and the rest of Duval County sits from the nearest full-service grocery store.</p>
+<p class="muted">Christopher Michael Knight, GeoKnight GIS · <time datetime="2026-12-21">21 December 2026</time></p>
+</div></section>
+<section class="band"><div class="wrap tut prose">
+<p>Food access is usually studied with a list of stores and a map of where people live. The hard part is the store list. Business listings change every month, they mix supermarkets with corner stores and gas stations, and the same store often appears more than once. This post shows one way to build that list from open data, check it by hand, and be honest about what is left uncertain.</p>
+
+<h2>Why map grocery gaps</h2>
+<ul>
+<li><strong>City and transit planners.</strong> The USDA Food Access Research Atlas is the standard national reference, but it is built on store lists and census data from specific past years and is updated only every few years. A query against the current Overture release gives a planner a fresh first look at which tracts are far from a supermarket, and a baseline to compare with the federal map.</li>
+<li><strong>Food banks and nonprofits.</strong> A mobile pantry or a new food distribution site does the most good where a full grocery trip is hardest. Ranking tracts by distance to the nearest supermarket is a starting point for choosing stops, before local knowledge and site visits.</li>
+<li><strong>Retail site selection.</strong> A grocer or a developer looking for an underserved corridor wants to see where residents live far from any competitor. The same distance surface shows where the nearest store is several miles away.</li>
+<li><strong>GIS analysts who want national place data without a big download.</strong> The Overture Places theme is 16 Parquet files of roughly 780 to 890 MB each. Because the files carry a bounding box for every row, DuckDB reads only the row groups that touch your area over HTTPS or S3. For Duval County that is a few seconds and a few megabytes, not 13 GB.</li>
+</ul>
+<p>The result here is a straight-line distance. A road trip or a walk is always at least that long, and usually longer, so treat every number as a lower bound on the real trip.</p>
+
+<h2>What you need</h2>
+<ul>
+<li>DuckDB with the <code>spatial</code> and <code>httpfs</code> extensions. This machine ran DuckDB 2.0.0 from Python.</li>
+<li>Python with pandas, GeoPandas, Shapely, and pyproj. This machine ran Python 3.12.16 with GeoPandas 1.2.1.</li>
+<li>No API key and no account. All three sources are public downloads.</li>
+</ul>
+<pre><code>python -m pip install duckdb pandas geopandas shapely pyproj</code></pre>
+<p>The full script is <a href="grocery_gaps.sql">grocery_gaps.sql</a> for the DuckDB queries and <a href="analyze.py">analyze.py</a> for the cleaning, distances, and tables. Running <code>python analyze.py</code> in an empty folder downloads everything and prints the numbers in this post.</p>
+
+<h2>The data</h2>
+<ul>
+<li><strong>Stores:</strong> Overture Maps Places, release <code>2026-12-16.0</code>, the latest release in the Overture STAC catalog when I ran this on 21 December 2026. Path: <code>s3://overturemaps-us-west-2/release/2026-12-16.0/theme=places/type=place/*</code>. In this schema the category lives in <code>taxonomy.primary</code>, with related categories in <code>taxonomy.alternates</code>. There is no <code>categories</code> column any more.</li>
+<li><strong>Tracts:</strong> U.S. Census Bureau TIGER/Line 2025 census tracts for Florida, filtered to Duval County (county code 031).</li>
+<li><strong>Population:</strong> American Community Survey 5-year estimates for 2020 to 2024, table B01003, from the Census table-based summary files. Households and households with no vehicle come from table B08201, and median household income from B19013.</li>
+<li><strong>Tract points:</strong> Census 2020 centers of population for tracts. A population center sits where the tract's residents are, which is better than the middle of a large, partly empty tract.</li>
+</ul>
+<p>Licenses: the Places records in the Duval area list CDLA-Permissive-2.0 for Overture, Meta, Microsoft, BrightQuery, and several smaller providers, Apache-2.0 for Foursquare, and CC0-1.0 for AllThePlaces. Overture's attribution page asks for credit to the Overture Maps Foundation and its Places sources. The Census files are public-domain U.S. government work.</p>
+
+<ol>
+<li>
+<h2>Read only Duval County from Overture</h2>
+<p>Each Places row has a <code>bbox</code> struct. Filtering on <code>bbox.xmin</code> and <code>bbox.ymin</code> lets DuckDB skip row groups that cannot contain Duval County. I used the county bounds expanded by 10 km, so a store just across the line in Clay, St. Johns, Nassau, or Baker County can still be the nearest store for a tract near the edge.</p>
+<pre><code>INSTALL spatial; LOAD spatial;
+INSTALL httpfs;  LOAD httpfs;
+SET s3_region = 'us-west-2';
+
+COPY (
+  SELECT id,
+         names."primary"        AS name,
+         brand.names."primary"  AS brand,
+         basic_category,
+         taxonomy."primary"     AS tax_primary,
+         taxonomy.alternates    AS alternates,
+         confidence,
+         operating_status,
+         addresses[1].freeform  AS addr,
+         ST_X(geometry) AS lon,
+         ST_Y(geometry) AS lat
+  FROM read_parquet('s3://overturemaps-us-west-2/release/2026-12-16.0/theme=places/type=place/*',
+                    hive_partitioning = 1)
+  WHERE bbox.xmin BETWEEN -82.1534 AND -81.2126
+    AND bbox.ymin BETWEEN  30.0135 AND  30.6765
+) TO 'buffer10km_places.csv' (HEADER, DELIMITER ',');</code></pre>
+<p>That box holds 97,350 place records, and 93,943 of them are inside Duval County or within 10 km of it. 75,047 are inside the county.</p>
+</li>
+<li>
+<h2>Decide what counts as a grocery store</h2>
+<p>Inside Duval County, Overture has 412 records with <code>taxonomy.primary = 'grocery_store'</code>, 19 of them marked permanently closed. It also has 501 convenience stores, 507 gas stations, and 169 places whose names contain Dollar General, Family Dollar, or Dollar Tree. Many corner stores, food marts, and small markets are tagged <code>grocery_store</code> too. If every one of those counted, almost every tract would look close to "a grocery store", and the gaps would disappear.</p>
+<p>I counted only full-service stores: places where a household can buy a normal week of groceries, including fresh food.</p>
+<ul>
+<li><strong>Included:</strong> Publix, Winn-Dixie, Harveys and Fresco y Más, ALDI, Rowe's IGA, Save A Lot, Whole Foods Market, Trader Joe's, The Fresh Market, Sprouts, Key Food, and Family Fare; Walmart Supercenters and Neighborhood Markets; Target; Costco, Sam's Club, and BJ's wholesale clubs; and independent stores whose name says supermarket and whose category is a grocery category.</li>
+<li><strong>Excluded:</strong> convenience stores, food marts, dollar stores, gas stations, pharmacies, and specialty shops. Also excluded are records that are a department inside a store, such as a pharmacy or a bakery, and offices and distribution centers.</li>
+</ul>
+<p>The name has to be the chain itself, not "Publix Pharmacy" or "Walmart Vision Center". The script matches names with regular expressions such as <code>^publix( super market( at .*)?)?$</code> and keeps only store-type categories.</p>
+<pre><code>-- Category mix near Duval County, straight from the Overture files
+SELECT taxonomy."primary" AS category,
+       count(*) AS records,
+       count(*) FILTER (WHERE operating_status = 'permanently_closed') AS permanently_closed
+FROM read_parquet('s3://overturemaps-us-west-2/release/2026-12-16.0/theme=places/type=place/*')
+WHERE bbox.xmin BETWEEN -82.1534 AND -81.2126
+  AND bbox.ymin BETWEEN  30.0135 AND  30.6765
+  AND taxonomy."primary" IN ('grocery_store', 'superstore', 'convenience_store',
+                            'gas_station', 'discount_store', 'warehouse_club_store')
+GROUP BY 1 ORDER BY 2 DESC;</code></pre>
+</li>
+<li>
+<h2>Clean the store list by hand</h2>
+<p>The rules picked 222 candidate records in and around the county. I checked them against addresses, confidence scores, and news or listing pages, and removed nine:</p>
+<ul>
+<li>Two Save A Lot duplicates geocoded about 3.5 km and 1.1 km away from their street addresses.</li>
+<li>Two low-confidence "Walmart" records (0.63 and 0.56) at places that are not Walmart stores.</li>
+<li>Two independent "supermarkets" with confidence 0.38 and 0.27.</li>
+<li>The Harveys at 49 Arlington Rd S, which closed in May 2026 according to the Jax Daily Record but is still listed as open, and the Harveys at 3000 Dunn Ave, listed as closed.</li>
+<li>A "BJ's Wholesale Club" at 4500 Directors Rd, which is the BJ's distribution center.</li>
+</ul>
+<p>Two stores were missing a store record in Overture: the Walmart Supercenter at 10251 Shops Ln and the Sam's Club at 6373 Youngerman Cir. Only department or service records existed there, so I used those as stand-ins for the store location. Records of the same chain within 300 m of each other were merged into one store.</p>
+<p>After cleaning, 213 records remain, representing 201 stores: <strong>146 in Duval County</strong> and 55 within 10 km outside it (St. Johns 22, Clay 21, Nassau 9, Baker 3). By chain, the Duval stores are Publix 33, Winn-Dixie 20, Walmart 19, ALDI 18, Save A Lot 11, warehouse clubs 8, Rowe's 7, independent supermarkets 7, Target 6, Harveys or Fresco y Más 4, The Fresh Market 4, Whole Foods Market 3, Trader Joe's 2, Sprouts 2, Key Food 1, and Family Fare 1.</p>
+<div class="note"><strong>Old names stay in the data.</strong> ALDI bought many Winn-Dixie stores, and some addresses still carry the old Winn-Dixie or Harveys record next to the ALDI record, for example 2261 Edgewood Ave W and 777 N Market St. Merging every record within 80 m would give 138 locations in Duval instead of 146, but it would also merge real neighbors such as the Publix and Winn-Dixie at 5210 Norwood Ave. I kept the chain-based count. Because the stale records sit at the same address, they do not change any distance.</div>
+</li>
+<li>
+<h2>Measure distance from each tract to the nearest store</h2>
+<p>I joined the 2025 tracts to the ACS population and placed each tract at its 2020 population center. Duval County has 219 tracts, but one is a water-only tract with no residents, so 218 are used. Their ACS 2020 to 2024 population is 1,023,153. Distances are straight lines in NAD83 / UTM zone 17N (EPSG:26917), in meters, divided by 1,609.344 to get miles. The store list includes the stores outside the county, so a tract near the edge is not pushed to a farther store inside it.</p>
+<pre><code>import numpy as np
+
+M_PER_MI = 1609.344
+
+def nearest(tracts, stores):
+    sx = stores.geometry.x.values   # EPSG:26917 meters
+    sy = stores.geometry.y.values
+    miles = []
+    for x, y in zip(tracts.px, tracts.py):
+        miles.append(np.hypot(sx - x, sy - y).min() / M_PER_MI)
+    return miles
+
+tracts["miles"] = nearest(tracts, stores)</code></pre>
+<p>In SQL, the same nearest-store join works once both layers are projected:</p>
+<pre><code>SELECT t.GEOID,
+       min(ST_Distance(t.geom_utm, s.geom_utm)) / 1609.344 AS miles_to_store
+FROM tracts_utm t, stores_utm s
+GROUP BY t.GEOID;</code></pre>
+</li>
+<li>
+<h2>Read the results</h2>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Straight-line distance to nearest full-service store</th><th class="num">Tracts</th><th class="num">Residents</th><th class="num">Share of residents</th></tr></thead>
+<tbody>
+<tr><td>0.5 mi or less</td><td class="num">32</td><td class="num">129,238</td><td class="num">12.6%</td></tr>
+<tr><td>0.5 to 1 mi</td><td class="num">90</td><td class="num">387,650</td><td class="num">37.9%</td></tr>
+<tr><td>1 to 2 mi</td><td class="num">86</td><td class="num">425,292</td><td class="num">41.6%</td></tr>
+<tr><td>2 to 3 mi</td><td class="num">4</td><td class="num">50,233</td><td class="num">4.9%</td></tr>
+<tr><td>More than 3 mi</td><td class="num">6</td><td class="num">30,740</td><td class="num">3.0%</td></tr>
+</tbody>
+</table>
+</div>
+<p>The median tract is 0.90 mi from its nearest store, the mean is 1.06 mi, and the range is 0.11 mi to 5.56 mi. The population-weighted median is 1.00 mi. In total, <strong>96 tracts with 506,265 residents (49.5%) are more than 1 mile</strong> from a full-service store, 10 tracts with 80,973 residents (7.9%) are more than 2 miles, and 6 tracts with 30,740 residents (3.0%) are more than 3 miles. For four tracts, the nearest store is in a neighboring county.</p>
+<div class="tablewrap">
+<table class="fit">
+<thead><tr><th>Tract</th><th>Area</th><th class="num">Miles</th><th class="num">Residents</th><th>Nearest store</th></tr></thead>
+<tbody>
+<tr><td>106.02</td><td>Northwest Duval, population center near Cisco Drive West</td><td class="num">5.56</td><td class="num">4,108</td><td>Rowe's IGA</td></tr>
+<tr><td>173</td><td>West Duval; the tract touches the Town of Baldwin</td><td class="num">5.41</td><td class="num">9,791</td><td>Publix</td></tr>
+<tr><td>101.05</td><td>Northeast Duval, population center near Island Drive</td><td class="num">4.63</td><td class="num">2,525</td><td>Publix</td></tr>
+<tr><td>138</td><td>East Mayport</td><td class="num">4.26</td><td class="num">3,784</td><td>Winn-Dixie</td></tr>
+<tr><td>101.07</td><td>Shady Rest</td><td class="num">3.89</td><td class="num">5,953</td><td>Publix</td></tr>
+<tr><td>106.01</td><td>Spaulding</td><td class="num">3.15</td><td class="num">4,579</td><td>Harveys</td></tr>
+<tr><td>139.04</td><td>Oak Harbor</td><td class="num">2.69</td><td class="num">5,275</td><td>Winn-Dixie</td></tr>
+<tr><td>103.01</td><td>Beeghly Heights</td><td class="num">2.44</td><td class="num">8,505</td><td>ALDI</td></tr>
+<tr><td>144.23</td><td>Southeast Duval, Bayard</td><td class="num">2.32</td><td class="num">23,561</td><td>Publix, in a neighboring county</td></tr>
+<tr><td>137.23</td><td>Southwest Duval, population center near Blossom Creek Lane</td><td class="num">2.01</td><td class="num">12,892</td><td>ALDI</td></tr>
+</tbody>
+</table>
+</div>
+<p>Area names come from OpenStreetMap reverse geocoding of each tract's population center and from Census place boundaries. Where neither gave a neighborhood name, the table gives the part of the county and a nearby street instead.</p>
+
+<figure>
+<img src="duval-grocery-gaps.png" width="2280" height="1830" alt="Map of Duval County census tracts shaded by straight-line distance from the tract population center to the nearest full-service grocery store, from pale yellow for half a mile or less to dark green for more than 3 miles. Red dots are stores in Duval County and white dots are stores in neighboring counties. The St. Johns River runs through the middle. The darkest tracts are on the western, northwestern, and northeastern edges.">
+<figcaption>Straight-line distance from each Duval County census tract's 2020 population center to the nearest full-service grocery store in Overture Maps Places, release 2026-12-16.0. The farthest tracts are on the rural western and northern edges and around Mayport.</figcaption>
+</figure>
+</li>
+<li>
+<h2>Check how much the store filter matters</h2>
+<p>The answer depends heavily on which records count as a grocery store. I reran the distances with simpler filters and no cleaning:</p>
+<div class="tablewrap">
+<table>
+<thead><tr><th>Store set</th><th class="num">Records in Duval</th><th class="num">Residents &gt; 1 mi</th><th class="num">&gt; 2 mi</th><th class="num">&gt; 3 mi</th></tr></thead>
+<tbody>
+<tr><td>A. <code>grocery_store</code>, not closed, raw records</td><td class="num">393</td><td class="num">28.3%</td><td class="num">2.6%</td><td class="num">1.8%</td></tr>
+<tr><td>B. A plus <code>superstore</code></td><td class="num">401</td><td class="num">28.3%</td><td class="num">2.6%</td><td class="num">1.8%</td></tr>
+<tr><td>C. A, confidence 0.9 or higher</td><td class="num">243</td><td class="num">33.0%</td><td class="num">4.3%</td><td class="num">2.6%</td></tr>
+<tr><td>D. A, confidence 0.5 or higher</td><td class="num">367</td><td class="num">28.3%</td><td class="num">2.6%</td><td class="num">1.8%</td></tr>
+<tr><td>E. Broad grocery categories, including specialty and international</td><td class="num">455</td><td class="num">26.7%</td><td class="num">2.2%</td><td class="num">1.8%</td></tr>
+<tr><td>F. Curated full-service stores (used here)</td><td class="num">157</td><td class="num">49.5%</td><td class="num">7.9%</td><td class="num">3.0%</td></tr>
+</tbody>
+</table>
+</div>
+<p>The raw category filters make access look much better, because they count corner stores, duplicates, and departments as grocery stores. Raising the confidence cutoff to 0.9 removes some of that noise and moves the share up, but not to the curated result. If you publish a number like this, say which stores you counted.</p>
+<p>The tract point matters less. Using the TIGER internal point instead of the 2020 population center gives 48.9% of residents more than 1 mile away, 10.7% more than 2 miles, and 4.6% more than 3 miles, with a maximum of 7.08 mi.</p>
+</li>
+</ol>
+
+<h2>What the numbers do not say</h2>
+<h3>Straight line is not the trip</h3>
+<p>A straight line ignores roads, the river, and bridges. The St. Johns River splits the county, so a store across the water can be close on the map and far by car. Every distance here is a lower bound.</p>
+<h3>One point per tract</h3>
+<p>A tract is represented by its population center. People in the same tract live closer or farther than that point, and large rural tracts spread residents over many miles.</p>
+<h3>Distance is not the whole access problem</h3>
+<p>Being far from a store matters most without a car. In this run, 7.2% of Duval households have no vehicle (29,711 of 415,128). The share is 5.8% in tracts more than 1 mile from a store and 8.3% in tracts within 1 mile. The farthest tracts are mostly low-density edges of the county, not the neighborhoods with the fewest cars. A food access study should combine distance with vehicle access and income, not use distance alone.</p>
+<h3>Open place data needs checking</h3>
+<p>Overture blends several providers, so duplicates, old brand names, closed stores still marked open, and missing stores all appear. The confidence score helps flag weak records but does not catch them all. The cleaning in step 3 is the part of this workflow that took the most judgment, and a different reviewer could reasonably count a few stores differently.</p>
+<h3>Urban and rural thresholds differ</h3>
+<p>The USDA often uses 1 mile in urban areas and 10 miles in rural areas. Duval County is mostly urban but has rural edges, so a single 1 mile line treats a rural tract the same way as a city block.</p>
+
+<h2>Credits</h2>
+<ul>
+<li><a href="https://duckdb.org/">DuckDB</a> 2.0.0 with the spatial and httpfs extensions, MIT license. I did not write it.</li>
+<li>Places: <a href="https://overturemaps.org/">Overture Maps Foundation</a>, Places theme, release 2026-12-16.0. Record licenses in the Duval area: CDLA-Permissive-2.0 (Overture, Meta, Microsoft, BrightQuery, and other providers), Apache-2.0 (Foursquare), and CC0-1.0 (AllThePlaces). See <a href="https://docs.overturemaps.org/attribution/">Overture attribution</a>.</li>
+<li>Tracts, counties, places, and water: U.S. Census Bureau, TIGER/Line 2025. Population centers: Census 2020 centers of population. Public-domain U.S. government work.</li>
+<li>Population, households, vehicles, and income: U.S. Census Bureau, American Community Survey 5-year estimates, 2020 to 2024, tables B01003, B08201, and B19013.</li>
+<li>Area names: OpenStreetMap reverse geocoding, © OpenStreetMap contributors, ODbL.</li>
+</ul>
+<p>Overture Maps and DuckDB Spatial are in the <a href="/open-source-gis/">Open-Source GIS feed</a>. The counts, distances, and map are the run from 21 December 2026. The scripts are <a href="grocery_gaps.sql">grocery_gaps.sql</a> and <a href="analyze.py">analyze.py</a>.</p>
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>

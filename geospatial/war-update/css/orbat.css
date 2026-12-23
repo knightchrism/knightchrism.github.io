@@ -1,4 +1,4 @@
-/* Daily War Update - task organization (order of battle) pilot: sector-card tab (#card, dark) and orbat/ page (light). */
+/* Daily War Update - task organization (order of battle): sector-card tab (#card, dark), orbat/ page (light), globe unit-symbol legend and card. */
 .ob-tabs{display:flex;gap:.3rem;margin:0 2rem .7rem 0;border-bottom:1px solid rgba(201,162,39,.45)}
 .ob-tab{font:inherit;font-size:.82rem;font-weight:700;padding:.35rem .7rem;border:0;border-bottom:3px solid transparent;background:none;color:inherit;opacity:.75;cursor:pointer}
 .ob-tab[aria-selected="true"]{opacity:1;border-bottom-color:#c9a227}
@@ -72,3 +72,23 @@
 .obpage .ob-guardbox{border-left:4px solid #c9a227;background:#fffaf0;padding:.7rem 1rem;margin:0 0 18px;font-size:.92rem}
 @media (max-width:600px){.obpage .ob-search input{min-width:0;width:100%}.obpage .ob-search{width:100%}.ob-kids{margin-left:.4rem;padding-left:.5rem}}
 @media (max-width:389px){.trust .ob-hl{display:none}}
+/* globe unit symbols: legend (inside #viewopts) and unit card */
+.oblegend{max-width:250px;margin:.1rem 0 .25rem 1.4rem;font-size:.72rem;line-height:1.35}
+.oblegend[hidden]{display:none}
+.obleg-row{display:flex;align-items:center;gap:.3rem;flex-wrap:wrap;margin:.1rem 0}
+.obleg-sym{height:16px;width:auto;vertical-align:middle}
+.oblegend .kicker{font-size:.66rem;opacity:.85}
+.obc-head{display:flex;gap:.6rem;align-items:center;margin:.2rem 2rem .4rem 0}
+.obc-head h2{margin:0;font-size:1.05rem;line-height:1.25}
+.obc-sym{width:auto;height:30px}
+.obc-short{font-size:.78rem;font-weight:700;opacity:.8;white-space:nowrap}
+.obc-dl{display:grid;grid-template-columns:auto 1fr;gap:.2rem .7rem;margin:.4rem 0;font-size:.82rem}
+.obc-dl dt{font-weight:700;opacity:.8}
+.obc-dl dd{margin:0}
+.obc-src{list-style:none;margin:.3rem 0;padding:0;font-size:.78rem}
+.obc-src li{margin:.45rem 0;padding-left:.5rem;border-left:2px solid rgba(127,140,160,.5)}
+.obc-src a{word-break:break-word}
+.obc-list{list-style:none;margin:.3rem 0;padding:0}
+.obc-pick{display:flex;gap:.5rem;align-items:center;width:100%;text-align:left;font:inherit;font-size:.82rem;color:inherit;background:none;border:1px solid rgba(127,140,160,.35);border-radius:6px;padding:.3rem .45rem;margin:.2rem 0;cursor:pointer}
+.obc-pick:hover,.obc-pick:focus-visible{background:rgba(127,140,160,.15)}
+@media (max-width:700px){.oblegend{margin-left:.2rem;max-width:none}}

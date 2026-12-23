@@ -1,0 +1,41 @@
+/* Front-line time-lapse (Daily War Update analysis). Uses the analysis page styles (losses.css + analysis.css). */
+.tlwrap{position:relative;border:1px solid #2a3d5c;border-radius:10px;overflow:hidden;background:#07152a}
+.tlglobe{width:100%;height:min(72vh,760px);min-height:420px}
+.tllegend{position:absolute;left:10px;top:10px;z-index:3;background:rgba(7,21,42,.88);color:#e8edf5;border:1px solid #2a3d5c;border-radius:8px;padding:8px 10px;font-size:12.5px;line-height:1.7;max-width:calc(100% - 20px)}
+.tllegend .ln{display:inline-block;width:22px;border-top:3px solid #ffd23f;vertical-align:3px;margin:0 2px}
+.sw{display:inline-block;width:12px;height:12px;border-radius:2px;margin:0 5px 0 2px;vertical-align:-1px;border:1px solid rgba(255,255,255,.5)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 6px;vertical-align:-1px;border:1px solid #07152a}
+.tllegend .dot:first-child{margin-left:0}
+.ring{display:inline-block;width:10px;height:10px;border:2.5px solid #fff;border-radius:50%;margin:0 5px 0 2px;vertical-align:-2px}
+.chgleg{margin-top:4px;border-top:1px solid #233756;padding-top:4px}
+.tlctl{margin-top:10px;border:1px solid #d5dbe5;border-radius:10px;padding:10px 12px;background:#f7f9fc}
+.tlctl .row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:6px 0}
+.tlctl button{background:#0b1f3a;color:#fff;border:1px solid #0b1f3a;border-radius:6px;padding:5px 11px;cursor:pointer;font:inherit;font-size:14px}
+.tlctl .views button{background:#fff;color:#0b1f3a;border-color:#9fb0c8;font-size:13px;padding:4px 9px}
+.tlctl input[type=range]{flex:1;min-width:160px}
+.tlctl select{font:inherit;padding:3px 6px;border:1px solid #9fb0c8;border-radius:5px;background:#fff}
+.tlctl label{display:inline-flex;align-items:center;gap:4px}
+.daylab{font-weight:700;font-size:16px;color:#0b1f3a}
+.views{display:inline-flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+.tlchg{margin-top:12px}
+.tlchg .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px}
+.tlchg table{border-collapse:collapse;width:100%;font-size:13.5px}
+.tlchg td,.tlchg th{border-bottom:1px solid #dde3ec;padding:4px 6px;text-align:right}
+.tlchg td:first-child,.tlchg th:first-child{text-align:left}
+.tlchg h3{font-size:15px;margin:10px 0 4px}
+.tlchg .warn{background:#fff4e5;border-left:4px solid #f59e0b;padding:8px 10px;margin:8px 0;font-size:14px}
+.tlchg ul.sl{columns:2;margin:4px 0;padding-left:18px;font-size:13.5px}
+.tltext li{margin:6px 0}
+@media (max-width:700px){.tlglobe{height:60vh;min-height:360px}.tlchg ul.sl{columns:1}.tllegend{font-size:11.5px}}
+/* The analysis pages use a dark site header; this page's content is light, so set readable text colours explicitly. */
+html.tl-light .tlpage{background:#fff;color:#1b2a41}
+html.tl-light .tlpage h1,html.tl-light .tlpage h2,html.tl-light .tlpage h3{color:#0b1f3a}
+html.tl-light .tlpage .lead,html.tl-light .tlpage li,html.tl-light .tlpage p{color:#1b2a41}
+html.tl-light .tlpage .muted,html.tl-light .tlpage .small.muted{color:#4a5a72}
+html.tl-light .tlpage a{color:#1d4ed8}
+html.tl-light .tlpage .crumb,html.tl-light .tlpage .crumb a{color:#d6deea}
+html.tl-light .tlpage .pagehead,html.tl-light .tlpage .pagehead h1{color:#fff}
+html.tl-light .tlpage .pagehead .lead,html.tl-light .tlpage .pagehead p{color:#e3e9f2}
+html.tl-light .tlpage .pagehead a{color:#ffd23f}
+html.tl-light .tlctl{color:#1b2a41}
+html.tl-light .tlpage .pagehead .muted,html.tl-light .tlpage .pagehead .small.muted{color:#cfd8e6}

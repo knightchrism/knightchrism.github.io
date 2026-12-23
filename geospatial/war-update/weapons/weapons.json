@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-09",
+ "as_of": "2026-12-22",
  "title": "Daily War Update - Weapons & Capabilities library",
  "note": "Every spec is a reported claim, attributed to its claimant and source. Values from different claimants are kept side by side.",
  "entries": [
@@ -317,7 +317,8 @@
    "aliases": [
     "Geran-4",
     "Geran 4",
-    "Герань-4"
+    "Герань-4",
+    "Geran-4 Seeker"
    ],
    "family": "Shahed / Geran one-way attack drones",
    "category": "drone",
@@ -421,7 +422,7 @@
    ],
    "summary": "A Russian jet-powered strike drone that Ukraine's military intelligence documented in October 2026. HUR lists a heavier 90 kg warhead option and a range of about 770 km.",
    "notable_uses": [],
-   "last_updated": "2026-12-09",
+   "last_updated": "2026-12-12",
    "images": [],
    "aliases_case_sensitive": []
   },
@@ -432,7 +433,12 @@
     "Geran-5",
     "Geran 5",
     "Герань-5",
-    "K5-K"
+    "K5-K",
+    "Geran-5 Seeker",
+    "Geran-5K Seeker",
+    "Geran-5K",
+    "Pelargonia",
+    "Пеларгония"
    ],
    "family": "Shahed / Geran one-way attack drones",
    "category": "cruise missile",
@@ -459,6 +465,18 @@
       "date": "2026-12-09",
       "accessed": "2026-12-09",
       "confidence": "medium"
+     },
+     {
+      "value": "600",
+      "unit": "km",
+      "claimant_group": "russia_milblogger",
+      "claimant": "Voenkor Kotenok (Russian milblogger)",
+      "source_name": "Voenkor Kotenok (Telegram), Dec 12 2026",
+      "url": "https://t.me/voenkorKotenok/78813",
+      "date": "2026-12-12",
+      "accessed": "2026-12-12",
+      "confidence": "low",
+      "note": "claimed for the camera-equipped 'Geran-5K Seeker' variant; unverified"
      }
     ],
     "payload": [
@@ -473,6 +491,18 @@
       "accessed": "2026-12-09",
       "confidence": "medium",
       "note": "TBBCH-90 thermobaric warhead"
+     },
+     {
+      "value": "up to 200",
+      "unit": "kg",
+      "claimant_group": "russia_milblogger",
+      "claimant": "Voenkor Kotenok (Russian milblogger)",
+      "source_name": "Voenkor Kotenok (Telegram), Dec 12 2026",
+      "url": "https://t.me/voenkorKotenok/78813",
+      "date": "2026-12-12",
+      "accessed": "2026-12-12",
+      "confidence": "low",
+      "note": "claimed for the camera-equipped 'Geran-5K Seeker' variant; unverified"
      }
     ],
     "speed": [
@@ -486,6 +516,30 @@
       "date": "2026-12-09",
       "accessed": "2026-12-09",
       "confidence": "medium"
+     },
+     {
+      "value": "up to 600",
+      "unit": "km/h",
+      "claimant_group": "russia_milblogger",
+      "claimant": "Voenkor Kotenok (Russian milblogger)",
+      "source_name": "Voenkor Kotenok (Telegram), Dec 12 2026",
+      "url": "https://t.me/voenkorKotenok/78813",
+      "date": "2026-12-12",
+      "accessed": "2026-12-12",
+      "confidence": "low",
+      "note": "claimed for the camera-equipped 'Geran-5K Seeker' variant; unverified"
+     },
+     {
+      "value": "up to 1,000",
+      "unit": "km/h",
+      "claimant_group": "russia_milblogger",
+      "claimant": "WarGonzo (Russian milblogger)",
+      "source_name": "WarGonzo (Telegram), Dec 15 2026",
+      "url": "https://t.me/wargonzo/39054",
+      "date": "2026-12-15",
+      "accessed": "2026-12-15",
+      "confidence": "low",
+      "note": "claimed for the turbojet base Geran-5; the same post says a modification called 'Pelargonia' with a larger wing was seen over Ukraine, specs undisclosed; unverified"
      }
     ],
     "length": [
@@ -536,7 +590,7 @@
    ],
    "summary": "A jet-powered Russian strike weapon that Ukraine's military intelligence classes as a small cruise missile. Ukrainian prosecutors and Russian milbloggers have both attributed specific strikes in December 2026 to it, and Ukraine's Defence Ministry claimed an AI-guided interceptor drone downed one head-on.",
    "notable_uses": [],
-   "last_updated": "2026-12-09",
+   "last_updated": "2026-12-15",
    "images": [],
    "aliases_case_sensitive": []
   },
@@ -2122,7 +2176,9 @@
     "PAC-3",
     "PAC-3 MSE",
     "PAC-2",
-    "MIM-104"
+    "MIM-104",
+    "GEM-T",
+    "PAC-2 GEM-T"
    ],
    "family": "Long-range air defence",
    "category": "air defense",
@@ -2166,7 +2222,7 @@
    "countermeasures": [],
    "summary": "The US-made long-range air- and missile-defence system that is Ukraine's main defence against ballistic missiles. Supplies of PAC-3 interceptors are a recurring issue in the reports; Sweden's first Patriot mission abroad now protects NATO's Rzeszów hub in Poland.",
    "notable_uses": [],
-   "last_updated": "2026-12-09",
+   "last_updated": "2026-12-15",
    "images": [
     {
      "src": "img/patriot.webp",
@@ -4045,6 +4101,724 @@
    "aliases_case_sensitive": [
     "Mirage"
    ]
+  },
+  {
+   "id": "tu-22m3",
+   "name": "Tu-22M3 (Kh-22/Kh-32 carrier)",
+   "aliases": [
+    "Tu-22M3",
+    "Tu-22",
+    "Ту-22М3",
+    "Ту-22"
+   ],
+   "family": "Combat aircraft",
+   "category": "aircraft",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Soviet Union / Russia (Tupolev)",
+   "first_combat_use": "2022 (Ukraine, as Kh-22/Kh-32 carrier)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "launch_platform": [
+     {
+      "value": "Carries Kh-22/Kh-32 missiles; Ukraine's Air Force warns of launch threat when Tu-22s take off (e.g. from Olenya airfield)",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Ukrainian Air Force",
+      "source_name": "Ukrainian Air Force (Telegram): Tu-22 take-off warning, Dec 10 2026",
+      "url": "https://t.me/kpszsu/103905",
+      "date": "2026-12-10",
+      "accessed": "2026-12-10",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Strikes on airfields"
+   ],
+   "summary": "A Soviet-designed long-range bomber that Russia uses to launch Kh-22 and Kh-32 missiles at Ukraine. Ukraine's Air Force reports its take-offs as a launch threat.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-10-ukr-23",
+     "note": "Russian milbloggers claim Tu-22M3-launched Kh-22s hit a Kyiv Oblast substation."
+    }
+   ],
+   "last_updated": "2026-12-10",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "parodiya",
+   "name": "Parodiya (decoy drone)",
+   "aliases": [
+    "Parodiya",
+    "Parodiia",
+    "Пародия",
+    "Пародія"
+   ],
+   "family": "Shahed / Geran one-way attack drones",
+   "category": "drone",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "2024 (Ukraine; recorded since at least autumn 2024 per Ukrainian Defence Intelligence)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "payload": [
+     {
+      "value": "none (no warhead)",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine: 'Parodies' that fell in Moldova contain Western-made components",
+      "url": "https://gur.gov.ua/en/content/parodii-z-rf-vpaly-u-moldovi-z-choho-skladaiutsia-falsh-drony-iaki-ahresor-masovo-zastosovuie-u-povitrianykh-atakakh",
+      "date": "2024-11-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium",
+      "note": "HUR says it imitates a Shahed's radar signature with a Luneburg lens"
+     }
+    ],
+    "guidance": [
+     {
+      "value": "flight controller with Western and Chinese components",
+      "unit": "",
+      "claimant_group": "ukraine_official",
+      "claimant": "Defence Intelligence of Ukraine (HUR)",
+      "source_name": "Defence Intelligence of Ukraine: 'Parodies' that fell in Moldova contain Western-made components",
+      "url": "https://gur.gov.ua/en/content/parodii-z-rf-vpaly-u-moldovi-z-choho-skladaiutsia-falsh-drony-iaki-ahresor-masovo-zastosovuie-u-povitrianykh-atakakh",
+      "date": "2024-11-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Electronic warfare",
+    "Mobile fire groups",
+    "Interceptor drones"
+   ],
+   "summary": "A small, cheap plywood decoy drone with no reported warhead. Ukrainian Defence Intelligence says a Luneburg lens makes it look like a Shahed on radar, so Russia launches it alongside strike drones to draw air-defence fire. Ukraine's Air Force lists it in night reports, including the attack into December 11, 2026.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-11-ukr-01",
+     "note": "Listed by Ukraine's Air Force among decoys in the Dec 11 combined attack"
+    }
+   ],
+   "last_updated": "2026-12-11",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "oniks",
+   "name": "P-800 Oniks (Yakhont)",
+   "aliases": [
+    "Oniks",
+    "P-800",
+    "P-800 Oniks",
+    "Yakhont",
+    "Оникс",
+    "Онікс",
+    "SS-N-26"
+   ],
+   "family": "Supersonic anti-ship cruise missiles",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (NPO Mashinostroyeniya)",
+   "first_combat_use": "In service 2002 per CSIS; used against Ukraine",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "300 (120 on low-altitude trajectory)",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Threat",
+      "source_name": "CSIS Missile Threat: SS-N-26 'Strobile' (P-800 Oniks)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "date": "2026-12-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ],
+    "speed": [
+     {
+      "value": "up to Mach 2.2 (750 m/s)",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Threat",
+      "source_name": "CSIS Missile Threat: SS-N-26 'Strobile' (P-800 Oniks)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "date": "2026-12-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "200 HE or 250 semi-armour-piercing",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Threat",
+      "source_name": "CSIS Missile Threat: SS-N-26 'Strobile' (P-800 Oniks)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "date": "2026-12-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ],
+    "length": [
+     {
+      "value": "8.6 (surface-launched) / 8.3 (air-launched)",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Threat",
+      "source_name": "CSIS Missile Threat: SS-N-26 'Strobile' (P-800 Oniks)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "date": "2026-12-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "ships, submarines, aircraft and Bastion-P/S coastal launchers",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Threat",
+      "source_name": "CSIS Missile Threat: SS-N-26 'Strobile' (P-800 Oniks)",
+      "url": "https://missilethreat.csis.org/missile/ss-n-26/",
+      "date": "2026-12-11",
+      "accessed": "2026-12-11",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "name": "Yakhont / Yakhont-M",
+     "note": "export ground- and air-launched versions per CSIS"
+    }
+   ],
+   "countermeasures": [],
+   "summary": "A ramjet-powered supersonic anti-ship cruise missile that Russia also fires from Bastion coastal launchers at land targets. A Russian milblogger claimed Oniks missiles were used in the attack on Ukraine into December 11, 2026; Ukraine's Air Force report did not list them.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-11-ukr-24",
+     "note": "Rybar claimed Oniks were used in the Dec 11 combined strike"
+    }
+   ],
+   "last_updated": "2026-12-11",
+   "images": [],
+   "aliases_case_sensitive": [
+    "Onyx"
+   ]
+  },
+  {
+   "id": "mq-9-reaper",
+   "name": "MQ-9 Reaper",
+   "aliases": [
+    "MQ-9",
+    "MQ-9 Reaper",
+    "MQ-9A",
+    "Reaper drone"
+   ],
+   "family": "General Atomics Predator family",
+   "category": "drone",
+   "users": [
+    {
+     "side": "us_nato",
+     "label": "US / NATO"
+    }
+   ],
+   "origin": "United States",
+   "first_combat_use": "2007 (Afghanistan)",
+   "theaters": [
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "1,850 (about 1,150 miles)",
+      "unit": "km",
+      "claimant_group": "western_official",
+      "claimant": "US Air Force",
+      "source_name": "US Air Force fact sheet: MQ-9 Reaper",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104470/mq-9-reaper/",
+      "date": "2025-01-01",
+      "accessed": "2026-12-13",
+      "confidence": "high",
+      "note": "standard; up to about 2,590 km (1,611 miles) with extended-range kit"
+     }
+    ],
+    "payload": [
+     {
+      "value": "1,701",
+      "unit": "kg",
+      "claimant_group": "western_official",
+      "claimant": "US Air Force",
+      "source_name": "US Air Force fact sheet: MQ-9 Reaper",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104470/mq-9-reaper/",
+      "date": "2025-01-01",
+      "accessed": "2026-12-13",
+      "confidence": "high"
+     }
+    ],
+    "length": [
+     {
+      "value": "11",
+      "unit": "m",
+      "claimant_group": "western_official",
+      "claimant": "US Air Force",
+      "source_name": "US Air Force fact sheet: MQ-9 Reaper",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104470/mq-9-reaper/",
+      "date": "2025-01-01",
+      "accessed": "2026-12-13",
+      "confidence": "high"
+     }
+    ],
+    "wingspan": [
+     {
+      "value": "20.1",
+      "unit": "m",
+      "claimant_group": "western_official",
+      "claimant": "US Air Force",
+      "source_name": "US Air Force fact sheet: MQ-9 Reaper",
+      "url": "https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104470/mq-9-reaper/",
+      "date": "2025-01-01",
+      "accessed": "2026-12-13",
+      "confidence": "high"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "name": "MQ-9 ER",
+     "note": "extended-range modification with external fuel tanks, per the US Air Force"
+    }
+   ],
+   "countermeasures": [
+    "Surface-to-air missiles",
+    "Fighter aircraft",
+    "Electronic warfare"
+   ],
+   "summary": "A large US remotely piloted aircraft built by General Atomics, used mainly for intelligence collection and also for precision strikes with Hellfire missiles and guided bombs, according to the US Air Force. Iran's IRGC regularly claims to shoot them down; those claims are logged as claims.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-13-mea-01",
+     "note": "IRGC claims it shot down its 59th MQ-9 over southern Bushehr"
+    }
+   ],
+   "last_updated": "2026-12-13",
+   "images": []
+  },
+  {
+   "id": "rs-28-sarmat",
+   "name": "RS-28 Sarmat",
+   "aliases": [
+    "Sarmat",
+    "RS-28",
+    "RS-28 Sarmat",
+    "Сармат"
+   ],
+   "family": "Russian silo-based ICBMs",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "none reported",
+   "theaters": [
+    "europe"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "more than 35,000",
+      "unit": "km",
+      "claimant_group": "russia_milblogger",
+      "claimant": "Voenkor Kotenok (Russian milblogger)",
+      "source_name": "Voenkor Kotenok (Telegram), Dec 13 2026",
+      "url": "https://t.me/voenkorKotenok/78851",
+      "date": "2026-12-13",
+      "accessed": "2026-12-13",
+      "confidence": "low",
+      "note": "claimed; unverified"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "silo-based (heavy liquid-fuelled ICBM)",
+      "unit": "",
+      "claimant_group": "russia_official",
+      "claimant": "TASS (Russian state news agency)",
+      "source_name": "TASS, Dec 13 2026",
+      "url": "https://tass.com/defense/2234267",
+      "date": "2026-12-13",
+      "accessed": "2026-12-13",
+      "confidence": "medium",
+      "note": "TASS describes a heavy liquid-fuelled orbital ICBM capable of carrying nuclear warheads, replacing the R-36M2 Voyevoda"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Ballistic missile defence (claimed by Russia to be able to penetrate it)"
+   ],
+   "summary": "A Russian heavy intercontinental ballistic missile. President Putin said in an interview aired Dec 13 2026 that it had been placed on combat duty about two months earlier and can fly over both poles, TASS reported; these are Russian official claims.",
+   "notable_uses": [],
+   "last_updated": "2026-12-13",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "s8000-banderol",
+   "name": "S8000 Banderol",
+   "aliases": [
+    "Banderol",
+    "S8000 Banderol",
+    "S8000",
+    "Бандероль"
+   ],
+   "family": "Russian cruise missiles",
+   "category": "cruise missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia",
+   "first_combat_use": "reported 2026 (Ukraine)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {},
+   "variants": [],
+   "countermeasures": [
+    "Surface-to-air missiles",
+    "Fighter aircraft"
+   ],
+   "summary": "A Russian cruise missile that President Putin named on Dec 13 2026 among new battlefield weapons being fielded, TASS reported. It was also named in a Dec 7 2026 event on this map. Specifications have not been sourced here yet.",
+   "notable_uses": [],
+   "last_updated": "2026-12-13",
+   "images": [],
+   "aliases_case_sensitive": []
+  },
+  {
+   "id": "pantsir",
+   "name": "Pantsir-S1 / SA-22 Greyhound",
+   "aliases": [
+    "Pantsir-S1",
+    "Pantsir S-1",
+    "Pantsir-SM",
+    "Pantsir-S1M",
+    "Pantsyr",
+    "SA-22",
+    "SA-22 Greyhound",
+    "Панцирь",
+    "Панцир"
+   ],
+   "family": "Short-range air defence (gun-missile)",
+   "category": "air defense",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (KBP Instrument Design Bureau)",
+   "first_combat_use": "reported in service since 2003 (CSIS)",
+   "theaters": [
+    "ukraine",
+    "middle_east"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "20 (Pantsir-S1), 30 (S1M), 40 (SM)",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Pantsir S-1",
+      "url": "https://missilethreat.csis.org/defsys/pantsir/",
+      "date": "2021-07-06",
+      "accessed": "2026-12-16",
+      "confidence": "medium",
+      "note": "CSIS: missile engagement range by variant"
+     }
+    ],
+    "guidance": [
+     {
+      "value": "Radio-command guided 57E6 missiles plus two 30 mm 2A38M cannons; up to 12 missiles, up to four targets at once",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Pantsir S-1",
+      "url": "https://missilethreat.csis.org/defsys/pantsir/",
+      "date": "2021-07-06",
+      "accessed": "2026-12-16",
+      "confidence": "medium",
+      "note": "CSIS description of the baseline system"
+     }
+    ],
+    "payload": [
+     {
+      "value": "20",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: Pantsir S-1",
+      "url": "https://missilethreat.csis.org/defsys/pantsir/",
+      "date": "2021-07-06",
+      "accessed": "2026-12-16",
+      "confidence": "medium",
+      "note": "CSIS: high-explosive fragmentation warhead of the 57E6 missile"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "Russian self-propelled gun-and-missile air-defence system for short-range protection of troops and of longer-range systems such as the S-300/S-400, reported against aircraft, guided munitions and drones. Ukraine's General Staff said on Dec 16, 2026 that the Perm Gunpowder Plant makes engines for Pantsir interceptors.",
+   "notable_uses": [],
+   "last_updated": "2026-12-16",
+   "images": [],
+   "aliases_case_sensitive": [
+    "Pantsir"
+   ]
+  },
+  {
+   "id": "ka-52",
+   "name": "Kamov Ka-52 Alligator",
+   "aliases": [
+    "Ka-52",
+    "Ka 52",
+    "Ка-52",
+    "Ka-52 Alligator",
+    "Alligator helicopter"
+   ],
+   "family": "Attack helicopters",
+   "category": "aircraft",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    }
+   ],
+   "origin": "Russia (Kamov design bureau; two-seat development of the Ka-50)",
+   "first_combat_use": "reported deployed in the Russo-Ukrainian war (Wikipedia)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "launch_platform": [
+     {
+      "value": "Two-seat attack helicopter with coaxial contra-rotating rotors (Kamov Ka-50 family)",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "Wikipedia",
+      "source_name": "Wikipedia: Kamov Ka-50 (describes the Ka-52 variant)",
+      "url": "https://en.wikipedia.org/wiki/Kamov_Ka-50",
+      "date": "2026-12-19",
+      "accessed": "2026-12-19",
+      "confidence": "medium"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "Russian two-seat coaxial-rotor attack helicopter, the two-seat development of the Ka-50. Sumy Oblast authorities said two people were killed in an attack by a Russian Ka-52 on Dec 18-19, 2026, as reported by the Kyiv Independent.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-19-ukr-21",
+     "note": "Sumy Oblast authorities reported two killed in a Russian Ka-52 attack"
+    }
+   ],
+   "last_updated": "2026-12-19",
+   "images": []
+  },
+  {
+   "id": "bm-27-uragan",
+   "name": "BM-27 Uragan (9P140)",
+   "aliases": [
+    "BM-27",
+    "Uragan",
+    "BM-27 Uragan",
+    "БМ-27",
+    "Ураган",
+    "9P140"
+   ],
+   "family": "Rocket artillery",
+   "category": "artillery/rocket",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia"
+    },
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Soviet Union",
+   "first_combat_use": "in Soviet Army service from the late 1970s (Wikipedia)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "35",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "Wikipedia",
+      "source_name": "Wikipedia: BM-27 Uragan",
+      "url": "https://en.wikipedia.org/wiki/BM-27_Uragan",
+      "date": "2026-12-19",
+      "accessed": "2026-12-19",
+      "confidence": "medium",
+      "note": "Wikipedia: maximum engagement range of a salvo"
+     }
+    ],
+    "launch_platform": [
+     {
+      "value": "16 launch tubes for 220 mm rockets on a ZIL-135 8x8 chassis",
+      "unit": "",
+      "claimant_group": "independent",
+      "claimant": "Wikipedia",
+      "source_name": "Wikipedia: BM-27 Uragan",
+      "url": "https://en.wikipedia.org/wiki/BM-27_Uragan",
+      "date": "2026-12-19",
+      "accessed": "2026-12-19",
+      "confidence": "medium"
+     }
+    ],
+    "payload": [
+     {
+      "value": "90-100",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "Wikipedia",
+      "source_name": "Wikipedia: BM-27 Uragan",
+      "url": "https://en.wikipedia.org/wiki/BM-27_Uragan",
+      "date": "2026-12-19",
+      "accessed": "2026-12-19",
+      "confidence": "medium",
+      "note": "Wikipedia: warhead weight depending on type (HE-FRAG, cluster, scatterable mines)"
+     }
+    ]
+   },
+   "variants": [
+    {
+     "name": "Uragan-1M"
+    }
+   ],
+   "countermeasures": [
+    "Drones"
+   ],
+   "summary": "Soviet-designed 220 mm self-propelled multiple rocket launcher with 16 tubes, used for high-explosive, cluster and scatterable-mine rockets. Ukraine's 413th Unmanned Systems Regiment said on Dec 19, 2026 that its drone operators destroyed a BM-27 Uragan in occupied Zaporizhzhia Oblast.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-19-ukr-17",
+     "note": "Ukrainian 413th Regiment claimed destruction of a BM-27 Uragan in occupied Zaporizhzhia Oblast"
+    }
+   ],
+   "last_updated": "2026-12-19",
+   "images": []
+  },
+  {
+   "id": "fp-7",
+   "name": "FP-7",
+   "aliases": [
+    "FP-7 ballistic missile"
+   ],
+   "family": "Fire Point long-range weapons",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "ukraine",
+     "label": "Ukraine"
+    }
+   ],
+   "origin": "Ukraine (Fire Point)",
+   "first_combat_use": "Reported by President Zelensky on Oct 1, 2026; first '100% effective' strike claimed on Dec 22, 2026",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "up to 250",
+      "unit": "km",
+      "claimant_group": "ukraine_milblogger",
+      "claimant": "DeepState (Ukrainian monitoring project), text post",
+      "source_name": "DeepState (Telegram), text post on FP-7, Dec 22 2026",
+      "url": "https://t.me/DeepStateUA/24288",
+      "date": "2026-12-22",
+      "accessed": "2026-12-22",
+      "confidence": "low"
+     },
+     {
+      "value": "up to 300",
+      "unit": "km",
+      "claimant_group": "ukraine_official",
+      "claimant": "Fire Point director Iryna Terekh, as cited by Russian milblogger Military Informant",
+      "source_name": "Military Informant (Telegram), Dec 22 2026",
+      "url": "https://t.me/milinfolive/185242",
+      "date": "2026-12-22",
+      "accessed": "2026-12-22",
+      "confidence": "low",
+      "note": "relayed by a Russian milblogger"
+     }
+    ],
+    "payload": [
+     {
+      "value": "up to 200",
+      "unit": "kg",
+      "claimant_group": "ukraine_milblogger",
+      "claimant": "DeepState (Ukrainian monitoring project), text post",
+      "source_name": "DeepState (Telegram), text post on FP-7, Dec 22 2026",
+      "url": "https://t.me/DeepStateUA/24288",
+      "date": "2026-12-22",
+      "accessed": "2026-12-22",
+      "confidence": "low"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [],
+   "summary": "A Ukrainian ballistic missile developed by Fire Point. President Zelensky said on Dec 22, 2026 that it had been used against a Russian military target, calling it the first fully effective strike with a Ukrainian ballistic missile; Ukrainian open-source projects said the target was a Russian troop site in occupied Kherson Oblast.",
+   "notable_uses": [
+    {
+     "event_id": "2026-12-22-ukr-09",
+     "note": "Zelensky claims first fully effective FP-7 strike on a Russian military target"
+    }
+   ],
+   "last_updated": "2026-12-22",
+   "images": []
   }
  ]
 }

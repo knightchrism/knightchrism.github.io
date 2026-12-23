@@ -1,0 +1,5 @@
+/* Daily War Update - Drone production (loads after losses.css) */
+.cbox.tall{height:460px}
+.vsep{border:0;border-top:1px solid var(--line);margin:.4rem 0}
+#int-note{margin-top:.6rem}
+@media (max-width:640px){.cbox.tall{height:420px}}

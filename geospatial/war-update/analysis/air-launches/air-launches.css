@@ -1,0 +1,36 @@
+/* Daily War Update - Daily drone & missile launches (loads after losses.css) */
+.alpage .pagehead .lead+p{margin-top:1rem}
+.ktier.tua{background:#f6e3e0;color:#7c2a22}
+.ktier.tru{background:#e3ecf7;color:#1f4f87}
+.ktier.tboth{background:#eef0f4;color:#2b3547}
+.akpi{grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.kcard.ua{border-top:3px solid #a63d32}
+.kcard.ru{border-top:3px solid #2a64a8}
+.kcard small a{color:inherit}
+.ctrls{display:flex;flex-wrap:wrap;gap:8px}
+.swatch.dr{background:#a63d32}.swatch.ms{background:#e08a3c}.swatch.avg{background:#1b2433;height:.25em;vertical-align:.2em}
+.swatch.mb{background:#7a1f1a}.swatch.mc{background:#d0643b}.swatch.mg{background:#e3b23c}.swatch.mo{background:#8c8f99}
+.swatch.mw{background:transparent;border:2px solid #7a4a0c;border-radius:50%}
+.swatch.ua2{background:#8fb3de}
+.logctl{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-end;margin:.6rem 0}
+.logctl label{display:flex;flex-direction:column;gap:4px;font-size:.8rem;font-weight:600;color:var(--navy2,#22406e)}
+.logctl label.chk{flex-direction:row;align-items:center;gap:6px;font-weight:500}
+.logctl select,.logctl input[type=search]{font:inherit;font-size:.9rem;padding:.4rem .5rem;border:1px solid #c5ccd8;border-radius:6px;background:#fff;max-width:100%}
+.logctl input[type=search]{min-width:200px}
+.logtable td.src{white-space:nowrap}
+.logtable .tag{display:inline-block;font-size:.68rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;padding:.2em .45em;border-radius:4px}
+.logtable .tag.ua{background:#f6e3e0;color:#7c2a22}.logtable .tag.ru{background:#e3ecf7;color:#1f4f87}
+.logtable .wh{color:#7a4a0c;font-weight:600}
+.logtable td.note{font-size:.82rem;color:#3b4556;min-width:180px}
+.logtable a{white-space:nowrap}
+@media (max-width:640px){.logctl input[type=search]{min-width:0;width:100%}.logctl label{flex:1 1 100%}.logctl label.chk{flex:1 1 100%}.ctrls{width:100%}.seg button{padding:.4em .7em}.logtable td.note{min-width:140px}}
+
+/* Episodic deep-strike series */
+.ktier.tds{background:#ece6f5;color:#46307a}
+.kcard.ds{border-top:3px solid #5b3f8c}
+.dskpi{margin:.8rem 0 1rem}
+.dskpi .kcard b{font-size:1.6rem}
+.logtable .tag.ds{background:#f1eef7;color:#2b2140;text-transform:none;letter-spacing:0;font-size:.74rem;white-space:nowrap}
+.dstable td.note{min-width:150px}
+#c-ds-time{height:300px}
+@media (max-width:640px){#c-ds-time{height:280px}.dstable td.note{min-width:130px}}
