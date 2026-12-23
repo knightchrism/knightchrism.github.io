@@ -24,6 +24,12 @@
     { id: 'flLegend', label: 'Front-line legend', side: 'left',  hide: 'right', anchor: 'br' }
   ];
   var compactMQ = window.matchMedia('(max-width:860px), (max-height:520px)');
+  // After a touch tap toggles a box, the button moves and the browser's follow-up click can land on whatever is now
+  // under the finger (e.g. the "Layers & legend" button, which would expand the layers panel). Swallow that one click.
+  var lastTouchToggle = 0;
+  document.addEventListener('click', function (e) {
+    if (lastTouchToggle && Date.now() - lastTouchToggle < 450) { lastTouchToggle = 0; e.preventDefault(); e.stopPropagation(); }
+  }, true);
   var items = [];
 
   function visible(el) {
@@ -42,7 +48,27 @@
     btn.innerHTML = '<span class="hudtab-t"></span><span class="hudtab-a" aria-hidden="true"></span>';
     wrap.appendChild(btn);
     var it = { cfg: b, el: el, btn: btn, hidden: false };
-    btn.addEventListener('click', function () { setHidden(it, !it.hidden); });
+    // Touch: keep the tap on the button. Don't let it reach the globe canvas / other overlays as a drag or sheet gesture,
+    // and act on pointerup so a quick tap still counts when the finger drifts a few pixels (iOS then drops the click).
+    ['touchstart', 'touchmove', 'pointerdown', 'mousedown'].forEach(function (ev) {
+      btn.addEventListener(ev, function (e) { e.stopPropagation(); }, { passive: true });
+    });
+    var ts = null;
+    btn.addEventListener('pointerdown', function (e) { ts = (e.pointerType && e.pointerType !== 'mouse') ? { x: e.clientX, y: e.clientY, id: e.pointerId } : null; });
+    btn.addEventListener('pointerup', function (e) {
+      if (!ts || ts.id !== e.pointerId) return;
+      var moved = Math.abs(e.clientX - ts.x) > 10 || Math.abs(e.clientY - ts.y) > 10; ts = null;
+      if (moved) return;
+      it.touchTap = Date.now();
+      lastTouchToggle = Date.now();
+      setHidden(it, !it.hidden);
+    });
+    btn.addEventListener('pointercancel', function () { ts = null; });
+    btn.addEventListener('click', function (e) {
+      // the synthesized click after a touch tap was already handled on pointerup
+      if (it.touchTap && Date.now() - it.touchTap < 700) { it.touchTap = 0; e.preventDefault(); e.stopImmediatePropagation(); return; }
+      setHidden(it, !it.hidden);
+    });
     items.push(it);
   });
 
@@ -160,7 +186,7 @@
           if (flg) cands.unshift(box(M + 2, Math.min(r.t, flg.r.t) - bh - GAP - bh - GAP));
         }
         if (compact && voOpen && b.id === 'flLegend') {
-          cands = [box(r.l, r.t - bh - GAP), box(r.r + GAP, r.t), box(r.l - bw - GAP, r.t)];
+          cands = [box(r.l, r.t - bh - GAP), box(r.l, r.t - bh - GAP - bh - GAP), box(r.r + GAP, r.t), box(r.l - bw - GAP, r.t)];
         }
         if (b.id === 'viewopts' && !compact) { cands = [box(r.r + GAP, r.t + Math.min(6, Math.max(0, (r.h - bh) / 2)))];
           var ch = shownBoxes.filter(function (s) { return s.id === 'changes'; })[0];

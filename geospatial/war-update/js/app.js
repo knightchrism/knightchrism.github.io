@@ -407,7 +407,12 @@
   }
   $('play').onclick = () => setPlaying(!playT);
   $('prevDays').onchange = (e) => { state.prevDays = e.target.checked; rebuildMarkers(); renderPanel(); };
-  document.querySelectorAll('.tabs button').forEach((b) => b.onclick = () => setTab(b.dataset.tab));
+  document.querySelectorAll('.tabs button').forEach((b) => b.onclick = () => {
+    setTab(b.dataset.tab);
+    // Phone: the brief sheet starts as a 128 px peek that only shows the tab row. Tapping Brief / Events / About
+    // opens the sheet to half height so the bottom panel actually pops up.
+    if (isMobile() && b.closest('#panel') && (Number($('panel').dataset.h) || 128) < sheetStops()[1] - 4) setSheet($('panel'), sheetStops()[1]);
+  });
   function setTab(t) {
     state.tab = t;
     document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === t)));

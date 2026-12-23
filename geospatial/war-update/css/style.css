@@ -564,3 +564,26 @@ ul.locev li{margin:.15rem 0}
 @media (max-width:700px){
   #filters{max-width:calc(100% - 11.4rem)}
 }
+
+/* iPhone / touch: every hide arrow and collapsed handle is a full 44 px tap target (Apple's minimum), so the bottom
+   "Legend" and "Front-line legend" handles are easy to hit with a thumb. touch-action: manipulation stops iOS from
+   treating a quick second tap as a double-tap zoom. Desktop (mouse, > 860 px wide) keeps the compact arrows. */
+@media (max-width:860px), (max-height:520px), (pointer:coarse) {
+  .hudtab{min-width:44px;height:44px;padding:0 6px;border-radius:10px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+  .hudtab .hudtab-a svg{width:16px;height:16px}
+  .hudtab.is-handle{height:44px;padding:0 .9rem;border-radius:999px;font-size:.8rem}
+  .votoggle{touch-action:manipulation}
+}
+/* Phones: keep the bottom legends a little higher so their 44 px arrows/handles sit well clear of the brief sheet,
+   the Home button and "Report a correction". The brief sheet keeps clear of the iPhone home indicator. */
+@media (max-width:700px){
+  #legend,#flLegend{bottom:calc(150px + env(safe-area-inset-bottom, 0px))}
+  .cesium-viewer-bottom{bottom:calc(136px + env(safe-area-inset-bottom, 0px))}
+  #panel,#card{padding-bottom:env(safe-area-inset-bottom, 0px)}
+  #panel .tabs,#panel::before,#card::before{touch-action:none}
+}
+/* Phones: the arrows are 44 px now, so keep the chip row and the "Since yesterday" box narrow enough for the arrows beside them. */
+@media (max-width:700px){
+  #filters{max-width:calc(100% - 12.4rem)}
+  .changes{max-width:calc(100% - 8rem)}
+}
