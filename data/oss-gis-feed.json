@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "categories": [
     {
       "key": "desktop",
@@ -298,7 +298,8 @@
         {"label": "Homepage", "url": "https://postgis.net"},
         {"label": "Source", "url": "https://github.com/postgis/postgis"},
         {"label": "Docs", "url": "https://postgis.net/documentation/"},
-        {"label": "Workshop", "url": "https://postgis.net/workshops/postgis-intro/"}
+        {"label": "Workshop", "url": "https://postgis.net/workshops/postgis-intro/"},
+        {"label": "Tutorial", "url": "https://geoknightgis.com/blog/spatial-qaqc-with-postgis/"}
       ],
       "credit": {"maintainer": "PostGIS developers", "license": "GPL-2.0-or-later"},
       "added": "2026-12-08"

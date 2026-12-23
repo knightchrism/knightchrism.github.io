@@ -40,6 +40,7 @@ The home hero is the 3D night globe restored from the live site (MapLibre GL 5.2
 
 ## Change log
 
+- 2026-12-23: Blog post, spatial QA/QC of 1.53 million Duval County features with Python and PostGIS. AI-assisted; no secrets.
 - 2026-12-22: Blog post, Jacksonville elevation tiles from a Cloud-Optimized GeoTIFF with rio-cogeo and TiTiler. AI-assisted; no secrets.
 - 2026-12-21: Blog post, grocery access across Duval County with Overture Maps Places and DuckDB. AI-assisted; no secrets.
 - 2026-12-18: Blog post, tree canopy over Avondale and Riverside in Jacksonville from USGS lidar with PDAL. AI-assisted; no secrets.

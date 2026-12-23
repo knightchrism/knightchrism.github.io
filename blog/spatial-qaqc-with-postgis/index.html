@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Spatial QA/QC with Python and PostGIS: auditing 1.53 million Duval County features | GeoKnight GIS</title>
+<meta name="description" content="A read-only Python and PostGIS spatial QA/QC validator run across 1,529,837 Duval County addresses, parcels, TIGER roads, and building footprints, with downloadable SQL and Python scripts.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Spatial QA/QC with Python and PostGIS: auditing 1.53 million Duval County features | GeoKnight GIS">
+<meta property="og:description" content="A read-only Python and PostGIS spatial QA/QC validator run across 1,529,837 Duval County addresses, parcels, TIGER roads, and building footprints, with downloadable SQL and Python scripts.">
+<meta property="og:url" content="https://geoknightgis.com/blog/spatial-qaqc-with-postgis/">
+<meta property="og:image" content="https://geoknightgis.com/blog/spatial-qaqc-with-postgis/duval-postgis-qaqc.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="3200">
+<meta property="og:image:height" content="1920">
+<meta property="og:image:alt" content="Three-panel PostGIS spatial QA/QC audit of Duval County, Florida showing countywide flagged layers, a Downtown and Riverside parcel-level detail inset, and exact check counts across 1,529,837 features.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="Spatial QA/QC with Python and PostGIS: auditing 1.53 million Duval County features | GeoKnight GIS">
+<meta name="twitter:description" content="A read-only Python and PostGIS spatial QA/QC validator run across 1,529,837 Duval County addresses, parcels, TIGER roads, and building footprints, with downloadable SQL and Python scripts.">
+<meta name="twitter:image" content="https://geoknightgis.com/blog/spatial-qaqc-with-postgis/duval-postgis-qaqc.png">
+<link rel="canonical" href="https://geoknightgis.com/blog/spatial-qaqc-with-postgis/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="post.css">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap">
+<p class="eyebrow gold">Tutorial</p>
+<h1>Spatial QA/QC with Python and PostGIS: auditing 1.53 million Duval County features</h1>
+<p class="lead">Run a read-only PostgreSQL/PostGIS quality gate across addresses, parcels, road centerlines, and building footprints—and separate real spatial errors from expected municipal data conventions.</p>
+<p class="muted"><time datetime="2026-12-23">23 December 2026</time> · Christopher Knight · <a href="/blog/">All posts</a></p>
+</div></section>
+
+<section class="band"><div class="wrap tut">
+
+<h2>Why run automated spatial QA/QC in PostGIS?</h2>
+<p>Most GIS teams only discover bad spatial data after a web map breaks, a permit search misses a property, or a routing engine sends a crew to the wrong block. Checking geometries by hand in desktop GIS does not scale once your database holds hundreds of thousands of parcels and address points refreshed on different schedules.</p>
+<p>Putting a repeatable, read-only SQL and Python quality gate directly on top of PostGIS solves four practical problems:</p>
+<ul>
+<li><strong>Next-Generation 911 (NG911) and dispatch readiness:</strong> Duplicate address points sitting hundreds of feet apart, out-of-range house numbers, or addresses far from the nearest street centerline stall automated dispatch validation.</li>
+<li><strong>Permitting and parcel-to-address sync:</strong> When an address table and a parcel layer come from different update cycles, parcel account keys (Real Estate / <code>RE</code> numbers in Duval County) drift out of sync—causing tax, permitting, and property-intelligence lookups to silently drop rows.</li>
+<li><strong>Utility billing and service-area checks:</strong> Stacked address points are completely normal in apartment buildings and condos, but two identical full-address rows stacked on the exact same coordinate can double-count customers or meters.</li>
+<li><strong>Pre-publish ETL gates:</strong> Running a read-only audit before refreshing GeoServer layers, vector tiles, or client dashboards catches broken geometries, missing keys, and coordinate-system mistakes before anyone sees them.</li>
+</ul>
+
+<div class="note">
+<strong>Read-only by design:</strong> Every check in this tutorial runs inside a read-only PostgreSQL session (<code>SET default_transaction_read_only = on</code>). It never modifies source tables—it produces a clean summary report and a GeoJSON/QGIS review layer so a GIS analyst decides what to fix and what to leave alone.
+</div>
+
+<h2>What you need</h2>
+<ul>
+<li><strong>PostgreSQL + PostGIS</strong> (this audit ran on PostgreSQL 18.6 with PostGIS 3.6.4 and GEOS 3.14.1, though every query works on PostgreSQL 14+ / PostGIS 3.2+).</li>
+<li><strong>GiST spatial indexes</strong> on every geometry column you join or measure against—without them, cross-layer checks on 670k+ points will crawl.</li>
+<li><strong>Python 3.10+</strong> with <code>psycopg</code> (or <code>psycopg2-binary</code>) to run the checks via standard <code>PGHOST</code>, <code>PGPORT</code>, <code>PGDATABASE</code>, <code>PGUSER</code>, and <code>PGPASSWORD</code> environment variables.</li>
+</ul>
+<p>Download the runnable files used in this tutorial: <a href="qaqc_checks.sql" download>qaqc_checks.sql</a> (standalone SQL suite) and <a href="run_qaqc.py" download>run_qaqc.py</a> (Python runner that writes JSON, CSV, and optional GeoJSON outputs).</p>
+
+<h2>The four Duval County layers audited</h2>
+<p>We ran the suite read-only against four production tables covering Duval County, Florida—<strong>1,529,837 features in total</strong>:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Layer</th><th class="num">Rows</th><th>Geometry &amp; SRID</th><th>Null / Empty / Invalid</th><th>BBox Outliers</th></tr>
+</thead>
+<tbody>
+<tr><td>Duval County address points</td><td class="num">672,383</td><td><code>POINT</code> (EPSG:2236 &amp; 4326)</td><td>0 / 0 / 0</td><td>0</td></tr>
+<tr><td>Duval County parcels</td><td class="num">409,160</td><td><code>MULTIPOLYGON</code> (EPSG:2236)</td><td>0 / 0 / 0</td><td>0</td></tr>
+<tr><td>U.S. Census TIGER/Line roads</td><td class="num">22,036</td><td><code>MULTILINESTRING</code> (EPSG:4326)</td><td>0 / 0 / 0</td><td>0</td></tr>
+<tr><td>FEMA / ORNL USA Structures</td><td class="num">426,258</td><td><code>MULTIPOLYGON</code> (EPSG:4326)</td><td>0 / 0 / 0</td><td>0</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The first takeaway is good news: <strong>all 1,529,837 geometries are 100% valid</strong> (<code>ST_IsValid</code>), with zero null or empty geometries, zero bounding-box outliers outside Duval County, consistent single geometry types per table, and <strong>zero duplicate or missing parcel keys</strong> (<code>re</code> and <code>strap</code> are 100% unique across all 409,160 parcels). Every real issue showed up only when we looked at attributes and cross-layer relationships.</p>
+
+<figure>
+<img src="duval-postgis-qaqc.png" alt="Three-panel PostGIS spatial QA/QC audit of Duval County, Florida showing countywide flagged layers, a Downtown and Riverside parcel-level detail inset, and exact check counts across 1,529,837 features.">
+<figcaption>Read-only PostGIS audit of 1,529,837 Duval County features. Panel A maps flagged cross-layer and attribute checks countywide; Panel B zooms into Downtown Jacksonville and Riverside parcel boundaries; Panel C reports exact counts across all checks.</figcaption>
+</figure>
+
+<h2>Step 1: Geometry health and bounding-box sanity</h2>
+<p>Always run the cheap, single-table checks first. They verify that an ETL load did not silently introduce null geometries, self-intersections, mixed geometry types, or flipped longitude/latitude coordinates:</p>
+
+<pre><code>SELECT
+  count(*) AS total_rows,
+  count(*) FILTER (WHERE geometry IS NULL) AS null_geom,
+  count(*) FILTER (WHERE geometry IS NOT NULL AND ST_IsEmpty(geometry)) AS empty_geom,
+  count(*) FILTER (WHERE geometry IS NOT NULL AND NOT ST_IsValid(geometry)) AS invalid_geom,
+  count(*) FILTER (
+    WHERE geometry IS NOT NULL
+      AND NOT ST_Intersects(
+        geometry,
+        ST_Transform(ST_MakeEnvelope(-82.1, 30.05, -81.3, 30.65, 4326), 2236)
+      )
+  ) AS bbox_outliers
+FROM jax.parcels;</code></pre>
+
+<p>On parcels and building footprints, also check for sliver polygons and missing primary keys. In Duval County's parcel layer (EPSG:2236, U.S. survey feet), we found <strong>2,876 polygons under 100 sq ft</strong>—only <strong>3 under 10 sq ft</strong> (minimum 2.45 sq ft, median parcel 8,597.1 sq ft)—and zero zero-area polygons. Across all 426,258 building footprints, zero had zero area or missing square footage, while <strong>12,528 (2.9%)</strong> lacked a populated street address (typical for garages, sheds, and accessory buildings).</p>
+
+<h2>Step 2: Separate multi-unit stacking from true duplicate addresses</h2>
+<p>A naive duplicate-coordinate check flags every apartment tower and condo complex as an error. Instead, group active points (<code>"EXPIRE_DATE" IS NULL</code>) by rounded projected coordinates and count how many <em>distinct normalized full addresses</em> sit on that spot:</p>
+
+<pre><code>WITH coord_groups AS (
+  SELECT
+    round(ST_X(geom_state_plane)::numeric, 2) AS rx,
+    round(ST_Y(geom_state_plane)::numeric, 2) AS ry,
+    count(*) AS pt_count,
+    count(DISTINCT upper(btrim(regexp_replace(coalesce("WHOLE_ADDRESS",''), 's+', ' ', 'g')))) AS distinct_addr
+  FROM flgis_fl_data.duval_addresses
+  WHERE "EXPIRE_DATE" IS NULL AND geom_state_plane IS NOT NULL
+  GROUP BY 1, 2
+  HAVING count(*) > 1
+)
+SELECT
+  count(*) FILTER (WHERE distinct_addr = 1) AS true_dup_locations,
+  coalesce(sum(pt_count) FILTER (WHERE distinct_addr = 1), 0) AS true_dup_rows,
+  count(*) FILTER (WHERE distinct_addr > 1) AS multi_unit_locations,
+  coalesce(sum(pt_count) FILTER (WHERE distinct_addr > 1), 0) AS multi_unit_rows
+FROM coord_groups;</code></pre>
+
+<p>That single split cut the noise dramatically: out of <strong>24,082 stacked coordinate locations</strong> (144,866 active rows), <strong>22,281 locations (141,256 rows)</strong> are legitimate multi-unit or multi-address stacks, while <strong>1,801 locations (3,610 rows)</strong> are exact duplicate full addresses sitting on top of each other. Grouping purely by normalized <code>WHOLE_ADDRESS</code> across the whole county surfaced <strong>2,371 duplicate address groups</strong> (4,772 rows / 2,401 excess rows): 2,029 groups within 1 ft, 146 groups 1–100 ft apart, and <strong>196 groups more than 100 ft apart</strong>—those 196 are the highest-priority review list for dispatch and geocoding.</p>
+<p>The address table also carries a source <code>ANOMALY</code> column with <strong>2,864 active flagged rows</strong>—mostly <em>Odd Even Mismatch</em> (2,594) and <em>Out of Range</em> (212), plus 58 combined parity/range/sequence flags—and <strong>215,074 active addresses (32.0%)</strong> have a blank <code>RE</code> parcel key.</p>
+
+<h2>Step 3: Cross-layer address-to-parcel and RE key sync</h2>
+<p>Both the address points (<code>geom_state_plane</code>) and parcel polygons (<code>geometry</code>) share EPSG:2236 with GiST indexes, so a point-in-polygon <code>LEFT JOIN ST_Intersects</code> over all 672,382 active addresses runs cleanly inside PostgreSQL:</p>
+
+<pre><code>WITH addr_parcel AS (
+  SELECT
+    a."OGC_FID",
+    a."TRUE_LOCATION",
+    btrim(coalesce(a."RE", '')) AS addr_re,
+    count(p.parcel_feature_id) AS matched_parcels,
+    bool_or(btrim(coalesce(a."RE", '')) = btrim(coalesce(p.re, ''))) AS re_exact_match,
+    bool_or(split_part(btrim(coalesce(a."RE", '')), ' ', 1)
+          = split_part(btrim(coalesce(p.re, '')), ' ', 1)) AS re_base_match
+  FROM flgis_fl_data.duval_addresses a
+  LEFT JOIN jax.parcels p
+    ON ST_Intersects(p.geometry, a.geom_state_plane)
+  WHERE a."EXPIRE_DATE" IS NULL AND a.geom_state_plane IS NOT NULL
+  GROUP BY a."OGC_FID", a."TRUE_LOCATION", a."RE"
+)
+SELECT
+  count(*) FILTER (WHERE matched_parcels = 0) AS outside_all_parcels,
+  count(*) FILTER (WHERE matched_parcels > 1) AS inside_multiple_parcels,
+  count(*) FILTER (WHERE matched_parcels >= 1 AND addr_re &lt;&gt; '' AND NOT re_exact_match AND re_base_match) AS re_mismatch_same_base,
+  count(*) FILTER (WHERE matched_parcels >= 1 AND addr_re &lt;&gt; '' AND NOT re_exact_match AND NOT re_base_match) AS re_mismatch_diff_base
+FROM addr_parcel;</code></pre>
+
+<p>Two domain checks turned raw counts into clear diagnoses:</p>
+<ul>
+<li><strong>Why 43,737 addresses (6.5%) fall outside every parcel:</strong> Breaking those 43,737 points down by the source <code>TRUE_LOCATION</code> flag showed that <strong>41,628 (95.2%)</strong> are coded <code>TRUE_LOCATION = 2</code>—right-of-way, road-frontage, or non-parcel placements—while only <strong>1,492</strong> are coded <code>TRUE_LOCATION = 1</code> (0.27% of all 562,364 on-structure/on-parcel addresses) and 617 are coded <code>0</code>. Only <strong>4 addresses</strong> fell inside overlapping parcels.</li>
+<li><strong>Why 100,716 addresses disagree with the parcel's <code>RE</code> key:</strong> Duval County parcel keys use a 6-digit base parcel prefix plus a 4-digit sub-parcel suffix (for example, <code>149208 0000</code> vs <code>149208 0075</code>). Splitting on that 6-digit prefix showed that <strong>54,955 mismatch pairs</strong> share the exact same base parcel (condo units, apartments, and subdivided tracts—31,651 of them carry a <code>UNIT</code> value), while <strong>45,763</strong> have a genuinely different base RE (vintage drift between the address and parcel tables, or master-campus placeholder keys).</li>
+</ul>
+
+<h2>Step 4: Nearest road centerline distance with KNN (<code>&lt;-&gt;</code>)</h2>
+<p>To check whether active address points sit close to a mapped street without doing a slow Cartesian join, use a <code>CROSS JOIN LATERAL</code> with PostGIS's GiST-backed KNN operator (<code>&lt;-&gt;</code>) to grab the single nearest road centerline, then measure the exact projected distance in EPSG:2236 feet:</p>
+
+<pre><code>WITH nearest_road AS (
+  SELECT
+    a."OGC_FID",
+    ST_Distance(a.geom_state_plane, ST_Transform(r.geom, 2236)) AS dist_ft
+  FROM flgis_fl_data.duval_addresses a
+  CROSS JOIN LATERAL (
+    SELECT geom
+    FROM jax_opendata.tiger_roads r
+    ORDER BY r.geom &lt;-&gt; a.geom
+    LIMIT 1
+  ) r
+  WHERE a."EXPIRE_DATE" IS NULL
+    AND a.geom IS NOT NULL AND a.geom_state_plane IS NOT NULL
+)
+SELECT
+  count(*) FILTER (WHERE dist_ft &gt; 250) AS gt_250ft,
+  count(*) FILTER (WHERE dist_ft &gt; 500) AS gt_500ft,
+  count(*) FILTER (WHERE dist_ft &gt; 1000) AS gt_1000ft,
+  count(*) FILTER (WHERE dist_ft &gt; 2640) AS gt_half_mile,
+  round(percentile_cont(0.50) WITHIN GROUP (ORDER BY dist_ft)::numeric, 1) AS median_ft,
+  round(percentile_cont(0.95) WITHIN GROUP (ORDER BY dist_ft)::numeric, 1) AS p95_ft
+FROM nearest_road;</code></pre>
+
+<h3>Sensitivity check on the road-distance threshold</h3>
+<p>Because "too far from a road" depends on whether you are auditing dense urban blocks or rural acreage, always test multiple thresholds rather than picking one magic number:</p>
+
+<div class="tablewrap">
+<table class="fit">
+<thead>
+<tr><th>Distance threshold</th><th class="num">Flagged active addresses</th><th class="num">Share of 672,382</th><th>Typical cause</th></tr>
+</thead>
+<tbody>
+<tr><td>&gt; 250 ft</td><td class="num">101,087</td><td class="num">15.03%</td><td>Deep commercial lots, apartment interiors, cul-de-sac setbacks</td></tr>
+<tr><td>&gt; 500 ft (audit default)</td><td class="num">38,310</td><td class="num">5.70%</td><td>Private drives, new subdivisions missing from TIGER, industrial parks</td></tr>
+<tr><td>&gt; 1,000 ft</td><td class="num">13,453</td><td class="num">2.00%</td><td>Large campuses, naval/port facilities, rural tracts, unmapped new roads</td></tr>
+<tr><td>&gt; 2,640 ft (0.5 mi)</td><td class="num">2,515</td><td class="num">0.37%</td><td>Highest-priority review: remote sites or missing subdivision networks</td></tr>
+</tbody>
+</table>
+</div>
+<p>Across all 672,382 active addresses, the median distance to the nearest TIGER road is <strong>90.1 ft</strong>, the 95th percentile is <strong>541.8 ft</strong>, the 99th percentile is <strong>1,669.9 ft</strong>, and the maximum is <strong>9,959.6 ft</strong> (~1.89 miles).</p>
+
+<h2>Step 5: Run it from Python as a repeatable quality gate</h2>
+<p>Wrap the SQL suite in <a href="run_qaqc.py" download>run_qaqc.py</a> so you can run it after every ETL refresh or from CI using standard PostgreSQL environment variables—no credentials in code:</p>
+
+<pre><code>export PGHOST=your-postgis-host
+export PGPORT=5432
+export PGDATABASE=your_gis_db
+export PGUSER=gis_readonly
+
+python3 run_qaqc.py   --addresses-table flgis_fl_data.duval_addresses   --parcels-table jax.parcels   --roads-table jax_opendata.tiger_roads   --structures-table jax_opendata.usa_structures   --out-dir ./qaqc_report   --export-geojson</code></pre>
+
+<p>The script enforces <code>readonly=True</code> on the PostgreSQL connection, writes <code>qaqc_summary.json</code> and <code>qaqc_summary.csv</code> for automated pass/fail thresholds, and optionally writes <code>qaqc_flagged.geojson</code> so you can drop the sharpest anomalies straight into QGIS.</p>
+
+<h2>Summary of Duval County audit findings</h2>
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>QA/QC Check</th><th class="num">Count</th><th>Interpretation</th></tr>
+</thead>
+<tbody>
+<tr><td>Invalid, NULL, empty, or bbox-outlier geometries (4 tables)</td><td class="num">0</td><td>Pass — all 1,529,837 geometries are structurally clean</td></tr>
+<tr><td>Duplicate or missing parcel <code>re</code> / <code>strap</code> keys</td><td class="num">0</td><td>Pass — 100% unique keys across 409,160 parcels</td></tr>
+<tr><td>Duplicate normalized <code>WHOLE_ADDRESS</code> groups</td><td class="num">2,371</td><td>4,772 rows (2,401 excess); 196 groups sit &gt;100 ft apart</td></tr>
+<tr><td>Exact duplicate full address at same coordinate</td><td class="num">1,801</td><td>3,610 rows; separated from 22,281 valid multi-unit stacks</td></tr>
+<tr><td>Source <code>ANOMALY</code>-flagged active addresses</td><td class="num">2,864</td><td>2,594 Odd/Even mismatch, 212 Out of Range, 58 combined</td></tr>
+<tr><td>Sliver parcels (&lt; 100 sq ft in EPSG:2236)</td><td class="num">2,876</td><td>Only 3 under 10 sq ft (min 2.45 sq ft); review before dissolve</td></tr>
+<tr><td>Active addresses outside all parcel polygons</td><td class="num">43,737</td><td>95.2% are <code>TRUE_LOCATION=2</code> (ROW/frontage); 1,492 are <code>=1</code></td></tr>
+<tr><td>Parcel <code>RE</code> mismatch (same 6-digit base prefix)</td><td class="num">54,955</td><td>Sub-parcel / condo / apartment suffix convention</td></tr>
+<tr><td>Parcel <code>RE</code> mismatch (different 6-digit base prefix)</td><td class="num">45,763</td><td>True address-vs-parcel vintage drift or campus placeholder RE</td></tr>
+<tr><td>Active addresses &gt; 500 ft from nearest TIGER road</td><td class="num">38,310</td><td>Median 90.1 ft; driven by private drives &amp; newer subdivisions</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Limits, caveats, and data gaps</h2>
+<ul>
+<li><strong>A flag is not automatically an error:</strong> Multi-unit apartments legitimately stack on one coordinate, right-of-way and utility addresses (<code>TRUE_LOCATION = 2</code>) legitimately sit outside parcels, and condo addresses often carry a parent or sub-parcel <code>RE</code> suffix. Good QA/QC separates structural bugs from expected conventions.</li>
+<li><strong>TIGER/Line roads vs. local NG911 centerlines:</strong> The audited TIGER road layer (22,036 segments) is great for countywide proximity screening, but it lags behind newly built subdivisions, omits many private apartment drives, and does not carry left/right house-number ranges. While statewide TIGER <code>ADDRFEAT</code> (66,195 edges in Duval County) adds Census address ranges, full local NG911 range and parity validation requires ingesting the City of Jacksonville's local street-centerline layer.</li>
+<li><strong>Update cadence matters:</strong> Address points and tax parcels are maintained by different county workflows and refreshed on different dates. Re-running the same read-only audit after each refresh lets you track whether mismatches are shrinking or growing over time.</li>
+</ul>
+
+<h2>Credits</h2>
+<p>Built with PostgreSQL 18.6, PostGIS 3.6.4, Python, and <code>psycopg</code>. Underlying public Duval County reference layers originate from City of Jacksonville / Duval County GIS, Florida Geographic Data Library (FLGIS), U.S. Census Bureau TIGER/Line, and FEMA / Oak Ridge National Laboratory USA Structures.</p>
+
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>
