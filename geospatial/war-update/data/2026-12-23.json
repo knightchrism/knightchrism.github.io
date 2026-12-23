@@ -1,0 +1,1248 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T06:03:23-05:00",
+ "briefs": {
+  "ukraine": {
+   "headline": "Overnight Russian missile and drone strikes kill at least 10 across Ukraine, including two in Kyiv, ahead of a Christmas ceasefire; Ukraine's General Staff says it struck supply bridges in occupied Zaporizhzhia Oblast and Russia's Belgorod Oblast; Russian MoD claims a massive strike on defence industry, energy, transport and port targets",
+   "text": [
+    "Overnight into Dec 23: Ukraine's State Emergency Service said two people were killed and 18 injured in the Russian missile attack on Kyiv that began on the evening of Dec 22; Mayor Vitali Klitschko said ballistic missiles hit residential buildings, a school and infrastructure and that, according to preliminary reports, the Northern Bridge was targeted, and Kyiv authorities said 360,000 families were left without power. The BBC reported at least 10 people killed in attacks on Kyiv, Zaporizhzhia and Dnipro, including at least seven in Zaporizhzhia, among them a mother and her two daughters. Regional officials reported a woman killed by an aerial bomb in the Tomakivka community of Dnipropetrovsk Oblast, damage to infrastructure and a residential area in Odesa, and damage to civilian infrastructure in Vinnytsia. President Zelensky said Russia had launched nearly 30 ballistic missiles and more than 140 drones since the previous day, ahead of the first of three short US-brokered ceasefires due to begin at 23:00 Kyiv time on Dec 23, the BBC reported.",
+    "Ukraine's General Staff said that on the night of Dec 23 Ukrainian forces struck two road bridges on Russian supply routes: the bridge over the Domuzla river near Pryazovske in occupied Zaporizhzhia Oblast and a bridge over the Oskil near Berezhanka in Russia's Belgorod Oblast. In its 08:00 update it reported 105 clashes over the previous day, 16 attacks stopped on the Pokrovsk axis, and no offensive actions on the Kupiansk, Kramatorsk, Oleksandrivka, Orikhiv and Prydniprovske axes. ISW's Dec 22 assessment, published after the previous update, said Ukrainian forces recently advanced in northwestern Kostiantynivka. Arakhamia said talks with US and Russian representatives on widening prisoner exchanges had made progress.",
+    "Russian side: Russia's Defense Ministry said it carried out a massive overnight strike on defence-industry enterprises and energy, transport, storage and port infrastructure in Kyiv and the Zaporizhzhia, Kyiv, Odesa and Kherson regions, and claimed its air defences downed 852 Ukrainian drones overnight; a detailed Ministry target list relayed by Two Majors named the Meridian plant, TEC-5 and TEC-6 in Kyiv, the Preobrazhenskyi bridge and Livoberezhna substation in Zaporizhzhia, an underground depot in Kherson, the Zatoka bridge, the Usatove substation and a dry cargo ship in Chernomorsk. The Russian-installed head of occupied Zaporizhzhia Oblast said the Domuzla bridge near Pryazovske was damaged in a Ukrainian drone attack. Russian milbloggers: Military Informant said Kh-101 missiles hit the Kyiv hydroelectric plant in Vyshhorod; WarGonzo's morning front summary described Russian 'successes' in Lukianivske and Novohryhorivka. Other voices: Butusov Plus said Third Army Corps drones seriously wounded the commander of Russia's 144th Motor Rifle Division near Terny. The Air Force's daily overnight interception summary was not found on its Telegram channel at the time of this update."
+   ],
+   "sources": [
+    {
+     "name": "Ukrainian General Staff (Telegram), 08:00 Dec 23 2026",
+     "url": "https://t.me/GeneralStaffZSU/43260"
+    },
+    {
+     "name": "Ukrainian General Staff (Telegram), bridges statement, Dec 23 2026",
+     "url": "https://t.me/GeneralStaffZSU/43262"
+    },
+    {
+     "name": "BBC News (Russian strikes on eve of Christmas ceasefire), Dec 23 2026",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+    },
+    {
+     "name": "Ukrinform (Kyiv death toll), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198078-russian-missile-attack-on-kyiv-kills-two-and-injures-18-death-toll-rises.html"
+    },
+    {
+     "name": "Ukrinform (Zelensky on missile and drone launches), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198139-russia-has-launched-nearly-30-missiles-and-more-than-140-drones-at-ukrainian-cities-since-yesterday-zelensky.html"
+    },
+    {
+     "name": "Ukrinform (Air Force spokesman Ihnat), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198162-russia-used-dozens-of-ballistic-missiles-in-massive-attack-on-ukraine.html"
+    },
+    {
+     "name": "Ukrinform (Zaporizhzhia morning strike), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198080-russian-strike-on-zaporizhzhia-this-morning-injures-one-person.html"
+    },
+    {
+     "name": "Ukrinform (Odesa overnight attack), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198075-russian-attack-on-odesa-damages-infrastructure-and-residential-building-overnight.html"
+    },
+    {
+     "name": "Ukrinform (Dnipropetrovsk night attack), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html"
+    },
+    {
+     "name": "Ukrinform (Vinnytsia drone strike), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198095-russian-drone-strike-damages-civilian-infrastructure-in-vinnytsia.html"
+    },
+    {
+     "name": "Ukrinform (Arakhamia on POW swaps), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198168-arakhamia-announces-talks-with-russia-on-expanding-the-scope-of-pow-swaps.html"
+    },
+    {
+     "name": "ISW Russian Offensive Campaign Assessment, Dec 22 2026",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-22-2026/"
+    },
+    {
+     "name": "Russian MoD (Telegram, English), overnight massive strike, Dec 23 2026",
+     "url": "https://t.me/mod_russia_en/31336"
+    },
+    {
+     "name": "Russian MoD (Telegram, Russian), overnight drone interceptions, Dec 23 2026",
+     "url": "https://t.me/mod_russia/70208"
+    },
+    {
+     "name": "Russian MoD (Telegram, Russian), operational note, Dec 23 2026",
+     "url": "https://t.me/mod_russia/70223"
+    },
+    {
+     "name": "Two Majors (Telegram), relay of Russian MoD target list, Dec 23 2026",
+     "url": "https://t.me/dva_majors/103811"
+    },
+    {
+     "name": "Two Majors (Telegram), Pryazovske governor statement, Dec 23 2026",
+     "url": "https://t.me/dva_majors/103809"
+    },
+    {
+     "name": "Military Informant (Telegram), Kyiv hydroelectric plant claim, Dec 23 2026",
+     "url": "https://t.me/milinfolive/185302"
+    },
+    {
+     "name": "WarGonzo (Telegram), front summary, Dec 23 2026",
+     "url": "https://t.me/wargonzo/39214"
+    },
+    {
+     "name": "Butusov Plus (Telegram), 144th division commander, Dec 23 2026",
+     "url": "https://t.me/ButusovPlus/35736"
+    }
+   ]
+  },
+  "middle_east": {
+   "headline": "IRGC Navy claims two tankers hit mines near Kharg Island and Masirah and IRGC claims capture of a US drone near Qeshm; Houthi-affiliated media report Saudi strike on a Sanaa market; Gaza strikes reported; Trump says no immediate plan for further military action against Iran; Hezbollah supporters block roads in Beirut",
+   "text": [
+    "Iranian state-affiliated Tasnim relayed an IRGC Navy claim that two oil tankers it described as rogue exploded and caught fire after hitting naval mines, one north of Kharg Island and one east of Masirah, and an IRGC claim that it used electronic warfare to bring down a US MQM-170 drone south of Qeshm Island. After meeting Israeli Prime Minister Gadi Eisenkot on Dec 22, US President Donald Trump said there were no immediate plans for further military action against Iran, the BBC reported.",
+    "In Yemen, the Houthi-affiliated Yemen Press Agency said a Saudi air strike on a clothing and fabrics market in Sanaa's Bani al-Harith district wounded five civilians, and that the Houthi-run health ministry raised the toll from the earlier strike on the Ahfad Bilal displacement camp to 19 killed and 35 wounded. In Gaza, Palestinian sources cited by the Yemen Press Agency said three people were killed in Israeli drone strikes in al-Maghazi, west of al-Nuseirat and al-Zawayda, and Tasnim reported one killed in an Israeli drone strike on a tent camp in northern Khan Younis. In Lebanon, Hezbollah supporters blocked main roads in Beirut and the Bekaa in protests against a government decision on a case involving smuggled explosives, Al Jazeera reported.",
+    "Other voices: Iranian state-affiliated Tasnim relayed the IRGC Navy and IRGC claims above and reported that explosions were heard in parts of Riyadh, citing 'several news sources'; that report was not corroborated in the sources reviewed and is not mapped. The Houthi-affiliated Yemen Press Agency published satellite imagery that it said showed damage to warehouses at Saudi Arabia's Jeddah port."
+   ],
+   "sources": [
+    {
+     "name": "Tasnim News (Telegram, English), IRGC Navy tanker claim, Dec 23 2026",
+     "url": "https://t.me/Tasnimnews_en/54871"
+    },
+    {
+     "name": "Tasnim News (Telegram, English), IRGC MQM-170 claim, Dec 23 2026",
+     "url": "https://t.me/Tasnimnews_en/54875"
+    },
+    {
+     "name": "Tasnim News (Telegram, English), Khan Younis, Dec 23 2026",
+     "url": "https://t.me/Tasnimnews_en/54894"
+    },
+    {
+     "name": "Tasnim News (Telegram, English), Riyadh explosions report, Dec 23 2026",
+     "url": "https://t.me/Tasnimnews_en/54888"
+    },
+    {
+     "name": "Yemen Press Agency (Sanaa market strike), Dec 23 2026",
+     "url": "https://en.ypagency.net/414813"
+    },
+    {
+     "name": "Yemen Press Agency (Ahfad Bilal toll), Dec 23 2026",
+     "url": "https://en.ypagency.net/414795"
+    },
+    {
+     "name": "Yemen Press Agency (central Gaza strikes), Dec 23 2026",
+     "url": "https://en.ypagency.net/414815"
+    },
+    {
+     "name": "Yemen Press Agency (Jeddah port satellite image), Dec 23 2026",
+     "url": "https://en.ypagency.net/414828"
+    },
+    {
+     "name": "BBC News (Trump after Eisenkot meeting), Dec 23 2026",
+     "url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o"
+    },
+    {
+     "name": "Al Jazeera (Trump-Eisenkot takeaways), Dec 23 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
+    },
+    {
+     "name": "Al Jazeera (Hezbollah supporters block roads in Beirut), Dec 23 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut"
+    }
+   ]
+  },
+  "europe": {
+   "headline": "New York Times reports Western officials suspect Russian military intelligence used drones in the deadly Serbian explosives plant blast; German foreign minister says the Bundeswehr would be part of Ukraine's security guarantees",
+   "text": [
+    "The New York Times reported on Dec 22, citing Western officials familiar with the investigation, that Russia's GRU is suspected of using drones to cause the Dec 12 blast at Serbia's Prva Iskra explosives plant in Baric, which killed at least 20 people; the officials described the evidence as preliminary, Serbian authorities have not determined the cause, and Russia has denied involvement, the Kyiv Independent reported. German Foreign Minister Johann Wadephul said the Bundeswehr, like other European armed forces, would be part of security guarantees for Ukraine.",
+    "No new airspace incursions into NATO territory were found in the sources reviewed this morning."
+   ],
+   "sources": [
+    {
+     "name": "Kyiv Independent (NYT on Serbia plant blast), Dec 23 2026",
+     "url": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/"
+    },
+    {
+     "name": "Ukrinform (Wadephul on security guarantees), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-polytics/4198188-bundeswehr-to-be-part-of-ukraines-security-guarantees-wadephul-says.html"
+    }
+   ]
+  }
+ },
+ "events": [
+  {
+   "id": "2026-12-23-ukr-01",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.5349,
+   "lon": 37.696,
+   "location_precision": "region",
+   "place": "Front-wide; 08:00 General Staff update for Dec 22 (placeholder marker in Donetsk Oblast)",
+   "summary": "Ukraine's General Staff said 105 combat clashes were recorded over the previous day (Dec 22), with one Russian missile strike, 63 air strikes including 220 guided aerial bombs, 8,941 kamikaze drones and 2,303 shellings of settlements and positions. It said Ukrainian forces repelled attacks on the Northern Slobozhanskyi (Korenok, Sadky, Myropillia), Southern Slobozhanskyi (Bochkove), Lyman (Stavky, Novoplatonivka, Lyman), Sloviansk (Yampil), Kostiantynivka (Kostiantynivka, Mykolaipillia), Pokrovsk and Huliaipole (Dolynka, Hirske) axes, with 16 attacks stopped on the Pokrovsk axis, and reported no offensive actions on the Kupiansk, Kramatorsk, Oleksandrivka, Orikhiv and Prydniprovske axes. It did not report any settlement lost.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), 08:00 Dec 23 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43260",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43260",
+     "kind": "video",
+     "label": "Ukrainian General Staff: 08:00 Dec 23 operational update video post"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-23",
+    "2026-12-23-ukr-24"
+   ],
+   "elev_m": 127
+  },
+  {
+   "id": "2026-12-23-ukr-02",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "location_precision": "city",
+   "place": "Kyiv (overnight missile and drone attack, Dec 22-23)",
+   "summary": "Ukraine's State Emergency Service said two people were killed and 18 injured in a Russian missile attack on Kyiv that began on the evening of Dec 22 and continued overnight; the dead were found near a five-storey residential block in the Solomianskyi district and at a strike site in a residential area of the Darnytskyi district,. Mayor Vitali Klitschko said ballistic missiles hit residential buildings, a school and infrastructure sites, and said, according to preliminary reports, that the attackers were targeting the Northern Bridge; later on Dec 23 he said 11 people had been injured in the capital since the start of the day. Kyiv authorities said 360,000 families were left without power. Russia's Defense Ministry claimed strikes on defence-industry and energy targets in Kyiv (see related events).",
+   "claimed_by": [
+    "Ukraine's State Emergency Service and Kyiv Mayor Vitali Klitschko (via Ukrinform / BBC)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "BBC News (Russian strikes on eve of Christmas ceasefire), Dec 23 2026",
+   "source_url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo",
+   "confidence": "high",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "terrain_note": "Kyiv spans both banks of the Dnipro; its bridges carry road and rail traffic between the right-bank centre and the left-bank districts.",
+   "extra_sources": [
+    {
+     "name": "Ukrinform (Kyiv death toll), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198078-russian-missile-attack-on-kyiv-kills-two-and-injures-18-death-toll-rises.html"
+    },
+    {
+     "name": "Ukrinform (Klitschko, Northern Bridge), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198099-kyiv-under-ballistic-missile-attack-as-russians-target-northern-bridge-mayor-says.html"
+    },
+    {
+     "name": "Ukrinform (Klitschko, 11 injured since start of day), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198143-11-injured-in-russian-attack-on-kyiv-including-a-child.html"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-11",
+    "2026-12-23-ukr-12",
+    "2026-12-23-ukr-13",
+    "2026-12-23-ukr-14"
+   ],
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-23-ukr-03",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.4462,
+   "lon": 30.53,
+   "location_precision": "country",
+   "place": "Ukraine nationwide (Zelensky figures for strikes since Dec 22; marker at Kyiv)",
+   "summary": "President Zelensky said that since the previous day Russia had launched nearly 30 missiles along ballistic trajectories and more than 140 drones of various types, as well as aerial bombs, targeting energy facilities, logistics infrastructure and civilian areas; he named Kyiv and the surrounding region, Zaporizhzhia, and cities in the Dnipropetrovsk, Poltava and Cherkasy regions among the areas hit. Air Force spokesman Yurii Ihnat said Russia used 'dozens' of ballistic missiles, combined with cruise missiles launched by Tu-95 and Tu-160 bombers and jet-powered drones. The Ukrainian Air Force reported the take-off of three Tu-160 and six Tu-95 bombers early on Dec 23.",
+   "claimed_by": [
+    "President Volodymyr Zelensky (via Ukrinform)",
+    "Ukrainian Air Force spokesman Yurii Ihnat (via Ukrinform)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform (Zelensky on missile and drone launches), Dec 23 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4198139-russia-has-launched-nearly-30-missiles-and-more-than-140-drones-at-ukrainian-cities-since-yesterday-zelensky.html",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Ukrinform (Air Force spokesman Ihnat), Dec 23 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198162-russia-used-dozens-of-ballistic-missiles-in-massive-attack-on-ukraine.html"
+    },
+    {
+     "name": "Ukrainian Air Force (Telegram), bomber take-off warning, Dec 23 2026",
+     "url": "https://t.me/kpszsu/107228"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-10"
+   ],
+   "elev_m": 171
+  },
+  {
+   "id": "2026-12-23-ukr-04",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8388,
+   "lon": 35.1396,
+   "location_precision": "city",
+   "place": "Zaporizhzhia city (overnight and morning strikes, Dec 22-23)",
+   "summary": "The BBC reported that at least seven people were killed in Zaporizhzhia, including a 34-year-old mother and her two daughters aged 11 and 13 when a drone hit an apartment building, and that two of the deaths occurred after a supermarket was hit; the State Emergency Service said the attack lasted almost three hours. On the morning of Dec 23, acting regional head Mykhailo Semikin said a Russian strike on a residential area in the Dniprovskyi district caused a fire and damaged neighbouring buildings, injuring one person. Russia's Defense Ministry claimed strikes on the Preobrazhenskyi bridge and the Livoberezhna substation in the city (see related events).",
+   "claimed_by": [
+    "Zaporizhzhia regional authorities and State Emergency Service (via BBC / Ukrinform)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform (Zaporizhzhia morning strike), Dec 23 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4198080-russian-strike-on-zaporizhzhia-this-morning-injures-one-person.html",
+   "confidence": "high",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "BBC News, Dec 23 2026",
+     "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-15",
+    "2026-12-23-ukr-16"
+   ],
+   "elev_m": 62
+  },
+  {
+   "id": "2026-12-23-ukr-05",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 46.4843,
+   "lon": 30.7323,
+   "location_precision": "city",
+   "place": "Odesa (overnight strike damage)",
+   "summary": "Serhii Lysak, head of the Odesa City Military Administration, said infrastructure was damaged in an overnight Russian attack on Odesa and later that an outbuilding was damaged at the site of a strike on a residential area, with windows shattered by the blast wave. Russia's Defense Ministry claimed strikes on port infrastructure and a dry cargo ship in the nearby port of Chernomorsk (see related event).",
+   "claimed_by": [
+    "Odesa City Military Administration head Serhii Lysak (via Ukrinform)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform (Odesa overnight attack), Dec 23 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4198075-russian-attack-on-odesa-damages-infrastructure-and-residential-building-overnight.html",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-23-ukr-10",
+    "2026-12-23-ukr-19",
+    "2026-12-23-ukr-20"
+   ],
+   "elev_m": 39
+  },
+  {
+   "id": "2026-12-23-ukr-06",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8072,
+   "lon": 34.7475,
+   "location_precision": "town",
+   "place": "Tomakivka community, Nikopol district, Dnipropetrovsk Oblast",
+   "summary": "Oleksandr Hanzha, head of the Dnipropetrovsk Regional Military Administration, said a 58-year-old woman was killed by an aerial bomb strike in the Tomakivka community of the Nikopol district overnight, with six private homes and five cars damaged; a 79-year-old man was injured in the Sursko-Lytovske community of the Dnipro district. He said the Nikopol, Marhanets, Pokrov and Chervonohryhorivka communities were also attacked.",
+   "claimed_by": [
+    "Dnipropetrovsk Regional Military Administration head Oleksandr Hanzha (via Ukrinform)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform (Dnipropetrovsk night attack), Dec 23 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4198094-russian-night-attack-on-dnipropetrovsk-region-kills-one-and-injures-another.html",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 37
+  },
+  {
+   "id": "2026-12-23-ukr-07",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 49.2328,
+   "lon": 28.481,
+   "location_precision": "city",
+   "place": "Vinnytsia (civilian infrastructure damaged)",
+   "summary": "Vinnytsia Mayor Serhii Morhunov said civilian infrastructure was damaged in one of the neighbourhoods of the Vinnytsia community by a Russian drone strike, with no casualties reported.",
+   "claimed_by": [
+    "Vinnytsia Mayor Serhii Morhunov (via Ukrinform)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform (Vinnytsia drone strike), Dec 23 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4198095-russian-drone-strike-damages-civilian-infrastructure-in-vinnytsia.html",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 240
+  },
+  {
+   "id": "2026-12-23-ukr-08",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 46.73,
+   "lon": 35.639,
+   "location_precision": "town",
+   "place": "Pryazovske, occupied Zaporizhzhia Oblast (road bridge over the Domuzla river)",
+   "summary": "Ukraine's General Staff said that on the night of Dec 23 Ukrainian forces struck two road bridges on Russian military supply routes, one of them the bridge over the Domuzla river near Pryazovske in occupied Zaporizhzhia Oblast, on the Melitopol-Berdiansk road that forms part of the land route from Russia's Rostov region to occupied Crimea. The Russian-installed regional head said the road surface of the bridge over the Domuzla was damaged and traffic over it was closed (see related event).",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), bridges statement, Dec 23 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43262",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "terrain_note": "The Melitopol-Berdiansk road is part of the overland supply corridor linking Russia with occupied Crimea through occupied southern Ukraine.",
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43262",
+     "kind": "photo",
+     "label": "Ukrainian General Staff: photo post on strikes on two supply bridges, Dec 23"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-22"
+   ],
+   "elev_m": 20
+  },
+  {
+   "id": "2026-12-23-ukr-09",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.0462,
+   "lon": 38.0004,
+   "location_precision": "town",
+   "place": "Berezhanka, Belgorod Oblast, Russia (road bridge over the Oskil river)",
+   "summary": "Ukraine's General Staff said that on the night of Dec 23 Ukrainian forces struck a road bridge over the Oskil river near Berezhanka in Russia's Belgorod Oblast, saying the area is used to supply Russian units on the Kupiansk axis, and that the strike would delay deliveries to the front line.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), bridges statement, Dec 23 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43262",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 86
+  },
+  {
+   "id": "2026-12-23-ukr-10",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.44,
+   "lon": 30.515,
+   "location_precision": "region",
+   "place": "Kyiv, Zaporizhzhia, Kyiv, Odesa and Kherson regions (Russian MoD overnight strike statement; marker at Kyiv)",
+   "summary": "Russia's Defense Ministry said that overnight its forces carried out a massive strike with ground-launched precision weapons and drones, claiming hits on Ukrainian defence-industry enterprises producing tactical and cruise missiles and long- and medium-range drones, and on energy, transport, storage and port infrastructure in Kyiv city and in the Zaporizhzhia, Kyiv, Odesa and Kherson regions. A more detailed list of claimed targets was relayed by the Russian milblogger channel Two Majors as a Defense Ministry statement (see related events). Ukrainian officials reported civilian deaths and damage in Kyiv, Zaporizhzhia, Odesa, Dnipropetrovsk and Vinnytsia.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram, English), overnight massive strike, Dec 23 2026",
+   "source_url": "https://t.me/mod_russia_en/31336",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD (Telegram, Russian), overnight massive strike, Dec 23 2026",
+     "url": "https://t.me/mod_russia/70207"
+    },
+    {
+     "name": "Two Majors (Telegram), relay of Russian MoD target list, Dec 23 2026",
+     "url": "https://t.me/dva_majors/103811"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-03",
+    "2026-12-23-ukr-05",
+    "2026-12-23-ukr-11",
+    "2026-12-23-ukr-12",
+    "2026-12-23-ukr-13",
+    "2026-12-23-ukr-14",
+    "2026-12-23-ukr-15",
+    "2026-12-23-ukr-16",
+    "2026-12-23-ukr-17",
+    "2026-12-23-ukr-18",
+    "2026-12-23-ukr-19",
+    "2026-12-23-ukr-20",
+    "2026-12-23-ukr-23"
+   ],
+   "elev_m": 171
+  },
+  {
+   "id": "2026-12-23-ukr-11",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.4555,
+   "lon": 30.518,
+   "location_precision": "city",
+   "place": "Kyiv (Meridian plant named after S.P. Korolev; Russian MoD target claim; marker offset)",
+   "summary": "Russia's Defense Ministry, in a target list from its overnight massive strike relayed by the Russian milblogger channel Two Majors, claimed a hit on the Meridian production enterprise named after S.P. Korolev in Kyiv, which it said produces FP-9 operational-tactical missiles, FP-5 'Flamingo' cruise missiles, 'Neptune-MD' guided missiles and long-range drones. Kyiv authorities reported damage to residential buildings, a school and infrastructure.",
+   "claimed_by": [
+    "Russian MoD (claim, relayed by Two Majors)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), relay of Russian MoD overnight strike target list, Dec 23 2026",
+   "source_url": "https://t.me/dva_majors/103811",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD (Telegram, English), overnight massive strike statement, Dec 23 2026",
+     "url": "https://t.me/mod_russia_en/31336"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-02",
+    "2026-12-23-ukr-10"
+   ],
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-23-ukr-12",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.443,
+   "lon": 30.529,
+   "location_precision": "city",
+   "place": "Kyiv (industrial enterprise producing strike drones; Russian MoD target claim; marker offset)",
+   "summary": "Russia's Defense Ministry, in a target list from its overnight massive strike relayed by the Russian milblogger channel Two Majors, claimed a hit on an industrial enterprise in Kyiv producing long- and medium-range fixed-wing strike drones and components for ground robotic systems, without naming it. The exact site was not named.",
+   "claimed_by": [
+    "Russian MoD (claim, relayed by Two Majors)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), relay of Russian MoD overnight strike target list, Dec 23 2026",
+   "source_url": "https://t.me/dva_majors/103811",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD (Telegram, English), overnight massive strike statement, Dec 23 2026",
+     "url": "https://t.me/mod_russia_en/31336"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-02",
+    "2026-12-23-ukr-10"
+   ],
+   "elev_m": 171
+  },
+  {
+   "id": "2026-12-23-ukr-13",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.464,
+   "lon": 30.525,
+   "location_precision": "city",
+   "place": "Kyiv, TEC-5 and TEC-6 combined heat and power plants (Russian MoD target claim; marker offset)",
+   "summary": "Russia's Defense Ministry, in a target list from its overnight massive strike relayed by the Russian milblogger channel Two Majors, claimed a hit on the TEC-5 and TEC-6 combined heat and power plants in Kyiv, which it said support military-industrial enterprises, storage terminals and military facilities. Kyiv authorities said 360,000 families were left without power; the BBC said unofficial reports indicated two major power plants had been struck.",
+   "claimed_by": [
+    "Russian MoD (claim, relayed by Two Majors)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), relay of Russian MoD overnight strike target list, Dec 23 2026",
+   "source_url": "https://t.me/dva_majors/103811",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD (Telegram, English), overnight massive strike statement, Dec 23 2026",
+     "url": "https://t.me/mod_russia_en/31336"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-02",
+    "2026-12-23-ukr-10",
+    "2026-12-23-ukr-14"
+   ],
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-23-ukr-14",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 50.588,
+   "lon": 30.479,
+   "location_precision": "town",
+   "place": "Vyshhorod, Kyiv Oblast (Russian milblogger claim of strikes on the Kyiv hydroelectric plant)",
+   "summary": "The Russian milblogger channel Military Informant said several Kh-101 cruise missiles struck the Kyiv hydroelectric plant in Vyshhorod, Kyiv Oblast, and that about 70 cruise missiles in total were used overnight and in the morning against targets in Kyiv and its surroundings. The claim has not been confirmed by Ukrainian officials in the sources reviewed.",
+   "claimed_by": [
+    "Military Informant (Russian milblogger)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Military Informant (Telegram), Kyiv hydroelectric plant claim, Dec 23 2026",
+   "source_url": "https://t.me/milinfolive/185302",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "terrain_note": "The Kyiv hydroelectric plant and its reservoir dam sit on the Dnipro just north of Kyiv at Vyshhorod.",
+   "extra_sources": [
+    {
+     "name": "Voenkor Kotenok (Telegram), TEC-6 and Vyshhorod HPP, Dec 22 2026",
+     "url": "https://t.me/voenkorKotenok/79127"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-02",
+    "2026-12-23-ukr-10",
+    "2026-12-23-ukr-13"
+   ],
+   "elev_m": 110
+  },
+  {
+   "id": "2026-12-23-ukr-15",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.848,
+   "lon": 35.088,
+   "location_precision": "neighborhood",
+   "place": "Zaporizhzhia, Preobrazhenskyi road-and-rail bridge (Russian MoD target claim)",
+   "summary": "Russia's Defense Ministry, in a target list from its overnight massive strike relayed by the Russian milblogger channel Two Majors, claimed a hit on the Preobrazhenskyi road-and-rail bridge in Zaporizhzhia, which it said is used to move military equipment and deliver cargo for Ukraine's armed forces. Ukrainian officials reported deaths and damage in residential areas of the city.",
+   "claimed_by": [
+    "Russian MoD (claim, relayed by Two Majors)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), relay of Russian MoD overnight strike target list, Dec 23 2026",
+   "source_url": "https://t.me/dva_majors/103811",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD (Telegram, English), overnight massive strike statement, Dec 23 2026",
+     "url": "https://t.me/mod_russia_en/31336"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-04",
+    "2026-12-23-ukr-10"
+   ],
+   "elev_m": 47
+  },
+  {
+   "id": "2026-12-23-ukr-16",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.832,
+   "lon": 35.17,
+   "location_precision": "city",
+   "place": "Zaporizhzhia, Livoberezhna substation (Russian MoD target claim; marker offset)",
+   "summary": "Russia's Defense Ministry, in a target list from its overnight massive strike relayed by the Russian milblogger channel Two Majors, claimed a hit on the 'Livoberezhna' (Left Bank) power substation in Zaporizhzhia, which it said supplies military-industrial enterprises and military facilities. Zaporizhzhia authorities reported power cuts in the city after recent strikes.",
+   "claimed_by": [
+    "Russian MoD (claim, relayed by Two Majors)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), relay of Russian MoD overnight strike target list, Dec 23 2026",
+   "source_url": "https://t.me/dva_majors/103811",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD (Telegram, English), overnight massive strike statement, Dec 23 2026",
+     "url": "https://t.me/mod_russia_en/31336"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-04",
+    "2026-12-23-ukr-10"
+   ],
+   "elev_m": 64
+  },
+  {
+   "id": "2026-12-23-ukr-17",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 46.6354,
+   "lon": 32.6169,
+   "location_precision": "city",
+   "place": "Kherson city (underground ammunition depot; Russian MoD target claim)",
+   "summary": "Russia's Defense Ministry, in a target list from its overnight massive strike relayed by the Russian milblogger channel Two Majors, claimed a hit on an underground ammunition depot in the city of Kherson. No Ukrainian confirmation of this claim was found in the sources reviewed.",
+   "claimed_by": [
+    "Russian MoD (claim, relayed by Two Majors)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), relay of Russian MoD overnight strike target list, Dec 23 2026",
+   "source_url": "https://t.me/dva_majors/103811",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD (Telegram, English), overnight massive strike statement, Dec 23 2026",
+     "url": "https://t.me/mod_russia_en/31336"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-10"
+   ],
+   "elev_m": 28
+  },
+  {
+   "id": "2026-12-23-ukr-18",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 46.064,
+   "lon": 30.4503,
+   "location_precision": "town",
+   "place": "Zatoka, Odesa Oblast, road-and-rail bridge (Russian MoD target claim)",
+   "summary": "Russia's Defense Ministry, in a target list from its overnight massive strike relayed by the Russian milblogger channel Two Majors, claimed a hit on the Zatoka road-and-rail bridge in Odesa Oblast, which it said is used to move military cargo by road and rail. No Ukrainian confirmation of this claim was found in the sources reviewed.",
+   "claimed_by": [
+    "Russian MoD (claim, relayed by Two Majors)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), relay of Russian MoD overnight strike target list, Dec 23 2026",
+   "source_url": "https://t.me/dva_majors/103811",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD (Telegram, English), overnight massive strike statement, Dec 23 2026",
+     "url": "https://t.me/mod_russia_en/31336"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-10"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-23-ukr-19",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 46.5374,
+   "lon": 30.6543,
+   "location_precision": "town",
+   "place": "Usatove, Odesa Oblast, PS-330 substation (Russian MoD target claim)",
+   "summary": "Russia's Defense Ministry, in a target list from its overnight massive strike relayed by the Russian milblogger channel Two Majors, claimed a hit on the PS-330 power substation in Usatove, Odesa Oblast, which it said supplies military-industrial enterprises and military facilities in the Odesa region. Odesa officials reported damage to infrastructure and a residential area overnight.",
+   "claimed_by": [
+    "Russian MoD (claim, relayed by Two Majors)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), relay of Russian MoD overnight strike target list, Dec 23 2026",
+   "source_url": "https://t.me/dva_majors/103811",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD (Telegram, English), overnight massive strike statement, Dec 23 2026",
+     "url": "https://t.me/mod_russia_en/31336"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-05",
+    "2026-12-23-ukr-10"
+   ],
+   "elev_m": 34
+  },
+  {
+   "id": "2026-12-23-ukr-20",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "naval",
+   "lat": 46.3013,
+   "lon": 30.6549,
+   "location_precision": "town",
+   "place": "Port of Chernomorsk, Odesa Oblast (dry cargo ship and port infrastructure; Russian MoD target claim)",
+   "summary": "Russia's Defense Ministry, in a target list from its overnight massive strike relayed by the Russian milblogger channel Two Majors, claimed a hit on a dry cargo ship in the port of Chernomorsk, Odesa Oblast, which it said had delivered military cargo for Ukraine's armed forces, and port infrastructure used to unload military cargo. Odesa officials reported damage to infrastructure overnight.",
+   "claimed_by": [
+    "Russian MoD (claim, relayed by Two Majors)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), relay of Russian MoD overnight strike target list, Dec 23 2026",
+   "source_url": "https://t.me/dva_majors/103811",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD (Telegram, English), overnight massive strike statement, Dec 23 2026",
+     "url": "https://t.me/mod_russia_en/31336"
+    }
+   ],
+   "related": [
+    "2026-12-23-ukr-05",
+    "2026-12-23-ukr-10"
+   ],
+   "elev_m": 10
+  },
+  {
+   "id": "2026-12-23-ukr-21",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 55.751,
+   "lon": 37.618,
+   "location_precision": "region",
+   "place": "Russia and occupied Crimea (Russian MoD claim of 852 Ukrainian drones downed overnight; marker at Moscow)",
+   "summary": "Russia's Defense Ministry said its air defences intercepted and destroyed 852 Ukrainian fixed-wing drones overnight over the Belgorod, Bryansk, Vladimir, Volgograd, Voronezh, Ivanovo, Kaluga, Kostroma, Kursk, Lipetsk, Nizhny Novgorod, Oryol, Ryazan, Smolensk, Tver, Tula and Yaroslavl regions, the Moscow region and Crimea. The Russian milblogger Voenkor Kotenok said 581 of the drones were launched toward the Moscow region, 94 of them downed on the approach to Moscow.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram, Russian), overnight drone interceptions, Dec 23 2026",
+   "source_url": "https://t.me/mod_russia/70208",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Voenkor Kotenok (Telegram), Moscow-region drones, Dec 23 2026",
+     "url": "https://t.me/voenkorKotenok/79128"
+    }
+   ]
+  },
+  {
+   "id": "2026-12-23-ukr-22",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 46.734,
+   "lon": 35.644,
+   "location_precision": "town",
+   "place": "Pryazovske district, occupied Zaporizhzhia Oblast (Russian-installed governor on drone attack; marker offset)",
+   "summary": "The Russian-installed head of occupied Zaporizhzhia Oblast, as relayed by the Russian milblogger channel Two Majors, said the Pryazovskyi municipal district came under a massive Ukrainian drone attack: one drone damaged a five-storey apartment building on Pushkin Street, killing a woman living there, others destroyed a cafe and an appliance shop, and the road surface of the bridge over the Domuzla river was damaged, with traffic over the bridge closed. Ukraine's General Staff said its forces struck the Domuzla bridge near Pryazovske (see related event).",
+   "claimed_by": [
+    "Russian-installed Zaporizhzhia regional head (claim, relayed by Two Majors)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Two Majors (Telegram), relay of Russian-installed governor's statement on Pryazovske, Dec 23 2026",
+   "source_url": "https://t.me/dva_majors/103809",
+   "confidence": "medium",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-23-ukr-08"
+   ],
+   "elev_m": 22
+  },
+  {
+   "id": "2026-12-23-ukr-23",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.464,
+   "lon": 37.086,
+   "location_precision": "region",
+   "place": "Front-wide Russian MoD operational note, Dec 23 (placeholder marker in Donetsk Oblast)",
+   "summary": "Russia's Defense Ministry said operational-tactical aircraft, strike drones, missile forces and artillery of its force groupings hit energy and transport infrastructure used by Ukraine's armed forces, drone production and storage sites, and temporary deployment points of Ukrainian units and foreign fighters in 142 areas. Its full daily front-line summary for Dec 23 had not been posted on its English or Russian Telegram channels at the time of this update. Ukraine's General Staff reported 105 clashes over the previous day.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram, Russian), operational note, Dec 23 2026",
+   "source_url": "https://t.me/mod_russia/70223",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-23-ukr-01",
+    "2026-12-23-ukr-10"
+   ],
+   "elev_m": 184
+  },
+  {
+   "id": "2026-12-23-ukr-24",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.53,
+   "lon": 37.702,
+   "location_precision": "region",
+   "place": "Front-wide Russian milblogger summary, morning Dec 23 (placeholder marker in Donetsk Oblast)",
+   "summary": "In its front summary for the morning of Dec 23, the Russian milblogger project WarGonzo described fighting on the Zaporizhzhia front around Prymorske, Stepnohirsk and Yurkivka and reported Russian 'successes' in Lukianivske; fighting on the Huliaipole axis along the Verkhnia Tersa-Zelene-Shyroke line; fighting on the Dobropillia axis near Vodiane, Hannivka and Kucheriv Yar; 'successes' in Novohryhorivka and heavy fighting near Mykolaipillia on the Kostiantynivka axis; and fighting near Yunakivka, Khotin, Ulanove and Korenok in Sumy Oblast. It noted that the Russian Defense Ministry had reported taking Starokasianivske and Malakhove. These are unverified milblogger claims.",
+   "claimed_by": [
+    "WarGonzo (Russian milblogger)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "WarGonzo (Telegram), front summary, morning Dec 23 2026",
+   "source_url": "https://t.me/wargonzo/39214",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "related": [
+    "2026-12-23-ukr-01"
+   ],
+   "elev_m": 127
+  },
+  {
+   "id": "2026-12-23-ukr-25",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 60.8415,
+   "lon": 31.7116,
+   "location_precision": "region",
+   "place": "Lake Ladoga area, Leningrad Oblast, Russia (reported missile interception)",
+   "summary": "The Russian milblogger Voenkor Kotenok, citing Leningrad Oblast governor Alexander Drozdenko, said an attempt to strike St Petersburg with a missile was detected and the missile was shot down in the area of Lake Ladoga. No Ukrainian statement on this was found in the sources reviewed.",
+   "claimed_by": [
+    "Leningrad Oblast governor Alexander Drozdenko (claim, via Voenkor Kotenok)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Voenkor Kotenok (Telegram), Lake Ladoga interception, Dec 23 2026",
+   "source_url": "https://t.me/voenkorKotenok/79132",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official",
+    "russia_milblogger"
+   ],
+   "elev_m": 1
+  },
+  {
+   "id": "2026-12-23-ukr-26",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 49.0972,
+   "lon": 37.9626,
+   "location_precision": "town",
+   "place": "Terny, Lyman direction, Donetsk Oblast (Butusov Plus report)",
+   "summary": "The Ukrainian outlet Butusov Plus said fighters of Ukraine's Third Army Corps struck the vehicle of Major General Dmitry Mikhailov, commander of Russia's 144th Motor Rifle Division, with a drone, seriously wounding him, and that his deputy for logistics was killed; it quoted Third Corps commander Brig. Gen. Andrii Biletskyi as saying Mikhailov had gone to Terny, which he believed was a rear area but where the front line then ran. These are claims from a Ukrainian milblogger/media channel.",
+   "claimed_by": [
+    "Butusov Plus (Ukrainian milblogger/media), citing Third Army Corps commander"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Butusov Plus (Telegram), 144th division commander, Dec 23 2026",
+   "source_url": "https://t.me/ButusovPlus/35736",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger",
+    "ukraine_official"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/ButusovPlus/35736",
+     "kind": "video",
+     "label": "Butusov Plus: video post on the drone strike on the commander of Russia's 144th division"
+    }
+   ],
+   "elev_m": 80
+  },
+  {
+   "id": "2026-12-23-ukr-27",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.525,
+   "lon": 37.69,
+   "location_precision": "region",
+   "place": "Kostiantynivka, Dobropillia and other sectors (ISW assessment for Dec 21-22; placeholder marker)",
+   "summary": "In its Dec 22 assessment, published after the previous update, ISW said Ukrainian forces recently advanced in northwestern Kostiantynivka, citing geolocated footage published on Dec 21, and that Russian forces significantly increased their tempo there and intensified assaults in the Dobropillia direction without advancing. ISW said Russian forces are increasingly attempting unsuccessful mechanized assaults across several sectors, including near Zelene north-west of Huliaipole, and assessed that Russia's intensifying strikes on bridges across the Dnipro aim to impede civilian and military movement, particularly in Zaporizhzhia.",
+   "claimed_by": [
+    "ISW (Institute for the Study of War)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW Russian Offensive Campaign Assessment, Dec 22 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-22-2026/",
+   "confidence": "medium",
+   "source_groups": [
+    "independent"
+   ],
+   "elev_m": 123
+  },
+  {
+   "id": "2026-12-23-ukr-28",
+   "date": "2026-12-23",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 50.454,
+   "lon": 30.529,
+   "location_precision": "city",
+   "place": "Kyiv (Arakhamia on prisoner-swap talks; marker offset)",
+   "summary": "David Arakhamia, leader of the Servant of the People parliamentary faction, said he had held talks with US and Russian representatives on adding further categories of people to prisoner exchanges, and that official talks on the matter would take place after the New Year.",
+   "claimed_by": [
+    "David Arakhamia (Ukrainian parliament faction leader, via Ukrinform)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Ukrinform (Arakhamia on POW swaps), Dec 23 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4198168-arakhamia-announces-talks-with-russia-on-expanding-the-scope-of-pow-swaps.html",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-23-mea-01",
+   "date": "2026-12-23",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 29.32,
+   "lon": 50.33,
+   "location_precision": "sea_area",
+   "place": "North of Kharg Island, Persian Gulf (IRGC Navy tanker claim)",
+   "summary": "The IRGC Navy, as relayed by Iranian state-affiliated Tasnim, claimed that two oil tankers it described as rogue, attempting to pass through what it called fake and unauthorized routes, exploded and caught fire after hitting naval mines, one north of Kharg Island and the other east of Masirah, despite escort by US fighter jets. The claim has not been independently confirmed in the sources reviewed.",
+   "claimed_by": [
+    "IRGC Navy (claim, via Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Tasnim News (Telegram, English), IRGC Navy tanker claim, Dec 23 2026",
+   "source_url": "https://t.me/Tasnimnews_en/54871",
+   "confidence": "low",
+   "source_groups": [
+    "iran_official"
+   ],
+   "terrain_note": "Kharg Island is Iran's main crude oil export terminal in the northern Persian Gulf.",
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/Tasnimnews_en/54871",
+     "kind": "video",
+     "label": "Tasnim (English): video post of the IRGC Navy claim on two tanker explosions"
+    }
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-23-mea-02",
+   "date": "2026-12-23",
+   "theater": "middle_east",
+   "category": "air_defense",
+   "lat": 26.7687,
+   "lon": 55.8477,
+   "location_precision": "region",
+   "place": "South of Qeshm Island, Strait of Hormuz (IRGC drone capture claim)",
+   "summary": "The IRGC public relations office, as relayed by Tasnim, claimed that its Aerospace Force used electronic warfare to take control of and bring down a US MQM-170 drone south of Qeshm Island, saying this brought the number of such drones seized by the IRGC to 13. The claim has not been independently confirmed in the sources reviewed.",
+   "claimed_by": [
+    "IRGC public relations (claim, via Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Tasnim News (Telegram, English), IRGC MQM-170 claim, Dec 23 2026",
+   "source_url": "https://t.me/Tasnimnews_en/54875",
+   "confidence": "low",
+   "source_groups": [
+    "iran_official"
+   ],
+   "elev_m": 13
+  },
+  {
+   "id": "2026-12-23-mea-03",
+   "date": "2026-12-23",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 15.5135,
+   "lon": 44.2601,
+   "location_precision": "region",
+   "place": "Daras area, Bani al-Harith district, Sanaa (reported Saudi strike on market)",
+   "summary": "The Houthi-affiliated Yemen Press Agency, citing a security source, said a Saudi air strike hit the Noor Al-Asimah clothing and fabrics market in the Daras area of Sanaa's Bani al-Harith district, wounding five civilians in a preliminary toll, damaging shops and sparking fires. No Saudi statement on the strike was found in the sources reviewed.",
+   "claimed_by": [
+    "Houthi-affiliated Yemen Press Agency, citing a security source"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Yemen Press Agency (Sanaa market strike), Dec 23 2026",
+   "source_url": "https://en.ypagency.net/414813",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "elev_m": 2184
+  },
+  {
+   "id": "2026-12-23-mea-04",
+   "date": "2026-12-23",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 15.51,
+   "lon": 44.256,
+   "location_precision": "region",
+   "place": "Bani al-Harith district, Sanaa (updated toll from Ahfad Bilal camp strike; marker offset)",
+   "summary": "The Houthi-run health ministry in Sanaa said the toll from the strike on the Ahfad Bilal displacement camp in the Al-Khamis area of Bani al-Harith had risen to 19 killed, including 12 children, and 35 wounded, the Yemen Press Agency reported on Dec 23; the ministry blamed a Saudi air strike. On Dec 22 the military spokesman of the Saudi-backed Yemeni government said a Houthi ballistic missile had fallen in Bani al-Harith.",
+   "claimed_by": [
+    "Houthi-run health ministry (via Yemen Press Agency)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Yemen Press Agency (Ahfad Bilal toll), Dec 23 2026",
+   "source_url": "https://en.ypagency.net/414795",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "elev_m": 2184
+  },
+  {
+   "id": "2026-12-23-mea-05",
+   "date": "2026-12-23",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 31.4227,
+   "lon": 34.3864,
+   "location_precision": "town",
+   "place": "Al-Maghazi, al-Nuseirat and al-Zawayda, central Gaza Strip (marker at al-Maghazi)",
+   "summary": "Palestinian sources cited by the Yemen Press Agency said three Palestinians were killed and others injured on Dec 23 in Israeli drone strikes in central Gaza: a strike on a house in al-Maghazi refugee camp killed one person and injured two, a strike near Abu Srar roundabout west of al-Nuseirat killed one, and a strike on a group of people in central al-Zawayda killed one and injured another. No Israeli statement on these strikes was found in the sources reviewed.",
+   "claimed_by": [
+    "Palestinian sources (via Yemen Press Agency)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Yemen Press Agency (central Gaza strikes), Dec 23 2026",
+   "source_url": "https://en.ypagency.net/414815",
+   "confidence": "low",
+   "source_groups": [
+    "independent"
+   ],
+   "elev_m": 73
+  },
+  {
+   "id": "2026-12-23-mea-06",
+   "date": "2026-12-23",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 31.3656,
+   "lon": 34.297,
+   "location_precision": "town",
+   "place": "Northern Khan Younis, southern Gaza Strip",
+   "summary": "Iranian state-affiliated Tasnim reported that an Israeli drone attack on a tent camp for displaced people in northern Khan Younis killed one person and wounded several others. No Israeli statement on the strike was found in the sources reviewed.",
+   "claimed_by": [
+    "News report of a drone strike on a tent camp"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Tasnim News (Telegram, English), Khan Younis, Dec 23 2026",
+   "source_url": "https://t.me/Tasnimnews_en/54894",
+   "confidence": "low",
+   "source_groups": [
+    "independent"
+   ],
+   "elev_m": 37
+  },
+  {
+   "id": "2026-12-23-mea-07",
+   "date": "2026-12-23",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 31.7683,
+   "lon": 35.2137,
+   "location_precision": "country",
+   "place": "Trump-Eisenkot meeting, Mar-a-Lago, Florida (marker at Jerusalem)",
+   "summary": "After his first meeting with Israeli Prime Minister Gadi Eisenkot at Mar-a-Lago on Dec 22, US President Donald Trump said there were no immediate plans for further military action against Iran and that 'we're not looking for anything immediate', the BBC reported; he also said he would support Israel 'going in and taking care of Hamas' if it did not disarm. Al Jazeera reported that Trump said Iran had 'another week of oil left'.",
+   "claimed_by": [
+    "US President Donald Trump (via BBC / Al Jazeera)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "BBC News (Trump after Eisenkot meeting), Dec 23 2026",
+   "source_url": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official"
+   ],
+   "terrain_note": "The meeting took place in Palm Beach, Florida; the marker is placed at Jerusalem because the globe theatre view does not cover North America.",
+   "extra_sources": [
+    {
+     "name": "Al Jazeera (Trump-Eisenkot takeaways), Dec 23 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/23/us-backs-israel-on-hamas-key-takeaways-from-trump-eisenkot-meeting"
+    }
+   ],
+   "elev_m": 800
+  },
+  {
+   "id": "2026-12-23-mea-08",
+   "date": "2026-12-23",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "location_precision": "city",
+   "place": "Beirut, Lebanon (roadblocks by Hezbollah supporters)",
+   "summary": "Hezbollah supporters blocked several main roads in Beirut and the eastern Bekaa region in continuing protests against the Lebanese government's decision to refer a case involving smuggled Hezbollah explosives to the country's highest security court, bringing traffic in the capital to a near-standstill, Al Jazeera reported; the Lebanese army deployed to keep protesters away from central government areas and worked to reopen a highway in the east of the city, according to Lebanon's National News Agency.",
+   "claimed_by": [
+    "Al Jazeera reporting; Lebanese army and National News Agency"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al Jazeera (Hezbollah supporters block roads in Beirut), Dec 23 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut",
+   "confidence": "medium",
+   "source_groups": [
+    "independent",
+    "other_official"
+   ],
+   "elev_m": 44
+  },
+  {
+   "id": "2026-12-23-eur-01",
+   "date": "2026-12-23",
+   "theater": "europe",
+   "category": "strike",
+   "lat": 44.6516,
+   "lon": 20.2584,
+   "location_precision": "town",
+   "place": "Baric, near Belgrade, Serbia (Prva Iskra explosives plant blast, Dec 12)",
+   "summary": "The New York Times reported on Dec 22, citing Western officials familiar with the investigation, that Russia's military intelligence service (GRU) is suspected of using drones to cause the Dec 12 blast at Serbia's Prva Iskra explosives plant in Baric, which killed at least 20 people, the Kyiv Independent reported; the officials said the evidence was preliminary. Serbian authorities have not determined the cause, and Russia has denied involvement.",
+   "claimed_by": [
+    "Western officials cited by the New York Times (via Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent (NYT on Serbia plant blast), Dec 23 2026",
+   "source_url": "https://kyivindependent.com/russia-suspected-of-directing-drones-at-serbian-defense-plant-ahead-of-deadly-blast-nyt-reports/",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official",
+    "independent"
+   ],
+   "elev_m": 83
+  },
+  {
+   "id": "2026-12-23-eur-02",
+   "date": "2026-12-23",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 52.52,
+   "lon": 13.405,
+   "location_precision": "city",
+   "place": "Berlin, Germany (Foreign Minister Wadephul on security guarantees)",
+   "summary": "German Foreign Minister Johann Wadephul said security guarantees for Ukraine would only be meaningful if backed by military commitments and that the Bundeswehr, like other European armed forces, 'will be part of the solution', in an interview with dpa cited by Welt, Ukrinform reported; he also said Germany did not currently see Russia as genuinely prepared to negotiate an end to the war.",
+   "claimed_by": [
+    "German Foreign Minister Johann Wadephul (via Ukrinform)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Ukrinform (Wadephul on security guarantees), Dec 23 2026",
+   "source_url": "https://www.ukrinform.net/rubric-polytics/4198188-bundeswehr-to-be-part-of-ukraines-security-guarantees-wadephul-says.html",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official"
+   ],
+   "elev_m": 41
+  }
+ ]
+}
