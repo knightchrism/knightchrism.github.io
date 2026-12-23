@@ -4,4 +4,9 @@ Third-party components bundled in this repository remain under their own
 licenses, which are kept with them:
 - MapLibre GL JS (assets/globe/vendor/maplibre-gl.js, .css): BSD-3-Clause, see the notice in the file header
 - Leaflet (assets/vendor/leaflet/): BSD 2-Clause, see assets/vendor/leaflet/LICENSE
+- CesiumJS (geospatial/war-update/vendor/cesium-1.147.0/): Apache-2.0, see geospatial/war-update/vendor/cesium-1.147.0/LICENSE.md
+- Three.js (geospatial/*/vendor/three/): MIT, see the notice in the file header
+- Apache ECharts (assets/vendor/echarts.min.js and other vendored copies): Apache-2.0, see the notice in the file header
+- milsymbol (geospatial/war-update/vendor/milsymbol-3.0.6/): MIT, see geospatial/war-update/vendor/milsymbol-3.0.6/LICENSE
+- PMTiles (blog/host-a-vector-map-with-no-server/vendor/): BSD-3-Clause, see blog/host-a-vector-map-with-no-server/vendor/pmtiles.LICENSE
 - Inter and Space Grotesk fonts (assets/fonts/): SIL Open Font License 1.1, see assets/fonts/LICENSE-FONTS.txt

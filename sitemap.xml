@@ -19,16 +19,23 @@
   <url><loc>https://geoknightgis.com/solutions/data-analytics.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://geoknightgis.com/solutions/geospatial.html</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://geoknightgis.com/geospatial/st-johns-flood/</loc><lastmod>2026-12-04</lastmod></url>
+  <url><loc>https://geoknightgis.com/geospatial/st-augustine-flood-3d/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://geoknightgis.com/geospatial/st-augustine-gempy-3d/</loc><lastmod>2026-12-22</lastmod></url>
   <url><loc>https://geoknightgis.com/geospatial/cape-canaveral-3d/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://geoknightgis.com/geospatial/florida-change/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://geoknightgis.com/map-catalog.html</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://geoknightgis.com/solutions/unique-maps.html</loc><lastmod>2026-12-04</lastmod></url>
-  <url><loc>https://geoknightgis.com/solutions/integrations.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://geoknightgis.com/solutions/photogrammetry.html</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://geoknightgis.com/solutions/deployable-gis.html</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://geoknightgis.com/solutions/rampart-drives.html</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://geoknightgis.com/open-source-gis/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://geoknightgis.com/blog/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://geoknightgis.com/solutions/rampart-drives.html</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://geoknightgis.com/open-source-gis/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://geoknightgis.com/blog/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://geoknightgis.com/blog/cog-tiles-with-titiler/</loc><lastmod>2026-12-22</lastmod></url>
+  <url><loc>https://geoknightgis.com/blog/grocery-gaps-with-overture/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://geoknightgis.com/blog/tree-canopy-with-pdal/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://geoknightgis.com/blog/nearest-hospital-with-sedona/</loc><lastmod>2026-12-17</lastmod></url>
+  <url><loc>https://geoknightgis.com/blog/flood-zone-buildings-by-hex/</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://geoknightgis.com/blog/flood-zone-buildings-with-duckdb/</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://geoknightgis.com/blog/torchgeo-roads-on-naip/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://geoknightgis.com/blog/host-a-vector-map-with-no-server/</loc><lastmod>2026-12-09</lastmod></url>
 </urlset>

@@ -1,6 +1,97 @@
 {
   "posts": [
     {
+      "id": "floridas-power-grid",
+      "title": "Florida's Power Grid & Solar Boom",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia, resvg) with Python data prep from U.S. EIA Power Plants (EIA-860M, Feb 2025; layer updated Aug 2026), HIFLD U.S. Electric Power Transmission Lines (May 2026), U.S. Census TIGER/Line 2024 boundaries, and Natural Earth 10m lakes, rivers, and bathymetry.",
+      "tags": [
+        "#florida",
+        "#energy",
+        "#solar",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/floridas-power-grid-thumb-800.webp",
+      "link": "/assets/img/map-catalog/floridas-power-grid-1600.webp",
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/floridas-power-grid.dzi"
+    },
+    {
+      "id": "floridas-railroads",
+      "title": "Florida's Railroads: Active & Ghost Lines",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia, resvg) with Python data prep from FRA North American Rail Network Lines (Oct 2026), FDOT Rail System Layers (2024: Amtrak, Brightline, SunRail, Tri-Rail), OpenStreetMap abandoned, disused, and razed railways and Florida Keys coastline, U.S. Census TIGER/Line 2024 state and county boundaries, and Natural Earth 10m rivers, lakes, and bathymetry.",
+      "tags": [
+        "#florida",
+        "#railroads",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/floridas-railroads-thumb-800.webp",
+      "link": "/assets/img/map-catalog/floridas-railroads-1600.webp",
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/floridas-railroads.dzi"
+    },
+    {
+      "id": "florida-evacuation-routes",
+      "title": "Florida Hurricane Evacuation Routes",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia, resvg) with Python data prep from FDEM designated hurricane evacuation routes (Sept 2026), FDEM Know Your Zone evacuation zones (Nov 2026), U.S. Census TIGER/Line 2024 boundaries and roads, USGS NHD lakes, and Natural Earth rivers and bathymetry.",
+      "tags": [
+        "#florida",
+        "#hurricanes",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/florida-evacuation-routes-thumb-800.webp",
+      "link": "/assets/img/map-catalog/florida-evacuation-routes-1600.webp",
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/florida-evacuation-routes.dzi"
+    },
+    {
+      "id": "floridas-seaports",
+      "title": "Florida's Seaports",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia) from USACE Waterborne Commerce provisional 2025 port tonnage, USACE port facilities, NOAA ENC Direct to GIS fairways and channels, USGS NHDPlus HR hydrography, and NOAA NCEI and USGS 3DEP elevation.",
+      "tags": [
+        "#florida",
+        "#ports",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/floridas-seaports-thumb-800.webp",
+      "link": "/assets/img/map-catalog/floridas-seaports-1600.webp",
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/floridas-seaports.dzi"
+    },
+    {
+      "id": "wrecks-of-the-florida-coast",
+      "title": "Wrecks of the Florida Coast",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia) from NOAA ENC Direct to GIS chart data, USGS NHDPlus HR hydrography, and NOAA NCEI and USGS 3DEP elevation.",
+      "tags": [
+        "#florida",
+        "#shipwrecks",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/wrecks-of-the-florida-coast-thumb-800.webp?v=2",
+      "link": "/assets/img/map-catalog/wrecks-of-the-florida-coast-1600.webp?v=2",
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/wrecks-of-the-florida-coast.dzi"
+    },
+    {
+      "id": "florida-at-night",
+      "title": "Florida at Night",
+      "series": "",
+      "caption": "Built in Rust (GeoRust, tiny-skia) from NASA Black Marble 2025 nighttime lights (VNP46A4).",
+      "tags": [
+        "#florida",
+        "#nightlights",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/florida-at-night-thumb-800.webp",
+      "link": "/assets/img/map-catalog/florida-at-night-1600.webp",
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/florida-at-night.dzi"
+    },
+    {
       "id": "ice-age-florida",
       "title": "Ice Age Florida",
       "series": "",
@@ -12,7 +103,8 @@
       ],
       "image": "/assets/img/map-catalog/ice-age-florida-thumb-800.webp",
       "link": "/assets/img/map-catalog/ice-age-florida-1600.webp",
-      "date": ""
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/ice-age-florida.dzi"
     },
     {
       "id": "the-waters-of-florida",
@@ -26,7 +118,8 @@
       ],
       "image": "/assets/img/map-catalog/the-waters-of-florida-thumb-800.webp",
       "link": "/assets/img/map-catalog/the-waters-of-florida-1600.webp",
-      "date": ""
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/the-waters-of-florida.dzi"
     },
     {
       "id": "every-hurricane-since-1851",
@@ -40,7 +133,8 @@
       ],
       "image": "/assets/img/map-catalog/every-hurricane-since-1851-thumb-800.webp",
       "link": "/assets/img/map-catalog/every-hurricane-since-1851-1600.webp",
-      "date": ""
+      "date": "",
+      "zoom": "/assets/img/map-catalog/zoom/every-hurricane-since-1851.dzi"
     }
   ]
 }
