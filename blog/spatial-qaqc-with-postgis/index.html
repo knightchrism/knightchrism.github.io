@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="/styles.css?v=20261224a11y">
 <link rel="stylesheet" href="post.css">
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 </head>
@@ -96,7 +96,7 @@
 <h2>Step 1: Geometry health and bounding-box sanity</h2>
 <p>Always run the cheap, single-table checks first. They verify that an ETL load did not silently introduce null geometries, self-intersections, mixed geometry types, or flipped longitude/latitude coordinates:</p>
 
-<pre><code>SELECT
+<pre tabindex="0"><code>SELECT
   count(*) AS total_rows,
   count(*) FILTER (WHERE geometry IS NULL) AS null_geom,
   count(*) FILTER (WHERE geometry IS NOT NULL AND ST_IsEmpty(geometry)) AS empty_geom,
@@ -115,7 +115,7 @@ FROM jax.parcels;</code></pre>
 <h2>Step 2: Separate multi-unit stacking from true duplicate addresses</h2>
 <p>A naive duplicate-coordinate check flags every apartment tower and condo complex as an error. Instead, group active points (<code>"EXPIRE_DATE" IS NULL</code>) by rounded projected coordinates and count how many <em>distinct normalized full addresses</em> sit on that spot:</p>
 
-<pre><code>WITH coord_groups AS (
+<pre tabindex="0"><code>WITH coord_groups AS (
   SELECT
     round(ST_X(geom_state_plane)::numeric, 2) AS rx,
     round(ST_Y(geom_state_plane)::numeric, 2) AS ry,
@@ -139,7 +139,7 @@ FROM coord_groups;</code></pre>
 <h2>Step 3: Cross-layer address-to-parcel and RE key sync</h2>
 <p>Both the address points (<code>geom_state_plane</code>) and parcel polygons (<code>geometry</code>) share EPSG:2236 with GiST indexes, so a point-in-polygon <code>LEFT JOIN ST_Intersects</code> over all 672,382 active addresses runs cleanly inside PostgreSQL:</p>
 
-<pre><code>WITH addr_parcel AS (
+<pre tabindex="0"><code>WITH addr_parcel AS (
   SELECT
     a."OGC_FID",
     a."TRUE_LOCATION",
@@ -170,7 +170,7 @@ FROM addr_parcel;</code></pre>
 <h2>Step 4: Nearest road centerline distance with KNN (<code>&lt;-&gt;</code>)</h2>
 <p>To check whether active address points sit close to a mapped street without doing a slow Cartesian join, use a <code>CROSS JOIN LATERAL</code> with PostGIS's GiST-backed KNN operator (<code>&lt;-&gt;</code>) to grab the single nearest road centerline, then measure the exact projected distance in EPSG:2236 feet:</p>
 
-<pre><code>WITH nearest_road AS (
+<pre tabindex="0"><code>WITH nearest_road AS (
   SELECT
     a."OGC_FID",
     ST_Distance(a.geom_state_plane, ST_Transform(r.geom, 2236)) AS dist_ft
@@ -214,7 +214,7 @@ FROM nearest_road;</code></pre>
 <h2>Step 5: Run it from Python as a repeatable quality gate</h2>
 <p>Wrap the SQL suite in <a href="run_qaqc.py" download>run_qaqc.py</a> so you can run it after every ETL refresh or from CI using standard PostgreSQL environment variables—no credentials in code:</p>
 
-<pre><code>export PGHOST=your-postgis-host
+<pre tabindex="0"><code>export PGHOST=your-postgis-host
 export PGPORT=5432
 export PGDATABASE=your_gis_db
 export PGUSER=gis_readonly
@@ -282,6 +282,7 @@ python3 run_qaqc.py   --addresses-table flgis_fl_data.duval_addresses   --parcel
 <a href="/privacy.html">Privacy</a>
 <a href="/security.html">Data security</a>
 <a href="/terms/">Terms</a>
+<a href="/accessibility.html">Accessibility</a>
 </nav>
 <p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
 <p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>

@@ -9,3 +9,7 @@
 #fl-map .maplibregl-ctrl-attrib{font-size:11px}
 .tut figcaption{margin:8px 0 0;color:#5b6678;font-size:.9rem}
 .tut .note{margin:1em 0;padding:12px 14px;background:#f5f7fa;border-left:4px solid #c9a227;border-radius:8px}
+/* WCAG 2.1 AA: code in the dark page header keeps dark text on its light background */
+.pagehead code{color:#1b2433}
+/* WCAG 1.4.1: map attribution links underlined so they are not told apart by color only */
+#fl-map .maplibregl-ctrl-attrib a{text-decoration:underline}

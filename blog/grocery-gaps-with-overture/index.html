@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="/styles.css?v=20261224a11y">
 <link rel="stylesheet" href="post.css">
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 </head>
@@ -62,7 +62,7 @@
 <li>Python with pandas, GeoPandas, Shapely, and pyproj. This machine ran Python 3.12.16 with GeoPandas 1.2.1.</li>
 <li>No API key and no account. All three sources are public downloads.</li>
 </ul>
-<pre><code>python -m pip install duckdb pandas geopandas shapely pyproj</code></pre>
+<pre tabindex="0"><code>python -m pip install duckdb pandas geopandas shapely pyproj</code></pre>
 <p>The full script is <a href="grocery_gaps.sql">grocery_gaps.sql</a> for the DuckDB queries and <a href="analyze.py">analyze.py</a> for the cleaning, distances, and tables. Running <code>python analyze.py</code> in an empty folder downloads everything and prints the numbers in this post.</p>
 
 <h2>The data</h2>
@@ -78,7 +78,7 @@
 <li>
 <h2>Read only Duval County from Overture</h2>
 <p>Each Places row has a <code>bbox</code> struct. Filtering on <code>bbox.xmin</code> and <code>bbox.ymin</code> lets DuckDB skip row groups that cannot contain Duval County. I used the county bounds expanded by 10 km, so a store just across the line in Clay, St. Johns, Nassau, or Baker County can still be the nearest store for a tract near the edge.</p>
-<pre><code>INSTALL spatial; LOAD spatial;
+<pre tabindex="0"><code>INSTALL spatial; LOAD spatial;
 INSTALL httpfs;  LOAD httpfs;
 SET s3_region = 'us-west-2';
 
@@ -110,7 +110,7 @@ COPY (
 <li><strong>Excluded:</strong> convenience stores, food marts, dollar stores, gas stations, pharmacies, and specialty shops. Also excluded are records that are a department inside a store, such as a pharmacy or a bakery, and offices and distribution centers.</li>
 </ul>
 <p>The name has to be the chain itself, not "Publix Pharmacy" or "Walmart Vision Center". The script matches names with regular expressions such as <code>^publix( super market( at .*)?)?$</code> and keeps only store-type categories.</p>
-<pre><code>-- Category mix near Duval County, straight from the Overture files
+<pre tabindex="0"><code>-- Category mix near Duval County, straight from the Overture files
 SELECT taxonomy."primary" AS category,
        count(*) AS records,
        count(*) FILTER (WHERE operating_status = 'permanently_closed') AS permanently_closed
@@ -138,7 +138,7 @@ GROUP BY 1 ORDER BY 2 DESC;</code></pre>
 <li>
 <h2>Measure distance from each tract to the nearest store</h2>
 <p>I joined the 2025 tracts to the ACS population and placed each tract at its 2020 population center. Duval County has 219 tracts, but one is a water-only tract with no residents, so 218 are used. Their ACS 2020 to 2024 population is 1,023,153. Distances are straight lines in NAD83 / UTM zone 17N (EPSG:26917), in meters, divided by 1,609.344 to get miles. The store list includes the stores outside the county, so a tract near the edge is not pushed to a farther store inside it.</p>
-<pre><code>import numpy as np
+<pre tabindex="0"><code>import numpy as np
 
 M_PER_MI = 1609.344
 
@@ -152,7 +152,7 @@ def nearest(tracts, stores):
 
 tracts["miles"] = nearest(tracts, stores)</code></pre>
 <p>In SQL, the same nearest-store join works once both layers are projected:</p>
-<pre><code>SELECT t.GEOID,
+<pre tabindex="0"><code>SELECT t.GEOID,
        min(ST_Distance(t.geom_utm, s.geom_utm)) / 1609.344 AS miles_to_store
 FROM tracts_utm t, stores_utm s
 GROUP BY t.GEOID;</code></pre>
@@ -266,6 +266,7 @@ GROUP BY t.GEOID;</code></pre>
 <a href="/privacy.html">Privacy</a>
 <a href="/security.html">Data security</a>
 <a href="/terms/">Terms</a>
+<a href="/accessibility.html">Accessibility</a>
 </nav>
 <p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
 <p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
