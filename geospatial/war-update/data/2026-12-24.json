@@ -1,0 +1,1237 @@
+{
+ "date": "2026-12-24",
+ "generated_at": "2026-12-24T05:07:19-06:00",
+ "briefs": {
+  "ukraine": {
+   "headline": "The 48-hour Christmas ceasefire that began at 23:01 Kyiv time on Dec 23 largely held through the morning of Dec 24, but both sides traded accusations: Russia's MoD claimed 346 Ukrainian violations, while Ukraine's Air Force reported a drone heading toward Zaporizhzhia during the truce; Kyiv and European allies called for the truce to run continuously to Jan 8, and the Kremlin said no such extension had been discussed",
+   "text": [
+    "The first of three US-brokered 48-hour holiday ceasefires began at 23:01 Kyiv time on Dec 23 and runs until 23:01 on Dec 25. The BBC reported on Dec 24 that it appeared to have held after a heavy Russian bombardment beforehand that killed at least 16 people, and The Moscow Times, republishing Reuters, said it appeared to be holding on Thursday morning. President Zelensky thanked President Trump and repeated Ukraine's proposal to make the ceasefire continuous from Christmas to Orthodox Christmas in January. Ukrainian negotiator David Arakhamia said the United States had launched a monitoring mechanism overseen by US European Command, with representatives of Ukrainian and Russian military intelligence, that would report several times a day. Late on the morning of Dec 24, Ukraine's Air Force reported a drone heading toward Zaporizhzhia from the east; Ukrinform said a local channel reported an FPV drone hitting a car.",
+    "Ukraine's General Staff said 132 clashes took place on Dec 23, before the ceasefire, with the heaviest fighting on the Pokrovsk (18 attacks stopped), Sloviansk (11) and Kostiantynivka (10) axes and six attacks near Mala Tokmachka and Novodanylivka. The Air Force said Russia launched 52 attack drones between 18:00 and 23:00 on Dec 23, of which 40 were shot down or suppressed, and the Kyiv Post reported no new launches had been reported since the ceasefire began. ISW's Dec 23 assessment said neither side advanced on Dec 23 and that Russia launched a battalion-sized mechanised assault in the Orikhiv area hours before the ceasefire, which ISW assessed was very likely meant to use the pause to consolidate.",
+    "Russian side: Russia's Defense Ministry said its groupings 'strictly observe' the ceasefire from 00:01 Dec 24 Moscow time, but claimed Ukrainian forces continued drone and artillery strikes and that 346 violations were recorded, including 337 drones; its daily summary described Russian advances and improved positions 'before the ceasefire regime' and said air defences downed a Flamingo cruise missile and 411 drones. The governors of Rostov and Bryansk regions said Ukrainian drone attacks overnight killed one person in each region; Reuters and the BBC said it was unclear whether those attacks happened before or after the ceasefire began. Russian milbloggers: WarGonzo's morning summary claimed Russian advances north of Lukianivske, near Kolesnykivka and Kupiansk, and near Ulanove in Sumy Oblast at the start of the ceasefire, and Voenkor Kotenok said unnamed sources reported Ukrainian forces on the Kupiansk direction were undermining the ceasefire. Other voices: DeepState (text) said isolated FPV drone use and some artillery fire continued but there were no mass assaults, and that overall the 'regime of silence' was being observed; Butusov Plus relayed a soldier's message that four Russian infantrymen tried to storm 'our village' in the morning."
+   ],
+   "sources": [
+    {
+     "name": "BBC News (Ukraine and European allies call for 48-hour truce to be extended), Dec 24 2026",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+    },
+    {
+     "name": "BBC News (Christmas ceasefire in force), Dec 23-24 2026",
+     "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go"
+    },
+    {
+     "name": "The Moscow Times / Reuters (Two dead in Ukrainian drone strikes on Russia as Christmas truce takes effect), Dec 24 2026",
+     "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609"
+    },
+    {
+     "name": "Ukrinform (Zelensky thanks Trump for Christmas ceasefire), Dec 24 2026",
+     "url": "https://www.ukrinform.net/rubric-polytics/4198487-zelensky-thanks-trump-for-christmas-ceasefire-says-ukraine-would-prefer-not-to-return-to-war.html"
+    },
+    {
+     "name": "Kyiv Independent (US launches ceasefire monitoring mechanism), Dec 24 2026",
+     "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/"
+    },
+    {
+     "name": "Ukrinform (drone towards Zaporizhzhia during Christmas truce), Dec 24 2026",
+     "url": "https://www.ukrinform.net/rubric-ato/4198551-russian-forces-launch-drone-towards-zaporizhzhia-during-christmas-truce.html"
+    },
+    {
+     "name": "Ukrainian General Staff (Telegram), 08:00 Dec 24 2026",
+     "url": "https://t.me/GeneralStaffZSU/43268"
+    },
+    {
+     "name": "Ukrainian Air Force (Telegram), Dec 24 2026",
+     "url": "https://t.me/kpszsu/107439"
+    },
+    {
+     "name": "Kyiv Post (52 drones before the ceasefire), Dec 24 2026",
+     "url": "https://www.kyivpost.com/post/93832"
+    },
+    {
+     "name": "ISW, Russian Offensive Campaign Assessment, Dec 23 2026",
+     "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-23-2026/"
+    },
+    {
+     "name": "Russian MoD (Telegram, English), daily summary as of Dec 24 2026",
+     "url": "https://t.me/mod_russia_en/31362"
+    },
+    {
+     "name": "Voenkor Kotenok (Telegram), Rostov Oblast, Dec 24 2026",
+     "url": "https://t.me/voenkorKotenok/79155"
+    },
+    {
+     "name": "Vedomosti (Bryansk), Dec 24 2026",
+     "url": "https://www.vedomosti.ru/strana/central/news/2026/12/24/1423531-bryanskii-pensioner"
+    },
+    {
+     "name": "WarGonzo (Telegram), front summary morning Dec 24 2026",
+     "url": "https://t.me/wargonzo/39235"
+    },
+    {
+     "name": "Voenkor Kotenok (Telegram), Kupiansk direction, Dec 24 2026",
+     "url": "https://t.me/voenkorKotenok/79159"
+    },
+    {
+     "name": "DeepState (Telegram), ceasefire overview, Dec 24 2026",
+     "url": "https://t.me/DeepStateUA/24315"
+    },
+    {
+     "name": "Butusov Plus (Telegram), Dec 24 2026",
+     "url": "https://t.me/ButusovPlus/35767"
+    }
+   ]
+  },
+  "middle_east": {
+   "headline": "Houthis claim strikes on Saudi energy sites in Riyadh, Yanbu and the east as Saudi Arabia says it shot down a missile and drones; Iran claims more tanker mine strikes in the Strait of Hormuz and UKMTO reports tankers hit off Oman; an Israeli strike kills a couple in Khan Younis; Hezbollah pauses its Beirut protests for Christmas",
+   "text": [
+    "Houthi spokesman Yahya Saree said his forces targeted Power Station No. 10 and a refinery in Riyadh and the distillation tower at the Yanbu refinery, which he said caught fire, and separately the Shedgum gas plant in eastern Saudi Arabia. The Saudi-led coalition spokesman said Saudi forces intercepted a ballistic missile fired toward the east of the kingdom and four drones fired at Riyadh, Al Jazeera reported. The Houthi-affiliated Yemen Press Agency reported Saudi air strikes early on Dec 24 on a cement factory and telecommunications network in Amran, road equipment in Sanhan near Sanaa and a school in Taiz, and a civilian killed by Saudi army fire in Saada.",
+    "Iran's military said four more tankers caught fire after hitting mines east of the Strait of Hormuz, bringing its claimed total to 11 in two days, and the IRGC Navy said three more tankers exploded in the strait on Dec 24. UKMTO reported an oil tanker struck by an unknown projectile while berthed near Shinas in Oman and another tanker targeted near Oman's coast. The IRGC claimed to have shot down a US MQ-9 drone south of Jask and the IRGC Navy claimed to have destroyed a US unmanned surface vessel in the strait. ISW-CTP's Dec 23 Iran Update said Iran was reportedly threatening to keep attacking vessels carrying Iraqi oil.",
+    "In Gaza, an Israeli strike on a house in the Khan Younis refugee camp killed a Palestinian man and his wife early on Dec 24; Al Jazeera said Israel's military said it struck a Hamas fighter. Israel National News reported the IDF plans to reduce its troop presence in Gaza. In Lebanon, Hezbollah-affiliated Al-Manar reported Israeli air strikes near Nabatieh al-Fawqa and Kafr Tibnit on Dec 24, and Hezbollah said it would suspend its street protests on Dec 24 and 25 for Christmas.",
+    "Other voices: Houthi-affiliated outlets reported overnight Saudi strikes across northern and central Yemen, while the Saudi-led coalition reported interceptions rather than damage; Iranian military statements on tanker fires and downed US drones were not matched by US or shipping-company statements in the sources reviewed, though UKMTO reported projectile strikes on tankers off Oman."
+   ],
+   "sources": [
+    {
+     "name": "Al Jazeera (Saudi forces down missile, drones as Houthis claim hits on energy sites), Dec 24 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+    },
+    {
+     "name": "Yemen Press Agency (three operations against Saudi facilities), Dec 24 2026",
+     "url": "https://en.ypagency.net/414924"
+    },
+    {
+     "name": "Yemen Press Agency (Shedgum gas plant), Dec 24 2026",
+     "url": "https://en.ypagency.net/414932"
+    },
+    {
+     "name": "Yemen Press Agency (Amran), Dec 24 2026",
+     "url": "https://en.ypagency.net/414928"
+    },
+    {
+     "name": "Tasnim (Telegram, English), four more tankers hit mines, Dec 24 2026",
+     "url": "https://t.me/Tasnimnews_en/55069"
+    },
+    {
+     "name": "Tasnim (Telegram, English), IRGC Navy three tankers, Dec 24 2026",
+     "url": "https://t.me/Tasnimnews_en/55115"
+    },
+    {
+     "name": "WANA (UKMTO: tankers hit in Omani waters), Dec 24 2026",
+     "url": "https://wanaen.com/two-oil-tankers-hit-by-unidentified-projectiles-in-omani-waters/"
+    },
+    {
+     "name": "Al Jazeera (Israeli strike kills two in Gaza), Dec 24 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails"
+    },
+    {
+     "name": "Israel National News (IDF reduces troop presence in Gaza), Dec 24 2026",
+     "url": "https://www.israelnationalnews.com/news/439439"
+    },
+    {
+     "name": "Al-Manar (Israeli strikes near Kafr Tibnit, Nabatieh al-Fawqa), Dec 24 2026",
+     "url": "https://english.almanar.com.lb/article/166902/"
+    },
+    {
+     "name": "L'Orient Today (Hezbollah pause in protests), Dec 24 2026",
+     "url": "https://today.lorientlejour.com/article/1558799/hezbollah-confirms-2-day-pause-in-protests-for-christmas.html"
+    },
+    {
+     "name": "ISW-CTP, Iran Update, Dec 23 2026",
+     "url": "https://understandingwar.org/research/middle-east/iran-update-december-23-2026/"
+    }
+   ]
+  },
+  "europe": {
+   "headline": "European governments join Zelensky in calling for the holiday ceasefire to run continuously from Dec 24 to Jan 8, while the Kremlin says no extension has been discussed; Kyiv says Russian missiles flew through Belarusian airspace on Dec 23; Finland recovers the object it shot down on Dec 23",
+   "text": [
+    "A joint statement published by the UK government on behalf of the UK, France, Germany, Italy, Poland and the European Commission welcomed the holiday ceasefires and called for a 'full and continuous ceasefire, on land, in the sky and at sea' from Dec 24 to Jan 8, which could be extended further, and said monitoring and attribution of violations were needed. Kremlin spokesman Peskov said there had been 'no such discussions' and that three separate truces had been agreed.",
+    "Ukrainian Foreign Minister Sybiha said Ukraine had confirmed information that some Russian missiles flew through Belarusian airspace during the Dec 23 mass attack, and urged partners to increase pressure on Minsk. Finland's Border Guard found the unidentified object shot down on Dec 23 near Pyhäjärvi and opened an investigation into what it is and where it came from; the Russian milblogger Rybar said the main Finnish version was that it came from Ukraine."
+   ],
+   "sources": [
+    {
+     "name": "UK Government (Joint statement on the holiday ceasefires in Ukraine), Dec 24 2026",
+     "url": "https://www.gov.uk/government/news/joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026"
+    },
+    {
+     "name": "UNN (Kremlin on extending the ceasefire), Dec 24 2026",
+     "url": "https://unn.ua/en/news/there-were-no-such-discussions-the-kremlin-responded-to-calls-to-extend-the-ceasefire"
+    },
+    {
+     "name": "Kyiv Independent (Russian missiles flew over Belarus), Dec 24 2026",
+     "url": "https://kyivindependent.com/russian-missiles-flew-over-belarus-during-attack-on-ukraine-kyiv-says/"
+    },
+    {
+     "name": "Yle News (Finnish authorities begin investigation into downed device), Dec 24 2026",
+     "url": "https://yle.fi/a/74-20263965"
+    },
+    {
+     "name": "Rybar (Telegram), Dec 24 2026",
+     "url": "https://t.me/rybar/85571"
+    }
+   ]
+  }
+ },
+ "events": [
+  {
+   "id": "2026-12-24-ukr-01",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.5349,
+   "lon": 37.696,
+   "location_precision": "region",
+   "place": "Front-wide; 08:00 General Staff update for Dec 23, before the Christmas ceasefire (placeholder marker in Donetsk Oblast)",
+   "summary": "Ukraine's General Staff said 132 combat clashes were recorded over the previous day (Dec 23), the day before the Christmas ceasefire began at 23:01 Kyiv time. It said Russian forces carried out one missile strike and 56 air strikes with 171 guided aerial bombs, used 6,936 kamikaze drones and shelled settlements and positions 2,069 times. It said Ukrainian forces repelled six attacks on the Lyman axis, 11 on the Sloviansk axis (around Yampil and toward Ozerne, Pyskunivka and Mykolaivka), 10 on the Kostiantynivka axis, 18 on the Pokrovsk axis, seven on the Huliaipole axis and six near Mala Tokmachka and Novodanylivka on the Orikhiv axis, and recorded no active enemy operations on the Kupiansk, Oleksandrivka and Prydniprovske axes. It said Russian losses for the day were 1,448 personnel, and did not report any settlement lost. The update covers fighting before the ceasefire started.",
+   "claimed_by": [
+    "Ukrainian General Staff (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian General Staff (Telegram), 08:00 Dec 24 2026",
+   "source_url": "https://t.me/GeneralStaffZSU/43268",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/GeneralStaffZSU/43268",
+     "kind": "video",
+     "label": "Ukrainian General Staff: 08:00 Dec 24 operational update video post"
+    }
+   ],
+   "related": [
+    "2026-12-24-ukr-08",
+    "2026-12-24-ukr-10",
+    "2026-12-24-ukr-06"
+   ],
+   "elev_m": 127
+  },
+  {
+   "id": "2026-12-24-ukr-02",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "air_defense",
+   "lat": 50.4462,
+   "lon": 30.53,
+   "location_precision": "country",
+   "place": "Ukraine nationwide (Air Force summary of drone attacks, 18:00-23:00 Dec 23, before the ceasefire; marker at Kyiv)",
+   "summary": "Ukraine's Air Force said that from 18:00 to 23:00 Kyiv time on Dec 23, in the hours before the Christmas ceasefire began at 23:01, Russia attacked with 52 Shahed-type attack drones (44 of them jet-powered), Gerbera drones and 'Parodiya' decoy drones, launched from Oryol and Millerovo in Russia and from Hvardiiske in occupied Crimea. It said air defences shot down or suppressed 40 of them, including 34 jet-powered ones, and that hits by aerial attack weapons were recorded at seven locations and falling debris of downed drones at two. The Kyiv Post reported that as of Thursday morning the Air Force had reported no new missile or drone launches since 23:00.",
+   "claimed_by": [
+    "Ukrainian Air Force (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrainian Air Force (Telegram), Dec 24 2026",
+   "source_url": "https://t.me/kpszsu/107439",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Kyiv Post (52 drones before the ceasefire), Dec 24 2026",
+     "url": "https://www.kyivpost.com/post/93832"
+    }
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/kpszsu/107439",
+     "kind": "photo",
+     "label": "Ukrainian Air Force: infographic on the 52 drones launched on the evening of Dec 23"
+    }
+   ],
+   "related": [
+    "2026-12-24-ukr-08"
+   ],
+   "elev_m": 171
+  },
+  {
+   "id": "2026-12-24-ukr-03",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 50.4501,
+   "lon": 30.5234,
+   "location_precision": "city",
+   "place": "Kyiv (Ukraine on the Christmas ceasefire and calls to extend it)",
+   "summary": "President Zelensky thanked President Trump for the Christmas ceasefire and said Ukraine had proposed making it at least comprehensive, covering the two weeks from Christmas to Orthodox Christmas in January, adding that 'even better would be not to return to war after these ceasefires'. The BBC reported that the ceasefire, which began at 23:00 Kyiv time on Dec 23, appeared to have held after the heavy Russian bombardment that preceded it, and that Zelensky said he had proposed merging the three two-day truces into one continuous ceasefire. Ukrainian negotiator David Arakhamia said the United States had launched a mechanism to monitor compliance, overseen by US European Command with representatives of Ukrainian and Russian military intelligence, the Kyiv Independent reported.",
+   "claimed_by": [
+    "President Volodymyr Zelensky (via Ukrinform); BBC reporting; Ukrainian negotiator David Arakhamia (via Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Ukrinform (Zelensky thanks Trump for Christmas ceasefire), Dec 24 2026",
+   "source_url": "https://www.ukrinform.net/rubric-polytics/4198487-zelensky-thanks-trump-for-christmas-ceasefire-says-ukraine-would-prefer-not-to-return-to-war.html",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official",
+    "independent"
+   ],
+   "extra_sources": [
+    {
+     "name": "BBC News (Ukraine and European allies call for truce to be extended), Dec 24 2026",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+    },
+    {
+     "name": "Kyiv Independent (US launches ceasefire monitoring mechanism), Dec 24 2026",
+     "url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/"
+    }
+   ],
+   "related": [
+    "2026-12-24-ukr-04",
+    "2026-12-24-ukr-09",
+    "2026-12-24-eur-01",
+    "2026-12-24-eur-02"
+   ],
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-24-ukr-04",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 50.447,
+   "lon": 30.518,
+   "location_precision": "country",
+   "place": "US European Command (Stuttgart) ceasefire monitoring mechanism (marker at Kyiv, offset)",
+   "summary": "Ukrainian negotiator David Arakhamia said on Dec 24 that the United States had launched a mechanism to monitor compliance with the Christmas ceasefire between Ukraine and Russia, and that 'the U.S. side will monitor the situation and prepare relevant reports several times a day', the Kyiv Independent reported. It said US European Command, headquartered in Stuttgart, would oversee the monitoring, which also includes representatives of Ukraine's military intelligence agency (HUR) and Russia's military intelligence service (GRU). The outlet noted that previous ceasefires had lacked effective monitoring.",
+   "claimed_by": [
+    "Ukrainian negotiator David Arakhamia (via Kyiv Independent)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Kyiv Independent (US launches Christmas ceasefire monitoring mechanism), Dec 24 2026",
+   "source_url": "https://kyivindependent.com/us-launches-christmas-ceasefire-monitoring-mechanism-as-ukraine-fears-russian-violations/",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official",
+    "ukraine_official"
+   ],
+   "related": [
+    "2026-12-24-ukr-03"
+   ],
+   "elev_m": 171
+  },
+  {
+   "id": "2026-12-24-ukr-05",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.8388,
+   "lon": 35.1396,
+   "location_precision": "city",
+   "place": "Zaporizhzhia city (Air Force reports a drone heading toward the city during the Christmas ceasefire)",
+   "summary": "Ukraine's Air Force posted on Telegram on the morning of Dec 24, during the Christmas ceasefire, that a drone was heading toward Zaporizhzhia from the east, Ukrinform reported. Ukrinform said a local Telegram channel reported that an FPV drone had struck a car and published a photo of a burning car in a car park, and that explosions could be heard in the city and an air raid alert had been declared. Ukrinform's headline described the drone as launched by Russian forces; the Air Force post itself did not say who launched it.",
+   "claimed_by": [
+    "Ukrainian Air Force (via Ukrinform)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Ukrinform (drone towards Zaporizhzhia during Christmas truce), Dec 24 2026",
+   "source_url": "https://www.ukrinform.net/rubric-ato/4198551-russian-forces-launch-drone-towards-zaporizhzhia-during-christmas-truce.html",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Ukrainian Air Force (Telegram), Zaporizhzhia drone alert, Dec 24 2026",
+     "url": "https://t.me/kpszsu/107440"
+    }
+   ],
+   "related": [
+    "2026-12-24-ukr-08",
+    "2026-12-24-ukr-09",
+    "2026-12-24-ukr-13"
+   ],
+   "elev_m": 62
+  },
+  {
+   "id": "2026-12-24-ukr-06",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.5197,
+   "lon": 35.8249,
+   "location_precision": "region",
+   "place": "Orikhiv tactical area, Zaporizhzhia Oblast (ISW assessment of the Dec 23 Russian mechanised assault; placeholder marker near Novodanylivka)",
+   "summary": "ISW's Dec 23 assessment, published after the previous update, said neither Ukrainian nor Russian forces advanced on Dec 23. It said Russian forces conducted a battalion-sized mechanised assault in the Orikhiv tactical area on Dec 23, hours before the Christmas ceasefire, which it assessed was very likely intended to dismount infantry between Ukrainian positions and then use the ceasefire to consolidate and resupply those positions. It cited a Ukrainian military source saying the assault involved around 30 tanks and around 10 armoured vehicles, and said some Russian armoured vehicles penetrated Ukrainian defences and dismounted about 30 infantry near Mala Tokmachka. ISW also said Ukrainian forces recently \"liberated\" Komyshuvakha, southeast of Oleksandrivka.",
+   "claimed_by": [
+    "Institute for the Study of War (ISW)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW, Russian Offensive Campaign Assessment, Dec 23 2026",
+   "source_url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-23-2026/",
+   "confidence": "medium",
+   "source_groups": [
+    "independent"
+   ],
+   "related": [
+    "2026-12-24-ukr-01"
+   ],
+   "elev_m": 71
+  },
+  {
+   "id": "2026-12-24-ukr-07",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 47.2687,
+   "lon": 39.8614,
+   "location_precision": "region",
+   "place": "Rostov Oblast, Russia (governor reports one killed and six injured in overnight Ukrainian drone attack; timing relative to the ceasefire unclear)",
+   "summary": "Rostov Oblast Governor Yury Slyusar said one person was killed and six injured in an overnight attack by Ukrainian drones on the region, with damage to apartment buildings and private houses, and that a state of emergency was introduced in the affected streets, according to the Russian war correspondent channel Voenkor Kotenok. Reuters, as republished by The Moscow Times, said Slyusar reported an attack involving more than 20 drones and that his initial statement came before midnight, when the ceasefire started; Reuters said it could not confirm when the attacks took place. A Rostov air-defence alert was logged on Dec 23.",
+   "claimed_by": [
+    "Rostov Oblast governor (claim, relayed by Voenkor Kotenok); Reuters (via The Moscow Times)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Voenkor Kotenok (Telegram), Rostov Oblast casualties, Dec 24 2026",
+   "source_url": "https://t.me/voenkorKotenok/79155",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "The Moscow Times / Reuters (Two dead in Ukrainian drone strikes on Russia), Dec 24 2026",
+     "url": "https://www.themoscowtimes.com/2026/12/24/two-dead-in-ukrainian-drone-strikes-on-russia-as-christmas-truce-takes-effect-a812609"
+    }
+   ],
+   "related": [
+    "2026-12-24-ukr-12"
+   ],
+   "elev_m": 59
+  },
+  {
+   "id": "2026-12-24-ukr-08",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.464,
+   "lon": 37.086,
+   "location_precision": "region",
+   "place": "Front-wide Russian MoD daily summary, Dec 24, including ceasefire-violation claims (placeholder marker in Donetsk Oblast, offset)",
+   "summary": "Russia's Defense Ministry said its groupings 'strictly observe' the ceasefire from 00:01 Dec 24 Moscow time, but claimed Ukrainian forces continued drone and artillery strikes and that 346 ceasefire violations were recorded, including 337 drones (201 FPV strikes), 80 munition drops and nine artillery or mortar shellings. Its Dec 24 summary described its groupings' actions 'before the ceasefire regime', saying the Zapad Group took 'more advantageous lines', the Yuzhnaya, Tsentr and Dnepr groups 'improved' their positions and the Vostok Group 'continued to advance'. It claimed strikes on energy and transport infrastructure, airfields, drone sites and deployment points in 132 areas, and said air defences shot down one Flamingo cruise missile and 411 fixed-wing drones. Ukraine's General Staff reported 132 clashes on Dec 23.",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram, English), daily summary as of Dec 24 2026",
+   "source_url": "https://t.me/mod_russia_en/31362",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Russian MoD (Telegram, English), ceasefire violations statement, Dec 24 2026",
+     "url": "https://t.me/mod_russia_en/31361"
+    },
+    {
+     "name": "Russian MoD (Telegram, Russian), daily summary, Dec 24 2026",
+     "url": "https://t.me/mod_russia/70248"
+    }
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/mod_russia_en/31361",
+     "kind": "photo",
+     "label": "Russian MoD (English channel): photo post with the Dec 24 summary on the ceasefire"
+    }
+   ],
+   "related": [
+    "2026-12-24-ukr-01",
+    "2026-12-24-ukr-02",
+    "2026-12-24-ukr-05",
+    "2026-12-24-ukr-09",
+    "2026-12-24-ukr-10",
+    "2026-12-24-ukr-11"
+   ],
+   "elev_m": 184
+  },
+  {
+   "id": "2026-12-24-ukr-09",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 55.7558,
+   "lon": 37.6173,
+   "location_precision": "city",
+   "place": "Moscow (Russian MoD says its forces observe the ceasefire and claims Ukrainian violations; marker offset)",
+   "summary": "In its Dec 24 summary, Russia's Defense Ministry said that, in accordance with the order of the supreme commander-in-chief, all groupings in the zone of what it calls the special military operation strictly observe the ceasefire from 00:01 Dec 24, remaining in previously taken lines and positions. It said that despite the declared 'Catholic Christmas ceasefire regime', Ukrainian forces continued drone and artillery strikes against Russian positions, and claimed 346 violations. Ukrainian and independent reporting described the ceasefire as largely holding in its first hours, while Ukraine's Air Force reported a drone heading toward Zaporizhzhia on the morning of Dec 24 (see related events).",
+   "claimed_by": [
+    "Russian MoD (claim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Russian MoD (Telegram, English), Dec 24 2026 summary on the ceasefire",
+   "source_url": "https://t.me/mod_russia_en/31361",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "related": [
+    "2026-12-24-ukr-03",
+    "2026-12-24-ukr-05",
+    "2026-12-24-ukr-08",
+    "2026-12-24-ukr-13",
+    "2026-12-24-ukr-11"
+   ]
+  },
+  {
+   "id": "2026-12-24-ukr-10",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 48.53,
+   "lon": 37.702,
+   "location_precision": "region",
+   "place": "Front-wide Russian milblogger summary, morning Dec 24 (placeholder marker in Donetsk Oblast, offset)",
+   "summary": "The Russian milblogger project WarGonzo's morning front summary for Dec 24 described the situation at the start of the two-day Christmas ceasefire. It said Russian forces were reported to be advancing north of Lukianivske on the Kamianske direction, east of Mykolaipillia and north of Oleksiievo-Druzhkivka on the Kostiantynivka direction, near Kolesnykivka on the Kupiansk direction, where it said Russian forces were expanding their control in central Kupiansk, and near Ulanove in Sumy Oblast. It reported fighting near Serhiivka and Dobropillia, Bilokuzmynivka, Stavky and Lyman, Rai-Oleksandrivka and Mykolaivka, Novoplatonivka, Vilcha, Kozacha Lopan, Yunakivka and Khotin. These are unverified milblogger claims.",
+   "claimed_by": [
+    "WarGonzo (Russian milblogger)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "WarGonzo (Telegram), front summary morning Dec 24 2026",
+   "source_url": "https://t.me/wargonzo/39235",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/wargonzo/39235",
+     "kind": "photo",
+     "label": "WarGonzo: morning front summary for Dec 24 with situation maps"
+    }
+   ],
+   "related": [
+    "2026-12-24-ukr-01",
+    "2026-12-24-ukr-08"
+   ],
+   "elev_m": 127
+  },
+  {
+   "id": "2026-12-24-ukr-11",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 49.7133,
+   "lon": 37.6142,
+   "location_precision": "city",
+   "place": "Kupiansk, Kharkiv Oblast (Russian milblogger relays claims that Ukrainian forces are undermining the ceasefire)",
+   "summary": "The Russian war correspondent channel Voenkor Kotenok said on Dec 24 that a number of sources, 'including from the enemy's side', reported that Ukrainian forces on the Kupiansk direction were effectively undermining the ceasefire regime, and that Ukrainian drone operators had reportedly been given further combat tasks in the morning. The channel did not name the sources. Ukraine's General Staff had reported no active enemy operations on the Kupiansk axis on Dec 23.",
+   "claimed_by": [
+    "Voenkor Kotenok (Russian milblogger), citing unnamed sources"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Voenkor Kotenok (Telegram), Kupiansk direction ceasefire claim, Dec 24 2026",
+   "source_url": "https://t.me/voenkorKotenok/79159",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "related": [
+    "2026-12-24-ukr-08",
+    "2026-12-24-ukr-09"
+   ],
+   "elev_m": 73
+  },
+  {
+   "id": "2026-12-24-ukr-12",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "strike",
+   "lat": 52.3617,
+   "lon": 32.6631,
+   "location_precision": "town",
+   "place": "Voronok, Starodub municipal district, Bryansk Oblast, Russia (governor reports a man killed in a drone attack on a house)",
+   "summary": "Bryansk Oblast Governor Yegor Kovalchuk said a 77-year-old man was killed when a Ukrainian drone hit a residential house in the village of Voronok in the Starodub municipal district, and that 58 drones had been destroyed over the region in the past day, the Russian newspaper Vedomosti reported. The BBC said the governors of the Rostov and Bryansk regions reported the deaths shortly after the ceasefire began, and that it was unclear whether the attacks occurred before or after it came into effect.",
+   "claimed_by": [
+    "Bryansk Oblast governor (claim, via Vedomosti)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Vedomosti (Bryansk pensioner killed in drone attack on house), Dec 24 2026",
+   "source_url": "https://www.vedomosti.ru/strana/central/news/2026/12/24/1423531-bryanskii-pensioner",
+   "confidence": "low",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "BBC News (Christmas ceasefire in force), Dec 23-24 2026",
+     "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go"
+    }
+   ],
+   "related": [
+    "2026-12-24-ukr-07"
+   ],
+   "elev_m": 176
+  },
+  {
+   "id": "2026-12-24-ukr-13",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "diplomatic",
+   "lat": 50.454,
+   "lon": 30.529,
+   "location_precision": "country",
+   "place": "Front-wide; DeepState text overview of the Christmas ceasefire (marker at Kyiv, offset)",
+   "summary": "The Ukrainian monitoring project DeepState wrote on Dec 24 that, according to reports from different sectors, the ceasefire looked similar across the front: isolated use of FPV drones and, in places, artillery, but no mass assaults or shelling at the overall level so far. It said Ukrainian soldiers responded 'absolutely symmetrically' to any enemy action, that Russian forces were using the pause for rotations, evacuation of dead and wounded and fortifying positions, and that overall the 'regime of silence' was being observed, while it was hard to call it a 'ceasefire' after the massive strike on Kyiv before it began. This is a text statement; no DeepState map data is used.",
+   "claimed_by": [
+    "DeepState (Ukrainian monitoring project), text statement"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "DeepState (Telegram), overview of the ceasefire, Dec 24 2026",
+   "source_url": "https://t.me/DeepStateUA/24315",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/DeepStateUA/24315",
+     "kind": "photo",
+     "label": "DeepState: post with its short overview of the Christmas ceasefire"
+    }
+   ],
+   "related": [
+    "2026-12-24-ukr-05",
+    "2026-12-24-ukr-09",
+    "2026-12-24-ukr-15"
+   ],
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-24-ukr-14",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 47.5251,
+   "lon": 35.9952,
+   "location_precision": "town",
+   "place": "Bilohiria, Zaporizhzhia Oblast (DeepState text post on map update; oblast not stated in post)",
+   "summary": "DeepState posted on the evening of Dec 23 that it had updated its map and that the enemy had advanced near Bilohiria. The post did not specify the oblast; the marker is placed at Bilohiria in Zaporizhzhia Oblast, where previous General Staff and ISW reporting has placed a Bilohiria on the Huliaipole axis; this placement is an assumption. This is a text statement only; no DeepState map geometry is used.",
+   "claimed_by": [
+    "DeepState (Ukrainian monitoring project), text statement"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "DeepState (Telegram), map update post, Dec 23 2026",
+   "source_url": "https://t.me/DeepStateUA/24314",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "elev_m": 65
+  },
+  {
+   "id": "2026-12-24-ukr-15",
+   "date": "2026-12-24",
+   "theater": "ukraine",
+   "category": "ground",
+   "lat": 50.458,
+   "lon": 30.518,
+   "location_precision": "country",
+   "place": "Unnamed front-line sector (Butusov Plus relays a soldier's account of a morning assault during the ceasefire; placeholder marker at Kyiv, offset)",
+   "summary": "Butusov Plus posted on the morning of Dec 24 what it presented as a message from the front: 'In the morning we are observing the ceasefire on our sector. Four Russian infantrymen are trying to storm our village, they are spotted in time. They run, shoot... Within an hour the violators of the ceasefire are punished.' The post did not name the sector or village.",
+   "claimed_by": [
+    "Butusov Plus (Ukrainian milblogger/media), relaying a soldier's message"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Butusov Plus (Telegram), ceasefire morning message, Dec 24 2026",
+   "source_url": "https://t.me/ButusovPlus/35767",
+   "confidence": "low",
+   "source_groups": [
+    "ukraine_milblogger"
+   ],
+   "related": [
+    "2026-12-24-ukr-13"
+   ],
+   "elev_m": 150
+  },
+  {
+   "id": "2026-12-24-mea-01",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 24.7136,
+   "lon": 46.6753,
+   "location_precision": "region",
+   "place": "Riyadh and Yanbu, Saudi Arabia (Houthi claim of three operations against power and oil facilities)",
+   "summary": "Houthi military spokesman Yahya Saree said the group's forces carried out three operations against Saudi Arabia, targeting Power Station No. 10 in Riyadh, the distillation tower at the Yanbu refinery, which he said was hit directly and caught fire, and the Riyadh refinery, according to the Houthi-affiliated Yemen Press Agency and Tasnim. He said the operations were in response to Saudi strikes on Sanaa and other provinces. Saudi Arabia said its forces shot down a Houthi ballistic missile and drones (see related event).",
+   "claimed_by": [
+    "Houthi military spokesman Yahya Saree (claim, via Yemen Press Agency / Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Yemen Press Agency (Sanaa forces announce three operations), Dec 24 2026",
+   "source_url": "https://en.ypagency.net/414924",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Tasnim (Telegram, English), Yahya Saree statement, Dec 24 2026",
+     "url": "https://t.me/Tasnimnews_en/55062"
+    }
+   ],
+   "media": [
+    {
+     "platform": "telegram",
+     "url": "https://t.me/Tasnimnews_en/55062",
+     "kind": "photo",
+     "label": "Tasnim: post on Yahya Saree's claim of three operations against Saudi Arabia"
+    }
+   ],
+   "related": [
+    "2026-12-24-mea-02",
+    "2026-12-24-mea-03"
+   ],
+   "elev_m": 616
+  },
+  {
+   "id": "2026-12-24-mea-02",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "air_defense",
+   "lat": 24.7136,
+   "lon": 46.68,
+   "location_precision": "region",
+   "place": "Riyadh and eastern Saudi Arabia (Saudi-led coalition says it intercepted a Houthi missile and drones; marker offset)",
+   "summary": "Turki al-Maliki, spokesman for the Saudi-led coalition, said Saudi forces intercepted a ballistic missile fired by the Houthis towards the eastern part of the kingdom and that debris fell without causing injuries, and hours earlier said Saudi forces had intercepted four Houthi drones fired at Riyadh, Al Jazeera reported. The Houthi spokesman claimed attacks on three energy sites in Riyadh and Yanbu (see related event).",
+   "claimed_by": [
+    "Saudi-led coalition spokesman Turki al-Maliki (via Al Jazeera)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Al Jazeera (Saudi forces down missile, drones as Houthis claim hits on energy sites), Dec 24 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites",
+   "confidence": "medium",
+   "source_groups": [
+    "other_official"
+   ],
+   "related": [
+    "2026-12-24-mea-01",
+    "2026-12-24-mea-03"
+   ],
+   "elev_m": 616
+  },
+  {
+   "id": "2026-12-24-mea-03",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 25.6748,
+   "lon": 49.4327,
+   "location_precision": "exact",
+   "place": "Shedgum gas plant, eastern Saudi Arabia (Houthi claim of a strike causing fires)",
+   "summary": "The Houthi-affiliated Yemen Press Agency reported that Sanaa forces said they had targeted the Shedgum gas plant in eastern Saudi Arabia, causing major fires after a direct hit, and quoted spokesman Yahya Saree as saying the operation was in response to Saudi 'massacres'. Hezbollah-affiliated Al-Manar described the target as the 'Shaybah (Shadqam)' gas plant. No Saudi confirmation of damage was found in the sources reviewed.",
+   "claimed_by": [
+    "Houthi military spokesman Yahya Saree (claim, via Yemen Press Agency)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Yemen Press Agency (Sanaa forces target Shedgum gas plant), Dec 24 2026",
+   "source_url": "https://en.ypagency.net/414932",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Al-Manar (Yemeni forces hit Shaybah gas plant), Dec 24 2026",
+     "url": "https://english.almanar.com.lb/article/166842/"
+    }
+   ],
+   "related": [
+    "2026-12-24-mea-01",
+    "2026-12-24-mea-02"
+   ],
+   "elev_m": 290
+  },
+  {
+   "id": "2026-12-24-mea-04",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 15.6628,
+   "lon": 43.943,
+   "location_precision": "region",
+   "place": "Amran Governorate, Yemen (Houthi-affiliated report of Saudi strikes on a cement factory and telecommunications network)",
+   "summary": "The Houthi-affiliated Yemen Press Agency reported, citing a local source, that Saudi warplanes launched a series of air strikes on Amran Governorate early on Dec 24, hitting the Amran Cement Factory, and carried out five air strikes on a telecommunications network at Jabal al-Shaqra in Sufyan district.",
+   "claimed_by": [
+    "Houthi-affiliated Yemen Press Agency, citing a local source"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Yemen Press Agency (Saudi airstrikes target cement factory, telecommunications network in Amran), Dec 24 2026",
+   "source_url": "https://en.ypagency.net/414928",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "elev_m": 2237
+  },
+  {
+   "id": "2026-12-24-mea-05",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 15.2305,
+   "lon": 44.3057,
+   "location_precision": "region",
+   "place": "Qaa al-Qaydhi area, Sanhan district, Sanaa Governorate, Yemen (Houthi-affiliated report of Saudi strike on road construction equipment; marker at district)",
+   "summary": "The Houthi-affiliated Yemen Press Agency reported, citing a security source, that Saudi warplanes targeted Sanhan district in Sanaa Governorate early on Dec 24, striking road construction equipment belonging to a contractor in the Qaa al-Qaydhi area.",
+   "claimed_by": [
+    "Houthi-affiliated Yemen Press Agency, citing a security source"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Yemen Press Agency (Saudi warplanes strike road construction equipment in Sanaa), Dec 24 2026",
+   "source_url": "https://en.ypagency.net/414938",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "elev_m": 2417
+  },
+  {
+   "id": "2026-12-24-mea-06",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 13.556,
+   "lon": 44.045,
+   "location_precision": "region",
+   "place": "Mount al-Arous, Saber al-Mawadem district, Taiz Governorate, Yemen (Houthi-affiliated report of Saudi strike on a school; marker approximate, near Jabal Saber)",
+   "summary": "The Houthi-affiliated Yemen Press Agency reported, citing a security source, that Saudi warplanes struck a school, the September 26 School, on Mount al-Arous in Saber al-Mawadem district of Taiz Governorate early on Dec 24. Al Jazeera reported that fighting continued in Taiz between Houthi fighters and forces of Yemen's internationally recognised government.",
+   "claimed_by": [
+    "Houthi-affiliated Yemen Press Agency, citing a security source"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Yemen Press Agency (Saudi airstrikes target September 26 School in Taiz), Dec 24 2026",
+   "source_url": "https://en.ypagency.net/414934",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Al Jazeera (Saudi forces down missile, drones), Dec 24 2026",
+     "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites"
+    }
+   ],
+   "elev_m": 1574
+  },
+  {
+   "id": "2026-12-24-mea-07",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 16.8939,
+   "lon": 43.1875,
+   "location_precision": "region",
+   "place": "Shada district, Saada Governorate, Yemen (Houthi-affiliated report of a civilian killed by Saudi army fire)",
+   "summary": "The Houthi-affiliated Yemen Press Agency reported, citing a security source, that a civilian was killed by Saudi army fire in Shada district of Saada province on Dec 24.",
+   "claimed_by": [
+    "Houthi-affiliated Yemen Press Agency, citing a security source"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Yemen Press Agency (Civilian killed by Saudi army fire in Saada), Dec 24 2026",
+   "source_url": "https://en.ypagency.net/414943",
+   "confidence": "low",
+   "source_groups": [
+    "houthi_official"
+   ],
+   "elev_m": 640
+  },
+  {
+   "id": "2026-12-24-mea-08",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 31.3508,
+   "lon": 34.2884,
+   "location_precision": "town",
+   "place": "Khan Younis refugee camp, southern Gaza Strip (strike on a house kills a couple)",
+   "summary": "An Israeli strike on a house on al-Barabkha Street in the Khan Younis refugee camp early on Dec 24 killed a Palestinian man and his wife and wounded their children, medical sources at Nasser Hospital told Al Jazeera, and later an Israeli drone hit a tent sheltering displaced people in al-Mawasi, Khan Younis, wounding six, the outlet reported. Al Jazeera said Israel's military said it struck a Hamas fighter. It also reported that the second main generator at al-Rantisi children's hospital had stopped for lack of oil and filters.",
+   "claimed_by": [
+    "Medical sources at Nasser Hospital and Al Jazeera reporting; Israeli military (as reported by Al Jazeera)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al Jazeera (Israeli strike kills two in Gaza), Dec 24 2026",
+   "source_url": "https://www.aljazeera.com/news/2026/12/24/israeli-strike-kills-two-in-gaza-as-childrens-hospital-generator-fails",
+   "confidence": "medium",
+   "source_groups": [
+    "independent",
+    "israel_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Yemen Press Agency (couple killed in Khan Yunis), Dec 24 2026",
+     "url": "https://en.ypagency.net/414940"
+    }
+   ],
+   "elev_m": 42
+  },
+  {
+   "id": "2026-12-24-mea-09",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 31.5017,
+   "lon": 34.4668,
+   "location_precision": "region",
+   "place": "Gaza Strip (IDF plans to reduce troop presence; marker at Gaza City)",
+   "summary": "The Israel Defense Forces is preparing to overhaul its deployment in the Gaza Strip and reduce the number of troops there, Israel National News reported, citing Kan News; the 162nd Division is expected to leave the Strip, the Gaza Division will again command the whole sector, and the 401st Armored Brigade is expected to be the first to withdraw, leaving four regular brigades under one division instead of five under two. It said a military source stated the force in Gaza would remain significantly larger than before the war.",
+   "claimed_by": [
+    "IDF plans reported by Kan News (as reported by Israel National News)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Israel National News (IDF reduces troop presence in Gaza), Dec 24 2026",
+   "source_url": "https://www.israelnationalnews.com/news/439439",
+   "confidence": "medium",
+   "source_groups": [
+    "israel_official"
+   ],
+   "elev_m": 34
+  },
+  {
+   "id": "2026-12-24-mea-10",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "strike",
+   "lat": 33.355,
+   "lon": 35.4919,
+   "location_precision": "town",
+   "place": "Nabatieh al-Fawqa and Kafr Tibnit area, southern Lebanon (reported Israeli air strikes)",
+   "summary": "Hezbollah-affiliated Al-Manar reported on Dec 24 that Israeli warplanes carried out an air strike on the outskirts of Nabatieh al-Fawqa, and later that Israeli warplanes launched three air strikes near Kafr Tibnit and Nabatieh al-Fawqa in southern Lebanon. Iranian state-affiliated Tasnim also posted video it said showed Israeli air strikes on Nabatieh al-Fawqa.",
+   "claimed_by": [
+    "Al-Manar correspondent reports (as reported by Al-Manar / Tasnim)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Al-Manar (Israeli warplanes launch three airstrikes near Kafr Tibnit, Nabatieh al-Fawqa), Dec 24 2026",
+   "source_url": "https://english.almanar.com.lb/article/166902/",
+   "confidence": "low",
+   "source_groups": [
+    "independent"
+   ],
+   "extra_sources": [
+    {
+     "name": "Al-Manar (airstrike on outskirts of Nabatieh al-Fawqa), Dec 24 2026",
+     "url": "https://english.almanar.com.lb/article/166892/"
+    },
+    {
+     "name": "Tasnim (Telegram, English), Israeli airstrikes on Nabatieh al-Fawqa, Dec 24 2026",
+     "url": "https://t.me/Tasnimnews_en/55123"
+    }
+   ],
+   "elev_m": 440
+  },
+  {
+   "id": "2026-12-24-mea-11",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 33.8938,
+   "lon": 35.5018,
+   "location_precision": "city",
+   "place": "Beirut, Lebanon (Hezbollah suspends street protests for Christmas)",
+   "summary": "Hezbollah said in a statement that it would suspend 'all popular protests' on Dec 24 and 25 to allow its 'partners in the homeland to celebrate', and that they would resume afterwards, L'Orient Today reported, after a day of large demonstrations and roadblocks by its supporters in Beirut on Dec 23. In the same statement Hezbollah accused the Lebanese authorities of having 'abandoned their sovereignty' and 'legitimized the Zionist occupation of the South'.",
+   "claimed_by": [
+    "Hezbollah statement (via L'Orient Today / Al-Manar)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "L'Orient Today (Hezbollah confirms 2-day pause in protests for Christmas), Dec 24 2026",
+   "source_url": "https://today.lorientlejour.com/article/1558799/hezbollah-confirms-2-day-pause-in-protests-for-christmas.html",
+   "confidence": "medium",
+   "source_groups": [
+    "armed_group"
+   ],
+   "extra_sources": [
+    {
+     "name": "Al-Manar (Hezbollah suspends Christmas popular movements), Dec 24 2026",
+     "url": "https://english.almanar.com.lb/article/166857/"
+    }
+   ],
+   "elev_m": 44
+  },
+  {
+   "id": "2026-12-24-mea-12",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.4,
+   "lon": 56.9,
+   "location_precision": "sea_area",
+   "place": "East of the Strait of Hormuz (Iranian military claim of four more tankers hitting mines; placeholder marker)",
+   "summary": "Iran's military public relations office said four more 'rogue' oil tankers caught fire after hitting naval mines east of the Strait of Hormuz between 10 p.m. and early morning, bringing to 11 the number of tankers and vessels it says caught fire after hitting mines east of the strait and in the western Gulf of Oman over two days, and said the strait 'remains closed to all rogue vessels', Tasnim reported.",
+   "claimed_by": [
+    "Iranian military public relations (claim, via Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Tasnim (Telegram, English), four more tankers hit mines, Dec 24 2026",
+   "source_url": "https://t.me/Tasnimnews_en/55069",
+   "confidence": "low",
+   "source_groups": [
+    "iran_official"
+   ],
+   "related": [
+    "2026-12-24-mea-13",
+    "2026-12-24-mea-16"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-24-mea-13",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.6,
+   "lon": 56.8,
+   "location_precision": "sea_area",
+   "place": "Eastern and western Strait of Hormuz (IRGC Navy claim of explosions on three tankers; placeholder marker, offset)",
+   "summary": "The IRGC Navy said that since early on Dec 24 three 'rogue' oil tankers in the Strait of Hormuz had exploded and caught fire after hitting naval mines, one in the eastern part of the strait and two in its western waters, and that the vessels had tried to pass secretly despite being escorted by US fighter jets, Tasnim reported.",
+   "claimed_by": [
+    "IRGC Navy (claim, via Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Tasnim (Telegram, English), explosions on three tankers in the Strait of Hormuz, Dec 24 2026",
+   "source_url": "https://t.me/Tasnimnews_en/55115",
+   "confidence": "low",
+   "source_groups": [
+    "iran_official"
+   ],
+   "related": [
+    "2026-12-24-mea-12",
+    "2026-12-24-mea-16"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-24-mea-14",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "air_defense",
+   "lat": 25.6436,
+   "lon": 57.7746,
+   "location_precision": "region",
+   "place": "South of Jask, Gulf of Oman, Iran (IRGC claim of downing a US MQ-9 drone; marker at Jask)",
+   "summary": "The IRGC said its Aerospace Force identified, tracked and destroyed a US MQ-9 reconnaissance-combat drone in the skies south of Jask at 08:41, calling it the 60th such drone, and said any violation of Iranian airspace would be met with a 'resolute defensive response', Tasnim reported. No US statement on the claim was found in the sources reviewed.",
+   "claimed_by": [
+    "IRGC (claim, via Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Tasnim (Telegram, English), IRGC claim of MQ-9 downed south of Jask, Dec 24 2026",
+   "source_url": "https://t.me/Tasnimnews_en/55082",
+   "confidence": "low",
+   "source_groups": [
+    "iran_official"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-24-mea-15",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 26.4494,
+   "lon": 56.2028,
+   "location_precision": "sea_area",
+   "place": "Strait of Hormuz (IRGC Navy claim of destroying a US unmanned surface vessel; placeholder marker)",
+   "summary": "The IRGC Navy said its forces destroyed a US autonomous unmanned surface vessel of the 'GARC' type in the Strait of Hormuz on the morning of Dec 24, and that it was the fourth US unmanned vessel destroyed or captured by the IRGC Navy, Tasnim reported.",
+   "claimed_by": [
+    "IRGC Navy (claim, via Tasnim)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "Tasnim (Telegram, English), IRGC Navy claim of US unmanned vessel destroyed, Dec 24 2026",
+   "source_url": "https://t.me/Tasnimnews_en/55083",
+   "confidence": "low",
+   "source_groups": [
+    "iran_official"
+   ],
+   "elev_m": 0
+  },
+  {
+   "id": "2026-12-24-mea-16",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "naval",
+   "lat": 24.7442,
+   "lon": 56.4598,
+   "location_precision": "sea_area",
+   "place": "Near Shinas, northern Oman (UKMTO report of an oil tanker struck by an unknown projectile)",
+   "summary": "UK Maritime Trade Operations (UKMTO) reported that an oil tanker was struck by an unknown projectile while berthed in waters near Shinas in northern Oman, and separately that another oil tanker was targeted near the coast of Oman, the Iranian news agency WANA reported, citing UKMTO. No details were released on damage or responsibility.",
+   "claimed_by": [
+    "UK Maritime Trade Operations (via WANA / Tasnim)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "WANA (Two oil tankers hit by unidentified projectiles in Omani waters), Dec 24 2026",
+   "source_url": "https://wanaen.com/two-oil-tankers-hit-by-unidentified-projectiles-in-omani-waters/",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "Tasnim (Telegram, English), UKMTO report on tanker near Shinas, Dec 24 2026",
+     "url": "https://t.me/Tasnimnews_en/55101"
+    }
+   ],
+   "related": [
+    "2026-12-24-mea-12",
+    "2026-12-24-mea-13"
+   ],
+   "elev_m": 3
+  },
+  {
+   "id": "2026-12-24-mea-17",
+   "date": "2026-12-24",
+   "theater": "middle_east",
+   "category": "diplomatic",
+   "lat": 33.3152,
+   "lon": 44.3661,
+   "location_precision": "country",
+   "place": "Iraq (ISW-CTP on reported Iranian threats over tanker attacks; marker at Baghdad)",
+   "summary": "ISW-CTP's Iran Update of Dec 23, not covered in the previous update, said Iran is reportedly threatening to continue attacks on vessels carrying Iraqi oil and to use greater punitive force against Iraq if Iraqi Prime Minister Ali al-Zaydi continues to restrict the influence of Iran and Iranian-backed Iraqi militias, citing Iraqi reports. It also said Hezbollah held roughly four times its usual number of daily protests in Beirut, Matn and the Bekaa before Christmas.",
+   "claimed_by": [
+    "Institute for the Study of War and Critical Threats Project (ISW-CTP)"
+   ],
+   "claim_type": "independent_assessment",
+   "source_name": "ISW-CTP, Iran Update, Dec 23 2026",
+   "source_url": "https://understandingwar.org/research/middle-east/iran-update-december-23-2026/",
+   "confidence": "medium",
+   "source_groups": [
+    "independent"
+   ],
+   "elev_m": 39
+  },
+  {
+   "id": "2026-12-24-eur-01",
+   "date": "2026-12-24",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 50.8503,
+   "lon": 4.3517,
+   "location_precision": "city",
+   "place": "Brussels / European capitals (joint statement calling for a continuous holiday ceasefire in Ukraine; marker at Brussels)",
+   "summary": "In a joint statement published by the UK government on Dec 24, European leaders welcomed the holiday ceasefires announced by President Trump and called for 'a full and continuous ceasefire, on land, in the sky and at sea' spanning the whole holiday period from Dec 24 to Jan 8, which 'could be further extended'. They said provisions were needed to monitor the ceasefire and verify and attribute possible violations, and that they stood ready to take part in negotiations with the United States, Ukraine and Russia. The BBC said the UK, France, Germany, Italy, Poland and the European Commission joined Zelensky in the call.",
+   "claimed_by": [
+    "UK, France, Germany, Italy, Poland and European Commission (joint statement)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "UK Government (Joint statement on the holiday ceasefires in Ukraine), Dec 24 2026",
+   "source_url": "https://www.gov.uk/government/news/joint-statement-on-the-holiday-ceasefires-in-ukraine-24-december-2026",
+   "confidence": "high",
+   "source_groups": [
+    "western_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "BBC News (Ukraine and European allies call for 48-hour truce to be extended), Dec 24 2026",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+    }
+   ],
+   "related": [
+    "2026-12-24-ukr-03",
+    "2026-12-24-eur-02"
+   ],
+   "elev_m": 73
+  },
+  {
+   "id": "2026-12-24-eur-02",
+   "date": "2026-12-24",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 55.7558,
+   "lon": 37.6173,
+   "location_precision": "city",
+   "place": "Moscow (Kremlin says there have been no discussions on extending the ceasefire; marker offset)",
+   "summary": "Kremlin spokesman Dmitry Peskov said Russia had heard the calls from Ukraine and European countries to extend the holiday ceasefire, but 'there were no such discussions', and that Moscow proceeds from the fact that three truces have been agreed, for Catholic Christmas, New Year and Orthodox Christmas, with 'no other decisions' made, UNN reported, citing Russian media.",
+   "claimed_by": [
+    "Kremlin spokesman Dmitry Peskov (via UNN)"
+   ],
+   "claim_type": "belligerent_claim",
+   "source_name": "UNN (Kremlin responded to calls to extend the ceasefire), Dec 24 2026",
+   "source_url": "https://unn.ua/en/news/there-were-no-such-discussions-the-kremlin-responded-to-calls-to-extend-the-ceasefire",
+   "confidence": "medium",
+   "source_groups": [
+    "russia_official"
+   ],
+   "extra_sources": [
+    {
+     "name": "BBC News (Ukraine and European allies call for truce to be extended), Dec 24 2026",
+     "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno"
+    }
+   ],
+   "related": [
+    "2026-12-24-eur-01",
+    "2026-12-24-ukr-03"
+   ]
+  },
+  {
+   "id": "2026-12-24-eur-03",
+   "date": "2026-12-24",
+   "theater": "europe",
+   "category": "diplomatic",
+   "lat": 53.9025,
+   "lon": 27.5618,
+   "location_precision": "country",
+   "place": "Belarus (Ukrainian foreign minister says Russian missiles flew through Belarusian airspace on Dec 23; marker at Minsk)",
+   "summary": "Ukrainian Foreign Minister Andrii Sybiha said on Dec 24 that Ukraine had 'confirmed information' that certain Russian missiles flew through Belarusian airspace during Russia's mass attack on Ukraine on Dec 23, and called Belarus 'an accomplice to Russian aggression against Ukraine', the Kyiv Independent reported. He urged Ukraine's partners to increase pressure on Belarus. No Belarusian response was found in the sources reviewed.",
+   "claimed_by": [
+    "Ukrainian Foreign Minister Andrii Sybiha (via Kyiv Independent)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Kyiv Independent (Russian missiles flew over Belarus during attack on Ukraine), Dec 24 2026",
+   "source_url": "https://kyivindependent.com/russian-missiles-flew-over-belarus-during-attack-on-ukraine-kyiv-says/",
+   "confidence": "medium",
+   "source_groups": [
+    "ukraine_official"
+   ],
+   "elev_m": 200
+  },
+  {
+   "id": "2026-12-24-eur-04",
+   "date": "2026-12-24",
+   "theater": "europe",
+   "category": "air_defense",
+   "lat": 63.681,
+   "lon": 25.9734,
+   "location_precision": "town",
+   "place": "Near Pyhäjärvi, North Ostrobothnia, Finland (Border Guard finds the object shot down on Dec 23)",
+   "summary": "Finland's Border Guard located the unidentified aerial object shot down by the Air Force on Dec 23, finding it at 3:43 a.m. on Dec 24 near Pyhäjärvi in North Ostrobothnia, and began an investigation to determine what it is and where it came from, Yle reported. It said the object had not yet been identified but is believed to be a drone or a missile, and that remains would be collected and analysed to identify it and its possible origin. The downing itself was logged on Dec 23.",
+   "claimed_by": [
+    "Finnish Border Guard (via Yle)"
+   ],
+   "claim_type": "official_statement",
+   "source_name": "Yle News (Finnish authorities begin investigation into downed device), Dec 24 2026",
+   "source_url": "https://yle.fi/a/74-20263965",
+   "confidence": "medium",
+   "source_groups": [
+    "western_official"
+   ],
+   "related": [
+    "2026-12-24-eur-05"
+   ]
+  },
+  {
+   "id": "2026-12-24-eur-05",
+   "date": "2026-12-24",
+   "theater": "europe",
+   "category": "air_defense",
+   "lat": 63.686,
+   "lon": 25.979,
+   "location_precision": "town",
+   "place": "Near Pyhäjärvi, Finland (Russian milblogger on the origin of the downed object; marker offset)",
+   "summary": "The Russian analytical milblogger channel Rybar wrote on Dec 24 that, according to what it called the main version of the Finnish authorities, the object shot down over Finland on Dec 23 came 'not from Russia' but from Ukraine. It cited a government source quoted by Helsingin Sanomat as calling a Ukrainian origin the investigation's baseline version, and former defence minister Antti Kaikkonen as voicing the same hypothesis on MTV News. Finnish authorities said the object had not yet been identified.",
+   "claimed_by": [
+    "Rybar (Russian milblogger)"
+   ],
+   "claim_type": "media_report",
+   "source_name": "Rybar (Telegram), post on the object downed over Finland, Dec 24 2026",
+   "source_url": "https://t.me/rybar/85571",
+   "confidence": "low",
+   "source_groups": [
+    "russia_milblogger"
+   ],
+   "related": [
+    "2026-12-24-eur-04"
+   ]
+  }
+ ]
+}
