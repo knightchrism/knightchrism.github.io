@@ -1245,3 +1245,9 @@ h2.h-h3{font-size:1.15rem}
 .featured .work h2.h-h3{font-size:1.3rem}
 .more-row .mini h2.h-h3{font-size:1rem}
 h2.morehead.h-h3{margin:var(--s6) 0 var(--s3);font-size:.8125rem;letter-spacing:.16em}
+
+/* Phones / touch devices: swipes that start on the home hero globe scroll the page; the globe ignores touch. */
+.gl.touch-lock .globe,.gl.touch-lock .globe .maplibregl-canvas-container,.gl.touch-lock .globe canvas{pointer-events:none!important;touch-action:pan-y!important}
+@media (pointer:coarse),(max-width:900px) and (any-pointer:coarse){
+.gl .globe,.gl .globe .maplibregl-canvas-container,.gl .globe canvas{pointer-events:none;touch-action:pan-y}
+}
