@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=20261216db">
+<link rel="stylesheet" href="/styles.css?v=20261224a11y">
 <link rel="stylesheet" href="post.css">
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 </head>
@@ -55,7 +55,7 @@
 <li><code>curl</code> and <code>unzip</code>.</li>
 <li>A laptop. I set DuckDB's memory limit to 6 GB and the county join finished. No GPU, and no database server.</li>
 </ul>
-<pre><code>curl -fsSL -o duckdb.tgz \
+<pre tabindex="0"><code>curl -fsSL -o duckdb.tgz \
   https://github.com/duckdb/duckdb/releases/download/v2.0.1/duckdb-cli-linux-amd64.tar.gz
 tar -xzf duckdb.tgz
 ./duckdb --version</code></pre>
@@ -101,7 +101,7 @@ tar -xzf duckdb.tgz
 </li>
 <li>
 <h2>Turn on spatial, cloud reading, and longitude-latitude order</h2>
-<pre><code>INSTALL httpfs;
+<pre tabindex="0"><code>INSTALL httpfs;
 INSTALL spatial;
 LOAD httpfs;
 LOAD spatial;
@@ -111,7 +111,7 @@ SET geometry_always_xy = true;</code></pre>
 </li>
 <li>
 <h2>Download the flood zones and the county outline</h2>
-<pre><code>curl -fL -o 12031C_20260611.zip \
+<pre tabindex="0"><code>curl -fL -o 12031C_20260611.zip \
   "https://hazards.fema.gov/nfhlv2/output/County/12031C_20260611.zip"
 unzip -o 12031C_20260611.zip "S_FLD_HAZ_AR.*"
 
@@ -119,7 +119,7 @@ curl -fL -o tl_2025_us_county.zip \
   "https://www2.census.gov/geo/tiger/TIGER2025/COUNTY/tl_2025_us_county.zip"
 unzip -o tl_2025_us_county.zip</code></pre>
 <p>The flood zip is about 150 MB. The county zip is about 80 MB. The flood layer has 10,207 polygons. Five of them failed <code>ST_IsValid</code>. <code>ST_MakeValid</code> cleared all five.</p>
-<pre><code>CREATE TABLE county AS
+<pre tabindex="0"><code>CREATE TABLE county AS
 SELECT ST_Transform(geom, 'EPSG:26917', true) AS geometry
 FROM ST_Read('tl_2025_us_county.shp')
 WHERE GEOID = '12031';
@@ -141,7 +141,7 @@ FROM ST_Read('S_FLD_HAZ_AR.shp');</code></pre>
 <li>
 <h2>Read the buildings for the county box</h2>
 <p>The release is 512 Parquet files and about 278 GB if you read all of it. The <code>bbox</code> column lets DuckDB skip row groups that miss the county. This filter returned 460,950 footprints and wrote a 49 MB local Parquet in about 9 seconds.</p>
-<pre><code>COPY (
+<pre tabindex="0"><code>COPY (
   SELECT id, sources, geometry
   FROM read_parquet(
     's3://overturemaps-us-west-2/release/2026-11-18.0/theme=buildings/type=building/*.parquet',
@@ -156,7 +156,7 @@ FROM ST_Read('S_FLD_HAZ_AR.shp');</code></pre>
 </li>
 <li>
 <h2>Keep Duval, then intersect</h2>
-<pre><code>CREATE TABLE buildings AS
+<pre tabindex="0"><code>CREATE TABLE buildings AS
 SELECT
   id,
   ST_Transform(geometry, 'EPSG:26917', true) AS geometry
@@ -173,7 +173,7 @@ JOIN zones z
   ON z.bucket IN ('sfha', 'x02')
  AND ST_Intersects(b.geometry, z.geometry);</code></pre>
 <p>The county filter left 361,363 footprints. None were marked underground, and none failed <code>ST_IsValid</code>. The intersect took about 33 seconds. A building can hit more than one polygon, so <code>hit</code> has more rows than buildings.</p>
-<pre><code>CREATE TABLE flag AS
+<pre tabindex="0"><code>CREATE TABLE flag AS
 SELECT
   id,
   bool_or(bucket = 'sfha') AS in_sfha,
@@ -192,7 +192,7 @@ SELECT
 <li>
 <h2>Export a file QGIS can open</h2>
 <p>A GeoJSON of all 361,363 footprints is a large file. For a look in QGIS I export one neighborhood, the same box as the figure, and a CSV of the county counts.</p>
-<pre><code>COPY (
+<pre tabindex="0"><code>COPY (
   SELECT
     CASE
       WHEN f.in_sfha THEN 'sfha'
@@ -276,6 +276,7 @@ COPY (
 <a href="/privacy.html">Privacy</a>
 <a href="/security.html">Data security</a>
 <a href="/terms/">Terms</a>
+<a href="/accessibility.html">Accessibility</a>
 </nav>
 <p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
 <p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>

@@ -38,7 +38,7 @@
 .ob-gA{background:#1f7a3a;color:#fff;border-color:#1f7a3a}.ob-gB{background:#3f8cff;color:#fff;border-color:#3f8cff}
 .ob-gC{background:#c9a227;color:#0b1f3a;border-color:#c9a227}.ob-gD{background:transparent}
 .ob-sg{display:inline-block;margin:.05rem .25rem .05rem 0;padding:0 .4rem;border-radius:999px;font-size:.64rem;font-weight:700;line-height:1.45;color:#07152a;white-space:nowrap;vertical-align:middle;background:#ccc}
-.ob-sg-ukraine_official{background:#3f8cff}.ob-sg-ukraine_milblogger{background:#9cc3ff}.ob-sg-russia_official{background:#e5383b;color:#fff}
+.ob-sg-ukraine_official{background:#3f8cff}.ob-sg-ukraine_milblogger{background:#9cc3ff}.ob-sg-russia_official{background:#c62828;color:#fff}
 .ob-sg-russia_milblogger{background:#ff9a8f}.ob-sg-independent{background:#f3e6b3}.ob-sg-western_official{background:#b39ddb}.ob-sg-other_official{background:#b0bec5}
 .ob-src{margin-top:.25rem;font-size:.76rem}
 .ob-src summary{cursor:pointer;opacity:.9}
@@ -69,7 +69,7 @@
 .obpage .ob-asof{margin:.2rem 0 .6rem}
 .obpage .kicker{font-size:.8rem;color:#5b6678}
 .obpage .ob-gaps li{margin:.2rem 0}
-.obpage .ob-guardbox{border-left:4px solid #c9a227;background:#fffaf0;padding:.7rem 1rem;margin:0 0 18px;font-size:.92rem}
+.obpage .ob-guardbox{color:#1b2433;border-left:4px solid #c9a227;background:#fffaf0;padding:.7rem 1rem;margin:0 0 18px;font-size:.92rem}
 @media (max-width:600px){.obpage .ob-search input{min-width:0;width:100%}.obpage .ob-search{width:100%}.ob-kids{margin-left:.4rem;padding-left:.5rem}}
 @media (max-width:389px){.trust .ob-hl{display:none}}
 /* globe unit symbols: legend (inside #viewopts) and unit card */

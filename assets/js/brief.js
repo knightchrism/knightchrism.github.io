@@ -147,7 +147,7 @@
       "<p>Custom analytics, visualization and maps · Jacksonville, FL · Serving clients anywhere</p></div>" +
       setCol +
       '<nav class="foot-col" aria-label="Company"><p class="foot-h">Company</p><a href="/work.html">Work</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/partner.html">Partner with us</a><a href="/contact.html">Contact</a></nav>' +
-      '<nav class="foot-col" aria-label="Legal"><p class="foot-h">Legal</p><a href="/privacy.html">Privacy</a><a href="/security.html">Data security</a><a href="/terms/">Terms</a></nav>';
+      '<nav class="foot-col" aria-label="Legal"><p class="foot-h">Legal</p><a href="/privacy.html">Privacy</a><a href="/security.html">Data security</a><a href="/terms/">Terms</a><a href="/accessibility.html">Accessibility</a></nav>';
     wrap.insertBefore(grid, wrap.firstChild);
   }
 

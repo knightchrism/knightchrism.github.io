@@ -148,7 +148,7 @@ maplibregl.addProtocol('daynight', async (params) => {
 });
 
 const map = window.__map = new maplibregl.Map({
-  container: 'globe', attributionControl: false, pixelRatio: DPR,
+  container: 'globe', attributionControl: false, keyboard: false, // decorative hero globe (aria-hidden): keep it out of the Tab order pixelRatio: DPR,
   scrollZoom: false, dragRotate: false, pitchWithRotate: false, maxZoom: 11,
   center: reduce ? FL : [-62, 18], zoom: reduce ? Z : 2,
   style: {
@@ -352,3 +352,12 @@ map.on('load', () => {
   if (reduce) map.once('idle', settle);
   else { map.flyTo({ center: FL, zoom: Z, duration: 4500, essential: false }); map.once('moveend', () => { map.once('idle', settle); setTimeout(settle, 3000); }); }
 });
+
+// Decorative hero globe is aria-hidden: make sure nothing inside it can take keyboard focus.
+(function () {
+  const host = document.getElementById('globe');
+  if (!host || host.getAttribute('aria-hidden') !== 'true') return;
+  const fix = () => host.querySelectorAll('canvas, a[href], button, [tabindex]').forEach(el => { if (el.getAttribute('tabindex') !== '-1') el.setAttribute('tabindex', '-1'); });
+  fix();
+  new MutationObserver(fix).observe(host, { childList: true, subtree: true, attributes: true, attributeFilter: ['tabindex'] });
+})();

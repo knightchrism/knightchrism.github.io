@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="/styles.css?v=20261224a11y">
 <link rel="stylesheet" href="post.css">
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 </head>
@@ -62,7 +62,7 @@
 <li>Python with <code>rio-cogeo</code>, <code>titiler.application</code>, <code>uvicorn</code>, <code>rasterio</code>, <code>morecantile</code>, and <code>httpx</code>. This machine ran Python 3.13.5, rio-cogeo 7.0.4, TiTiler 2.5.0, rasterio 1.5.2 with GDAL 3.12.2, and uvicorn 0.58.0.</li>
 <li>No account and no API key. The elevation tile is a public download from USGS.</li>
 </ul>
-<pre><code>python -m venv .venv
+<pre tabindex="0"><code>python -m venv .venv
 . .venv/bin/activate
 python -m pip install rio-cogeo "titiler.application" uvicorn rasterio morecantile httpx</code></pre>
 <p>The scripts are <a href="build_cog.sh">build_cog.sh</a>, which downloads the tile and builds the plain GeoTIFF and the COGs, and <a href="cog_benchmark.py">cog_benchmark.py</a>, which runs the Range-request benchmark. The benchmark also uses <a href="range_server.py">range_server.py</a>, <a href="alt_read.py">alt_read.py</a>, <a href="bench_rasterio.py">bench_rasterio.py</a>, and <a href="bench_titiler.py">bench_titiler.py</a>. Put them in one folder and run <code>bash build_cog.sh</code>, then <code>python cog_benchmark.py</code>.</p>
@@ -82,7 +82,7 @@ python -m pip install rio-cogeo "titiler.application" uvicorn rasterio morecanti
 <li>
 <h2>Make a plain GeoTIFF baseline</h2>
 <p>The baseline keeps every pixel exactly as downloaded, but stores it the old way: striped, with one image row per strip, no compression, and no overviews. <a href="build_cog.sh">build_cog.sh</a> writes it with rasterio:</p>
-<pre><code>import rasterio
+<pre tabindex="0"><code>import rasterio
 
 with rasterio.open("data/dem_src.tif") as s:
     prof = s.profile.copy()
@@ -95,12 +95,12 @@ with rasterio.open("data/dem_src.tif") as s:
             d.write(s.read(1, window=win), 1, window=win)
         d.update_tags(**s.tags())</code></pre>
 <p>The plain file is 401,081,488 bytes. <code>rio cogeo info</code> reports <code>COG: False</code>, and the pixels match the download exactly.</p>
-<pre><code>rio cogeo info data/jacksonville_dem_plain.tif</code></pre>
+<pre tabindex="0"><code>rio cogeo info data/jacksonville_dem_plain.tif</code></pre>
 </li>
 <li>
 <h2>Convert to COG with rio-cogeo and compare compression</h2>
 <p>A COG stores the image in internal tiles, usually 512 by 512 pixels, adds overview images at lower resolution, and arranges the file so the header and tile index come first. I built five COGs from the plain baseline:</p>
-<pre><code>rio cogeo create data/jacksonville_dem_plain.tif data/cog_deflate.tif -p deflate
+<pre tabindex="0"><code>rio cogeo create data/jacksonville_dem_plain.tif data/cog_deflate.tif -p deflate
 rio cogeo create data/jacksonville_dem_plain.tif data/cog_lzw.tif -p lzw
 rio cogeo create data/jacksonville_dem_plain.tif data/cog_zstd.tif -p zstd
 rio cogeo create data/jacksonville_dem_plain.tif data/cog_lerc_deflate.tif -p lerc_deflate
@@ -127,7 +127,7 @@ rio cogeo validate data/cog_deflate_pred3.tif</code></pre>
 <li>
 <h2>Measure what one map tile costs over HTTP</h2>
 <p>To see the difference, I ran a small local HTTP server that supports Range requests and logs every request it receives: the method, the path, the <code>Range</code> header, the response status (200 for a whole file, 206 for a byte range), and the bytes sent. Both files were served from it at <code>http://127.0.0.1:18765/</code>. Because everything runs on one machine, the times show processing and local transfer, not internet latency.</p>
-<pre><code>python range_server.py 18765 data range.log</code></pre>
+<pre tabindex="0"><code>python range_server.py 18765 data range.log</code></pre>
 <p>I asked for the same three 256 pixel Web Mercator tiles from each file:</p>
 <ul>
 <li>z12, tile <code>12/1118/1685</code>, an overview of the west side of Jacksonville, which reaches slightly past the west edge of the DEM tile.</li>
@@ -136,7 +136,7 @@ rio cogeo validate data/cog_deflate_pred3.tif</code></pre>
 </ul>
 <h3>Reading the tile with rasterio</h3>
 <p>First, rasterio read each tile directly, reprojecting to Web Mercator through a warped VRT. Each read ran in a fresh Python process so GDAL's caches started empty.</p>
-<pre><code>import rasterio
+<pre tabindex="0"><code>import rasterio
 from rasterio.enums import Resampling
 from rasterio.vrt import WarpedVRT
 from rasterio.windows import from_bounds
@@ -164,7 +164,7 @@ with rasterio.Env(GDAL_DISABLE_READDIR_ON_OPEN="EMPTY_DIR",
 <p>Requests include the opening HEAD request. Byte and request counts were identical across three repeats. Times are medians.</p>
 <h3>Rendering the tile with TiTiler</h3>
 <p>Then TiTiler rendered the same tiles as PNG images, colored with <code>colormap_name=terrain&amp;rescale=-1,12</code>. TiTiler was restarted before each tile, so the first request is a cold start. The same URL was then requested three more times to measure warm responses.</p>
-<pre><code>uvicorn titiler.application.main:app --host 127.0.0.1 --port 8000
+<pre tabindex="0"><code>uvicorn titiler.application.main:app --host 127.0.0.1 --port 8000
 
 curl -o tile.png "http://127.0.0.1:8000/cog/tiles/WebMercatorQuad/15/8951/13484.png?url=http://127.0.0.1:18765/data/cog_deflate_pred3.tif&amp;colormap_name=terrain&amp;rescale=-1,12"</code></pre>
 <div class="tablewrap">
@@ -192,13 +192,13 @@ curl -o tile.png "http://127.0.0.1:8000/cog/tiles/WebMercatorQuad/15/8951/13484.
 <li>
 <h2>Serve different views from one COG with TiTiler</h2>
 <p>Start TiTiler, then ask it about the file:</p>
-<pre><code>uvicorn titiler.application.main:app --host 127.0.0.1 --port 8000
+<pre tabindex="0"><code>uvicorn titiler.application.main:app --host 127.0.0.1 --port 8000
 
 curl "http://127.0.0.1:8000/cog/info?url=http://127.0.0.1:18765/data/cog_deflate_pred3.tif"
 curl "http://127.0.0.1:8000/cog/statistics?url=http://127.0.0.1:18765/data/cog_deflate_pred3.tif"</code></pre>
 <p><code>/cog/info</code> returned the size, CRS, data type, NoData value, and overview levels. <code>/cog/statistics</code> returned a minimum of -2.92 m, a maximum of 29.78 m, and 2nd and 98th percentiles of -0.61 m and 8.50 m, from a sampled overview of 1,024 by 1,024 pixels. Those percentiles are a good starting point for <code>rescale</code>.</p>
 <p>These three preview requests render the whole tile, each with a different style:</p>
-<pre><code># 1. Elevation colors
+<pre tabindex="0"><code># 1. Elevation colors
 curl -o elevation.png "http://127.0.0.1:8000/cog/preview.png?url=COG&amp;width=1024&amp;height=1024&amp;colormap_name=terrain&amp;rescale=-1,12"
 
 # 2. Hillshade
@@ -207,7 +207,7 @@ curl -o hillshade.png "http://127.0.0.1:8000/cog/preview.png?url=COG&amp;width=1
 # 3. Land below 3 m: an interval colormap, URL-encoded
 curl -o low.png "http://127.0.0.1:8000/cog/preview.png?url=COG&amp;width=1024&amp;height=1024&amp;colormap=%5B%5B%5B-100%2C2%5D%2C%5B8%2C81%2C156%2C255%5D%5D%2C%5B%5B2%2C3%5D%2C%5B107%2C174%2C214%2C255%5D%5D%2C%5B%5B3%2C100%5D%2C%5B222%2C222%2C222%2C255%5D%5D"</code></pre>
 <p>In the commands, <code>COG</code> stands for the URL-encoded address of the COG. The colormap in the third request is this JSON, before URL encoding:</p>
-<pre><code>[[[-100, 2], [8, 81, 156, 255]],
+<pre tabindex="0"><code>[[[-100, 2], [8, 81, 156, 255]],
  [[2, 3],    [107, 174, 214, 255]],
  [[3, 100],  [222, 222, 222, 255]]]</code></pre>
 <figure>
@@ -232,9 +232,9 @@ curl -o low.png "http://127.0.0.1:8000/cog/preview.png?url=COG&amp;width=1024&am
 <li>
 <h2>Add the tiles to a web map</h2>
 <p>Ask TiTiler for a TileJSON document, which gives the tile URL template, zoom range, and bounds:</p>
-<pre><code>curl "http://127.0.0.1:8000/cog/WebMercatorQuad/tilejson.json?url=COG"</code></pre>
+<pre tabindex="0"><code>curl "http://127.0.0.1:8000/cog/WebMercatorQuad/tilejson.json?url=COG"</code></pre>
 <p>For this COG, TiTiler reported zoom levels 11 to 17. A MapLibre map can use the tile template directly. Change the style parameters to switch views:</p>
-<pre><code>map.addSource("elevation", {
+<pre tabindex="0"><code>map.addSource("elevation", {
   type: "raster",
   tiles: [
     "https://tiles.example.com/cog/tiles/WebMercatorQuad/{z}/{x}/{y}.png" +
@@ -298,6 +298,7 @@ map.addLayer({ id: "elevation", type: "raster", source: "elevation" });</code></
 <a href="/privacy.html">Privacy</a>
 <a href="/security.html">Data security</a>
 <a href="/terms/">Terms</a>
+<a href="/accessibility.html">Accessibility</a>
 </nav>
 <p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
 <p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>

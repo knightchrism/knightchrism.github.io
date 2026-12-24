@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="/styles.css?v=20261224a11y">
 <link rel="stylesheet" href="post.css">
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 </head>
@@ -62,7 +62,7 @@
 <li>GDAL. This machine ran GDAL 3.13.4.</li>
 <li>Python with rasterio, GeoPandas, NumPy, and SciPy for the summaries and the map.</li>
 </ul>
-<pre><code>conda create -n canopy -c conda-forge pdal gdal rasterio geopandas scipy matplotlib
+<pre tabindex="0"><code>conda create -n canopy -c conda-forge pdal gdal rasterio geopandas scipy matplotlib
 conda activate canopy
 pdal --version</code></pre>
 
@@ -125,7 +125,7 @@ pdal --version</code></pre>
 <li>
 <h2>Stream the neighborhood from EPT</h2>
 <p>The EPT bounds are in Web Mercator. I converted the corners of the square from EPSG:6438 to EPSG:3857, asked for a slightly larger box, and cropped exactly after reprojecting. Streaming and reprojecting took about 75 seconds and wrote a 319 MB LAZ.</p>
-<pre><code>{
+<pre tabindex="0"><code>{
   "pipeline": [
     {
       "type": "readers.ept",
@@ -137,7 +137,7 @@ pdal --version</code></pre>
     { "type": "writers.las", "filename": "avondale_riverside.laz", "compression": "laszip" }
   ]
 }</code></pre>
-<pre><code>pdal pipeline fetch.json
+<pre tabindex="0"><code>pdal pipeline fetch.json
 pdal info --summary avondale_riverside.laz</code></pre>
 </li>
 <li>
@@ -147,7 +147,7 @@ pdal info --summary avondale_riverside.laz</code></pre>
 <li>
 <h2>Write a canopy height model</h2>
 <p><code>writers.gdal</code> with <code>output_type: max</code> writes the highest <code>HeightAboveGround</code> in each 1 m cell. I kept returns at least 1 m above ground, left out building class 6 and water class 9, and applied the 3 m canopy threshold later, so the same raster can be tested at other thresholds.</p>
-<pre><code>{ "type": "filters.expression",
+<pre tabindex="0"><code>{ "type": "filters.expression",
   "expression": "Withheld == 0 &amp;&amp; Classification != 7 &amp;&amp; Classification != 18" },
 { "type": "filters.hag_delaunay" },
 { "type": "filters.expression",
@@ -232,6 +232,7 @@ pdal info --summary avondale_riverside.laz</code></pre>
 <a href="/privacy.html">Privacy</a>
 <a href="/security.html">Data security</a>
 <a href="/terms/">Terms</a>
+<a href="/accessibility.html">Accessibility</a>
 </nav>
 <p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
 <p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
