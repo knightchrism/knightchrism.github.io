@@ -89,6 +89,10 @@ SOURCES = {
  "R8": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="Vostok Group units established control over Starokasyanovskoye, Dnepropetrovsk region", date="2026-12-22", url="https://t.me/mod_russia_en/31321", claimant="Russian MoD (claim)", kind="official_statement"),
  "G16": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Operational update as of 22:00 on 22 December 2026 (88 clashes)", date="2026-12-22", url="https://t.me/GeneralStaffZSU/43258", claimant="Ukrainian General Staff", kind="official_statement"),
  "G17": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Operational update as of 22:00 on 23 December 2026 (123 clashes)", date="2026-12-23", url="https://t.me/GeneralStaffZSU/43266", claimant="Ukrainian General Staff", kind="official_statement"),
+ "G18": dict(publisher="General Staff of the Armed Forces of Ukraine (Telegram, 22:00 Dec 24)", title="Оперативна інформація станом на 22:00 24.12.2026", date="2026-12-24", url="https://t.me/GeneralStaffZSU/43273", claimant="Ukrainian General Staff (claim)", kind="official_statement"),
+ "D10": dict(publisher="DeepStateUA (Telegram, text post only; map not used)", title="Map updated: clarified enemy infiltration east of Dobropillia", date="2026-12-24", url="https://t.me/DeepStateUA/24319", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="osint_text"),
+ "D11": dict(publisher="DeepStateUA (Telegram, text post only; map not used)", title="Updated overview of the Christmas ceasefire", date="2026-12-24", url="https://t.me/DeepStateUA/24316", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="osint_text"),
+ "VK24": dict(publisher="Voenkor Kotenok (Telegram)", title="Claimed Ukrainian shelling of Russian positions in Tykhonivka during ceasefire", date="2026-12-24", url="https://t.me/voenkorKotenok/79175", claimant="A Russian milblogger (Voenkor Kotenok)", kind="milblogger"),
 }
 # Detailed sectors: inside these circles the grid is finer (250 m, sigma 0.75 km) and segments are flagged detail=<name>.
 DETAIL = [
@@ -165,7 +169,7 @@ CLAIMS = [
  ("Ivanivka", "Donetska", (37.947, 49.109), UA, "C", ["KI21", "D9", "AL2", "AL1"], "2026-12-21", "3rd Army Corps commander Biletskyi says (Dec 21) Ukrainian troops took Ivanivka in the fifth stage of Operation Vivaldi in the Lyman sector; DeepState says (Dec 21, text post) Ukrainian forces liberated Ivanivka. Listed as Ukrainian-held (grade B) on Nov 15."),
  ("Dibrova", "Donetska", (37.856, 48.918), UA, "C", ["AL1", "AL3"], "2026-11-26", "Russian infiltrators reached its northern outskirts (Nov 15) and were repelled (Nov 26); Ukrainian-held (AMK Mapping)."),
  ("Zarichne", "Donetska", "Lyman", CT, "B", ["G13", "G10", "AL2", "AL1", "G2", "G3", "LB"], "2026-12-17", "General Staff says (Dec 17, 22:00) Russian forces attacked in the area of Zarichne, continuing fighting reported on Dec 14 and Dec 8; AMK Mapping (Oct 31, Nov 15) said Ukrainian groups hold the centre."),
- ("Yampil", "Donetska", "Siversk", CT, "B", ["G13", "G10", "AL2", "G1", "G2", "G3", "G4", "LB"], "2026-12-17", "General Staff says (Dec 17, 22:00) fighting continues in the area of Yampil on the Sloviansk direction, as on Dec 14 and Dec 8; AMK Mapping (Oct 31) said Ukraine held the centre and eastern streets."),
+ ("Yampil", "Donetska", "Siversk", CT, "B", ["G18", "G13", "G10", "AL2", "G1", "G2", "G3", "G4", "LB"], "2026-12-24", "General Staff says (Dec 24, 22:00) Russian forces tried to advance in the area of Yampil on the Sloviansk direction (8 attacks across Yampil and Ozerne), continuing fighting reported Dec 17; AMK Mapping (Oct 31) said Ukraine held the centre and eastern streets."),
  ("Torske", "Donetska", (37.956, 49.023), CT, "C", ["AL1"], "2026-11-15", "AMK Mapping (Nov 15): Ukrainian assault groups crossed the Zherebets and entered the centre of Torske; Russian-held otherwise (single mapper)."),
  ("Terny", "Donetska", (37.963, 49.097), CT, "D", ["AL2"], "2026-10-31", "AMK Mapping (Oct 31): small Ukrainian groups crossed the Zherebets and entered Terny. Not confirmed by a second source."),
  ("Novosadove", "Donetska", (37.97, 49.127), CT, "D", ["AL2"], "2026-10-31", "AMK Mapping (Oct 31): small Ukrainian groups crossed the Zherebets and entered Novosadove. Not confirmed by a second source."),
@@ -174,7 +178,7 @@ CLAIMS = [
  ("Shyikivka", "Kharkivska", "Lyman", UA, "C", ["G3", "G4"], "2026-12-04", "General Staff: attacks 'toward' Shyikivka."),
  ("Novoplatonivka", "Kharkivska", "Borova", UA, "C", ["G3"], "2026-12-04", "General Staff: attacks 'toward' Novoplatonivka."),
  ("Cherneshchyna", "Kharkivska", "Lyman", UA, "C", ["G3"], "2026-12-04", "General Staff: attacks 'toward' Cherneshchyna."),
- ("Ozerne", "Donetska", "Siversk", UA, "C", ["G2", "G4"], "2026-12-07", "General Staff: attacks 'toward' Ozerne."),
+ ("Ozerne", "Donetska", "Siversk", CT, "C", ["G18", "G2", "G4"], "2026-12-24", "General Staff says (Dec 24, 22:00) Russian forces tried to advance in the area of Ozerne on the Sloviansk direction (fighting at the village; was Ukrainian-held on Dec 7 when attacks were reported 'toward' Ozerne)."),
  ("Pyskunivka", "Donetska", "Sloviansk", UA, "C", ["G2", "G3"], "2026-12-07", "General Staff: attacks 'toward' Pyskunivka."),
  ("Kryva Luka", "Donetska", "Siversk", CT, "C", ["G14", "G3"], "2026-12-18", "General Staff says (Dec 18, 22:00) fighting continues in the area of Kryva Luka on the Sloviansk direction."),
  ("Rai-Oleksandrivka", "Donetska", (37.85, 48.80), RU, "B", ["I3"], "2026-12-03", "A Ukrainian military source says Russia seized Rai-Oleksandrivka on a prior date (a concession)."),
@@ -231,7 +235,7 @@ CLAIMS = [
  # --- Huliaipole ---
  ("Zelena Dolyna", "Dnipropetrovska", (36.1016, 47.951), CT, "D", ["R4"], "2026-12-10", "The Russian MoD claims (Dec 10) Vostok Group units established control over Zelena Dolyna. Single unverified capture claim, so contested; no Ukrainian confirmation."),
  ("Huliaipole", "Zaporizka", "Huliaipole", RU, "B", ["N1", "I8"], "2026-12-08", "DeepState text: Russia fully took Huliaipole; fighting is now north-west and south of the town (ISW)."),
- ("Vozdvyzhivka", "Zaporizka", "Huliaipole", CT, "B", ["M2", "G1", "G2", "S9"], "2026-12-08", "Mashovets (as of Nov 29): Russia has failed to take it for three weeks and holds only a farm on the south-eastern edge; General Staff and Southern Forces: attacks repelled near it (Dec 7-8)."),
+ ("Vozdvyzhivka", "Zaporizka", "Huliaipole", CT, "B", ["G18", "M2", "G1", "G2", "S9"], "2026-12-24", "General Staff says (Dec 24, 22:00) Russian forces attacked in the area of Vozdvyzhivka on the Huliaipole direction; Mashovets earlier reported Russia held only a farm on the south-eastern edge."),
  ("Bilohiria", "Zaporizka", "Huliaipole", RU, "B", ["R1", "M2", "G1", "S9"], "2026-12-08", "Two Ukrainian sources concede it: Kovalenko (Nov 24) says Russia took Bilohiria and Mashovets (as of Nov 29) has Russian assaults launched from it toward Chervona Krynytsia. General Staff and Southern Forces still report attacks repelled near it (Dec 7-8), i.e. fighting on its edge."),
  ("Charivne", "Zaporizka", "Huliaipole", INF, "B", ["G14", "M2", "G1", "G5"], "2026-12-18", "General Staff says (Dec 18, 22:00) Russian attacks occurred near Charivne on the Huliaipole direction; Mashovets earlier assessed Russian infantry presence without control."),
  ("Novoselivka", "Zaporizka", (36.0, 47.62), UA, "B", ["M2", "G1", "G5"], "2026-12-09", "Mashovets: Russia does not control Novoselivka; General Staff: attacks 'toward' it (Dec 8)."),
@@ -247,7 +251,7 @@ CLAIMS = [
  ("Blakytne", "Zaporizka", (35.660, 47.722), CT, "D", ["R3"], "2026-12-09", "The Russian MoD claims its troops took control of Blakytne (Dec 9). Single unverified capture claim, so contested; no Ukrainian confirmation."),
  ("Novoandriivka", "Zaporizka", "Orikhiv", UA, "C", ["G1"], "2026-12-08", "General Staff: attacks 'toward' Novoandriivka."),
  ("Pavlivka", "Zaporizka", "Orikhiv", UA, "C", ["G1"], "2026-12-08", "General Staff: attacks 'toward' Pavlivka."),
- ("Novodanylivka", "Zaporizka", "Orikhiv", CT, "A", ["I7", "Z1"], "2026-12-07", "Geolocated strike on a Russian-occupied building in central Novodanylivka (ISW); DeepState text keeps the village gray."),
+ ("Novodanylivka", "Zaporizka", "Orikhiv", CT, "A", ["D11", "I7", "Z1"], "2026-12-24", "DeepState says (Dec 24, text post) remnants of Russian infantry from the Dec 23 assault near Novodanylivka attempted to consolidate and infiltrate during the ceasefire while being targeted; earlier geolocated strike on a Russian-occupied building in central Novodanylivka (ISW, Dec 7). Stays contested."),
  ("Mala Tokmachka", "Zaporizka", "Orikhiv", CT, "A", ["I26"], "2026-11-26", "Geolocated strikes on Russian positions in central Mala Tokmachka after an infiltration (ISW)."),
  ("Prymorske", "Zaporizka", "Stepnohirsk", CT, "D", ["I10", "I1"], "2026-12-12", "Mashovets says (Dec 12, cited by ISW) Russian forces maintain positions in southern Prymorske after Ukraine cleared groups from the north; single observer report, so contested (D). Was infiltrated (geolocated, ISW Dec 1)."),
  ("Stepnohirsk", "Zaporizka", "Stepnohirsk", CT, "C", ["I10", "F1"], "2026-12-12", "Mashovets says (Dec 12, cited by ISW) Russian forces hold positions on the southern outskirts and Ukraine cleared Russian groups from northern Stepnohirsk. Was: Russian foothold in part of the village (Forpost, Nov 19)."),
@@ -284,7 +288,7 @@ CLAIMS = [
  ("Rizdvianka", "Zaporizka", "Huliaipole", INF, "B", ["M2", "O1"], "2026-12-01", "Russian groups got into Rizdvianka; Ukrainian units cleared most of them last week (Mashovets)."),
  ("Khrystoforivka", "Dnipropetrovska", "Huliaipole", UA, "C", ["M2"], "2026-12-01", "Russian infiltrators in the Khrystoforivka-Zarichne-Rizdvianka area were apparently cleared (Mashovets)."),
  ("Ternuvate", "Zaporizka", "Huliaipole", UA, "B", ["M2", "O1"], "2026-12-01", "Mashovets: Russian attempts to advance from Pryluky toward Ternuvate failed."),
- ("Dobropillia", "Zaporizka", "Huliaipole", UA, "B", ["M2", "G5", "G1"], "2026-12-09", "Mashovets: Russia failed to take Dobropillia; General Staff: attacks 'toward' it (Dec 8)."),
+ ("Dobropillia", "Zaporizka", "Huliaipole", CT, "C", ["G18", "M2", "G5", "G1"], "2026-12-24", "General Staff says (Dec 24, 22:00) Russian forces attacked in the area of Dobropillia on the Huliaipole direction (fighting at the village; was Ukrainian-held on Dec 9 when attacks were reported 'toward' it)."),
  ("Huliaipilske", "Zaporizka", "Huliaipole", INF, "B", ["M2"], "2026-12-01", "Mashovets: single Russian soldiers can be met in Huliaipilske but Russia does not control it; Ukrainian search-and-strike raids continue."),
  ("Yehorivka", "Zaporizka", "Orikhiv", UA, "C", ["M2"], "2026-12-01", "Mashovets: Russia does not control Yehorivka (Orikhiv approaches)."),
  ("Chervona Krynytsia", "Zaporizka", "Huliaipole", UA, "C", ["M2"], "2026-12-01", "Mashovets: Russia does not control Chervona Krynytsia; Russian advance from Bilohiria toward it of up to 1.5 km."),
@@ -320,7 +324,7 @@ CLAIMS = [
  ("Dovhenke", "Kharkivska", (37.635, 49.89), CT, "D", ["I8"], "2026-12-08", "A Russian milblogger claims it was seized (Dec 7); ISW has not confirmed."),
  ("Kasianivka", "Kharkivska", (37.563, 49.885), CT, "D", ["I8"], "2026-12-08", "A Russian milblogger claims an advance into its southern part (Dec 7); ISW has not confirmed."),
  # --- phase 3: Pokrovsk refresh (after the pilot's 3-4 Dec cutoff) ---
- ("Dobropillia", "Donetska", "Dobropillia", CT, "D", ["D8", "KI18", "AD", "D1", "G1"], "2026-12-19", "DeepState says (Dec 19, text update) Russian forces advanced near Dobropillia, a day after Ukrainian National Guard Commander Pivnenko said Ukrainian forces had cleared Dobropillia of Russian troops; conflicting reports, logged as contested (was Ukrainian-held on Dec 18)."),
+ ("Dobropillia", "Donetska", "Dobropillia", CT, "D", ["D10", "D8", "KI18", "AD", "D1", "G1"], "2026-12-24", "DeepState says (Dec 24, text post) it clarified areas of Russian infiltration east of Dobropillia; earlier (Dec 19) DeepState reported Russian advances near Dobropillia after Ukrainian National Guard Commander Pivnenko said on Dec 18 Ukrainian forces had cleared it; infiltration is not control, stays contested."),
  ("Novyi Donbas", "Donetska", "Dobropillia", CT, "B", ["AD", "I7"], "2026-12-04", "AMK Mapping (Dec 4): Ukrainian strongpoints at Novyi Donbas and the Bilytska mine re-reinforced, but a grey zone, not stable control."),
  ("Molodetske", "Donetska", "Dobropillia", CT, "C", ["G10", "G9", "G1", "LB"], "2026-12-14", "General Staff says (Dec 14) Russian attempts to advance in the area of Molodetske, as on Dec 8 and Dec 13."),
  ("Muravka", "Donetska", (36.8972, 48.1774), CT, "C", ["G14", "G12"], "2026-12-18", "General Staff says (Dec 18, 22:00) Russian forces tried to advance in the area of Muravka on the Pokrovsk direction, continuing fighting reported on Dec 16."),
@@ -339,7 +343,7 @@ CLAIMS = [
  ("Sadky", "Sumska", (35.0933, 51.0986), CT, "C", ["G16"], "2026-12-22", "General Staff says (Dec 22, 22:00) Russian forces attacked Ukrainian positions in the area of Sadky on the Northern-Slobozhanskyi direction. New place."),
  ("Bochkove", "Kharkivska", (37.1434, 50.3246), CT, "C", ["G16"], "2026-12-22", "General Staff says (Dec 22, 22:00) one clash took place in the area of Bochkove on the Southern-Slobozhanskyi direction. New place."),
  # --- evening routine 2026-12-23 ---
- ("Tykhonivka", "Donetska", (37.7841, 48.7180), CT, "C", ["G17"], "2026-12-23", "General Staff says (Dec 23, 22:00) there was one Russian attack near Tykhonivka on the Kramatorsk direction (fighting at the village). New place."),
+ ("Tykhonivka", "Donetska", (37.7841, 48.7180), CT, "C", ["VK24", "G17"], "2026-12-24", "A Russian milblogger (Voenkor Kotenok) claims (Dec 24) Ukrainian forces shelled Russian positions in Tykhonivka on the Sloviansk direction during the ceasefire; General Staff (Dec 23, 22:00) reported a Russian attack near Tykhonivka. Stays contested."),
  ("Toretske", "Donetska", (37.3650, 48.4961), CT, "C", ["G17"], "2026-12-23", "General Staff says (Dec 23, 22:00) Russian forces tried to advance in the area of Toretske on the Pokrovsk direction (fighting at the village). New place."),
  ("Vodianske", "Donetska", (37.1049, 48.4107), CT, "C", ["G17"], "2026-12-23", "General Staff says (Dec 23, 22:00) Russian forces tried to advance in the area of Vodianske on the Pokrovsk direction (fighting at the village). New place."),
 ]

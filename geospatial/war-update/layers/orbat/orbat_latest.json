@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-23",
- "newest_allowed": "2026-12-20",
+ "as_of": "2026-12-24",
+ "newest_allowed": "2026-12-21",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
@@ -47,13 +47,11 @@
     "ru": 4,
     "ua": 2
    },
-   "sightings": 10,
-   "held": {
-    "ua": 1
-   },
+   "sightings": 11,
+   "held": {},
    "sightings_by_side": {
     "ru": 5,
-    "ua": 5
+    "ua": 6
    },
    "by_family": {
     "ru": {
@@ -61,10 +59,10 @@
      "ua_milblogger_osint": 1
     },
     "ua": {
-     "ua_official": 5
+     "ua_official": 6
     }
    },
-   "newest_shown": "2026-12-18"
+   "newest_shown": "2026-12-21"
   },
   {
    "id": "kupiansk",
@@ -134,7 +132,6 @@
    "file": "orbat_sloviansk.json",
    "sector_ids": [
     "ru-yug",
-    "ru-zapad",
     "ua-lyman",
     "ua-sloviansk"
    ],
@@ -175,18 +172,18 @@
     "ru": 13,
     "ua": 2
    },
-   "sightings": 16,
+   "sightings": 17,
    "held": {
-    "ru": 4,
-    "ua": 1
+    "ua": 1,
+    "ru": 3
    },
    "sightings_by_side": {
-    "ru": 14,
+    "ru": 15,
     "ua": 2
    },
    "by_family": {
     "ru": {
-     "ru_milblogger": 4,
+     "ru_milblogger": 5,
      "ru_official": 4,
      "ua_milblogger_osint": 6
     },
@@ -195,7 +192,7 @@
      "ua_milblogger_osint": 1
     }
    },
-   "newest_shown": "2026-12-20"
+   "newest_shown": "2026-12-21"
   },
   {
    "id": "kostiantynivka",
@@ -245,7 +242,7 @@
    },
    "sightings": 48,
    "held": {
-    "ru": 1
+    "ru": 2
    },
    "sightings_by_side": {
     "ru": 34,
@@ -278,27 +275,26 @@
     "ru": 28,
     "ua": 13
    },
-   "sightings": 43,
+   "sightings": 45,
    "held": {
-    "ua": 1,
     "ru": 1
    },
    "sightings_by_side": {
-    "ru": 29,
-    "ua": 14
+    "ru": 30,
+    "ua": 15
    },
    "by_family": {
     "ru": {
-     "ru_official": 18,
+     "ru_official": 19,
      "ua_milblogger_osint": 11
     },
     "ua": {
      "ru_official": 1,
      "ua_milblogger_osint": 3,
-     "ua_official": 10
+     "ua_official": 11
     }
    },
-   "newest_shown": "2026-12-18"
+   "newest_shown": "2026-12-21"
   },
   {
    "id": "huliaipole",
@@ -348,13 +344,13 @@
     "ru": 17,
     "ua": 5
    },
-   "sightings": 19,
+   "sightings": 20,
    "held": {
-    "ua": 2
+    "ua": 1
    },
    "sightings_by_side": {
     "ru": 14,
-    "ua": 5
+    "ua": 6
    },
    "by_family": {
     "ru": {
@@ -365,10 +361,10 @@
     },
     "ua": {
      "ru_official": 1,
-     "ua_official": 4
+     "ua_official": 5
     }
    },
-   "newest_shown": "2026-12-18"
+   "newest_shown": "2026-12-21"
   },
   {
    "id": "prydniprovske",
@@ -384,7 +380,9 @@
     "ua": 2
    },
    "sightings": 4,
-   "held": {},
+   "held": {
+    "ua": 1
+   },
    "sightings_by_side": {
     "ru": 2,
     "ua": 2
@@ -406,7 +404,7 @@
   "lon_step": 0.075
  },
  "method": "methodology.html#orbat",
- "sources_total": 170,
+ "sources_total": 173,
  "placement": {
   "band_km": 40.0,
   "gap_km": 2.5,
@@ -442,7 +440,7 @@
   ],
   "units": 161,
   "displaced": 123,
-  "max_shift_km": 45.1,
+  "max_shift_km": 45.5,
   "crowded": [],
   "tight": []
  },

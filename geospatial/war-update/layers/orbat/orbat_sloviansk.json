@@ -1,13 +1,12 @@
 {
  "id": "sloviansk",
  "name": "Sloviansk direction (Siversk)",
- "as_of": "2026-12-23",
- "newest_allowed": "2026-12-20",
+ "as_of": "2026-12-24",
+ "newest_allowed": "2026-12-21",
  "newest_shown": "2026-12-06",
  "ua_direction": "ua-sloviansk",
  "sector_ids": [
   "ru-yug",
-  "ru-zapad",
   "ua-lyman",
   "ua-sloviansk"
  ],
@@ -174,18 +173,18 @@
    "map": {
     "anchor": [
      38.025,
-     48.8
+     48.85
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "tg-motopa-57916-ru-119aar",
     "date": "2026-12-06",
     "pos": [
-     38.16,
-     48.9
+     38.19,
+     48.76
     ],
     "depth_km": 13.5,
-    "shift_km": 13.1
+    "shift_km": 13.0
    },
    "last_reported": "2026-12-06",
    "status": "current",
@@ -220,7 +219,7 @@
    "map": {
     "anchor": [
      38.025,
-     48.8
+     48.85
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
@@ -230,8 +229,8 @@
      38.05,
      48.83
     ],
-    "depth_km": 4.5,
-    "shift_km": 1.9
+    "depth_km": 3.0,
+    "shift_km": 0.0
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -266,7 +265,7 @@
    "map": {
     "anchor": [
      38.025,
-     48.8
+     48.85
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
@@ -274,10 +273,10 @@
     "date": "2026-11-07",
     "pos": [
      38.19,
-     48.84
+     48.83
     ],
-    "depth_km": 15.0,
-    "shift_km": 12.1
+    "depth_km": 13.5,
+    "shift_km": 10.4
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -325,8 +324,8 @@
     "basis": "mz07-3a",
     "date": "2026-11-07",
     "pos": [
-     38.38,
-     48.91
+     38.32,
+     48.99
     ],
     "depth_km": 30.0,
     "shift_km": 0.0
@@ -364,18 +363,18 @@
    "map": {
     "anchor": [
      38.025,
-     48.8
+     48.85
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "mz07-6mrb",
     "date": "2026-11-07",
     "pos": [
-     38.04,
-     48.78
+     38.1,
+     48.88
     ],
-    "depth_km": 3.0,
-    "shift_km": 4.5
+    "depth_km": 7.5,
+    "shift_km": 6.7
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -427,18 +426,18 @@
    "map": {
     "anchor": [
      38.025,
-     48.8
+     48.85
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "mz07-85mrb",
     "date": "2026-11-07",
     "pos": [
-     38.18,
-     48.79
+     38.05,
+     48.78
     ],
-    "depth_km": 13.5,
-    "shift_km": 11.7
+    "depth_km": 3.0,
+    "shift_km": 5.5
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -473,18 +472,18 @@
    "map": {
     "anchor": [
      38.025,
-     48.8
+     48.85
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "mz07-88mrb",
     "date": "2026-11-07",
     "pos": [
-     38.02,
-     48.89
+     38.09,
+     48.93
     ],
-    "depth_km": 3.0,
-    "shift_km": 7.8
+    "depth_km": 10.5,
+    "shift_km": 11.5
    },
    "last_reported": "2026-11-07",
    "status": "likely",
@@ -540,21 +539,21 @@
    "map": {
     "anchor": [
      38.025,
-     48.8
+     48.85
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "gs42982-10asb",
     "date": "2026-11-23",
     "pos": [
-     37.96,
-     48.77
+     37.95,
+     48.78
     ],
-    "depth_km": 3.0,
-    "shift_km": 5.6
+    "depth_km": 4.5,
+    "shift_km": 5.7
    },
    "last_reported": "2026-11-23",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_official"
@@ -586,15 +585,15 @@
    "map": {
     "anchor": [
      38.025,
-     48.8
+     48.85
     ],
     "precision": "axis",
     "area": "Sloviansk direction (Siversk)",
     "basis": "tg-mod_ru-69340-ua-28mb",
     "date": "2026-11-26",
     "pos": [
-     37.95,
-     48.82
+     37.97,
+     48.83
     ],
     "depth_km": 3.0,
     "shift_km": 0.0

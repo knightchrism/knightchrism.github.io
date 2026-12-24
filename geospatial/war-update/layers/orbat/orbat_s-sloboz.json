@@ -1,9 +1,9 @@
 {
  "id": "s-sloboz",
  "name": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
- "as_of": "2026-12-23",
- "newest_allowed": "2026-12-20",
- "newest_shown": "2026-12-18",
+ "as_of": "2026-12-24",
+ "newest_allowed": "2026-12-21",
+ "newest_shown": "2026-12-21",
  "ua_direction": "ua-s-sloboz",
  "sector_ids": [
   "ru-sever",
@@ -53,10 +53,10 @@
     "date": "2026-12-05",
     "pos": [
      36.83,
-     50.35
+     50.36
     ],
     "depth_km": 4.5,
-    "shift_km": 1.3
+    "shift_km": 2.3
    },
    "last_reported": "2026-12-05",
    "status": "current",
@@ -186,7 +186,7 @@
     "basis": "mod1218-sever",
     "date": "2026-12-18",
     "pos": [
-     36.59,
+     36.6,
      50.59
     ],
     "depth_km": 36.0,
@@ -210,6 +210,15 @@
    "parent": null,
    "direct": true,
    "sightings": [
+    {
+     "id": "gs1221-127mb",
+     "date": "2026-12-21",
+     "group": "ukraine_official",
+     "source": "GS1221-THX",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "General Staff says (Dec 21) the 127th Separate Heavy Mechanized Brigade is fighting on the Vovchansk direction."
+    },
     {
      "id": "gs43111-127mb",
      "date": "2026-12-07",
@@ -238,8 +247,8 @@
     ],
     "precision": "axis",
     "area": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
-    "basis": "gs43111-127mb",
-    "date": "2026-12-07",
+    "basis": "gs1221-127mb",
+    "date": "2026-12-21",
     "pos": [
      36.89,
      50.3
@@ -247,7 +256,7 @@
     "depth_km": 3.0,
     "shift_km": 0.0
    },
-   "last_reported": "2026-12-07",
+   "last_reported": "2026-12-21",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -323,11 +332,11 @@
  "counts_by_group": {
   "russia_official": 4,
   "ukraine_milblogger": 1,
-  "ukraine_official": 5
+  "ukraine_official": 6
  },
  "counts_by_side": {
   "ru": 5,
-  "ua": 5
+  "ua": 6
  },
  "counts_by_family": {
   "ru": {
@@ -335,17 +344,22 @@
    "ua_milblogger_osint": 1
   },
   "ua": {
-   "ua_official": 5
+   "ua_official": 6
   }
  },
- "held": {
-  "ua": 1
- },
+ "held": {},
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
  ],
  "sources": {
+  "GS1221-THX": {
+   "publisher": "Ukrainian General Staff (Telegram, GeneralStaffZSU)",
+   "title": "Thank-you post naming units on the North Slobozhanskyi, Vovchansk, Orikhiv, Dobropillia and Oleksandrivka directions",
+   "date": "2026-12-21",
+   "url": "https://t.me/GeneralStaffZSU/43249",
+   "claimant": "Ukrainian General Staff"
+  },
   "ISW1207": {
    "publisher": "Institute for the Study of War (text)",
    "title": "Russian Offensive Campaign Assessment, December 7, 2026",

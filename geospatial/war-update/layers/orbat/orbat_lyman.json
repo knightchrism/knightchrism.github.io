@@ -1,8 +1,8 @@
 {
  "id": "lyman",
  "name": "Lyman direction",
- "as_of": "2026-12-23",
- "newest_allowed": "2026-12-20",
+ "as_of": "2026-12-24",
+ "newest_allowed": "2026-12-21",
  "newest_shown": "2026-12-17",
  "ua_direction": "ua-lyman",
  "sector_ids": [
@@ -163,7 +163,7 @@
     "date": "2026-12-16",
     "pos": [
      38.56,
-     49.22
+     49.23
     ],
     "depth_km": 36.0,
     "shift_km": 0.0
@@ -215,7 +215,7 @@
     "shift_km": 10.5
    },
    "last_reported": "2026-11-23",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_official"
@@ -254,11 +254,11 @@
     "basis": "gs42693-3asb",
     "date": "2026-10-26",
     "pos": [
-     37.97,
+     37.95,
      49.22
     ],
-    "depth_km": 12.0,
-    "shift_km": 7.6
+    "depth_km": 13.5,
+    "shift_km": 8.7
    },
    "last_reported": "2026-10-26",
    "status": "likely",

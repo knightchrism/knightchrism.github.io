@@ -1,8 +1,8 @@
 {
  "id": "prydniprovske",
  "name": "Prydniprovske direction (Dnipro river, Kherson)",
- "as_of": "2026-12-23",
- "newest_allowed": "2026-12-20",
+ "as_of": "2026-12-24",
+ "newest_allowed": "2026-12-21",
  "newest_shown": "2026-12-07",
  "ua_direction": "ua-prydniprovske",
  "sector_ids": [
@@ -222,7 +222,9 @@
    "ua_official": 2
   }
  },
- "held": {},
+ "held": {
+  "ua": 1
+ },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."

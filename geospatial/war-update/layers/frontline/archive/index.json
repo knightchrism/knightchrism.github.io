@@ -241,7 +241,23 @@
    "front_km": 1541,
    "settlements": 1028,
    "archived_at_et": "2026-12-23T18:32:52-05:00"
+  },
+  {
+   "date": "2026-12-24",
+   "hhmm": "1822",
+   "run_time_et": "2026-12-24 18:22 ET",
+   "kind": "evening run",
+   "source_commit": "57371d9 (site before this run)",
+   "front_file": "front_2026-12-24_1822.geojson",
+   "settlements_file": "settlements_2026-12-24_1822.geojson",
+   "front_sha1": "b89c68c54022ebdf7096c4367cdbc5a5e3fd2bd9",
+   "settlements_sha1": "2407abb86c58fa9681556657d1af08aff12d23a7",
+   "grey_method": "v1-original",
+   "grey_method_label": "original: near-zero score band plus buffers around contested/infiltrated settlements (separate islands)",
+   "front_km": 1545,
+   "settlements": 1030,
+   "archived_at_et": "2026-12-24T18:22:59-05:00"
   }
  ],
- "updated_et": "2026-12-23T18:32:52-05:00"
+ "updated_et": "2026-12-24T18:22:59-05:00"
 }

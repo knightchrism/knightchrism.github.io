@@ -1,6 +1,6 @@
 {
-"as_of": "2026-12-23",
-"newest_allowed": "2026-12-20",
+"as_of": "2026-12-24",
+"newest_allowed": "2026-12-21",
 "hold_hours": 72,
 "grid": {
 "lat_step": 0.05,
@@ -32,11 +32,11 @@
 "basis": "mz30-ru-104aar",
 "date": "2026-11-29",
 "pos": [
-36.69,
-47.65
+36.12,
+47.58
 ],
-"depth_km": 15.0,
-"shift_km": 38.0
+"depth_km": 4.5,
+"shift_km": 18.4
 },
 "sightings": [
 {
@@ -84,7 +84,7 @@
 47.7
 ],
 "depth_km": 3.0,
-"shift_km": 26.2
+"shift_km": 26.4
 },
 "sightings": [
 {
@@ -128,11 +128,11 @@
 "basis": "mz30-ru-120nid",
 "date": "2026-11-29",
 "pos": [
-36.05,
-47.62
+36.03,
+47.65
 ],
 "depth_km": 18.5,
-"shift_km": 4.5
+"shift_km": 4.3
 },
 "sightings": [
 {
@@ -176,11 +176,11 @@
 "basis": "mz30-ru-143mrr",
 "date": "2026-11-29",
 "pos": [
-36.05,
-47.54
+36.1,
+47.52
 ],
-"depth_km": 3.0,
-"shift_km": 22.5
+"depth_km": 6.0,
+"shift_km": 25.2
 },
 "sightings": [
 {
@@ -224,11 +224,11 @@
 "basis": "mz30-ru-14sof",
 "date": "2026-11-29",
 "pos": [
-36.15,
-47.69
+36.13,
+47.7
 ],
-"depth_km": 7.5,
-"shift_km": 4.5
+"depth_km": 9.0,
+"shift_km": 6.3
 },
 "sightings": [
 {
@@ -276,7 +276,7 @@
 47.64
 ],
 "depth_km": 15.0,
-"shift_km": 9.1
+"shift_km": 11.3
 },
 "sightings": [
 {
@@ -320,11 +320,11 @@
 "basis": "mz30-ru-218tr",
 "date": "2026-11-29",
 "pos": [
-36.08,
-47.49
+36.06,
+47.47
 ],
-"depth_km": 9.0,
-"shift_km": 26.7
+"depth_km": 10.5,
+"shift_km": 31.4
 },
 "sightings": [
 {
@@ -368,11 +368,11 @@
 "basis": "mz30-ru-234aar",
 "date": "2026-11-29",
 "pos": [
-36.11,
-47.44
+36.67,
+47.72
 ],
-"depth_km": 15.0,
-"shift_km": 31.5
+"depth_km": 12.0,
+"shift_km": 35.8
 },
 "sightings": [
 {
@@ -416,11 +416,11 @@
 "basis": "mz30-ru-305ab",
 "date": "2026-11-29",
 "pos": [
-36.19,
+36.25,
 47.59
 ],
-"depth_km": 13.5,
-"shift_km": 14.4
+"depth_km": 10.5,
+"shift_km": 17.2
 },
 "sightings": [
 {
@@ -464,11 +464,11 @@
 "basis": "mz30-ru-338rab",
 "date": "2026-11-29",
 "pos": [
-36.27,
+36.33,
 47.54
 ],
-"depth_km": 15.0,
-"shift_km": 20.8
+"depth_km": 13.5,
+"shift_km": 24.4
 },
 "sightings": [
 {
@@ -512,8 +512,8 @@
 "basis": "mod1214-36smrb",
 "date": "2026-12-14",
 "pos": [
-36.16,
-47.74
+36.18,
+47.75
 ],
 "depth_km": 3.0,
 "shift_km": 0.0
@@ -573,11 +573,11 @@
 "basis": "mz30-ru-394mrr",
 "date": "2026-11-29",
 "pos": [
-36.68,
-47.7
+35.97,
+47.52
 ],
-"depth_km": 13.5,
-"shift_km": 36.6
+"depth_km": 3.0,
+"shift_km": 29.3
 },
 "sightings": [
 {
@@ -621,11 +621,11 @@
 "basis": "mz30-ru-40nib",
 "date": "2026-11-29",
 "pos": [
-36.37,
-47.63
+36.38,
+47.62
 ],
-"depth_km": 3.0,
-"shift_km": 16.7
+"depth_km": 4.5,
+"shift_km": 19.4
 },
 "sightings": [
 {
@@ -669,11 +669,11 @@
 "basis": "mz30-ru-57smrb",
 "date": "2026-11-29",
 "pos": [
-36.42,
-47.58
+36.47,
+47.57
 ],
-"depth_km": 7.5,
-"shift_km": 23.1
+"depth_km": 9.0,
+"shift_km": 28.1
 },
 "sightings": [
 {
@@ -717,11 +717,11 @@
 "basis": "mz30-ru-60smrb",
 "date": "2026-11-29",
 "pos": [
-36.4,
-47.53
+36.48,
+47.51
 ],
-"depth_km": 13.5,
-"shift_km": 26.2
+"depth_km": 15.0,
+"shift_km": 33.4
 },
 "sightings": [
 {
@@ -765,11 +765,11 @@
 "basis": "mz30-ru-64smrb",
 "date": "2026-11-29",
 "pos": [
-36.55,
-47.57
+36.54,
+47.64
 ],
-"depth_km": 10.5,
-"shift_km": 31.5
+"depth_km": 4.5,
+"shift_km": 28.3
 },
 "sightings": [
 {
@@ -813,11 +813,11 @@
 "basis": "mz30-ru-69scb",
 "date": "2026-11-29",
 "pos": [
-36.56,
+36.68,
 47.65
 ],
-"depth_km": 6.0,
-"shift_km": 28.6
+"depth_km": 15.0,
+"shift_km": 37.8
 },
 "sightings": [
 {
@@ -861,11 +861,11 @@
 "basis": "mz30-ru-872spar",
 "date": "2026-11-29",
 "pos": [
-36.56,
-47.75
+36.02,
+47.42
 ],
-"depth_km": 3.0,
-"shift_km": 27.8
+"depth_km": 15.0,
+"shift_km": 37.6
 },
 "sightings": [
 {
@@ -909,11 +909,11 @@
 "basis": "mod1218-vostok",
 "date": "2026-12-18",
 "pos": [
-35.89,
-47.5
+36.28,
+47.46
 ],
 "depth_km": 36.0,
-"shift_km": 0.0
+"shift_km": 33.2
 },
 "sightings": [
 {
@@ -1009,8 +1009,8 @@
 "basis": "mz07-3ac",
 "date": "2026-11-07",
 "pos": [
-37.63,
-48.3
+37.62,
+48.29
 ],
 "depth_km": 22.0,
 "shift_km": 0.0
@@ -1166,11 +1166,11 @@
 "basis": "mz07-17tr",
 "date": "2026-11-07",
 "pos": [
-37.76,
-48.56
+37.77,
+48.55
 ],
-"depth_km": 6.0,
-"shift_km": 5.3
+"depth_km": 7.5,
+"shift_km": 6.0
 },
 "sightings": [
 {
@@ -1215,10 +1215,10 @@
 "date": "2026-11-07",
 "pos": [
 37.8,
-48.48
+48.49
 ],
 "depth_km": 15.0,
-"shift_km": 13.3
+"shift_km": 12.2
 },
 "sightings": [
 {
@@ -1251,7 +1251,7 @@
 "parent_name": "70th Motorized Rifle Division",
 "status": "current",
 "grade": "B",
-"last_reported": "2026-12-20",
+"last_reported": "2026-12-21",
 "map": {
 "anchor": [
 37.8,
@@ -1259,8 +1259,8 @@
 ],
 "precision": "axis",
 "area": "Kramatorsk direction (Chasiv Yar)",
-"basis": "dm1220-26mrr",
-"date": "2026-12-20",
+"basis": "dm1221-26mrr",
+"date": "2026-12-21",
 "pos": [
 37.96,
 48.63
@@ -1269,6 +1269,13 @@
 "shift_km": 10.9
 },
 "sightings": [
+{
+"date": "2026-12-21",
+"group": "russia_milblogger",
+"grade": "D",
+"source": "DM1221-26",
+"note": "Russian milblogger Two Majors posts video it says shows soldiers of the 26th Motorized Rifle Regiment in urban areas of Kramatorsk (Kramatorsk is not in the orbat gazetteer, so the sighting is logged by direction)."
+},
 {
 "date": "2026-12-20",
 "group": "russia_milblogger",
@@ -1290,6 +1297,12 @@
 "title": "Kramatorsk direction: 26th Motorized Rifle Regiment UAV operators",
 "date": "2026-12-20",
 "url": "https://t.me/dva_majors/103731"
+},
+"DM1221-26": {
+"publisher": "Two Majors (Telegram, dva_majors)",
+"title": "Kramatorsk: soldiers of the 26th Motorized Rifle Regiment share footage of combat work in urban areas",
+"date": "2026-12-21",
+"url": "https://t.me/dva_majors/103771"
 },
 "MZ1107": {
 "publisher": "Tverezo (Kostiantyn Mashovets)",
@@ -1323,11 +1336,11 @@
 "basis": "mz07-28mrr",
 "date": "2026-11-07",
 "pos": [
-38.0,
-48.48
+37.99,
+48.49
 ],
-"depth_km": 23.5,
-"shift_km": 19.9
+"depth_km": 22.0,
+"shift_km": 18.7
 },
 "sightings": [
 {
@@ -1372,10 +1385,10 @@
 "date": "2026-12-20",
 "pos": [
 37.83,
-48.61
+48.6
 ],
 "depth_km": 9.0,
-"shift_km": 5.6
+"shift_km": 6.7
 },
 "sightings": [
 {
@@ -1434,7 +1447,7 @@
 "parent_name": "18th Combined Arms Army",
 "status": "current",
 "grade": "D",
-"last_reported": "2026-12-20",
+"last_reported": "2026-12-21",
 "map": {
 "anchor": [
 37.8,
@@ -1446,7 +1459,7 @@
 "date": "2026-11-07",
 "pos": [
 37.91,
-48.53
+48.54
 ],
 "depth_km": 14.0,
 "shift_km": 0.0
@@ -1542,10 +1555,10 @@
 "date": "2026-11-07",
 "pos": [
 38.07,
-48.43
+48.44
 ],
-"depth_km": 31.0,
-"shift_km": 27.5
+"depth_km": 29.5,
+"shift_km": 26.8
 },
 "sightings": [
 {
@@ -1637,11 +1650,11 @@
 "basis": "mz21-121mrr",
 "date": "2026-11-21",
 "pos": [
-37.77,
-49.74
+37.8,
+49.78
 ],
-"depth_km": 4.5,
-"shift_km": 7.8
+"depth_km": 9.0,
+"shift_km": 9.9
 },
 "sightings": [
 {
@@ -1685,11 +1698,11 @@
 "basis": "mz21-122mrr",
 "date": "2026-11-21",
 "pos": [
-37.91,
-49.8
+37.82,
+49.72
 ],
-"depth_km": 15.0,
-"shift_km": 18.4
+"depth_km": 4.5,
+"shift_km": 12.0
 },
 "sightings": [
 {
@@ -1733,11 +1746,11 @@
 "basis": "mz21-153tr",
 "date": "2026-11-21",
 "pos": [
-37.83,
-49.68
+37.96,
+49.71
 ],
-"depth_km": 3.0,
-"shift_km": 14.8
+"depth_km": 13.5,
+"shift_km": 22.3
 },
 "sightings": [
 {
@@ -1781,11 +1794,11 @@
 "basis": "mz21-1ta",
 "date": "2026-11-21",
 "pos": [
-37.84,
-50.02
+37.82,
+49.98
 ],
-"depth_km": 34.5,
-"shift_km": 5.0
+"depth_km": 30.0,
+"shift_km": 0.0
 },
 "sightings": [
 {
@@ -1829,11 +1842,11 @@
 "basis": "mz21-26tr",
 "date": "2026-11-21",
 "pos": [
-37.96,
-49.71
+37.84,
+49.66
 ],
-"depth_km": 13.5,
-"shift_km": 22.3
+"depth_km": 3.0,
+"shift_km": 16.8
 },
 "sightings": [
 {
@@ -1877,11 +1890,11 @@
 "basis": "mz21-272mrr",
 "date": "2026-11-21",
 "pos": [
-37.96,
+37.98,
 49.66
 ],
-"depth_km": 12.0,
-"shift_km": 24.3
+"depth_km": 13.5,
+"shift_km": 25.6
 },
 "sightings": [
 {
@@ -1925,11 +1938,11 @@
 "basis": "mz21-288ab",
 "date": "2026-11-21",
 "pos": [
-37.64,
+37.67,
 49.76
 ],
 "depth_km": 3.0,
-"shift_km": 2.2
+"shift_km": 0.0
 },
 "sightings": [
 {
@@ -1974,10 +1987,10 @@
 "date": "2026-11-21",
 "pos": [
 37.86,
-49.6
+49.59
 ],
 "depth_km": 3.0,
-"shift_km": 22.7
+"shift_km": 23.5
 },
 "sightings": [
 {
@@ -2117,11 +2130,11 @@
 "basis": "mz21-4td",
 "date": "2026-11-21",
 "pos": [
-37.8,
+37.81,
 49.9
 ],
 "depth_km": 21.5,
-"shift_km": 7.6
+"shift_km": 8.1
 },
 "sightings": [
 {
@@ -2165,11 +2178,11 @@
 "basis": "mz21-68mrd",
 "date": "2026-11-21",
 "pos": [
-37.78,
-49.79
+37.87,
+49.83
 ],
-"depth_km": 14.0,
-"shift_km": 7.6
+"depth_km": 21.5,
+"shift_km": 10.7
 },
 "sightings": [
 {
@@ -2213,11 +2226,11 @@
 "basis": "tg-mod_ru-68272-ru-6a",
 "date": "2026-10-16",
 "pos": [
-37.83,
-49.97
+37.88,
+50.04
 ],
-"depth_km": 30.0,
-"shift_km": 0.0
+"depth_km": 37.5,
+"shift_km": 8.3
 },
 "sightings": [
 {
@@ -2261,11 +2274,11 @@
 "basis": "mz21-744spar",
 "date": "2026-11-21",
 "pos": [
-38.04,
-49.84
+38.0,
+49.86
 ],
-"depth_km": 34.0,
-"shift_km": 28.9
+"depth_km": 32.5,
+"shift_km": 27.0
 },
 "sightings": [
 {
@@ -2384,7 +2397,7 @@
 "date": "2026-12-16",
 "pos": [
 38.56,
-49.22
+49.23
 ],
 "depth_km": 36.0,
 "shift_km": 0.0
@@ -2529,7 +2542,7 @@
 "parent_name": "41st Combined Arms Army",
 "status": "current",
 "grade": "C",
-"last_reported": "2026-12-02",
+"last_reported": "2026-12-21",
 "map": {
 "anchor": [
 36.75,
@@ -2537,8 +2550,8 @@
 ],
 "precision": "axis",
 "area": "Oleksandrivka direction (Velyka Novosilka)",
-"basis": "tg-mod_ru-69539-ru-120ab",
-"date": "2026-12-02",
+"basis": "mod1221-120ab",
+"date": "2026-12-21",
 "pos": [
 36.81,
 47.89
@@ -2548,6 +2561,13 @@
 },
 "sightings": [
 {
+"date": "2026-12-21",
+"group": "russia_official",
+"grade": "C",
+"source": "MOD1221-120",
+"note": "Russian MoD claim (video post): an Msta-S crew of the 120th Guards Artillery Brigade (Tsentr Group) destroyed a Ukrainian drone control post on the Dnepropetrovsk direction; logged under the Oleksandrivka direction."
+},
+{
 "date": "2026-12-02",
 "group": "russia_official",
 "grade": "C",
@@ -2556,6 +2576,12 @@
 }
 ],
 "sources": {
+"MOD1221-120": {
+"publisher": "Russian MoD (Telegram, mod_russia_en)",
+"title": "Buried deeper than they dug in: Tsentr Group's Msta-S crew of the 120th Guards Artillery Brigade, Dnepropetrovsk direction",
+"date": "2026-12-21",
+"url": "https://t.me/mod_russia_en/31305"
+},
 "TG-mod_russia-69539": {
 "publisher": "Russian Ministry of Defence (Telegram)",
 "title": "Сергей Кореневский и Эрнест Кожоев служат в расчете самоходной артиллерийской установки 2С19 «Мста-С» в 120-й ",
@@ -2684,11 +2710,11 @@
 "basis": "mod1214-400spar",
 "date": "2026-12-14",
 "pos": [
-36.85,
-47.96
+36.83,
+47.72
 ],
-"depth_km": 4.5,
-"shift_km": 8.3
+"depth_km": 15.0,
+"shift_km": 18.9
 },
 "sightings": [
 {
@@ -2758,11 +2784,11 @@
 "basis": "mz12-428mrr",
 "date": "2026-10-12",
 "pos": [
-36.69,
+36.68,
 47.7
 ],
 "depth_km": 15.0,
-"shift_km": 22.8
+"shift_km": 23.1
 },
 "sightings": [
 {
@@ -2950,11 +2976,11 @@
 "basis": "mod1214-75mrr",
 "date": "2026-12-14",
 "pos": [
-36.99,
-47.94
+36.95,
+47.95
 ],
-"depth_km": 15.0,
-"shift_km": 14.5
+"depth_km": 12.0,
+"shift_km": 12.4
 },
 "sightings": [
 {
@@ -2998,11 +3024,11 @@
 "basis": "mod1218-80tr",
 "date": "2026-12-18",
 "pos": [
-36.83,
-47.73
+36.82,
+47.94
 ],
-"depth_km": 15.0,
-"shift_km": 17.8
+"depth_km": 3.0,
+"shift_km": 5.6
 },
 "sightings": [
 {
@@ -3905,11 +3931,11 @@
 "basis": "isw1208-1437",
 "date": "2026-12-08",
 "pos": [
-37.29,
+37.31,
 48.3
 ],
-"depth_km": 23.5,
-"shift_km": 20.9
+"depth_km": 25.0,
+"shift_km": 22.2
 },
 "sightings": [
 {
@@ -4049,11 +4075,11 @@
 "basis": "mz22-ru-177nir",
 "date": "2026-11-22",
 "pos": [
-37.21,
+37.22,
 48.14
 ],
 "depth_km": 34.0,
-"shift_km": 30.4
+"shift_km": 30.6
 },
 "sightings": [
 {
@@ -4193,11 +4219,11 @@
 "basis": "mz22-ru-239tr",
 "date": "2026-11-22",
 "pos": [
-37.42,
-48.31
+37.28,
+48.2
 ],
-"depth_km": 32.5,
-"shift_km": 29.6
+"depth_km": 26.5,
+"shift_km": 25.7
 },
 "sightings": [
 {
@@ -4241,11 +4267,11 @@
 "basis": "mz22-ru-268spar",
 "date": "2026-11-22",
 "pos": [
-37.26,
-48.2
+37.43,
+48.16
 ],
-"depth_km": 25.0,
-"shift_km": 24.6
+"depth_km": 38.5,
+"shift_km": 37.1
 },
 "sightings": [
 {
@@ -4459,11 +4485,11 @@
 "basis": "mod1217-3sof",
 "date": "2026-12-17",
 "pos": [
-37.15,
+37.17,
 48.3
 ],
-"depth_km": 13.5,
-"shift_km": 11.1
+"depth_km": 15.0,
+"shift_km": 12.4
 },
 "sightings": [
 {
@@ -4507,11 +4533,11 @@
 "basis": "mz22-ru-433mrr",
 "date": "2026-11-22",
 "pos": [
-37.43,
-48.16
+37.35,
+48.11
 ],
-"depth_km": 38.5,
-"shift_km": 37.1
+"depth_km": 35.5,
+"shift_km": 36.5
 },
 "sightings": [
 {
@@ -4555,11 +4581,11 @@
 "basis": "mz22-ru-506mrr",
 "date": "2026-11-22",
 "pos": [
-37.34,
-48.11
+37.22,
+48.09
 ],
-"depth_km": 34.0,
-"shift_km": 36.0
+"depth_km": 26.5,
+"shift_km": 33.0
 },
 "sightings": [
 {
@@ -4747,11 +4773,11 @@
 "basis": "isw1110-5cmdt",
 "date": "2026-11-10",
 "pos": [
-37.19,
-48.08
+37.45,
+48.31
 ],
-"depth_km": 25.0,
-"shift_km": 38.7
+"depth_km": 34.0,
+"shift_km": 24.1
 },
 "sightings": [
 {
@@ -4891,11 +4917,11 @@
 "basis": "tg-mod_ru-68753-ru-6tr",
 "date": "2026-11-04",
 "pos": [
-37.34,
+37.35,
 48.01
 ],
 "depth_km": 38.5,
-"shift_km": 45.1
+"shift_km": 45.5
 },
 "sightings": [
 {
@@ -5123,10 +5149,10 @@
 "date": "2026-12-05",
 "pos": [
 36.83,
-50.35
+50.36
 ],
 "depth_km": 4.5,
-"shift_km": 1.3
+"shift_km": 2.3
 },
 "sightings": [
 {
@@ -5231,7 +5257,7 @@
 "basis": "mod1218-sever",
 "date": "2026-12-18",
 "pos": [
-36.59,
+36.6,
 50.59
 ],
 "depth_km": 36.0,
@@ -5285,18 +5311,18 @@
 "map": {
 "anchor": [
 38.025,
-48.8
+48.85
 ],
 "precision": "axis",
 "area": "Sloviansk direction (Siversk)",
 "basis": "tg-motopa-57916-ru-119aar",
 "date": "2026-12-06",
 "pos": [
-38.16,
-48.9
+38.19,
+48.76
 ],
 "depth_km": 13.5,
-"shift_km": 13.1
+"shift_km": 13.0
 },
 "sightings": [
 {
@@ -5515,7 +5541,7 @@
 "map": {
 "anchor": [
 38.025,
-48.8
+48.85
 ],
 "precision": "axis",
 "area": "Sloviansk direction (Siversk)",
@@ -5525,8 +5551,8 @@
 38.05,
 48.83
 ],
-"depth_km": 4.5,
-"shift_km": 1.9
+"depth_km": 3.0,
+"shift_km": 0.0
 },
 "sightings": [
 {
@@ -5563,7 +5589,7 @@
 "map": {
 "anchor": [
 38.025,
-48.8
+48.85
 ],
 "precision": "axis",
 "area": "Sloviansk direction (Siversk)",
@@ -5571,10 +5597,10 @@
 "date": "2026-11-07",
 "pos": [
 38.19,
-48.84
+48.83
 ],
-"depth_km": 15.0,
-"shift_km": 12.1
+"depth_km": 13.5,
+"shift_km": 10.4
 },
 "sightings": [
 {
@@ -5618,8 +5644,8 @@
 "basis": "mz07-3a",
 "date": "2026-11-07",
 "pos": [
-38.38,
-48.91
+38.32,
+48.99
 ],
 "depth_km": 30.0,
 "shift_km": 0.0
@@ -5659,18 +5685,18 @@
 "map": {
 "anchor": [
 38.025,
-48.8
+48.85
 ],
 "precision": "axis",
 "area": "Sloviansk direction (Siversk)",
 "basis": "mz07-6mrb",
 "date": "2026-11-07",
 "pos": [
-38.04,
-48.78
+38.1,
+48.88
 ],
-"depth_km": 3.0,
-"shift_km": 4.5
+"depth_km": 7.5,
+"shift_km": 6.7
 },
 "sightings": [
 {
@@ -5707,18 +5733,18 @@
 "map": {
 "anchor": [
 38.025,
-48.8
+48.85
 ],
 "precision": "axis",
 "area": "Sloviansk direction (Siversk)",
 "basis": "mz07-85mrb",
 "date": "2026-11-07",
 "pos": [
-38.18,
-48.79
+38.05,
+48.78
 ],
-"depth_km": 13.5,
-"shift_km": 11.7
+"depth_km": 3.0,
+"shift_km": 5.5
 },
 "sightings": [
 {
@@ -5755,18 +5781,18 @@
 "map": {
 "anchor": [
 38.025,
-48.8
+48.85
 ],
 "precision": "axis",
 "area": "Sloviansk direction (Siversk)",
 "basis": "mz07-88mrb",
 "date": "2026-11-07",
 "pos": [
-38.02,
-48.89
+38.09,
+48.93
 ],
-"depth_km": 3.0,
-"shift_km": 7.8
+"depth_km": 10.5,
+"shift_km": 11.5
 },
 "sightings": [
 {
@@ -5858,11 +5884,11 @@
 "basis": "nv0923-108",
 "date": "2026-09-23",
 "pos": [
-36.39,
+36.4,
 47.74
 ],
 "depth_km": 9.0,
-"shift_km": 6.3
+"shift_km": 6.7
 },
 "sightings": [
 {
@@ -5906,8 +5932,8 @@
 "basis": "tv24-154",
 "date": "2026-12-08",
 "pos": [
-36.26,
-47.77
+36.27,
+47.78
 ],
 "depth_km": 4.5,
 "shift_km": 1.9
@@ -5954,11 +5980,11 @@
 "basis": "up1110-225",
 "date": "2026-11-10",
 "pos": [
-36.19,
-47.88
+36.1,
+47.78
 ],
-"depth_km": 12.0,
-"shift_km": 13.8
+"depth_km": 3.0,
+"shift_km": 11.2
 },
 "sightings": [
 {
@@ -6028,11 +6054,11 @@
 "basis": "nv0923-33",
 "date": "2026-09-23",
 "pos": [
-36.46,
-47.79
+36.14,
+47.88
 ],
-"depth_km": 15.0,
-"shift_km": 13.8
+"depth_km": 12.0,
+"shift_km": 26.2
 },
 "sightings": [
 {
@@ -6076,11 +6102,11 @@
 "basis": "tv24-5",
 "date": "2026-12-08",
 "pos": [
-36.33,
-47.82
+36.36,
+47.83
 ],
-"depth_km": 12.0,
-"shift_km": 9.4
+"depth_km": 13.5,
+"shift_km": 10.5
 },
 "sightings": [
 {
@@ -6127,54 +6153,6 @@
 }
 },
 {
-"id": "ua-82odshbr",
-"sector": "huliaipole",
-"sector_name": "Huliaipole direction",
-"name": "82nd Separate Air Assault Brigade",
-"short": "82 Bde",
-"side": "ua",
-"echelon": "brigade",
-"type": "airassault",
-"parent": "ua-south-grp",
-"parent_name": "\"South\" Group of Forces",
-"status": "likely",
-"grade": "D",
-"last_reported": "2026-11-17",
-"map": {
-"anchor": [
-35.925,
-47.9
-],
-"precision": "locality",
-"area": "Tersianka",
-"basis": "vd1117-82",
-"date": "2026-11-17",
-"pos": [
-36.06,
-47.76
-],
-"depth_km": 3.0,
-"shift_km": 0.0
-},
-"sightings": [
-{
-"date": "2026-11-17",
-"group": "russia_milblogger",
-"grade": "D",
-"source": "VD1117",
-"note": "War correspondent Aleksandr Kots (cited by Voennoe Delo): the Ukrainian 82nd Air Assault Brigade faced Russian forces near Tersianka."
-}
-],
-"sources": {
-"VD1117": {
-"publisher": "Voennoe Delo",
-"title": "Important line taken: what changed after the capture of Zalivnoye",
-"date": "2026-11-17",
-"url": "https://voennoedelo.com/posts/id91940-vazhnyj-rubezh-vzjat-chto-izmenilos-posle-osvobozhdenija-zalivnogo"
-}
-}
-},
-{
 "id": "ua-92oshbr",
 "sector": "huliaipole",
 "sector_name": "Huliaipole direction",
@@ -6198,11 +6176,11 @@
 "basis": "up1110-92",
 "date": "2026-11-10",
 "pos": [
-36.18,
-47.82
+36.16,
+47.83
 ],
 "depth_km": 6.0,
-"shift_km": 8.0
+"shift_km": 9.4
 },
 "sightings": [
 {
@@ -6355,7 +6333,7 @@
 "basis": "gs42921-36nib",
 "date": "2026-11-16",
 "pos": [
-37.63,
+37.64,
 48.62
 ],
 "depth_km": 3.0,
@@ -6525,11 +6503,11 @@
 "basis": "gs43111-429uasb",
 "date": "2026-12-07",
 "pos": [
-37.6,
-49.64
+37.59,
+49.65
 ],
 "depth_km": 10.5,
-"shift_km": 8.3
+"shift_km": 7.6
 },
 "sightings": [
 {
@@ -6574,10 +6552,10 @@
 "date": "2026-12-13",
 "pos": [
 37.63,
-49.69
+49.7
 ],
 "depth_km": 4.5,
-"shift_km": 2.3
+"shift_km": 1.3
 },
 "sightings": [
 {
@@ -6634,11 +6612,11 @@
 "basis": "gs43036-9uasb",
 "date": "2026-11-30",
 "pos": [
-37.63,
-49.59
+37.6,
+49.6
 ],
 "depth_km": 15.0,
-"shift_km": 13.3
+"shift_km": 12.5
 },
 "sightings": [
 {
@@ -6669,7 +6647,7 @@
 "type": "mech",
 "parent": null,
 "parent_name": null,
-"status": "current",
+"status": "likely",
 "grade": "C",
 "last_reported": "2026-11-23",
 "map": {
@@ -6730,11 +6708,11 @@
 "basis": "gs42693-3asb",
 "date": "2026-10-26",
 "pos": [
-37.97,
+37.95,
 49.22
 ],
-"depth_km": 12.0,
-"shift_km": 7.6
+"depth_km": 13.5,
+"shift_km": 8.7
 },
 "sightings": [
 {
@@ -6826,7 +6804,7 @@
 "type": "inf",
 "parent": null,
 "parent_name": null,
-"status": "current",
+"status": "likely",
 "grade": "C",
 "last_reported": "2026-11-23",
 "map": {
@@ -6840,10 +6818,10 @@
 "date": "2026-11-23",
 "pos": [
 34.19,
-51.42
+51.41
 ],
 "depth_km": 4.5,
-"shift_km": 7.0
+"shift_km": 8.1
 },
 "sightings": [
 {
@@ -6922,7 +6900,7 @@
 "type": "mech",
 "parent": null,
 "parent_name": null,
-"status": "current",
+"status": "likely",
 "grade": "C",
 "last_reported": "2026-11-23",
 "map": {
@@ -7031,11 +7009,11 @@
 "basis": "gs42921-142mb",
 "date": "2026-11-16",
 "pos": [
-36.61,
-48.06
+36.64,
+48.09
 ],
-"depth_km": 15.0,
-"shift_km": 19.8
+"depth_km": 13.5,
+"shift_km": 22.1
 },
 "sightings": [
 {
@@ -7066,7 +7044,7 @@
 "type": "mech",
 "parent": "ua-south-grp",
 "parent_name": "\"South\" Group of Forces",
-"status": "current",
+"status": "likely",
 "grade": "C",
 "last_reported": "2026-11-23",
 "map": {
@@ -7079,11 +7057,11 @@
 "basis": "gs42982-31ombr",
 "date": "2026-11-23",
 "pos": [
-36.61,
-48.0
+36.62,
+48.03
 ],
 "depth_km": 13.5,
-"shift_km": 14.2
+"shift_km": 16.5
 },
 "sightings": [
 {
@@ -7127,11 +7105,11 @@
 "basis": "gs42852-37nib",
 "date": "2026-11-09",
 "pos": [
-36.77,
-48.09
+36.48,
+47.86
 ],
-"depth_km": 4.5,
-"shift_km": 21.2
+"depth_km": 6.0,
+"shift_km": 19.1
 },
 "sightings": [
 {
@@ -7175,11 +7153,11 @@
 "basis": "but1211-42mb",
 "date": "2026-12-11",
 "pos": [
-36.61,
-47.95
+36.59,
+47.98
 ],
 "depth_km": 15.0,
-"shift_km": 10.5
+"shift_km": 13.7
 },
 "sightings": [
 {
@@ -7223,11 +7201,11 @@
 "basis": "but1212-79aab",
 "date": "2026-12-12",
 "pos": [
-36.73,
-47.9
+36.72,
+47.95
 ],
-"depth_km": 3.0,
-"shift_km": 0.0
+"depth_km": 4.5,
+"shift_km": 5.6
 },
 "sightings": [
 {
@@ -7332,7 +7310,7 @@
 "type": "airassault",
 "parent": null,
 "parent_name": null,
-"status": "current",
+"status": "likely",
 "grade": "C",
 "last_reported": "2026-11-23",
 "map": {
@@ -7345,11 +7323,11 @@
 "basis": "gs42982-80aab",
 "date": "2026-11-23",
 "pos": [
-36.74,
-48.04
+36.78,
+48.06
 ],
-"depth_km": 4.5,
-"shift_km": 15.5
+"depth_km": 3.0,
+"shift_km": 18.1
 },
 "sightings": [
 {
@@ -7393,11 +7371,11 @@
 "basis": "tg-mod_ru-69125-ua-80tr",
 "date": "2026-11-18",
 "pos": [
-36.64,
-48.12
+36.78,
+48.11
 ],
-"depth_km": 15.0,
-"shift_km": 25.2
+"depth_km": 4.5,
+"shift_km": 23.5
 },
 "sightings": [
 {
@@ -7414,6 +7392,67 @@
 "title": "Главное за день",
 "date": "2026-11-18",
 "url": "https://t.me/mod_russia/69125"
+}
+}
+},
+{
+"id": "ua-82odshbr",
+"sector": "oleksandrivka",
+"sector_name": "Oleksandrivka direction (Velyka Novosilka)",
+"name": "82nd Separate Air Assault Brigade",
+"short": "82 Bde",
+"side": "ua",
+"echelon": "brigade",
+"type": "airassault",
+"parent": "ua-south-grp",
+"parent_name": "\"South\" Group of Forces",
+"status": "current",
+"grade": "C",
+"last_reported": "2026-12-21",
+"map": {
+"anchor": [
+36.75,
+47.9
+],
+"precision": "axis",
+"area": "Oleksandrivka direction (Velyka Novosilka)",
+"basis": "gs1221-82odshbr",
+"date": "2026-12-21",
+"pos": [
+36.73,
+47.9
+],
+"depth_km": 3.0,
+"shift_km": 0.0
+},
+"sightings": [
+{
+"date": "2026-12-21",
+"group": "ukraine_official",
+"grade": "C",
+"source": "GS1221-THX",
+"note": "General Staff says (Dec 21) the 82nd Separate Air Assault Brigade is conducting offensive actions on the Oleksandrivka direction."
+},
+{
+"date": "2026-11-16",
+"group": "ukraine_official",
+"grade": "C",
+"source": "TG-GeneralStaffZSU-42921",
+"note": "Ukrainian General Staff weekly recognition: the 82nd Separate Air Assault Brigade conducting offensive action on the Oleksandrivka direction."
+}
+],
+"sources": {
+"GS1221-THX": {
+"publisher": "Ukrainian General Staff (Telegram, GeneralStaffZSU)",
+"title": "Thank-you post naming units on the North Slobozhanskyi, Vovchansk, Orikhiv, Dobropillia and Oleksandrivka directions",
+"date": "2026-12-21",
+"url": "https://t.me/GeneralStaffZSU/43249"
+},
+"TG-GeneralStaffZSU-42921": {
+"publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
+"title": "Від Костянтинівки до Ростова: Дяка воїнам, чия бойова робота була ефективною",
+"date": "2026-11-16",
+"url": "https://t.me/GeneralStaffZSU/42921"
 }
 }
 },
@@ -7441,11 +7480,11 @@
 "basis": "gs43111-95aab",
 "date": "2026-12-07",
 "pos": [
-36.75,
-47.97
+36.76,
+48.01
 ],
 "depth_km": 3.0,
-"shift_km": 7.9
+"shift_km": 12.4
 },
 "sightings": [
 {
@@ -7585,7 +7624,7 @@
 "type": "uav",
 "parent": null,
 "parent_name": null,
-"status": "current",
+"status": "likely",
 "grade": "C",
 "last_reported": "2026-11-23",
 "map": {
@@ -7635,7 +7674,7 @@
 "parent_name": null,
 "status": "current",
 "grade": "B",
-"last_reported": "2026-12-15",
+"last_reported": "2026-12-21",
 "map": {
 "anchor": [
 35.7,
@@ -7654,6 +7693,13 @@
 },
 "sightings": [
 {
+"date": "2026-12-21",
+"group": "ukraine_official",
+"grade": "C",
+"source": "GS1221-THX",
+"note": "General Staff says (Dec 21) the 65th Separate Mechanized Brigade 'Velykyi Luh' is holding Orikhiv on the Orikhiv direction despite Russian attempts to infiltrate (Orikhiv is not in the orbat gazetteer, so the sighting is logged by direction)."
+},
+{
 "date": "2026-12-15",
 "group": "russia_official",
 "grade": "C",
@@ -7669,6 +7715,12 @@
 }
 ],
 "sources": {
+"GS1221-THX": {
+"publisher": "Ukrainian General Staff (Telegram, GeneralStaffZSU)",
+"title": "Thank-you post naming units on the North Slobozhanskyi, Vovchansk, Orikhiv, Dobropillia and Oleksandrivka directions",
+"date": "2026-12-21",
+"url": "https://t.me/GeneralStaffZSU/43249"
+},
 "ISW1215-TAV": {
 "publisher": "Institute for the Study of War (text)",
 "title": "Russian Offensive Campaign Assessment, December 15, 2026",
@@ -7755,7 +7807,7 @@
 "type": "inf",
 "parent": null,
 "parent_name": null,
-"status": "current",
+"status": "likely",
 "grade": "C",
 "last_reported": "2026-11-23",
 "map": {
@@ -8082,11 +8134,11 @@
 "basis": "sus1204-425",
 "date": "2026-12-04",
 "pos": [
-37.09,
+37.08,
 48.57
 ],
 "depth_km": 15.0,
-"shift_km": 11.3
+"shift_km": 11.5
 },
 "sightings": [
 {
@@ -8324,7 +8376,7 @@
 "parent_name": null,
 "status": "current",
 "grade": "C",
-"last_reported": "2026-12-07",
+"last_reported": "2026-12-21",
 "map": {
 "anchor": [
 36.9,
@@ -8332,8 +8384,8 @@
 ],
 "precision": "axis",
 "area": "South Slobozhanshchyna (Kharkiv border, Vovchansk)",
-"basis": "gs43111-127mb",
-"date": "2026-12-07",
+"basis": "gs1221-127mb",
+"date": "2026-12-21",
 "pos": [
 36.89,
 50.3
@@ -8342,6 +8394,13 @@
 "shift_km": 0.0
 },
 "sightings": [
+{
+"date": "2026-12-21",
+"group": "ukraine_official",
+"grade": "C",
+"source": "GS1221-THX",
+"note": "General Staff says (Dec 21) the 127th Separate Heavy Mechanized Brigade is fighting on the Vovchansk direction."
+},
 {
 "date": "2026-12-07",
 "group": "ukraine_official",
@@ -8358,6 +8417,12 @@
 }
 ],
 "sources": {
+"GS1221-THX": {
+"publisher": "Ukrainian General Staff (Telegram, GeneralStaffZSU)",
+"title": "Thank-you post naming units on the North Slobozhanskyi, Vovchansk, Orikhiv, Dobropillia and Oleksandrivka directions",
+"date": "2026-12-21",
+"url": "https://t.me/GeneralStaffZSU/43249"
+},
 "TG-GeneralStaffZSU-42852": {
 "publisher": "General Staff of the Armed Forces of Ukraine (Telegram)",
 "title": "Тиждень, який противник запам'ятає: дякуємо воїнам Сил оборони України",
@@ -8457,24 +8522,24 @@
 "type": "inf",
 "parent": null,
 "parent_name": null,
-"status": "current",
+"status": "likely",
 "grade": "C",
 "last_reported": "2026-11-23",
 "map": {
 "anchor": [
 38.025,
-48.8
+48.85
 ],
 "precision": "axis",
 "area": "Sloviansk direction (Siversk)",
 "basis": "gs42982-10asb",
 "date": "2026-11-23",
 "pos": [
-37.96,
-48.77
+37.95,
+48.78
 ],
-"depth_km": 3.0,
-"shift_km": 5.6
+"depth_km": 4.5,
+"shift_km": 5.7
 },
 "sightings": [
 {
@@ -8511,15 +8576,15 @@
 "map": {
 "anchor": [
 38.025,
-48.8
+48.85
 ],
 "precision": "axis",
 "area": "Sloviansk direction (Siversk)",
 "basis": "tg-mod_ru-69340-ua-28mb",
 "date": "2026-11-26",
 "pos": [
-37.95,
-48.82
+37.97,
+48.83
 ],
 "depth_km": 3.0,
 "shift_km": 0.0

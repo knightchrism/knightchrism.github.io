@@ -1,8 +1,8 @@
 {
  "id": "pokrovsk",
  "name": "Pokrovsk direction (incl. Dobropillia)",
- "as_of": "2026-12-23",
- "newest_allowed": "2026-12-20",
+ "as_of": "2026-12-24",
+ "newest_allowed": "2026-12-21",
  "newest_shown": "2026-12-19",
  "ua_direction": "ua-pokrovsk",
  "sector_ids": [
@@ -288,11 +288,11 @@
     "basis": "isw1208-1437",
     "date": "2026-12-08",
     "pos": [
-     37.29,
+     37.31,
      48.3
     ],
-    "depth_km": 23.5,
-    "shift_km": 20.9
+    "depth_km": 25.0,
+    "shift_km": 22.2
    },
    "last_reported": "2026-12-08",
    "status": "current",
@@ -443,11 +443,11 @@
     "basis": "mz22-ru-177nir",
     "date": "2026-11-22",
     "pos": [
-     37.21,
+     37.22,
      48.14
     ],
     "depth_km": 34.0,
-    "shift_km": 30.4
+    "shift_km": 30.6
    },
    "last_reported": "2026-11-22",
    "status": "likely",
@@ -587,11 +587,11 @@
     "basis": "mz22-ru-239tr",
     "date": "2026-11-22",
     "pos": [
-     37.42,
-     48.31
+     37.28,
+     48.2
     ],
-    "depth_km": 32.5,
-    "shift_km": 29.6
+    "depth_km": 26.5,
+    "shift_km": 25.7
    },
    "last_reported": "2026-11-22",
    "status": "likely",
@@ -635,11 +635,11 @@
     "basis": "mz22-ru-268spar",
     "date": "2026-11-22",
     "pos": [
-     37.26,
-     48.2
+     37.43,
+     48.16
     ],
-    "depth_km": 25.0,
-    "shift_km": 24.6
+    "depth_km": 38.5,
+    "shift_km": 37.1
    },
    "last_reported": "2026-11-22",
    "status": "likely",
@@ -906,11 +906,11 @@
     "basis": "mod1217-3sof",
     "date": "2026-12-17",
     "pos": [
-     37.15,
+     37.17,
      48.3
     ],
-    "depth_km": 13.5,
-    "shift_km": 11.1
+    "depth_km": 15.0,
+    "shift_km": 12.4
    },
    "last_reported": "2026-12-17",
    "status": "current",
@@ -987,11 +987,11 @@
     "basis": "mz22-ru-433mrr",
     "date": "2026-11-22",
     "pos": [
-     37.43,
-     48.16
+     37.35,
+     48.11
     ],
-    "depth_km": 38.5,
-    "shift_km": 37.1
+    "depth_km": 35.5,
+    "shift_km": 36.5
    },
    "last_reported": "2026-11-22",
    "status": "likely",
@@ -1044,11 +1044,11 @@
     "basis": "mz22-ru-506mrr",
     "date": "2026-11-22",
     "pos": [
-     37.34,
-     48.11
+     37.22,
+     48.09
     ],
-    "depth_km": 34.0,
-    "shift_km": 36.0
+    "depth_km": 26.5,
+    "shift_km": 33.0
    },
    "last_reported": "2026-11-22",
    "status": "likely",
@@ -1284,11 +1284,11 @@
     "basis": "isw1110-5cmdt",
     "date": "2026-11-10",
     "pos": [
-     37.19,
-     48.08
+     37.45,
+     48.31
     ],
-    "depth_km": 25.0,
-    "shift_km": 38.7
+    "depth_km": 34.0,
+    "shift_km": 24.1
    },
    "last_reported": "2026-11-10",
    "status": "likely",
@@ -1468,11 +1468,11 @@
     "basis": "tg-mod_ru-68753-ru-6tr",
     "date": "2026-11-04",
     "pos": [
-     37.34,
+     37.35,
      48.01
     ],
     "depth_km": 38.5,
-    "shift_km": 45.1
+    "shift_km": 45.5
    },
    "last_reported": "2026-11-04",
    "status": "likely",
@@ -1789,7 +1789,7 @@
     "shift_km": 10.2
    },
    "last_reported": "2026-11-23",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "ukraine_official"
@@ -2095,11 +2095,11 @@
     "basis": "sus1204-425",
     "date": "2026-12-04",
     "pos": [
-     37.09,
+     37.08,
      48.57
     ],
     "depth_km": 15.0,
-    "shift_km": 11.3
+    "shift_km": 11.5
    },
    "last_reported": "2026-12-04",
    "status": "current",
@@ -2302,7 +2302,7 @@
   }
  },
  "held": {
-  "ru": 1
+  "ru": 2
  },
  "gaps": [
   "Ukrainian brigades of the 1st NGU Corps beyond the 12th (e.g. National Guard units the 1st OShP commander says held the defence) are not named in the sources opened.",

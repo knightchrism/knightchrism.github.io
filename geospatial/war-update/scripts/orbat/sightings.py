@@ -908,3 +908,14 @@ SOURCES.update({
 S.append(("uki1223-118mb", "ua-118mb", "Mala Tokmachka", None, None, "2026-12-23", "ukraine_official", "UKI1223-118", "C", None, "Operational Command South says (Dec 23, via Ukrinform) a Russian armoured column attacked Mala Tokmachka in the area of responsibility of Ukraine's 118th Separate Mechanized Brigade and was repelled."))
 S.append(("dm1223-33mrr", "ru-33mrr", None, None, "kramatorsk", "2026-12-23", "russia_milblogger", "DM1223-33", "D", None, "Russian milblogger Two Majors posts video it credits to UAV operators of the 33rd Motorised Rifle Regiment on the Druzhkivka direction; logged under the Kramatorsk direction."))
 SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
+
+# --- evening routine 2026-12-24 ---
+SOURCES.update({
+  "MOD1224-5SMRB": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="Field hospital of the 5th Guards Motorised Rifle Brigade (Tsentr Group)", date="2026-12-24", url="https://t.me/mod_russia_en/31363", claimant="Russian MoD (claim)"),
+  "MOD1224-80TR": dict(publisher="Russian MoD (Telegram, mod_russia_en)", title="80th Guards Tank Regiment (Tsentr Group) training on Dnipropetrovsk direction", date="2026-12-24", url="https://t.me/mod_russia_en/31367", claimant="Russian MoD (claim)"),
+  "UKI1224-426": dict(publisher="Ukrinform", title="Ukrainian marines destroy Tobol EW station in Crimea and deploy NRK kamikaze units on Dnipro left bank", date="2026-12-24", url="https://www.ukrinform.net/rubric-ato/4198699-ukrainian-marines-destroy-tobol-electronic-warfare-station-in-crimea-and-deploy-nrk-kamikaze-units-on-dnipro-left-bank.html", claimant="426th Separate Unmanned Systems Regiment, 30th Marine Corps (claim)"),
+})
+S.append(("mod1224-5smrb", "ru-5smrb", None, None, "pokrovsk", "2026-12-24", "russia_official", "MOD1224-5SMRB", "C", "ru-51caa", "Russian MoD claim (video post): field hospital medics of the 5th Guards Motorised Rifle Brigade (Tsentr Group of Forces) treating wounded near the front line."))
+S.append(("mod1224-80tr", "ru-80tr", None, None, "oleksandrivka", "2026-12-24", "russia_official", "MOD1224-80TR", "C", None, "Russian MoD claim (video post): servicemen of the 80th Guards Tank Regiment (Tsentr Group of Forces) conducting assault training on the Dnipropetrovsk (Oleksandrivka) direction."))
+S.append(("uki1224-426uasr", "ua-426uasr", None, None, "prydniprovske", "2026-12-24", "ukraine_official", "UKI1224-426", "C", None, "Ukrinform interview (Dec 24): commander Oleksii Bulakhov of the 426th Separate Unmanned Systems Regiment (30th Marine Corps) says his unit airdropped a kamikaze UGV onto the Russian-occupied left bank of the Dnipro and destroyed a Russian R-378A 'Tobol' EW station in Crimea."))
+SIGHTINGS = [dict(zip(KEYS, r)) for r in S]

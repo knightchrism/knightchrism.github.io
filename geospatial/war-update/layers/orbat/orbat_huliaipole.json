@@ -1,8 +1,8 @@
 {
  "id": "huliaipole",
  "name": "Huliaipole direction",
- "as_of": "2026-12-23",
- "newest_allowed": "2026-12-20",
+ "as_of": "2026-12-24",
+ "newest_allowed": "2026-12-21",
  "newest_shown": "2026-12-18",
  "ua_direction": "ua-huliaipole",
  "sector_ids": [
@@ -53,11 +53,11 @@
     "basis": "mz30-ru-104aar",
     "date": "2026-11-29",
     "pos": [
-     36.69,
-     47.65
+     36.12,
+     47.58
     ],
-    "depth_km": 15.0,
-    "shift_km": 38.0
+    "depth_km": 4.5,
+    "shift_km": 18.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -105,7 +105,7 @@
      47.7
     ],
     "depth_km": 3.0,
-    "shift_km": 26.2
+    "shift_km": 26.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -149,11 +149,11 @@
     "basis": "mz30-ru-120nid",
     "date": "2026-11-29",
     "pos": [
-     36.05,
-     47.62
+     36.03,
+     47.65
     ],
     "depth_km": 18.5,
-    "shift_km": 4.5
+    "shift_km": 4.3
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -222,11 +222,11 @@
     "basis": "mz30-ru-143mrr",
     "date": "2026-11-29",
     "pos": [
-     36.05,
-     47.54
+     36.1,
+     47.52
     ],
-    "depth_km": 3.0,
-    "shift_km": 22.5
+    "depth_km": 6.0,
+    "shift_km": 25.2
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -270,11 +270,11 @@
     "basis": "mz30-ru-14sof",
     "date": "2026-11-29",
     "pos": [
-     36.15,
-     47.69
+     36.13,
+     47.7
     ],
-    "depth_km": 7.5,
-    "shift_km": 4.5
+    "depth_km": 9.0,
+    "shift_km": 6.3
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -322,7 +322,7 @@
      47.64
     ],
     "depth_km": 15.0,
-    "shift_km": 9.1
+    "shift_km": 11.3
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -366,11 +366,11 @@
     "basis": "mz30-ru-218tr",
     "date": "2026-11-29",
     "pos": [
-     36.08,
-     47.49
+     36.06,
+     47.47
     ],
-    "depth_km": 9.0,
-    "shift_km": 26.7
+    "depth_km": 10.5,
+    "shift_km": 31.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -414,11 +414,11 @@
     "basis": "mz30-ru-234aar",
     "date": "2026-11-29",
     "pos": [
-     36.11,
-     47.44
+     36.67,
+     47.72
     ],
-    "depth_km": 15.0,
-    "shift_km": 31.5
+    "depth_km": 12.0,
+    "shift_km": 35.8
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -500,11 +500,11 @@
     "basis": "mz30-ru-305ab",
     "date": "2026-11-29",
     "pos": [
-     36.19,
+     36.25,
      47.59
     ],
-    "depth_km": 13.5,
-    "shift_km": 14.4
+    "depth_km": 10.5,
+    "shift_km": 17.2
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -548,11 +548,11 @@
     "basis": "mz30-ru-338rab",
     "date": "2026-11-29",
     "pos": [
-     36.27,
+     36.33,
      47.54
     ],
-    "depth_km": 15.0,
-    "shift_km": 20.8
+    "depth_km": 13.5,
+    "shift_km": 24.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -629,8 +629,8 @@
     "basis": "mod1214-36smrb",
     "date": "2026-12-14",
     "pos": [
-     36.16,
-     47.74
+     36.18,
+     47.75
     ],
     "depth_km": 3.0,
     "shift_km": 0.0
@@ -709,11 +709,11 @@
     "basis": "mz30-ru-394mrr",
     "date": "2026-11-29",
     "pos": [
-     36.68,
-     47.7
+     35.97,
+     47.52
     ],
-    "depth_km": 13.5,
-    "shift_km": 36.6
+    "depth_km": 3.0,
+    "shift_km": 29.3
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -757,11 +757,11 @@
     "basis": "mz30-ru-40nib",
     "date": "2026-11-29",
     "pos": [
-     36.37,
-     47.63
+     36.38,
+     47.62
     ],
-    "depth_km": 3.0,
-    "shift_km": 16.7
+    "depth_km": 4.5,
+    "shift_km": 19.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -837,11 +837,11 @@
     "basis": "mz30-ru-57smrb",
     "date": "2026-11-29",
     "pos": [
-     36.42,
-     47.58
+     36.47,
+     47.57
     ],
-    "depth_km": 7.5,
-    "shift_km": 23.1
+    "depth_km": 9.0,
+    "shift_km": 28.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -909,11 +909,11 @@
     "basis": "mz30-ru-60smrb",
     "date": "2026-11-29",
     "pos": [
-     36.4,
-     47.53
+     36.48,
+     47.51
     ],
-    "depth_km": 13.5,
-    "shift_km": 26.2
+    "depth_km": 15.0,
+    "shift_km": 33.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -957,11 +957,11 @@
     "basis": "mz30-ru-64smrb",
     "date": "2026-11-29",
     "pos": [
-     36.55,
-     47.57
+     36.54,
+     47.64
     ],
-    "depth_km": 10.5,
-    "shift_km": 31.5
+    "depth_km": 4.5,
+    "shift_km": 28.3
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1005,11 +1005,11 @@
     "basis": "mz30-ru-69scb",
     "date": "2026-11-29",
     "pos": [
-     36.56,
+     36.68,
      47.65
     ],
-    "depth_km": 6.0,
-    "shift_km": 28.6
+    "depth_km": 15.0,
+    "shift_km": 37.8
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1075,11 +1075,11 @@
     "basis": "mz30-ru-872spar",
     "date": "2026-11-29",
     "pos": [
-     36.56,
-     47.75
+     36.02,
+     47.42
     ],
-    "depth_km": 3.0,
-    "shift_km": 27.8
+    "depth_km": 15.0,
+    "shift_km": 37.6
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1170,11 +1170,11 @@
     "basis": "mod1218-vostok",
     "date": "2026-12-18",
     "pos": [
-     35.89,
-     47.5
+     36.28,
+     47.46
     ],
     "depth_km": 36.0,
-    "shift_km": 0.0
+    "shift_km": 33.2
    },
    "last_reported": "2026-12-18",
    "status": "current",
@@ -1266,11 +1266,11 @@
     "basis": "nv0923-108",
     "date": "2026-09-23",
     "pos": [
-     36.39,
+     36.4,
      47.74
     ],
     "depth_km": 9.0,
-    "shift_km": 6.3
+    "shift_km": 6.7
    },
    "last_reported": "2026-09-23",
    "status": "historical",
@@ -1314,8 +1314,8 @@
     "basis": "tv24-154",
     "date": "2026-12-08",
     "pos": [
-     36.26,
-     47.77
+     36.27,
+     47.78
     ],
     "depth_km": 4.5,
     "shift_km": 1.9
@@ -1380,11 +1380,11 @@
     "basis": "up1110-225",
     "date": "2026-11-10",
     "pos": [
-     36.19,
-     47.88
+     36.1,
+     47.78
     ],
-    "depth_km": 12.0,
-    "shift_km": 13.8
+    "depth_km": 3.0,
+    "shift_km": 11.2
    },
    "last_reported": "2026-11-10",
    "status": "likely",
@@ -1461,11 +1461,11 @@
     "basis": "nv0923-33",
     "date": "2026-09-23",
     "pos": [
-     36.46,
-     47.79
+     36.14,
+     47.88
     ],
-    "depth_km": 15.0,
-    "shift_km": 13.8
+    "depth_km": 12.0,
+    "shift_km": 26.2
    },
    "last_reported": "2026-09-23",
    "status": "historical",
@@ -1527,11 +1527,11 @@
     "basis": "tv24-5",
     "date": "2026-12-08",
     "pos": [
-     36.33,
-     47.82
+     36.36,
+     47.83
     ],
-    "depth_km": 12.0,
-    "shift_km": 9.4
+    "depth_km": 13.5,
+    "shift_km": 10.5
    },
    "last_reported": "2026-12-08",
    "status": "current",
@@ -1639,22 +1639,6 @@
    ],
    "children": [],
    "unlocated": [],
-   "map": {
-    "anchor": [
-     35.925,
-     47.9
-    ],
-    "precision": "locality",
-    "area": "Tersianka",
-    "basis": "vd1117-82",
-    "date": "2026-11-17",
-    "pos": [
-     36.06,
-     47.76
-    ],
-    "depth_km": 3.0,
-    "shift_km": 0.0
-   },
    "last_reported": "2026-11-17",
    "status": "likely",
    "grade": "D",
@@ -1706,11 +1690,11 @@
     "basis": "up1110-92",
     "date": "2026-11-10",
     "pos": [
-     36.18,
-     47.82
+     36.16,
+     47.83
     ],
     "depth_km": 6.0,
-    "shift_km": 8.0
+    "shift_km": 9.4
    },
    "last_reported": "2026-11-10",
    "status": "likely",
