@@ -118,3 +118,7 @@ figure figcaption{font-size:.8rem;color:#5b6678;line-height:1.45}
 .la-dm{display:flex;flex-direction:column;gap:6px;margin-top:4px;padding-top:8px;border-top:1px solid #e3e7ee}
 .la-dm-row{display:block;font-size:.8rem;line-height:1.45;color:#3d4a5c}
 .la-dm-row b{display:inline-block;margin-right:6px;padding:.05em .45em;background:#0b1f3a;color:#c9a227;border-radius:3px;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;vertical-align:1px}
+/* Headings re-leveled to h2 keep their former h3 appearance */
+h2.h-h3{font-size:1.125rem;line-height:1.3;font-weight:600;margin:0 0 var(--s1)}
+.card h2.h-h3,.work h2.h-h3,.svc h2.h-h3,.morehead.h-h3{font-family:var(--serif);font-weight:700;letter-spacing:-.005em}
+.featured .work h2.h-h3{font-size:1.25rem}.more-row .mini h2.h-h3{font-size:1rem}

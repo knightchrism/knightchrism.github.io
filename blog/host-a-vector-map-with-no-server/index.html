@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=20261209pm">
+<link rel="stylesheet" href="/styles.css?v=20261224a11y">
 <link rel="stylesheet" href="/assets/globe/vendor/maplibre-gl.css">
 <link rel="stylesheet" href="post.css">
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
@@ -56,7 +56,7 @@
 <li><a href="https://github.com/felt/tippecanoe">tippecanoe</a>. I built 2.82.0 from the Felt repository with the commands below.</li>
 <li>A static host. This site is GitHub Pages from the <code>main</code> branch.</li>
 </ul>
-<pre><code>sudo apt-get install -y gdal-bin build-essential libsqlite3-dev zlib1g-dev
+<pre tabindex="0"><code>sudo apt-get install -y gdal-bin build-essential libsqlite3-dev zlib1g-dev
 git clone --depth 1 https://github.com/felt/tippecanoe.git
 cd tippecanoe
 make -j
@@ -78,14 +78,14 @@ tippecanoe --version</code></pre>
 <ol>
 <li>
 <h2>Download the counties</h2>
-<pre><code>curl -fsSL -o cb_2023_us_county_20m.zip \
+<pre tabindex="0"><code>curl -fsSL -o cb_2023_us_county_20m.zip \
   "https://www2.census.gov/geo/tiger/GENZ2023/shp/cb_2023_us_county_20m.zip"
 unzip -o cb_2023_us_county_20m.zip</code></pre>
 <p>I ran those two commands and got the shapefile, the dbf, and the prj. The layer has 3,222 counties for the whole country.</p>
 </li>
 <li>
 <h2>Write a Florida GeoJSON</h2>
-<pre><code>ogr2ogr -f GeoJSON florida-counties.geojson cb_2023_us_county_20m.shp \
+<pre tabindex="0"><code>ogr2ogr -f GeoJSON florida-counties.geojson cb_2023_us_county_20m.shp \
   -t_srs EPSG:4326 \
   -where "STATEFP = '12'" \
   -select NAME,GEOID,NAMELSAD,ALAND</code></pre>
@@ -93,7 +93,7 @@ unzip -o cb_2023_us_county_20m.zip</code></pre>
 </li>
 <li>
 <h2>Build the PMTiles file</h2>
-<pre><code>tippecanoe -o florida-counties.pmtiles \
+<pre tabindex="0"><code>tippecanoe -o florida-counties.pmtiles \
   -Z0 -z6 \
   --drop-densest-as-needed \
   --extend-zooms-if-still-dropping \
@@ -107,17 +107,17 @@ unzip -o cb_2023_us_county_20m.zip</code></pre>
 <h2>Commit it to the static host</h2>
 <p>Put <code>florida-counties.pmtiles</code> next to the HTML page and commit it. On this site I push <code>main</code>, and GitHub Pages publishes that branch at geoknightgis.com. There is no upload step and no server config. The host just has to answer HTTP range requests. I checked this site with a ranged GET and got <code>206 Partial Content</code>.</p>
 <p>To look at the file before you push, serve the folder and open the page over HTTP. Opening the HTML as a local file will not work, because the browser will not do range reads from <code>file://</code>.</p>
-<pre><code>python3 -m http.server 8766</code></pre>
+<pre tabindex="0"><code>python3 -m http.server 8766</code></pre>
 </li>
 <li>
 <h2>Draw it with MapLibre</h2>
 <p>I vendored <a href="https://github.com/protomaps/PMTiles">pmtiles.js</a> 4.3.0 and used the MapLibre GL JS 5.24.0 build already in this repository. The protocol handler teaches MapLibre to read a <code>pmtiles://</code> URL as byte ranges.</p>
-<pre><code>&lt;link rel="stylesheet" href="/assets/globe/vendor/maplibre-gl.css"&gt;
+<pre tabindex="0"><code>&lt;link rel="stylesheet" href="/assets/globe/vendor/maplibre-gl.css"&gt;
 &lt;script src="vendor/pmtiles.js"&gt;&lt;/script&gt;
 &lt;script src="/assets/globe/vendor/maplibre-gl.js"&gt;&lt;/script&gt;
 &lt;div id="fl-map"&gt;&lt;/div&gt;
 &lt;script src="map.js"&gt;&lt;/script&gt;</code></pre>
-<pre><code>var protocol = new pmtiles.Protocol();
+<pre tabindex="0"><code>var protocol = new pmtiles.Protocol();
 maplibregl.addProtocol("pmtiles", protocol.tile);
 
 var archive = new URL("florida-counties.pmtiles", window.location.href).href;
@@ -190,6 +190,7 @@ var map = new maplibregl.Map({
 <a href="/privacy.html">Privacy</a>
 <a href="/security.html">Data security</a>
 <a href="/terms/">Terms</a>
+<a href="/accessibility.html">Accessibility</a>
 </nav>
 <p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
 <p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>

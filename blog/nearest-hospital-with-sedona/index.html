@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="/styles.css?v=20261224a11y">
 <link rel="stylesheet" href="post.css">
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 </head>
@@ -55,7 +55,7 @@
 <li><code>apache-sedona[spark]==1.9.1</code> and <code>pandas</code>. That pull installed PySpark 4.1.4.</li>
 <li>The Sedona jar that matches that Spark line: <code>org.apache.sedona:sedona-spark-shaded-4.1_2.13:1.9.1</code>. Without it, Sedona 1.9.1 on Spark 4.1 failed before the first query, looking for <code>org.apache.sedona.core.serde.SedonaKryoRegistrator</code>.</li>
 </ul>
-<pre><code>python3 -m venv .venv
+<pre tabindex="0"><code>python3 -m venv .venv
 source .venv/bin/activate
 pip install 'apache-sedona[spark]==1.9.1' pandas</code></pre>
 
@@ -93,7 +93,7 @@ pip install 'apache-sedona[spark]==1.9.1' pandas</code></pre>
 <ol>
 <li>
 <h2>Start Sedona on one machine</h2>
-<pre><code>from sedona.spark import SedonaContext
+<pre tabindex="0"><code>from sedona.spark import SedonaContext
 
 spark = SedonaContext.create(
     SedonaContext.builder()
@@ -110,7 +110,7 @@ spark = SedonaContext.create(
 <li>
 <h2>Load the tracts and the hospitals</h2>
 <p>I read the tract shapefile with GDAL into GeoJSON, <code>ogr2ogr -t_srs EPSG:4326 -where "substr(GEOID,1,5)='12031'"</code>, and I pulled the 14 Duval hospitals from the feature service as GeoJSON. Shapely turned each tract geometry into WKT. Spark held the rows. Sedona turned the WKT and the hospital longitude and latitude into points.</p>
-<pre><code>spark.sql("""
+<pre tabindex="0"><code>spark.sql("""
 CREATE OR REPLACE TEMP VIEW hospitals AS
 SELECT name, type, beds,
        ST_SetSRID(ST_Point(lon, lat), 4326) AS geom
@@ -122,7 +122,7 @@ WHERE status = 'OPEN'
 </li>
 <li>
 <h2>Take the nearest hospital for each tract</h2>
-<pre><code>SELECT geoid, tract, hospital, meters
+<pre tabindex="0"><code>SELECT geoid, tract, hospital, meters
 FROM (
   SELECT
     t.geoid,
@@ -191,6 +191,7 @@ WHERE rk = 1</code></pre>
 <a href="/privacy.html">Privacy</a>
 <a href="/security.html">Data security</a>
 <a href="/terms/">Terms</a>
+<a href="/accessibility.html">Accessibility</a>
 </nav>
 <p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
 <p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
