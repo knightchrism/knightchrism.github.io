@@ -147,6 +147,13 @@ maplibregl.addProtocol('daynight', async (params) => {
   return { data: await blob.arrayBuffer() };
 });
 
+// Phones / touch devices: the hero globe ignores touch so swipes that start on it scroll the page.
+// Coarse primary pointer (phones, tablets), or a touch screen on a narrow viewport. Desktop mice: fine pointer, unchanged.
+const lockTouch = matchMedia('(pointer: coarse)').matches
+  || ((('ontouchstart' in window) || navigator.maxTouchPoints > 0) && matchMedia('(max-width: 900px)').matches);
+window.__globeTouchLocked = lockTouch;
+if (lockTouch) document.getElementById('hero').classList.add('touch-lock');
+
 const map = window.__map = new maplibregl.Map({
   container: 'globe', attributionControl: false, keyboard: false, // decorative hero globe (aria-hidden): keep it out of the Tab order pixelRatio: DPR,
   scrollZoom: false, dragRotate: false, pitchWithRotate: false, maxZoom: 11,
@@ -274,7 +281,17 @@ function resumeLater(ms = 5000) { clearTimeout(idleTimer); idleTimer = setTimeou
 const heroEl = document.getElementById('hero');
 heroEl.addEventListener('pointermove', e => { if (e.pointerType === 'mouse') { pause(); resumeLater(4000); } }, { passive: true });
 heroEl.addEventListener('pointerleave', () => resumeLater(1500));
-heroEl.addEventListener('touchstart', () => { pause(); resumeLater(4000); }, { passive: true });
+heroEl.addEventListener('touchstart', () => { if (lockTouch) return; pause(); resumeLater(4000); }, { passive: true });
+if (lockTouch) {
+  // Touch never moves the globe: no drag, pinch-zoom, double-tap zoom or tap popups. Mouse handlers are left as they are,
+  // and the slow auto-drift keeps running because touch no longer pauses it.
+  map.dragPan.disable();
+  map.touchZoomRotate.disable();
+  map.touchPitch.disable();
+  map.doubleClickZoom.disable();
+  const swallowTap = e => { if (e.originalEvent && e.originalEvent.pointerType === 'touch') e.preventDefault(); };
+  map.on('click', swallowTap);
+}
 ['mousedown', 'touchstart', 'wheel', 'dragstart'].forEach(e => map.on(e, pause));
 ['mouseup', 'touchend', 'dragend'].forEach(e => map.on(e, resumeLater));
 
