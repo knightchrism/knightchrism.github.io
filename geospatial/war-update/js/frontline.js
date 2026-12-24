@@ -100,9 +100,14 @@
       const rGray = WL.addLayer(viewer, [gray], { maxLevel: 16, tileSize: 256 });
       const rLine = WL.addLayer(viewer, [faint, dashed, solid], { maxLevel: 16, tileSize: 256 });
       st.grayLayer = rGray.layer; st.grayProv = rGray.provider;
-      st.detailedLayer = null; st.detailedProv = null;
-      st.approachesLayer = null; st.approachesProv = null;
       st.layer = rLine.layer; st.prov = rLine.provider;
+      // Mount the two optional gray-zone layers once, hidden, at startup (below the front line).
+      // Adding an ImageryLayer mid-session (on toggle) re-indexes every loaded globe tile while it renders;
+      // pre-mounting means a toggle only flips layer.show, which never inserts into the imagery collection.
+      const rDet = mountBelowLine(detailed), rApp = mountBelowLine(approaches);
+      rDet.layer.show = false; rApp.layer.show = false;
+      st.detailedLayer = rDet.layer; st.detailedProv = rDet.provider;
+      st.approachesLayer = rApp.layer; st.approachesProv = rApp.provider;
     }
     function addPoint(f) {
       const p = f.properties, c = f.geometry.coordinates;
@@ -159,7 +164,18 @@
     }
     scene.preRender.addEventListener(cull);
 
+    // Keep detailed + approaches directly under the front line (above the sector fills), as before.
+    // Uses raise/lower (reorder) only, never imageryLayers.add.
+    function placeBelowLine() {
+      const il = viewer.imageryLayers; if (!st.layer || !il.contains(st.layer)) return;
+      const put = (L, gap) => { if (!L || !il.contains(L)) return; let g = 40;
+        while (g-- > 0 && il.indexOf(L) < il.indexOf(st.layer) - gap) il.raise(L);
+        while (g-- > 0 && il.indexOf(L) > il.indexOf(st.layer) - gap) il.lower(L); };
+      put(st.approachesLayer, 1);
+      put(st.detailedLayer, (st.approachesLayer && il.contains(st.approachesLayer)) ? 2 : 1);
+    }
     function syncGzLayers() {
+      placeBelowLine();
       if (st.grayLayer) st.grayLayer.show = st.on && st.gzGeneric;
       if (st.sets.gray) st.sets.gray.visible = st.on && st.gzGeneric;
       if (st.detailedLayer) st.detailedLayer.show = st.on && st.gzDetailed;
@@ -189,7 +205,6 @@
       if (st.gzDetailed && st.sets.detailed) {
         st.sets.detailed.visible = true;
         st.sets.detailed.ensure().then(() => {
-          if (!st.detailedLayer) { const r = mountBelowLine(st.sets.detailed); st.detailedLayer = r.layer; st.detailedProv = r.provider; }
           syncGzLayers();
         }).catch((e) => console.warn('detailed gz failed', e));
       }
@@ -200,7 +215,6 @@
       if (st.gzApproaches && st.sets.approaches) {
         st.sets.approaches.visible = true;
         st.sets.approaches.ensure().then(() => {
-          if (!st.approachesLayer) { const r = mountBelowLine(st.sets.approaches); st.approachesLayer = r.layer; st.approachesProv = r.provider; }
           syncGzLayers();
         }).catch((e) => console.warn('approaches failed', e));
       }
