@@ -275,7 +275,7 @@ const fadeOut = (a, ph) => ['*', a, ['-', 1, ['%', ['+', ph, ['get', 'o']], 1]]]
 let paused = false, idleTimer = 0, swayT = 0, anchor = null, last = 0, lastPaint = 0;
 const FRAME = mobile ? 1000 / 24 : 1000 / 40;
 function pause() { paused = true; clearTimeout(idleTimer); }
-let focused = false;
+const focused = false; // always false; kept so resumeLater/refit behave as before
 function resumeLater(ms = 5000) { clearTimeout(idleTimer); idleTimer = setTimeout(() => { if (focused) return; anchor = map.getCenter().toArray(); swayT = 0; paused = false; }, ms); }
 // gentle auto-spin pauses while the pointer is over the globe (hover) or a finger is down, resumes ~4 s later
 const heroEl = document.getElementById('hero');
@@ -337,17 +337,6 @@ map.on('load', () => {
   });
   map.on('mouseenter', 'buoy-hit', () => { map.getCanvas().style.cursor = 'pointer'; });
   map.on('mouseleave', 'buoy-hit', () => { map.getCanvas().style.cursor = ''; });
-  // ---- Focus Florida: zoom to Jacksonville / NE Florida and back ----
-  const fb = document.getElementById('focusFL');
-  if (fb) fb.addEventListener('click', () => {
-    focused = !focused; fb.setAttribute('aria-pressed', focused); fb.textContent = focused ? 'Back to globe' : 'Focus Florida';
-    pause(); const dur = reduce ? 0 : 2600;
-    if (focused) { // keep Jacksonville clear of the hero text: shift right on landscape, down on portrait
-      const r = document.getElementById('globe').getBoundingClientRect(), land = r.width / r.height > 1.15;
-      const fz = mobile ? 6.7 : 7.4, ppd = 512 * 2 ** fz / 360;
-      map.flyTo({ center: land ? [-81.55 - r.width * 0.22 / ppd, 30.2] : [-81.55, 30.2 + r.height * 0.12 / ppd], zoom: fz, duration: dur, essential: true }); }
-    else { map.flyTo({ center: FL, zoom: Z, duration: dur, essential: true }); resumeLater(dur + 500); }
-  });
   let settled = false;
   const settle = () => {
     if (settled) return; settled = true;
