@@ -25,7 +25,7 @@
 <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
 <link rel="icon" href="/favicon.ico?v=3" sizes="any">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="/styles.css?v=20261210tg">
+<link rel="stylesheet" href="/styles.css?v=20261224a11y">
 <link rel="stylesheet" href="post.css">
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 </head>
@@ -58,7 +58,7 @@
 <li>A CPU is enough for one chip. A GPU is optional. In Colab, a T4 runtime works, and so does the CPU runtime. Skip the virtualenv there and run the same <code>pip</code> line.</li>
 <li>Disk space for the weight file. The first run downloads about 55 MB.</li>
 </ul>
-<pre><code>python3 -m venv .venv
+<pre tabindex="0"><code>python3 -m venv .venv
 source .venv/bin/activate
 pip install torchgeo planetary-computer pystac-client rasterio pillow</code></pre>
 <p>On 10 December 2026 that install gave me torch 2.15.0+cpu, torchvision 0.29.2+cpu, torchgeo 0.10.1, rasterio 1.5.2, planetary-computer 1.0.0, and pystac-client 0.9.1. <code>torch.cuda.is_available()</code> was false, and the script stayed on CPU.</p>
@@ -85,7 +85,7 @@ pip install torchgeo planetary-computer pystac-client rasterio pillow</code></pr
 <li>
 <h2>Find the NAIP scene</h2>
 <p>A signed Planetary Computer URL expires, so the script searches every run. The point intersects the tile, the date is 2025, and <code>gsd</code> under 0.5 meter keeps the 0.3 meter Florida flight.</p>
-<pre><code>catalog = Client.open("https://planetarycomputer.microsoft.com/api/stac/v1")
+<pre tabindex="0"><code>catalog = Client.open("https://planetarycomputer.microsoft.com/api/stac/v1")
 search = catalog.search(
     collections=["naip"],
     intersects={"type": "Point", "coordinates": [lon, lat]},
@@ -99,7 +99,7 @@ href = pc.sign(item).assets["image"].href</code></pre>
 <li>
 <h2>Cut a 512 meter window and resample to 1 meter</h2>
 <p>The weight record says the training resolution is 1.0 meter. The 2025 tile is 0.3 meter. I convert the longitude and latitude to the tile's CRS, read 512 meters on a side, and resample to 512 pixels with bilinear. The window snaps to the source grid, so the output pixel is 1.0002 m, and the ground window is 443034.3 E to 443546.4 E, 3356352.6 N to 3356864.7 N, in meters.</p>
-<pre><code>x, y = warp_transform("EPSG:4326", src.crs, [lon], [lat])
+<pre tabindex="0"><code>x, y = warp_transform("EPSG:4326", src.crs, [lon], [lat])
 x, y = x[0], y[0]
 half = SIZE_M / 2.0
 window = from_bounds(x - half, y - half, x + half, y + half, src.transform)
@@ -114,7 +114,7 @@ data = src.read(
 <li>
 <h2>Load the weights and run them</h2>
 <p><code>unet(weights=...)</code> downloads the checkpoint on the first call and builds the matching network. <code>weights.transforms</code> divides by 255. The script uses CUDA when it is there. On my machine the device was <code>cpu</code> and the forward pass took 0.3 seconds.</p>
-<pre><code>weights = Unet_Weights.NAIP_RGBN_RESNET18_CHESAPEAKERSC
+<pre tabindex="0"><code>weights = Unet_Weights.NAIP_RGBN_RESNET18_CHESAPEAKERSC
 device = "cuda" if torch.cuda.is_available() else "cpu"
 model = unet(weights=weights).to(device).eval()
 
@@ -128,7 +128,7 @@ pred = logits.argmax(dim=1).squeeze(0).cpu().numpy().astype("uint8")</code></pre
 <li>
 <h2>Write a GeoTIFF QGIS can open</h2>
 <p>The class raster keeps the CRS and the transform from the resampled window. Values are 0 or 1. I also write the four-band chip on that same grid, so the photo and the mask line up. The preview paints class 1 at 65% gold (<code>#c9a227</code>) over the natural-color bands. The picture is a view of the raster. The raster is the result.</p>
-<pre><code>profile = {
+<pre tabindex="0"><code>profile = {
     "driver": "GTiff",
     "dtype": "uint8",
     "count": 1,
@@ -199,6 +199,7 @@ with rasterio.open("arlington-roads.tif", "w", **profile) as dst:
 <a href="/privacy.html">Privacy</a>
 <a href="/security.html">Data security</a>
 <a href="/terms/">Terms</a>
+<a href="/accessibility.html">Accessibility</a>
 </nav>
 <p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
 <p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>

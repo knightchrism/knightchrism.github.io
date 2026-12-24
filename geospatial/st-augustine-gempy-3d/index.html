@@ -20,6 +20,8 @@
   </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
   <canvas id="view"></canvas>
 
   <header id="topbar" class="glass">
@@ -27,7 +29,7 @@
       <div class="logo">GK</div>
       <div>
         <div class="brand-name">GeoKnight GIS • GemPy 3D Subsurface</div>
-        <div class="title">St. Augustine 3D Subsurface Geological Model</div>
+        <h1 class="title">St. Augustine 3D Subsurface Geological Model</h1>
       </div>
     </div>
     <div class="top-right">
@@ -49,14 +51,14 @@
     <div class="section-title">Cross-Section Cutaway</div>
     <div class="control-row">
       <div class="control-header">
-        <span>East–West Slice (W → E)</span>
+        <label for="sl-cutx">East–West Slice (W → E)</label>
         <span class="control-val" id="val-cutx">14.0 km (100%)</span>
       </div>
       <input type="range" id="sl-cutx" min="15" max="100" step="1" value="100" />
     </div>
     <div class="control-row">
       <div class="control-header">
-        <span>North–South Slice (N → S)</span>
+        <label for="sl-cuty">North–South Slice (N → S)</label>
         <span class="control-val" id="val-cuty">14.0 km (100%)</span>
       </div>
       <input type="range" id="sl-cuty" min="15" max="100" step="1" value="100" />
@@ -65,21 +67,21 @@
     <div class="section-title">Vertical &amp; Layer Controls</div>
     <div class="control-row">
       <div class="control-header">
-        <span>Vertical Exaggeration</span>
+        <label for="sl-vexag">Vertical Exaggeration</label>
         <span class="control-val" id="val-vexag">12×</span>
       </div>
       <input type="range" id="sl-vexag" min="5" max="30" step="1" value="12" />
     </div>
     <div class="control-row">
       <div class="control-header">
-        <span>Exploded Stack Separation</span>
+        <label for="sl-explode">Exploded Stack Separation</label>
         <span class="control-val" id="val-explode">0%</span>
       </div>
       <input type="range" id="sl-explode" min="0" max="100" step="1" value="0" />
     </div>
     <div class="control-row">
       <div class="control-header">
-        <span>Layer Opacity</span>
+        <label for="sl-opacity">Layer Opacity</label>
         <span class="control-val" id="val-opacity">100%</span>
       </div>
       <input type="range" id="sl-opacity" min="30" max="100" step="5" value="100" />
@@ -185,5 +187,6 @@
     });
   })();
   </script>
+</main>
 </body>
 </html>

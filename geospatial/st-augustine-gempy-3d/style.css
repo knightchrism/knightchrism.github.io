@@ -357,3 +357,10 @@ input[type="range"] {
   #mobile-toggle{display:block;position:fixed;right:8px;bottom:30px;z-index:12;background:#0b1f3a;border:1.5px solid #c9a227;color:#c9a227;font-weight:700;padding:8px 12px}
   body:not(.m-show) #left-panel,body:not(.m-show) #right-panel{display:none}
 }
+
+/* WCAG 2.1 AA accessibility fixes */
+
+/* WCAG 2.4.1: skip link (matches site .skip styling) */
+.skip{position:absolute;left:-999px;z-index:100000}
+.skip:focus{left:8px;top:8px;background:#c9a227;color:#0b1f3a;padding:8px 12px;border-radius:4px;font-weight:700;text-decoration:none;outline:3px solid #fff;outline-offset:2px}
+h1.title{margin:0;line-height:inherit}

@@ -26,12 +26,13 @@ image: /geospatial/war-update/og/war-globe-og.png
 <meta name="twitter:image:alt" content="3D globe of Ukraine with daily conflict event markers and GeoKnight's sourced front line.">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="vendor/cesium-1.147.0/Widgets/widgets.css">
-<link rel="stylesheet" href="css/style.css?v=20261223gz3">
+<link rel="stylesheet" href="css/style.css?v=20261224a11y">
 <link rel="stylesheet" href="css/orbat.css">
 <link rel="stylesheet" href="/assets/css/brief-app.css?v=20261204brief">
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div id="app">
   <header id="top">
     <div class="brandrow">
@@ -68,13 +69,13 @@ image: /geospatial/war-update/og/war-globe-og.png
         <label><input type="checkbox" id="boundariesOn" checked> Boundaries &amp; labels</label>
         <label><input type="checkbox" id="sitesOn" checked> Major sites</label>
         <span class="flrow"><label><input type="checkbox" id="frontOn" checked> Front line (GeoKnight)</label><button type="button" id="frontInfo" class="flinfo" aria-label="How the front line is made" aria-expanded="false" aria-controls="frontPop">i</button></span>
-        <div class="gzsub" id="gzSub" aria-label="Gray zone layers">
+        <div class="gzsub" id="gzSub" role="group" aria-label="Gray zone layers">
           <label><input type="checkbox" id="gzGenericOn" checked> <i class="gzsw gz-gray" aria-hidden="true"></i>Generic gray zone</label>
           <label><input type="checkbox" id="gzDetailedOn"> <i class="gzsw gz-yellow" aria-hidden="true"></i>Detailed gray zone <span class="kicker">terrain</span></label>
           <label><input type="checkbox" id="gzApproachesOn"> <i class="gzsw gz-app" aria-hidden="true"></i>Possible gray zone approaches</label>
         </div>
         <label><input type="checkbox" id="orbatOn" checked> Unit symbols (task organization)</label>
-        <div id="obLegend" class="oblegend" hidden aria-label="Unit symbol legend"></div>
+        <div id="obLegend" class="oblegend" hidden role="group" aria-label="Unit symbol legend"></div>
         <label><input type="checkbox" id="pipelinesOn"> Ukraine pipelines <span class="kicker osbadge">Open Source</span></label>
         <div id="pipeLegend" class="pipelegend" hidden aria-label="Ukraine pipelines legend">
           <span><i class="psw" style="background:#f5c542"></i>Gas</span><span><i class="psw" style="background:#ff6b35"></i>Oil</span><span><i class="psw" style="background:#2ec4b6"></i>Ammonia</span><span><i class="pxdot"></i>Crosses front line (Dec 21)</span>
@@ -97,14 +98,14 @@ image: /geospatial/war-update/og/war-globe-og.png
         </details>
       </div>
       <div id="satSwipe" class="satswipe" hidden aria-label="Drag to compare Sentinel-2 before and after" role="slider" aria-valuemin="0" aria-valuemax="100"><div id="satSwipeLab" class="satswipelab"></div></div>
-      <div id="flLegend" class="fllegend" aria-label="Front line legend">
+      <div id="flLegend" class="fllegend" role="group" aria-label="Front line legend">
         <span id="flAsOf" class="flasof">As of &hellip;</span><span><i class="sw solid"></i>Line: A/B evidence</span><span><i class="sw dash"></i>Line: C evidence</span><span><i class="sw faint"></i>Line: D / interpolated</span><span><i class="sw gray"></i>Generic gray zone</span><span><i class="sw gz-yellow"></i>Detailed gray zone</span><span><i class="sw gz-app"></i>Possible approaches</span>
         <span><i class="dot" style="background:#3f8cff"></i>UA-held</span><span><i class="dot" style="background:#e5383b"></i>RU-held</span><span><i class="dot" style="background:#ff9f1c"></i>Contested</span><span><i class="dot" style="background:#b07cff"></i>Infiltrated</span><span><i class="dot small"></i>Small dot: official list only</span><span><i class="tri"></i>Status changed, last 7 days</span>
         <span class="satleg"><i class="dot" style="background:#22d3ee"></i>Radar up (S1)</span><span class="satleg"><i class="dot" style="background:#f472b6"></i>Radar down (S1)</span><span class="satleg"><i class="dot" style="background:#ff5a1f"></i>Burn signal (S2)</span><span class="satleg"><i class="dot" style="background:#ffe14d"></i>FIRMS fire</span><span class="satleg"><b>&middot;&nbsp;S</b>&nbsp;= satellite note</span>
       </div>
       <div id="frontPop" class="flpop" role="dialog" aria-label="Front line methodology" hidden>
         <button type="button" class="x" aria-label="Close">&times;</button>
-        <h3>Front line &mdash; GeoKnight GIS</h3>
+        <h2>Front line &mdash; GeoKnight GIS</h2>
         <p><b>Our own line, not a copy.</b> We log dated, sourced claims of who controls each settlement along the whole front, from the Kinburn spit and the Dnipro to the Sumy border, then compute the line from those points. No geometry is taken from DeepState, ISW/CTP maps, Military Summary or ACLED; their <i>text</i> reports may be cited as sources.</p>
         <p><b>Points.</b> The base is the Ukrainian government&rsquo;s official List of territories (Order 2291, 24 Oct 2026): places listed as temporarily occupied count as Russian-held (the defending side concedes them, grade B), others as Ukrainian-held (grade C). Newer dated claims (General Staff, ISW text, named officials, news) override it and replace list points within 4&nbsp;km. In Kherson the Dnipro river is the line.</p>
         <p><b>Evidence ladder.</b> A: geolocated footage verified by a named geolocator. B: both sides agree, an independent outlet confirms, or the opposing side concedes. C: a single official claim. D: a single unverified report. Infiltration never counts as control. A lone capture claim makes a place contested, not captured.</p>

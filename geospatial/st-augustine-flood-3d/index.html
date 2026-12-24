@@ -13,6 +13,8 @@
 <script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
+<main id="main">
 <canvas id="view"></canvas>
 
 <header id="topbar" class="glass">
@@ -20,7 +22,7 @@
     <div class="logo">GK</div>
     <div>
       <div class="brand-name">GeoKnight GIS</div>
-      <div class="title">St. Augustine 3D Storm-Surge &amp; Flood Simulator</div>
+      <h1 class="title">St. Augustine 3D Storm-Surge &amp; Flood Simulator</h1>
     </div>
   </div>
   <div class="top-right">
@@ -29,7 +31,7 @@
 </header>
 
 <aside id="left" class="glass">
-  <div class="section-label">Water level above MHHW</div>
+  <label class="section-label" for="level">Water level above MHHW</label>
   <div class="level-readout"><span id="level-val">+0.0</span><span class="unit">ft</span></div>
   <input type="range" id="level" min="0" max="30" step="1" value="0">
   <div class="ticks"><span>0</span><span>+5</span><span>+10</span><span>+15 ft</span></div>
@@ -52,7 +54,7 @@
   <div class="stat big"><div class="stat-label">Flooded roads</div><div><span id="s-roads">0.0</span> <small>miles</small></div></div>
   <div class="stat small-stat"><div class="stat-label">Naive bathtub flooded land</div><div><span id="s-bath">0</span> <small>acres</small></div></div>
 
-  <div class="section-label">Vertical exaggeration</div>
+  <label class="section-label" for="exag">Vertical exaggeration</label>
   <div class="exag-row"><input type="range" id="exag" min="1" max="5" step="0.1" value="2.5"><span id="exag-val">2.5×</span></div>
 </aside>
 
@@ -121,5 +123,6 @@
   });
 })();
 </script>
+</main>
 </body>
 </html>

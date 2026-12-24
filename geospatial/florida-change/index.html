@@ -62,7 +62,7 @@ ol.kt li::marker{font:700 17px "Space Grotesk";color:var(--navy)}
 .mtitle b{display:block;font:700 17px/1.3 "Libre Baskerville",serif;color:var(--navy)}
 .mtitle span{font:600 12px "Space Grotesk";letter-spacing:1.2px;text-transform:uppercase;color:var(--muted)}
 .legend{position:absolute;right:12px;bottom:34px;z-index:3;background:#fff;border:1.5px solid var(--navy);padding:10px 12px;font:500 12.5px/1.4 Inter;width:250px}
-.legend h4{margin:0 0 7px;padding-bottom:6px;border-bottom:1px solid var(--line);font:700 12px "Space Grotesk";letter-spacing:1.8px;text-transform:uppercase;color:var(--navy)}
+.legend h3{margin:0 0 7px;padding-bottom:6px;border-bottom:1px solid var(--line);font:700 12px "Space Grotesk";letter-spacing:1.8px;text-transform:uppercase;color:var(--navy)}
 .legend .r{display:flex;align-items:center;gap:8px;margin:5px 0}
 .sw{width:26px;height:14px;flex:none;border:1px solid rgba(0,0,0,.3)}
 .src{font:400 12px/1.45 Inter;color:#3d4757;margin:4px 0 0;white-space:normal}
@@ -95,7 +95,7 @@ footer .si{color:var(--gold);font:600 12px "Space Grotesk";letter-spacing:1.4px;
  .mapbox{height:auto}
  #map{position:relative;height:440px}
  .legend{position:static;width:auto;border:0;border-top:1.5px solid var(--navy);display:grid;grid-template-columns:1fr 1fr;column-gap:10px;font-size:11.5px;padding:8px 10px}
- .legend h4{grid-column:1/-1}
+ .legend h3{grid-column:1/-1}
  .mtitle{max-width:calc(100% - 60px);padding:8px 10px}.mtitle b{font-size:14px}
  .home{bottom:auto;top:392px}
  .src{position:static;font-size:10px;padding:5px 10px}
@@ -106,13 +106,18 @@ h1{font:700 44px/1.2 "Libre Baskerville",Georgia,serif;color:var(--navy);margin:
 h2{font:700 26px/1.3 "Space Grotesk";color:var(--navy);margin:48px 0 14px;letter-spacing:.2px}
 h3{font:700 21px/1.35 "Libre Baskerville",Georgia,serif;color:var(--navy);margin:0 0 4px}
 @media (max-width:700px){body{font-size:16px}h1{font-size:30px}h2{font-size:22px}}
+/* WCAG 2.4.1: skip link (matches site .skip styling) */
+.skip{position:absolute;left:-999px;z-index:100000}
+.skip:focus{left:8px;top:8px;background:#c9a227;color:#0b1f3a;padding:8px 12px;border-radius:4px;font-weight:700;text-decoration:none;outline:3px solid #fff;outline-offset:2px}
 </style>
 <link rel="stylesheet" href="css/analytics.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <div class="bar"><a href="https://geoknightgis.com"><img src="/assets/img/logo-horizontal-light.png" alt="GeoKnight GIS"></a><span class="sp"></span>
 <nav><a href="#overview">Map</a><a class="x" href="#table">Rankings</a><a href="#analytics">Analytics</a><a class="x" href="#cities">Cities</a><a href="#methods">Methods</a></nav></div>
 
+<main id="main">
 <div class="wrap">
 <div class="kicker">Special Report <span>&middot; Florida Cities Change Tracker</span></div>
 <h1>Green-Space Change Assessment: Jacksonville&ndash;Daytona Beach Corridor, 2017&ndash;2026</h1>
@@ -133,7 +138,7 @@ h3{font:700 21px/1.35 "Libre Baskerville",Georgia,serif;color:var(--navy);margin
 <h2 class="wrap" style="padding:0;max-width:none">Assessed Green-Space Change, Jacksonville&ndash;Daytona Beach Corridor</h2>
 <div class="mapbox"><div id="map"></div>
  <div class="mtitle"><b>Share of land flagged green &rarr; built/bare, 2017&ndash;18 to 2025&ndash;26</b><span>Published December 8, 2026</span></div>
- <div class="legend"><h4>Legend</h4>
+ <div class="legend"><h3>Legend</h3>
   <div class="r"><span class="sw" style="background:#7a0a1d"></span>3% or more of land</div>
   <div class="r"><span class="sw" style="background:#c8102e"></span>1.5 to 3%</div>
   <div class="r"><span class="sw" style="background:#e8838f"></span>0.5 to 1.5%</div>
@@ -200,6 +205,7 @@ h3{font:700 21px/1.35 "Libre Baskerville",Georgia,serif;color:var(--navy);margin
 Published by GeoKnight GIS, December 8, 2026. Custom mapping and spatial analysis. <a style="color:#fff" href="https://geoknightgis.com/contact.html">Contact</a> &middot; info@geoknightgis.com<br>
 <span class="si">Powered by SI, expert-reviewed</span><br>
 Contains modified Copernicus Sentinel data 2017&ndash;2026. ESA WorldCover 2020 and 2021 &copy; ESA, CC BY 4.0. Boundaries: U.S. Census Bureau TIGER/Line 2024.</div></footer>
+</main>
 
 <script>
 const D=window.FCT, C=D.cities;
