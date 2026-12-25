@@ -1,8 +1,8 @@
 {
  "id": "n-sloboz",
  "name": "North Slobozhanshchyna (Chernihiv / Sumy border)",
- "as_of": "2026-12-24",
- "newest_allowed": "2026-12-21",
+ "as_of": "2026-12-25",
+ "newest_allowed": "2026-12-22",
  "newest_shown": "2026-12-19",
  "ua_direction": "ua-n-sloboz",
  "sector_ids": [
@@ -63,7 +63,7 @@
     "basis": "tg-mod_ru-68713-ru-41mrr",
     "date": "2026-11-02",
     "pos": [
-     35.14,
+     35.13,
      51.11
     ],
     "depth_km": 3.0,
@@ -243,18 +243,18 @@
    "map": {
     "anchor": [
      34.275,
-     51.45
+     51.5
     ],
     "precision": "axis",
     "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
     "basis": "gs42982-106asb",
     "date": "2026-11-23",
     "pos": [
-     34.19,
-     51.41
+     34.2,
+     51.44
     ],
-    "depth_km": 4.5,
-    "shift_km": 8.1
+    "depth_km": 3.0,
+    "shift_km": 6.0
    },
    "last_reported": "2026-11-23",
    "status": "likely",
@@ -289,15 +289,15 @@
    "map": {
     "anchor": [
      34.275,
-     51.45
+     51.5
     ],
     "precision": "axis",
     "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
     "basis": "gs43111-17mb",
     "date": "2026-12-07",
     "pos": [
-     34.09,
-     51.51
+     34.1,
+     51.52
     ],
     "depth_km": 13.5,
     "shift_km": 10.2
@@ -335,18 +335,18 @@
    "map": {
     "anchor": [
      34.275,
-     51.45
+     51.5
     ],
     "precision": "axis",
     "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
     "basis": "gs42982-47mb",
     "date": "2026-11-23",
     "pos": [
-     34.05,
-     51.39
+     34.07,
+     51.46
     ],
-    "depth_km": 15.0,
-    "shift_km": 16.1
+    "depth_km": 13.5,
+    "shift_km": 12.4
    },
    "last_reported": "2026-11-23",
    "status": "likely",
@@ -384,15 +384,15 @@
    "map": {
     "anchor": [
      34.275,
-     51.45
+     51.5
     ],
     "precision": "axis",
     "area": "North Slobozhanshchyna (Chernihiv / Sumy border)",
     "basis": "kot1219-68aab",
     "date": "2026-12-19",
     "pos": [
-     34.22,
-     51.48
+     34.23,
+     51.49
     ],
     "depth_km": 3.0,
     "shift_km": 0.0

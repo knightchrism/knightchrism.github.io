@@ -1,8 +1,8 @@
 {
  "id": "oleksandrivka",
  "name": "Oleksandrivka direction (Velyka Novosilka)",
- "as_of": "2026-12-24",
- "newest_allowed": "2026-12-21",
+ "as_of": "2026-12-25",
+ "newest_allowed": "2026-12-22",
  "newest_shown": "2026-12-21",
  "ua_direction": "ua-oleksandrivka",
  "sector_ids": [
@@ -448,11 +448,11 @@
     "basis": "mod1214-400spar",
     "date": "2026-12-14",
     "pos": [
-     36.83,
-     47.72
+     36.96,
+     47.92
     ],
-    "depth_km": 15.0,
-    "shift_km": 18.9
+    "depth_km": 13.5,
+    "shift_km": 11.7
    },
    "last_reported": "2026-12-14",
    "status": "current",
@@ -564,11 +564,11 @@
     "basis": "mz12-430mrr",
     "date": "2026-10-12",
     "pos": [
-     36.65,
-     47.81
+     36.95,
+     47.97
     ],
-    "depth_km": 3.0,
-    "shift_km": 14.8
+    "depth_km": 12.0,
+    "shift_km": 13.7
    },
    "last_reported": "2026-10-12",
    "status": "likely",
@@ -933,7 +933,7 @@
     "shift_km": 6.7
    },
    "last_reported": "2026-11-24",
-   "status": "current",
+   "status": "likely",
    "grade": "C",
    "groups": [
     "russia_official"
@@ -981,11 +981,11 @@
     "basis": "mod1214-75mrr",
     "date": "2026-12-14",
     "pos": [
-     36.95,
-     47.95
+     36.83,
+     47.72
     ],
-    "depth_km": 12.0,
-    "shift_km": 12.4
+    "depth_km": 15.0,
+    "shift_km": 18.9
    },
    "last_reported": "2026-12-14",
    "status": "current",
@@ -1147,7 +1147,7 @@
     "date": "2026-12-03",
     "pos": [
      36.96,
-     47.88
+     47.87
     ],
     "depth_km": 14.0,
     "shift_km": 0.0

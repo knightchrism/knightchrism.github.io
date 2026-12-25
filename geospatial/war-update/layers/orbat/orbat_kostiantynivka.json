@@ -1,8 +1,8 @@
 {
  "id": "kostiantynivka",
  "name": "Kostiantynivka direction (Toretsk)",
- "as_of": "2026-12-24",
- "newest_allowed": "2026-12-21",
+ "as_of": "2026-12-25",
+ "newest_allowed": "2026-12-22",
  "newest_shown": "2026-12-17",
  "ua_direction": "ua-kostiantynivka",
  "sector_ids": [
@@ -142,8 +142,8 @@
     "basis": "mz07-3ac",
     "date": "2026-11-07",
     "pos": [
-     37.62,
-     48.29
+     37.64,
+     48.3
     ],
     "depth_km": 22.0,
     "shift_km": 0.0
@@ -271,7 +271,7 @@
     "basis": "isw1202-84mrd",
     "date": "2026-12-02",
     "pos": [
-     37.6,
+     37.61,
      48.37
     ],
     "depth_km": 14.0,
@@ -365,11 +365,11 @@
     "basis": "but1219-100mb",
     "date": "2026-12-16",
     "pos": [
-     37.5,
-     48.62
+     37.52,
+     48.57
     ],
-    "depth_km": 15.0,
-    "shift_km": 12.5
+    "depth_km": 9.0,
+    "shift_km": 6.8
    },
    "last_reported": "2026-12-16",
    "status": "current",
@@ -460,11 +460,11 @@
     "basis": "gs42921-36nib",
     "date": "2026-11-16",
     "pos": [
-     37.64,
+     37.51,
      48.62
     ],
-    "depth_km": 3.0,
-    "shift_km": 7.0
+    "depth_km": 13.5,
+    "shift_km": 10.0
    },
    "last_reported": "2026-11-16",
    "status": "likely",
@@ -514,22 +514,6 @@
    ],
    "children": [],
    "unlocated": [],
-   "map": {
-    "anchor": [
-     37.575,
-     48.5
-    ],
-    "precision": "axis",
-    "area": "Kostiantynivka direction (Toretsk)",
-    "basis": "but1217-93mb",
-    "date": "2026-12-17",
-    "pos": [
-     37.52,
-     48.57
-    ],
-    "depth_km": 9.0,
-    "shift_km": 6.8
-   },
    "last_reported": "2026-12-17",
    "status": "current",
    "grade": "C",

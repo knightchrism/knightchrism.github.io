@@ -1,8 +1,8 @@
 {
  "id": "kupiansk",
  "name": "Kupiansk direction (Oskil, Borova)",
- "as_of": "2026-12-24",
- "newest_allowed": "2026-12-21",
+ "as_of": "2026-12-25",
+ "newest_allowed": "2026-12-22",
  "newest_shown": "2026-12-13",
  "ua_direction": "ua-kupiansk",
  "sector_ids": [
@@ -55,10 +55,10 @@
     "date": "2026-11-21",
     "pos": [
      37.8,
-     49.78
+     49.77
     ],
-    "depth_km": 9.0,
-    "shift_km": 9.9
+    "depth_km": 15.0,
+    "shift_km": 9.7
    },
    "last_reported": "2026-11-21",
    "status": "likely",
@@ -100,11 +100,11 @@
     "basis": "mz21-122mrr",
     "date": "2026-11-21",
     "pos": [
-     37.82,
+     37.8,
      49.72
     ],
-    "depth_km": 4.5,
-    "shift_km": 12.0
+    "depth_km": 3.0,
+    "shift_km": 10.6
    },
    "last_reported": "2026-11-21",
    "status": "likely",
@@ -146,11 +146,11 @@
     "basis": "mz21-153tr",
     "date": "2026-11-21",
     "pos": [
-     37.96,
+     37.94,
      49.71
     ],
-    "depth_km": 13.5,
-    "shift_km": 22.3
+    "depth_km": 12.0,
+    "shift_km": 20.9
    },
    "last_reported": "2026-11-21",
    "status": "likely",
@@ -406,10 +406,10 @@
     "date": "2026-11-21",
     "pos": [
      37.86,
-     49.59
+     49.6
     ],
     "depth_km": 3.0,
-    "shift_km": 23.5
+    "shift_km": 22.7
    },
    "last_reported": "2026-11-21",
    "status": "likely",
@@ -452,10 +452,10 @@
     "date": "2026-11-21",
     "pos": [
      37.99,
-     49.59
+     49.6
     ],
     "depth_km": 12.0,
-    "shift_km": 30.4
+    "shift_km": 29.7
    },
    "last_reported": "2026-11-21",
    "status": "likely",
@@ -550,11 +550,11 @@
     "basis": "mz21-4td",
     "date": "2026-11-21",
     "pos": [
-     37.81,
+     37.8,
      49.9
     ],
     "depth_km": 21.5,
-    "shift_km": 8.1
+    "shift_km": 7.6
    },
    "last_reported": "2026-11-21",
    "status": "likely",
@@ -599,11 +599,11 @@
     "basis": "mz21-68mrd",
     "date": "2026-11-21",
     "pos": [
-     37.87,
+     37.86,
      49.83
     ],
     "depth_km": 21.5,
-    "shift_km": 10.7
+    "shift_km": 9.9
    },
    "last_reported": "2026-11-21",
    "status": "likely",
@@ -711,10 +711,10 @@
     "date": "2026-11-21",
     "pos": [
      38.0,
-     49.86
+     49.87
     ],
     "depth_km": 32.5,
-    "shift_km": 27.0
+    "shift_km": 27.4
    },
    "last_reported": "2026-11-21",
    "status": "likely",
@@ -782,7 +782,7 @@
      49.65
     ],
     "depth_km": 10.5,
-    "shift_km": 7.6
+    "shift_km": 7.3
    },
    "last_reported": "2026-12-07",
    "status": "current",
@@ -837,7 +837,7 @@
      49.7
     ],
     "depth_km": 4.5,
-    "shift_km": 1.3
+    "shift_km": 1.1
    },
    "last_reported": "2026-12-13",
    "status": "current",
@@ -884,7 +884,7 @@
      49.6
     ],
     "depth_km": 15.0,
-    "shift_km": 12.5
+    "shift_km": 12.4
    },
    "last_reported": "2026-11-30",
    "status": "current",

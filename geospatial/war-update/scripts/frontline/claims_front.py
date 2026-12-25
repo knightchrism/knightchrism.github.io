@@ -93,6 +93,7 @@ SOURCES = {
  "D10": dict(publisher="DeepStateUA (Telegram, text post only; map not used)", title="Map updated: clarified enemy infiltration east of Dobropillia", date="2026-12-24", url="https://t.me/DeepStateUA/24319", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="osint_text"),
  "D11": dict(publisher="DeepStateUA (Telegram, text post only; map not used)", title="Updated overview of the Christmas ceasefire", date="2026-12-24", url="https://t.me/DeepStateUA/24316", claimant="DeepState (Ukrainian monitoring project) - text statement only", kind="osint_text"),
  "VK24": dict(publisher="Voenkor Kotenok (Telegram)", title="Claimed Ukrainian shelling of Russian positions in Tykhonivka during ceasefire", date="2026-12-24", url="https://t.me/voenkorKotenok/79175", claimant="A Russian milblogger (Voenkor Kotenok)", kind="milblogger"),
+ "G19": dict(publisher="Ukrainian General Staff (Telegram, GeneralStaffZSU)", title="Operational update as of 22:00 on 25 December 2026", date="2026-12-25", url="https://t.me/GeneralStaffZSU/43280", claimant="Ukrainian General Staff (claim)", kind="official_statement"),
 }
 # Detailed sectors: inside these circles the grid is finer (250 m, sigma 0.75 km) and segments are flagged detail=<name>.
 DETAIL = [
@@ -165,7 +166,7 @@ CLAIMS = [
  ("Borova", "Kharkivska", "Izium", UA, "C", ["G2", "I8"], "2026-12-07", "General Staff: attacks 'toward' Borova; ISW: no Russian advance."),
  # --- phase 3: Lyman / Siversk (Operation Vivaldi area) ---
  ("Lyman", "Donetska", "Lyman", UA, "B", ["AL3", "LB", "I7", "I9"], "2026-12-08", "Ukrainian control re-established in Sept (Operation Vivaldi); AMK Mapping (Nov 26): nearest Russian-held ground is over 7 km east. General Staff (Dec 8): attacks repelled 'towards' Lyman; ISW (Dec 7): Ukrainian counterattacks north-east of Lyman."),
- ("Kolodiazi", "Donetska", "Lyman", UA, "B", ["UN", "LB"], "2026-12-08", "Reported retaken in the last phase of Operation Vivaldi (Ukrainian 3rd Army Corps, Oct 14); General Staff (Dec 8) reports Russian attacks repelled in its area. No Russian capture claim."),
+ ("Kolodiazi", "Donetska", "Lyman", CT, "C", ["G19", "UN", "LB"], "2026-12-25", "General Staff says (Dec 25, 22:00) Russian forces attacked in the area of Kolodiazi on the Lyman direction (fighting at the village; was Ukrainian-held, reported retaken in Operation Vivaldi)."),
  ("Ivanivka", "Donetska", (37.947, 49.109), UA, "C", ["KI21", "D9", "AL2", "AL1"], "2026-12-21", "3rd Army Corps commander Biletskyi says (Dec 21) Ukrainian troops took Ivanivka in the fifth stage of Operation Vivaldi in the Lyman sector; DeepState says (Dec 21, text post) Ukrainian forces liberated Ivanivka. Listed as Ukrainian-held (grade B) on Nov 15."),
  ("Dibrova", "Donetska", (37.856, 48.918), UA, "C", ["AL1", "AL3"], "2026-11-26", "Russian infiltrators reached its northern outskirts (Nov 15) and were repelled (Nov 26); Ukrainian-held (AMK Mapping)."),
  ("Zarichne", "Donetska", "Lyman", CT, "B", ["G13", "G10", "AL2", "AL1", "G2", "G3", "LB"], "2026-12-17", "General Staff says (Dec 17, 22:00) Russian forces attacked in the area of Zarichne, continuing fighting reported on Dec 14 and Dec 8; AMK Mapping (Oct 31, Nov 15) said Ukrainian groups hold the centre."),
@@ -175,7 +176,7 @@ CLAIMS = [
  ("Novosadove", "Donetska", (37.97, 49.127), CT, "D", ["AL2"], "2026-10-31", "AMK Mapping (Oct 31): small Ukrainian groups crossed the Zherebets and entered Novosadove. Not confirmed by a second source."),
  ("Yampolivka", "Donetska", (37.955, 49.071), RU, "D", ["AL3"], "2026-11-26", "A Russian airborne-affiliated channel says Ukrainian forces are preparing assaults on Yampolivka east of the Zherebets, implying Russian control (AMK Mapping relay)."),
  # --- Lyman / Sloviansk ---
- ("Shyikivka", "Kharkivska", "Lyman", UA, "C", ["G3", "G4"], "2026-12-04", "General Staff: attacks 'toward' Shyikivka."),
+ ("Shyikivka", "Kharkivska", "Lyman", CT, "C", ["G19", "G3", "G4"], "2026-12-25", "General Staff says (Dec 25, 22:00) Russian forces attacked in the area of Shyikivka on the Lyman direction (fighting at the village; was Ukrainian-held on Dec 4 when attacks were reported toward it)."),
  ("Novoplatonivka", "Kharkivska", "Borova", UA, "C", ["G3"], "2026-12-04", "General Staff: attacks 'toward' Novoplatonivka."),
  ("Cherneshchyna", "Kharkivska", "Lyman", UA, "C", ["G3"], "2026-12-04", "General Staff: attacks 'toward' Cherneshchyna."),
  ("Ozerne", "Donetska", "Siversk", CT, "C", ["G18", "G2", "G4"], "2026-12-24", "General Staff says (Dec 24, 22:00) Russian forces tried to advance in the area of Ozerne on the Sloviansk direction (fighting at the village; was Ukrainian-held on Dec 7 when attacks were reported 'toward' Ozerne)."),
@@ -291,7 +292,7 @@ CLAIMS = [
  ("Dobropillia", "Zaporizka", "Huliaipole", CT, "C", ["G18", "M2", "G5", "G1"], "2026-12-24", "General Staff says (Dec 24, 22:00) Russian forces attacked in the area of Dobropillia on the Huliaipole direction (fighting at the village; was Ukrainian-held on Dec 9 when attacks were reported 'toward' it)."),
  ("Huliaipilske", "Zaporizka", "Huliaipole", INF, "B", ["M2"], "2026-12-01", "Mashovets: single Russian soldiers can be met in Huliaipilske but Russia does not control it; Ukrainian search-and-strike raids continue."),
  ("Yehorivka", "Zaporizka", "Orikhiv", UA, "C", ["M2"], "2026-12-01", "Mashovets: Russia does not control Yehorivka (Orikhiv approaches)."),
- ("Chervona Krynytsia", "Zaporizka", "Huliaipole", UA, "C", ["M2"], "2026-12-01", "Mashovets: Russia does not control Chervona Krynytsia; Russian advance from Bilohiria toward it of up to 1.5 km."),
+ ("Chervona Krynytsia", "Zaporizka", "Huliaipole", CT, "C", ["G19", "M2"], "2026-12-25", "General Staff says (Dec 25, 22:00) Russian forces attacked in the area of Chervona Krynytsia on the Huliaipole direction (fighting at the village; was Ukrainian-held on Dec 1, when Mashovets said Russia did not control it)."),
  ("Luhivske", "Zaporizka", "Huliaipole", RU, "B", ["M2", "L1"], "2026-12-01", "Listed as occupied; Mashovets: Russian forces advanced north-west of it."),
  ("Kolomiitsi", "Dnipropetrovska", "Velyka Novosilka", UA, "B", ["I29"], "2026-11-29", "The Russian MoD claims it; ISW sees no evidence of Russian advances near it (12 km from the furthest assessed Russian advance)."),
  ("Dachne", "Dnipropetrovska", (36.83, 48.05), CT, "A", ["I17", "I16", "I2", "I27", "AM"], "2026-12-18", "ISW assesses (Dec 17, citing Dec 16 geolocated footage) Russian forces recently advanced north of Dachne during a motorized assault, after earlier Ukrainian advances reported on Dec 16; remains contested."),
@@ -346,4 +347,14 @@ CLAIMS = [
  ("Tykhonivka", "Donetska", (37.7841, 48.7180), CT, "C", ["VK24", "G17"], "2026-12-24", "A Russian milblogger (Voenkor Kotenok) claims (Dec 24) Ukrainian forces shelled Russian positions in Tykhonivka on the Sloviansk direction during the ceasefire; General Staff (Dec 23, 22:00) reported a Russian attack near Tykhonivka. Stays contested."),
  ("Toretske", "Donetska", (37.3650, 48.4961), CT, "C", ["G17"], "2026-12-23", "General Staff says (Dec 23, 22:00) Russian forces tried to advance in the area of Toretske on the Pokrovsk direction (fighting at the village). New place."),
  ("Vodianske", "Donetska", (37.1049, 48.4107), CT, "C", ["G17"], "2026-12-23", "General Staff says (Dec 23, 22:00) Russian forces tried to advance in the area of Vodianske on the Pokrovsk direction (fighting at the village). New place."),
+ # --- evening routine 2026-12-25 ---
+ ("Hirky", "Sumska", (34.304493, 51.368034), CT, "C", ["G19"], "2026-12-25", "General Staff says (Dec 25, 22:00) Russian forces attacked in the area of Hirky on the North Slobozhanskyi direction (fighting at the village). New place."),
+ ("Starytsia", "Kharkivska", (36.7962016, 50.241872), CT, "C", ["G19"], "2026-12-25", "General Staff says (Dec 25, 22:00) Russian forces attacked in the area of Starytsia on the South Slobozhanskyi direction (fighting at the village). New place."),
+ ("Okhrimivka", "Kharkivska", (37.2165824, 50.3336382), CT, "C", ["G19"], "2026-12-25", "General Staff says (Dec 25, 22:00) Russian forces attacked in the area of Okhrimivka on the South Slobozhanskyi direction (fighting at the village). New place."),
+ ("Radkivka", "Kharkivska", (37.5903655, 49.7496818), CT, "C", ["G19"], "2026-12-25", "General Staff says (Dec 25, 22:00) Russian forces attacked in the area of Radkivka on the Kupiansk direction (fighting at the village). New place."),
+ ("Novyi Myr", "Kharkivska", (37.830376, 49.220345), CT, "C", ["G19"], "2026-12-25", "General Staff says (Dec 25, 22:00) Russian forces attacked in the area of Novyi Myr on the Lyman direction (fighting at the village). New place."),
+ ("Druzheliubivka", "Kharkivska", (37.857861, 49.264751), CT, "C", ["G19"], "2026-12-25", "General Staff says (Dec 25, 22:00) Russian forces attacked in the area of Druzheliubivka on the Lyman direction (fighting at the village). New place."),
+ ("Yurkivka", "Donetska", (37.7984085, 48.7774602), CT, "C", ["G19"], "2026-12-25", "General Staff says (Dec 25, 22:00) one Russian attack took place in the area of Yurkivka on the Kramatorsk direction (fighting at the village). New place."),
+ ("Shakhove", "Donetska", (37.3488998, 48.4594232), CT, "C", ["G19"], "2026-12-25", "General Staff says (Dec 25, 22:00) Russian forces tried to advance in the area of Shakhove on the Pokrovsk direction (fighting at the village). New place."),
+ ("Novopidhorodnie", "Dnipropetrovska", (36.9001147, 48.2462136), CT, "C", ["G19"], "2026-12-25", "General Staff says (Dec 25, 22:00) Russian forces tried to advance in the area of Novopidhorodnie on the Pokrovsk direction (fighting at the village). New place."),
 ]

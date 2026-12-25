@@ -1,9 +1,9 @@
 {
  "id": "huliaipole",
  "name": "Huliaipole direction",
- "as_of": "2026-12-24",
- "newest_allowed": "2026-12-21",
- "newest_shown": "2026-12-18",
+ "as_of": "2026-12-25",
+ "newest_allowed": "2026-12-22",
+ "newest_shown": "2026-12-22",
  "ua_direction": "ua-huliaipole",
  "sector_ids": [
   "ru-vostok",
@@ -53,11 +53,11 @@
     "basis": "mz30-ru-104aar",
     "date": "2026-11-29",
     "pos": [
-     36.12,
-     47.58
+     36.67,
+     47.65
     ],
-    "depth_km": 4.5,
-    "shift_km": 18.4
+    "depth_km": 13.5,
+    "shift_km": 37.1
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -101,11 +101,11 @@
     "basis": "mz30-ru-114mrr",
     "date": "2026-11-29",
     "pos": [
-     36.54,
-     47.7
+     36.12,
+     47.58
     ],
-    "depth_km": 3.0,
-    "shift_km": 26.4
+    "depth_km": 4.5,
+    "shift_km": 18.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -222,11 +222,11 @@
     "basis": "mz30-ru-143mrr",
     "date": "2026-11-29",
     "pos": [
-     36.1,
-     47.52
+     36.54,
+     47.7
     ],
-    "depth_km": 6.0,
-    "shift_km": 25.2
+    "depth_km": 3.0,
+    "shift_km": 26.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -366,11 +366,11 @@
     "basis": "mz30-ru-218tr",
     "date": "2026-11-29",
     "pos": [
-     36.06,
-     47.47
+     36.1,
+     47.52
     ],
-    "depth_km": 10.5,
-    "shift_km": 31.4
+    "depth_km": 6.0,
+    "shift_km": 25.2
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -414,11 +414,11 @@
     "basis": "mz30-ru-234aar",
     "date": "2026-11-29",
     "pos": [
-     36.67,
-     47.72
+     36.15,
+     47.47
     ],
-    "depth_km": 12.0,
-    "shift_km": 35.8
+    "depth_km": 13.5,
+    "shift_km": 30.0
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -709,11 +709,11 @@
     "basis": "mz30-ru-394mrr",
     "date": "2026-11-29",
     "pos": [
-     35.97,
-     47.52
+     36.67,
+     47.7
     ],
-    "depth_km": 3.0,
-    "shift_km": 29.3
+    "depth_km": 12.0,
+    "shift_km": 36.0
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -757,11 +757,11 @@
     "basis": "mz30-ru-40nib",
     "date": "2026-11-29",
     "pos": [
-     36.38,
+     36.39,
      47.62
     ],
     "depth_km": 4.5,
-    "shift_km": 19.4
+    "shift_km": 19.9
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -837,11 +837,11 @@
     "basis": "mz30-ru-57smrb",
     "date": "2026-11-29",
     "pos": [
-     36.47,
+     36.46,
      47.57
     ],
     "depth_km": 9.0,
-    "shift_km": 28.1
+    "shift_km": 27.5
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -909,11 +909,11 @@
     "basis": "mz30-ru-60smrb",
     "date": "2026-11-29",
     "pos": [
-     36.48,
-     47.51
+     36.46,
+     47.52
     ],
     "depth_km": 15.0,
-    "shift_km": 33.4
+    "shift_km": 31.6
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1005,11 +1005,11 @@
     "basis": "mz30-ru-69scb",
     "date": "2026-11-29",
     "pos": [
-     36.68,
-     47.65
+     36.66,
+     47.59
     ],
     "depth_km": 15.0,
-    "shift_km": 37.8
+    "shift_km": 38.7
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1076,10 +1076,10 @@
     "date": "2026-11-29",
     "pos": [
      36.02,
-     47.42
+     47.47
     ],
-    "depth_km": 15.0,
-    "shift_km": 37.6
+    "depth_km": 10.5,
+    "shift_km": 32.4
    },
    "last_reported": "2026-11-29",
    "status": "current",
@@ -1170,11 +1170,11 @@
     "basis": "mod1218-vostok",
     "date": "2026-12-18",
     "pos": [
-     36.28,
-     47.46
+     35.86,
+     47.51
     ],
-    "depth_km": 36.0,
-    "shift_km": 33.2
+    "depth_km": 39.0,
+    "shift_km": 3.4
    },
    "last_reported": "2026-12-18",
    "status": "current",
@@ -1341,6 +1341,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "but1222-225osp",
+     "date": "2026-12-22",
+     "group": "ukraine_milblogger",
+     "source": "BUT1222-225",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Butusov Plus says the 225th Separate Assault Regiment, with two unmanned systems regiments, in the 7th Air Assault Corps sector stopped a Russian mechanised assault near the village of Zelene on the Huliaipole direction (Zelene is not in the orbat gazetteer, so the sighting is logged by direction)."
+    },
+    {
      "id": "up1110-225",
      "date": "2026-11-10",
      "group": "ukraine_official",
@@ -1377,8 +1386,8 @@
     ],
     "precision": "axis",
     "area": "Huliaipole direction",
-    "basis": "up1110-225",
-    "date": "2026-11-10",
+    "basis": "but1222-225osp",
+    "date": "2026-12-22",
     "pos": [
      36.1,
      47.78
@@ -1386,8 +1395,8 @@
     "depth_km": 3.0,
     "shift_km": 11.2
    },
-   "last_reported": "2026-11-10",
-   "status": "likely",
+   "last_reported": "2026-12-22",
+   "status": "current",
    "grade": "C",
    "groups": [
     "ukraine_milblogger",
@@ -1607,7 +1616,7 @@
     "ua-225osp"
    ],
    "unlocated": [],
-   "last_reported": "2026-12-08",
+   "last_reported": "2026-12-22",
    "status": "current",
    "grade": "C",
    "groups": [
@@ -1724,7 +1733,7 @@
     "ua-33ombr",
     "ua-82odshbr"
    ],
-   "last_reported": "2026-12-08",
+   "last_reported": "2026-12-22",
    "status": "current",
    "grade": null,
    "groups": []
@@ -1760,12 +1769,12 @@
  "counts_by_group": {
   "russia_milblogger": 1,
   "russia_official": 8,
-  "ukraine_milblogger": 23,
+  "ukraine_milblogger": 24,
   "ukraine_official": 13
  },
  "counts_by_side": {
   "ru": 26,
-  "ua": 19
+  "ua": 20
  },
  "counts_by_family": {
   "ru": {
@@ -1775,13 +1784,11 @@
   "ua": {
    "ru_milblogger": 1,
    "ru_official": 1,
-   "ua_milblogger_osint": 4,
+   "ua_milblogger_osint": 5,
    "ua_official": 13
   }
  },
- "held": {
-  "ua": 1
- },
+ "held": {},
  "gaps": [
   "Only six Ukrainian formations are named; the Zaporizhzhia city award (6 Dec) speaks of ten brigades and regiments under the 7th Corps without naming them.",
   "Russian MoD capture claims for the Vostok group name units only for some villages; Russian milblogger reporting was limited to one war correspondent remark.",
@@ -1790,6 +1797,13 @@
   "Russian MoD posts name units far more often than Ukrainian official posts do, so Russian rows outnumber Ukrainian rows; this reflects publishing habits, not force size."
  ],
  "sources": {
+  "BUT1222-225": {
+   "publisher": "Butusov Plus (Telegram, ButusovPlus)",
+   "title": "Russian mechanised assault near Zelene on the Huliaipole direction stopped by Ukrainian units",
+   "date": "2026-12-22",
+   "url": "https://t.me/ButusovPlus/35723",
+   "claimant": "Butusov Plus (Ukrainian military journalist channel)"
+  },
   "ISW1112": {
    "publisher": "Institute for the Study of War (text)",
    "title": "Russian Offensive Campaign Assessment, November 12, 2026",

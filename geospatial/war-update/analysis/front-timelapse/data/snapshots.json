@@ -303,6 +303,25 @@
    "gray_km2": 3120.1,
    "gray_method": "v1-original",
    "gray_method_label": "original: near-zero score band plus buffers around contested/infiltrated settlements (separate islands)"
+  },
+  {
+   "date": "2026-12-25",
+   "run_time_et": "18:22 ET",
+   "archive_front": "front_2026-12-25_1822.geojson",
+   "archive_settlements": "settlements_2026-12-25_1822.geojson",
+   "source_commit": "50a80f6 (site before this run)",
+   "runs_archived": 1,
+   "front_km": 1548,
+   "settlements": 1032,
+   "by_status": {
+    "UA-held": 624,
+    "RU-held": 270,
+    "infiltrated": 15,
+    "contested": 123
+   },
+   "gray_km2": 3257.6,
+   "gray_method": "v1-original",
+   "gray_method_label": "original: near-zero score band plus buffers around contested/infiltrated settlements (separate islands)"
   }
  ]
 }

@@ -919,3 +919,12 @@ S.append(("mod1224-5smrb", "ru-5smrb", None, None, "pokrovsk", "2026-12-24", "ru
 S.append(("mod1224-80tr", "ru-80tr", None, None, "oleksandrivka", "2026-12-24", "russia_official", "MOD1224-80TR", "C", None, "Russian MoD claim (video post): servicemen of the 80th Guards Tank Regiment (Tsentr Group of Forces) conducting assault training on the Dnipropetrovsk (Oleksandrivka) direction."))
 S.append(("uki1224-426uasr", "ua-426uasr", None, None, "prydniprovske", "2026-12-24", "ukraine_official", "UKI1224-426", "C", None, "Ukrinform interview (Dec 24): commander Oleksii Bulakhov of the 426th Separate Unmanned Systems Regiment (30th Marine Corps) says his unit airdropped a kamikaze UGV onto the Russian-occupied left bank of the Dnipro and destroyed a Russian R-378A 'Tobol' EW station in Crimea."))
 SIGHTINGS = [dict(zip(KEYS, r)) for r in S]
+
+# --- evening routine 2026-12-25 ---
+SOURCES.update({
+  "UKI1225-65": dict(publisher="Ukrinform (citing Ukraine's 65th Separate Mechanized Brigade)", title="Russian forces attack civilian car in Zaporizhzhia region on Christmas, one killed, two injured", date="2026-12-25", url="https://www.ukrinform.net/rubric-ato/4198975-russian-forces-attack-civilian-car-in-zaporizhzhia-region-on-christmas-one-killed-two-injured.html", claimant="Ukrainian 65th Separate Mechanized Brigade (claim)"),
+  "BUT1225-93": dict(publisher="Butusov Plus (Telegram, ButusovPlus)", title="93rd Brigade Kholodnyi Yar scouts fundraiser for the Kramatorsk direction", date="2026-12-25", url="https://t.me/ButusovPlus/35813", claimant="Butusov Plus (Ukrainian military journalist channel)"),
+})
+S.append(("uki1225-65ombr", "ua-65ombr", "Tavriiske", None, None, "2026-12-25", "ukraine_official", "UKI1225-65", "C", None, "Ukraine's 65th Separate Mechanized Brigade says (Dec 25, via Ukrinform) Russian drones struck a civilian car near Tavriiske, northwest of Orikhiv, and describes the Orikhiv sector as a focus of Russian attacks."))
+S.append(("but1225-93mb", "ua-93mb", None, None, "kramatorsk", "2026-12-25", "ukraine_milblogger", "BUT1225-93", "D", None, "Butusov Plus relays a fundraiser by scouts of the 93rd Separate Mechanized Brigade Kholodnyi Yar, which it says are operating on the Kramatorsk direction; no settlement named."))
+SIGHTINGS = [dict(zip(KEYS, r)) for r in S]

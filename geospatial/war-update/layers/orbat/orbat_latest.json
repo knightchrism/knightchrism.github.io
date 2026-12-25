@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-24",
- "newest_allowed": "2026-12-21",
+ "as_of": "2026-12-25",
+ "newest_allowed": "2026-12-22",
  "hold_hours": 72,
  "buffer_km": 30,
  "sectors": [
@@ -172,27 +172,27 @@
     "ru": 13,
     "ua": 2
    },
-   "sightings": 17,
+   "sightings": 20,
    "held": {
-    "ua": 1,
-    "ru": 3
+    "ru": 1,
+    "ua": 1
    },
    "sightings_by_side": {
-    "ru": 15,
-    "ua": 2
+    "ru": 17,
+    "ua": 3
    },
    "by_family": {
     "ru": {
-     "ru_milblogger": 5,
+     "ru_milblogger": 7,
      "ru_official": 4,
      "ua_milblogger_osint": 6
     },
     "ua": {
-     "ru_official": 1,
+     "ru_official": 2,
      "ua_milblogger_osint": 1
     }
    },
-   "newest_shown": "2026-12-21"
+   "newest_shown": "2026-12-22"
   },
   {
    "id": "kostiantynivka",
@@ -240,18 +240,18 @@
     "ru": 33,
     "ua": 11
    },
-   "sightings": 48,
+   "sightings": 49,
    "held": {
-    "ru": 2
+    "ru": 1
    },
    "sightings_by_side": {
-    "ru": 34,
+    "ru": 35,
     "ua": 14
    },
    "by_family": {
     "ru": {
      "independent": 1,
-     "ru_official": 11,
+     "ru_official": 12,
      "ua_milblogger_osint": 22
     },
     "ua": {
@@ -259,7 +259,7 @@
      "ua_official": 12
     }
    },
-   "newest_shown": "2026-12-19"
+   "newest_shown": "2026-12-22"
   },
   {
    "id": "oleksandrivka",
@@ -309,13 +309,11 @@
     "ru": 26,
     "ua": 11
    },
-   "sightings": 45,
-   "held": {
-    "ua": 1
-   },
+   "sightings": 46,
+   "held": {},
    "sightings_by_side": {
     "ru": 26,
-    "ua": 19
+    "ua": 20
    },
    "by_family": {
     "ru": {
@@ -325,11 +323,11 @@
     "ua": {
      "ru_milblogger": 1,
      "ru_official": 1,
-     "ua_milblogger_osint": 4,
+     "ua_milblogger_osint": 5,
      "ua_official": 13
     }
    },
-   "newest_shown": "2026-12-18"
+   "newest_shown": "2026-12-22"
   },
   {
    "id": "orikhiv",
@@ -346,7 +344,7 @@
    },
    "sightings": 20,
    "held": {
-    "ua": 1
+    "ua": 2
    },
    "sightings_by_side": {
     "ru": 14,
@@ -404,7 +402,7 @@
   "lon_step": 0.075
  },
  "method": "methodology.html#orbat",
- "sources_total": 173,
+ "sources_total": 178,
  "placement": {
   "band_km": 40.0,
   "gap_km": 2.5,
@@ -439,10 +437,12 @@
    5.0
   ],
   "units": 161,
-  "displaced": 123,
-  "max_shift_km": 45.5,
+  "displaced": 122,
+  "max_shift_km": 38.7,
   "crowded": [],
-  "tight": []
+  "tight": [
+   "pokrovsk/ru (footprint x0.80)"
+  ]
  },
  "outside_sectors": 0,
  "unlocated_rows": 86,

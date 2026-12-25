@@ -1,9 +1,9 @@
 {
  "id": "kramatorsk",
  "name": "Kramatorsk direction (Chasiv Yar)",
- "as_of": "2026-12-24",
- "newest_allowed": "2026-12-21",
- "newest_shown": "2026-12-21",
+ "as_of": "2026-12-25",
+ "newest_allowed": "2026-12-22",
+ "newest_shown": "2026-12-22",
  "ua_direction": "ua-kramatorsk",
  "sector_ids": [
   "ru-yug",
@@ -185,11 +185,11 @@
     "basis": "dm1221-26mrr",
     "date": "2026-12-21",
     "pos": [
-     37.96,
-     48.63
+     37.83,
+     48.6
     ],
-    "depth_km": 13.5,
-    "shift_km": 10.9
+    "depth_km": 9.0,
+    "shift_km": 6.7
    },
    "last_reported": "2026-12-21",
    "status": "current",
@@ -257,6 +257,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "dm1222-33mrr",
+     "date": "2026-12-22",
+     "group": "russia_milblogger",
+     "source": "DM1222-33",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Russian milblogger Two Majors posts video it credits to UAV operators of the 33rd Motorised Rifle Regiment on the Druzhkivka direction; logged under the Kramatorsk direction."
+    },
+    {
      "id": "dm1220-33mrr",
      "date": "2026-12-20",
      "group": "russia_milblogger",
@@ -293,16 +302,16 @@
     ],
     "precision": "axis",
     "area": "Kramatorsk direction (Chasiv Yar)",
-    "basis": "dm1220-33mrr",
-    "date": "2026-12-20",
+    "basis": "dm1222-33mrr",
+    "date": "2026-12-22",
     "pos": [
-     37.83,
-     48.6
+     37.96,
+     48.63
     ],
-    "depth_km": 9.0,
-    "shift_km": 6.7
+    "depth_km": 13.5,
+    "shift_km": 10.9
    },
-   "last_reported": "2026-12-20",
+   "last_reported": "2026-12-22",
    "status": "current",
    "grade": "D",
    "groups": [
@@ -435,6 +444,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "wg1222-72mrb",
+     "date": "2026-12-22",
+     "group": "russia_milblogger",
+     "source": "WG1222-72",
+     "grade": "D",
+     "claimed_parent": null,
+     "note": "Russian milblogger WarGonzo posts video it credits to operators of the UAV company of the 72nd Separate Motorised Rifle Brigade near Kramatorsk (Kramatorsk is not in the orbat gazetteer, so the sighting is logged by direction)."
+    },
+    {
      "id": "tg-mod_ru-68680-ru-72mrb",
      "date": "2026-11-01",
      "group": "russia_official",
@@ -453,8 +471,8 @@
     ],
     "precision": "axis",
     "area": "Kramatorsk direction (Chasiv Yar)",
-    "basis": "tg-mod_ru-68680-ru-72mrb",
-    "date": "2026-11-01",
+    "basis": "wg1222-72mrb",
+    "date": "2026-12-22",
     "pos": [
      37.82,
      48.66
@@ -462,10 +480,11 @@
     "depth_km": 3.0,
     "shift_km": 0.0
    },
-   "last_reported": "2026-11-01",
-   "status": "likely",
+   "last_reported": "2026-12-22",
+   "status": "current",
    "grade": "C",
    "groups": [
+    "russia_milblogger",
     "russia_official"
    ]
   },
@@ -622,11 +641,11 @@
     "basis": "mod1220-56mpb",
     "date": "2026-12-20",
     "pos": [
-     37.73,
-     48.69
+     37.78,
+     48.75
     ],
-    "depth_km": 4.5,
-    "shift_km": 1.9
+    "depth_km": 7.5,
+    "shift_km": 8.1
    },
    "last_reported": "2026-12-20",
    "status": "current",
@@ -647,6 +666,15 @@
    "direct": true,
    "sightings": [
     {
+     "id": "mod1222-93mb",
+     "date": "2026-12-22",
+     "group": "russia_official",
+     "source": "MOD1222-93",
+     "grade": "C",
+     "claimed_parent": null,
+     "note": "Russian MoD claim (video post): a serviceman of Ukraine's 93rd Separate Mechanised Brigade Kholodny Yar on the Kramatorsk direction."
+    },
+    {
      "id": "but1211-93mb",
      "date": "2026-12-11",
      "group": "ukraine_milblogger",
@@ -658,10 +686,27 @@
    ],
    "children": [],
    "unlocated": [],
-   "last_reported": "2026-12-11",
+   "map": {
+    "anchor": [
+     37.8,
+     48.65
+    ],
+    "precision": "axis",
+    "area": "Kramatorsk direction (Chasiv Yar)",
+    "basis": "mod1222-93mb",
+    "date": "2026-12-22",
+    "pos": [
+     37.73,
+     48.69
+    ],
+    "depth_km": 4.5,
+    "shift_km": 1.9
+   },
+   "last_reported": "2026-12-22",
    "status": "current",
-   "grade": "C",
+   "grade": "B",
    "groups": [
+    "russia_official",
     "ukraine_milblogger"
    ]
   }
@@ -677,28 +722,28 @@
   }
  ],
  "counts_by_group": {
-  "russia_milblogger": 5,
-  "russia_official": 5,
+  "russia_milblogger": 7,
+  "russia_official": 6,
   "ukraine_milblogger": 7
  },
  "counts_by_side": {
-  "ru": 15,
-  "ua": 2
+  "ru": 17,
+  "ua": 3
  },
  "counts_by_family": {
   "ru": {
-   "ru_milblogger": 5,
+   "ru_milblogger": 7,
    "ru_official": 4,
    "ua_milblogger_osint": 6
   },
   "ua": {
-   "ru_official": 1,
+   "ru_official": 2,
    "ua_milblogger_osint": 1
   }
  },
  "held": {
-  "ua": 1,
-  "ru": 3
+  "ru": 1,
+  "ua": 1
  },
  "gaps": [
   "Front-wide rows outside Pokrovsk/Huliaipole come mostly from Telegram text (Russian MoD, Russian milbloggers, Ukrainian General Staff weekly recognition, DeepState) read as claims; most name a direction, not a village, so most symbols are axis-level.",
@@ -740,6 +785,13 @@
    "url": "https://t.me/dva_majors/103771",
    "claimant": "A Russian milblogger (Two Majors)"
   },
+  "DM1222-33": {
+   "publisher": "Two Majors (Telegram, dva_majors)",
+   "title": "Druzhkivka direction: 33rd Motorized Rifle Regiment UAV operators",
+   "date": "2026-12-22",
+   "url": "https://t.me/dva_majors/103798",
+   "claimant": "A Russian milblogger (Two Majors)"
+  },
   "MOD1217-YUG": {
    "publisher": "Russian MoD (Telegram, mod_russia_en)",
    "title": "Yuzhnaya Group of Forces drone pilots in the vicinity of Kramatorsk",
@@ -752,6 +804,13 @@
    "title": "FAB-1500 strike on a UAV command post of the 56th Separate Motorised Infantry Brigade in Kramatorsk",
    "date": "2026-12-20",
    "url": "https://t.me/mod_russia_en/31296",
+   "claimant": "Russian MoD (claim)"
+  },
+  "MOD1222-93": {
+   "publisher": "Russian MoD (Telegram, mod_russia_en)",
+   "title": "Worse than wild beasts: AFU serviceman of the 93rd Separate Mechanised Brigade, Kramatorsk direction",
+   "date": "2026-12-22",
+   "url": "https://t.me/mod_russia_en/31326",
    "claimant": "Russian MoD (claim)"
   },
   "MZ1107": {
@@ -788,6 +847,13 @@
    "date": "2026-11-05",
    "url": "https://t.me/mod_russia/68784",
    "claimant": "Russian Ministry of Defence"
+  },
+  "WG1222-72": {
+   "publisher": "WarGonzo (Telegram, wargonzo)",
+   "title": "Russian FPV drone hit Ukrainian armour near Kramatorsk (UAV company of the 72nd Separate Motorised Rifle Brigade)",
+   "date": "2026-12-22",
+   "url": "https://t.me/wargonzo/39212",
+   "claimant": "A Russian milblogger (WarGonzo)"
   }
  }
 }
