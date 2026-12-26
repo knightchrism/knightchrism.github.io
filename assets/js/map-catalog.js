@@ -74,9 +74,11 @@
     view = filter ? posts.filter((p) => p.series === filter) : posts.slice();
     grid.innerHTML = "";
     if (!posts.length) {
+      grid.hidden = true;
       empty.hidden = false;
       return;
     }
+    grid.hidden = false;
     empty.hidden = true;
     view.forEach((p, i) => {
       const b = el("button", "ig-tile");
@@ -84,7 +86,17 @@
       b.dataset.id = p.id;
       b.setAttribute("aria-label", "Open post: " + p.title + (p.series ? " (" + p.series + ")" : ""));
       const im = document.createElement("img");
-      im.src = p.image;
+      if (/-thumb-800\.webp(\?|$)/.test(p.image)) {
+        const u400 = p.image.replace("-thumb-800.webp", "-thumb-400.webp");
+        const u640 = p.image.replace("-thumb-800.webp", "-thumb-640.webp");
+        im.src = u400;
+        im.srcset = u400 + " 400w, " + u640 + " 640w, " + p.image + " 800w";
+        im.sizes = "(max-width: 640px) 33vw, 310px";
+      } else {
+        im.src = p.image;
+      }
+      im.width = 400;
+      im.height = 400;
       im.alt = p.title;
       im.loading = i < 6 ? "eager" : "lazy";
       im.decoding = "async";
