@@ -108,7 +108,7 @@ def head(title, desc, canon_path, image, extra_css=''):
     return fm + ('<!doctype html>\n<html lang="en">\n<head>\n<meta charset="utf-8">\n<meta name="viewport" content="width=device-width,initial-scale=1">\n'
       '<meta http-equiv="Content-Security-Policy" content="default-src \'self\'; script-src \'self\' https://stats.geoknightgis.com; style-src \'self\'; img-src \'self\' data:; base-uri \'self\'; form-action \'self\'; connect-src \'self\' https://stats.geoknightgis.com">\n'
       '<meta name="theme-color" content="#0b1f3a">\n{% include head-meta.html %}\n<meta property="og:type" content="article">\n<meta property="og:site_name" content="GeoKnight GIS">\n<meta name="twitter:site" content="@GeoKnightGIS">\n'
-      '<link rel="stylesheet" href="/styles.css?v=20261208cat">\n<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">\n<link rel="stylesheet" href="' + BASE + 'weapons.css?v=' + asset_v('weapons.css') + '">\n' + extra_css +
+      '<link rel="stylesheet" href="/styles.css?v=20261226seal">\n<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">\n<link rel="stylesheet" href="' + BASE + 'weapons.css?v=' + asset_v('weapons.css') + '">\n' + extra_css +
       '<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>\n</head>\n<body>')
 
 def tail(footer, scripts=''):

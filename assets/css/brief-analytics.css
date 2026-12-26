@@ -116,3 +116,7 @@ body.brief{--serif:"Libre Baskerville",Georgia,"Times New Roman",serif;--ink:#1b
   .brief .nav nav{margin-left:0}
   .brief .navin .brief-btn{padding:.5em .9em}
 }
+
+/* Created with Grok wax seal in the footer brand column */
+.foot .foot-seal{display:block;width:160px;height:auto;margin:18px 0 2px 4px;transform:rotate(-6deg);pointer-events:none}
+@media (max-width:640px){.foot .foot-seal{width:116px;margin-top:14px}}
