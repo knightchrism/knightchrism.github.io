@@ -1249,3 +1249,7 @@ h2.morehead.h-h3{margin:var(--s6) 0 var(--s3);font-size:.8125rem;letter-spacing:
 @media (pointer:coarse),(max-width:900px) and (any-pointer:coarse){
 .gl .globe,.gl .globe .maplibregl-canvas-container,.gl .globe canvas{pointer-events:none;touch-action:pan-y}
 }
+
+/* Created with Grok wax seal in the footer brand column */
+.foot .foot-seal{display:block;width:160px;height:auto;margin:18px 0 2px 4px;transform:rotate(-6deg);pointer-events:none}
+@media (max-width:640px){.foot .foot-seal{width:116px;margin-top:14px}}
