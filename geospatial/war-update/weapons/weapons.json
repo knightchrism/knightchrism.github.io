@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "as_of": "2026-12-22",
+ "as_of": "2026-12-26",
  "title": "Daily War Update - Weapons & Capabilities library",
  "note": "Every spec is a reported claim, attributed to its claimant and source. Values from different claimants are kept side by side.",
  "entries": [
@@ -4818,6 +4818,97 @@
     }
    ],
    "last_updated": "2026-12-22",
+   "images": []
+  },
+  {
+   "id": "kn-23",
+   "name": "KN-23 (Hwasong-11A)",
+   "aliases": [
+    "KN-23",
+    "KN 23",
+    "KN-23 ballistic missile",
+    "Hwasong-11A",
+    "Hwasong-11Ga"
+   ],
+   "family": "North Korean short-range ballistic missiles",
+   "category": "ballistic missile",
+   "users": [
+    {
+     "side": "russia",
+     "label": "Russia (reported user)"
+    }
+   ],
+   "origin": "North Korea",
+   "first_combat_use": "Reported in Ukraine from late 2023 (Ukrainian officials)",
+   "theaters": [
+    "ukraine"
+   ],
+   "specs": {
+    "range": [
+     {
+      "value": "up to 690",
+      "unit": "km",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: KN-23",
+      "url": "https://missilethreat.csis.org/missile/kn-23/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-26",
+      "confidence": "medium",
+      "note": "CSIS: maximum range reached in a July 2019 test; estimated 450 km with a 500 kg warhead"
+     }
+    ],
+    "payload": [
+     {
+      "value": "500",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: KN-23",
+      "url": "https://missilethreat.csis.org/missile/kn-23/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-26",
+      "confidence": "medium",
+      "note": "CSIS estimate, to 450 km"
+     }
+    ],
+    "length": [
+     {
+      "value": "about 7.5",
+      "unit": "m",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: KN-23",
+      "url": "https://missilethreat.csis.org/missile/kn-23/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-26",
+      "confidence": "medium",
+      "note": "CSIS: analyst estimate"
+     }
+    ],
+    "weight": [
+     {
+      "value": "3,415",
+      "unit": "kg",
+      "claimant_group": "independent",
+      "claimant": "CSIS Missile Defense Project",
+      "source_name": "CSIS Missile Threat: KN-23",
+      "url": "https://missilethreat.csis.org/missile/kn-23/",
+      "date": "2024-04-23",
+      "accessed": "2026-12-26",
+      "confidence": "medium",
+      "note": "CSIS: analyst estimate"
+     }
+    ]
+   },
+   "variants": [],
+   "countermeasures": [
+    "Patriot PAC-3",
+    "SAMP/T"
+   ],
+   "summary": "A North Korean road-mobile short-range ballistic missile that flies a quasi-ballistic trajectory. CSIS says analysts dispute whether it was built with foreign assistance because of its visual similarity to Russia's Iskander-M. Ukraine's Air Force lists KN-23 missiles alongside Iskander-M and S-400 missiles in its reports on Russian ballistic attacks; on Dec 26 2026 it said Russia attacked with Iskander-M/S-400/KN-23 ballistic missiles from Voronezh and Bryansk regions.",
+   "notable_uses": [],
+   "last_updated": "2026-12-26",
    "images": []
   }
  ]
