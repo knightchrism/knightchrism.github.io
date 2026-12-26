@@ -25,8 +25,9 @@ image: /geospatial/war-update/og/war-globe-og.png
 <meta name="twitter:image" content="{{ site.url }}{{ page.image }}">
 <meta name="twitter:image:alt" content="3D globe of Ukraine with daily conflict event markers and GeoKnight's sourced front line.">
 <meta name="robots" content="noindex">
+<link rel="preload" as="script" href="vendor/cesium-1.147.0/Cesium.js">
 <link rel="stylesheet" href="vendor/cesium-1.147.0/Widgets/widgets.css">
-<link rel="stylesheet" href="css/style.css?v=20261224a11y">
+<link rel="stylesheet" href="css/style.css?v=20261226perf">
 <link rel="stylesheet" href="css/orbat.css">
 <link rel="stylesheet" href="/assets/css/brief-app.css?v=20261204brief">
 <script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
@@ -141,22 +142,22 @@ image: /geospatial/war-update/og/war-globe-og.png
   <div class="bm-inner"><div class="bm-head"><h2 id="bmTitle" class="bm-title">Full daily brief</h2><button type="button" class="bm-x" data-act="briefclose" aria-label="Close full brief">&times;</button></div>
   <div class="bm-body"></div></div>
 </div>
-<script src="vendor/cesium-1.147.0/Cesium.js"></script>
-<script src="js/sourcegroups.js"></script>
-<script src="js/linetiles.js"></script>
-<script src="js/layers.js"></script>
-<script src="js/frontline.js?v=20261223gz4"></script>
-<script src="js/sectors.js"></script>
-<script src="js/orbat.js"></script>
-<script src="js/orbat-map.js"></script>
-<script src="js/satellite.js"></script>
-<script src="js/loc.js"></script>
-<script src="js/pipelines.js?v=20261222pipe"></script>
-<script src="js/app.js?v=20261223iphone"></script>
-<script src="js/weapons-link.js"></script>
-<script src="js/chrome-layout.js"></script>
-<script src="js/feedback.js"></script>
-<script src="js/panel-toggle.js?v=20261222panel"></script>
-<script src="js/hud-toggles.js?v=20261222hud3"></script>
+<script defer src="vendor/cesium-1.147.0/Cesium.js"></script>
+<script defer src="js/sourcegroups.js"></script>
+<script defer src="js/linetiles.js"></script>
+<script defer src="js/layers.js?v=20261226perf"></script>
+<script defer src="js/frontline.js?v=20261223gz4"></script>
+<script defer src="js/sectors.js"></script>
+<script defer src="js/orbat.js"></script>
+<script defer src="js/orbat-map.js"></script>
+<script defer src="js/satellite.js"></script>
+<script defer src="js/loc.js"></script>
+<script defer src="js/pipelines.js?v=20261222pipe"></script>
+<script defer src="js/app.js?v=20261226perf"></script>
+<script defer src="js/weapons-link.js"></script>
+<script defer src="js/chrome-layout.js"></script>
+<script defer src="js/feedback.js"></script>
+<script defer src="js/panel-toggle.js?v=20261222panel"></script>
+<script defer src="js/hud-toggles.js?v=20261222hud3"></script>
 </body>
 </html>

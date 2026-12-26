@@ -126,8 +126,8 @@
         mk('adm1-coarse-out', 'layers/borders/admin1_coarse.geojson', DETAIL_FROM, 99, { outside: both }, style('rgba(232,237,245,0.50)', 1.2, 5)),
         mk('adm1-ukraine', 'layers/borders/admin1_ukraine.geojson', DETAIL_FROM, 99, { inside: [REG_UKR] }, style('rgba(232,237,245,0.50)', 1.2, 5)),
         mk('adm1-mideast', 'layers/borders/admin1_mideast.geojson', DETAIL_FROM, 99, { inside: [REG_ME] }, style('rgba(232,237,245,0.50)', 1.2, 5)),
-        mk('ctry-coarse-far', 'layers/borders/countries_coarse.geojson', 0, DETAIL_FROM - 1, null, style('rgba(244,241,232,0.95)', 1.9, 0)),
-        mk('ctry-coarse-out', 'layers/borders/countries_coarse.geojson', DETAIL_FROM, 99, { outside: both }, style('rgba(244,241,232,0.95)', 2.0, 0)),
+        mk('ctry-coarse-far', 'layers/borders/countries_coarse_slim.geojson', 0, DETAIL_FROM - 1, null, style('rgba(244,241,232,0.95)', 1.9, 0)),
+        mk('ctry-coarse-out', 'layers/borders/countries_coarse_slim.geojson', DETAIL_FROM, 99, { outside: both }, style('rgba(244,241,232,0.95)', 2.0, 0)),
         mk('ctry-ukraine', 'layers/borders/countries_ukraine.geojson', DETAIL_FROM, 99, { inside: [REG_UKR] }, style('rgba(244,241,232,0.95)', 2.0, 0)),
         mk('ctry-mideast', 'layers/borders/countries_mideast.geojson', DETAIL_FROM, 99, { inside: [REG_ME] }, style('rgba(244,241,232,0.95)', 2.0, 0)),
         dispSet

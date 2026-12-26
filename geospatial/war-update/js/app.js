@@ -56,7 +56,7 @@
     baseLayer: false, baseLayerPicker: false, geocoder: false, homeButton: false, sceneModePicker: false,
     navigationHelpButton: false, animation: false, timeline: false, fullscreenButton: false,
     infoBox: false, selectionIndicator: false, terrainProvider: new C.EllipsoidTerrainProvider(),
-    requestRenderMode: true, maximumRenderTimeChange: Infinity, skyAtmosphere: new C.SkyAtmosphere()
+    requestRenderMode: true, maximumRenderTimeChange: Infinity, skyBox: false, skyAtmosphere: new C.SkyAtmosphere()
   });
   const scene = viewer.scene;
   // Render on demand, not 60 times a second. Cesium requests a frame itself for camera moves, tile loads and entity
@@ -75,6 +75,7 @@
     setInterval(() => scene.requestRender(), 500);
     window.__boostRender = boost; boost(4000);
   })();
+  scene.backgroundColor = C.Color.fromCssColorString('#06101f');
   scene.globe.baseColor = C.Color.fromCssColorString('#0b1f3a');
   scene.globe.enableLighting = true;
   // Cesium's camera controller reads the depth buffer back from the GPU (readPixels, a full pipeline sync) on every mouse-down and
@@ -122,14 +123,20 @@
   const REG_ORDER = ['ukraine', 'middle_east', 'europe'];
   const rasters = {};
   async function loadRaster(name, m) {
-    const img = new Image(); img.src = 'terrain/' + name + '.png';
-    await img.decode();
+    const img = new Image();
+    img.src = 'terrain/' + name + (isMobile() ? '_sm.png' : '.png');
+    try { await img.decode(); } catch (e) {
+      if (!isMobile()) throw e;
+      img.src = 'terrain/' + name + '.png';
+      await img.decode();
+    }
     const cv = document.createElement('canvas'); cv.width = img.width; cv.height = img.height;
     const g = cv.getContext('2d', { willReadFrequently: true }); g.drawImage(img, 0, 0);
     const d = g.getImageData(0, 0, img.width, img.height).data;
     const h = new Float32Array(img.width * img.height);
     for (let i = 0, j = 0; i < h.length; i++, j += 4) h[i] = (d[j] * 256 + d[j + 1]) / 10;
-    rasters[name] = Object.assign({ h }, m);
+    const step = m.step * (m.width - 1) / (img.width - 1);
+    rasters[name] = Object.assign({}, m, { h, width: img.width, height: img.height, step });
   }
   function sample(lonD, latD) {
     let out = 0, rem = 1;
@@ -357,13 +364,40 @@
     const t = Date.parse(d + 'T12:00:00Z'); if (!isFinite(t)) return '';
     return new Date(t).toLocaleDateString('en-US', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
   }
+  const dayLoads = {};
+  function ensureDay(d) {
+    if (!d || state.days[d]) return Promise.resolve(state.days[d] || null);
+    if (!dayLoads[d]) {
+      dayLoads[d] = fetch('data/' + d + '.json', { cache: 'no-cache' })
+        .then((r) => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+        .then((j) => { state.days[d] = j; return j; })
+        .catch((e) => { delete dayLoads[d]; throw e; });
+    }
+    return dayLoads[d];
+  }
+  function ensureDays(list) {
+    const uniq = [...new Set((list || []).filter((d) => d && !state.days[d]))];
+    return uniq.length ? Promise.all(uniq.map((d) => ensureDay(d).catch(() => null))) : Promise.resolve([]);
+  }
   function setDate(i) {
     state.idx = Math.max(0, Math.min(state.dates.length - 1, i));
-    const ds = $('dayStamp'); if (ds) ds.textContent = longDate(state.dates[state.idx]);
-    if (live && live.pending && state.dates[state.idx] === live.pending) hideNewDayChip();
-    $('slider').value = state.idx; $('dateSel').value = state.dates[state.idx];
+    const cur = state.dates[state.idx], prev = state.dates[state.idx - 1];
+    const ds = $('dayStamp'); if (ds) ds.textContent = longDate(cur);
+    if (live && live.pending && cur === live.pending) hideNewDayChip();
+    $('slider').value = state.idx; $('dateSel').value = cur;
     $('prev').disabled = state.idx === 0; $('next').disabled = state.idx === state.dates.length - 1;
-    closeCard(); rebuildMarkers(); renderPanel(); renderChanges(); syncSgUi(); if (state.briefOpen && !isMobile()) renderBriefModal(); writeHashSoon();
+    const paintDay = () => {
+      rebuildMarkers(); renderPanel(); renderChanges(); syncSgUi();
+      if (state.briefOpen && !isMobile()) renderBriefModal();
+    };
+    closeCard();
+    if (state.days[cur] && (!prev || state.days[prev])) {
+      paintDay();
+    } else {
+      if (state.days[cur]) paintDay();
+      ensureDays([cur, prev]).then(() => { if (state.dates[state.idx] === cur) paintDay(); });
+    }
+    writeHashSoon();
   }
   // ---------- "What changed since yesterday" strip (client-side from the daily files) ----------
   const RANK_CONF = { high: 3, medium: 2, low: 1 };
@@ -400,6 +434,7 @@
   function setPlaying(on) {
     clearInterval(playT); playT = null;
     if (on && state.dates.length > 1) {
+      ensureDays(state.dates);
       if (state.idx >= state.dates.length - 1) setDate(0);
       playT = setInterval(() => { if (state.idx >= state.dates.length - 1) { setPlaying(false); return; } setDate(state.idx + 1); }, 1500);
     }
@@ -414,6 +449,11 @@
     if (isMobile() && b.closest('#panel') && (Number($('panel').dataset.h) || 128) < sheetStops()[1] - 4) setSheet($('panel'), sheetStops()[1]);
   });
   function setTab(t) {
+    if (t === 'events' && state.prevDays && state.dates.length) {
+      const cur = state.dates[state.idx];
+      const missing = state.dates.slice(0, state.idx + 1).filter((d) => !state.days[d]);
+      if (missing.length) ensureDays(missing).then(() => { if (state.dates[state.idx] === cur) { rebuildMarkers(); renderPanel(); } });
+    }
     state.tab = t;
     document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === t)));
     ['brief', 'events', 'about'].forEach((k) => $('pane-' + k).hidden = k !== t);
@@ -842,7 +882,11 @@
     if (o.theater) setTheater(o.theater, false);
     if (!!o.brief !== state.briefOpen) setBrief(!!o.brief);
     let ev = null;
-    if (o.event && !o.event.startsWith('fl:') && !o.event.startsWith('loc:') && !o.event.startsWith('sec:')) ev = allEvents().find((x) => x.id === o.event) || null;
+    if (o.date && state.dates.includes(o.date)) await ensureDays([o.date, state.dates[state.dates.indexOf(o.date) - 1]]);
+    if (o.event && !o.event.startsWith('fl:') && !o.event.startsWith('loc:') && !o.event.startsWith('sec:')) {
+      ev = allEvents().find((x) => x.id === o.event) || null;
+      if (!ev) { await ensureDays(state.dates); ev = allEvents().find((x) => x.id === o.event) || null; }
+    }
     const d = o.date && state.dates.includes(o.date) ? o.date : (ev ? ev.date : null);
     if (d && d !== state.dates[state.idx]) setDate(state.dates.indexOf(d));
     if (o.view) applyView(o.view);
@@ -935,7 +979,7 @@
       const onLatest = state.idx === state.dates.length - 1 && !playT;
       const curDate = state.dates[state.idx];
       // fetch new days, and re-fetch the newest known day (it is edited through the day)
-      const need = dates.filter((d) => !state.days[d] || d === oldLast || d === newLast);
+      const need = dates.filter((d) => d === newLast || (state.days[d] && d === oldLast));
       await Promise.all(need.map(async (d) => { const rr = await fetch('data/' + d + '.json?t=' + Date.now(), { cache: 'no-store' }); if (rr.ok) state.days[d] = await rr.json(); }));
       const sel = $('dateSel');
       dates.forEach((d) => { if (!state.dates.includes(d)) { state.dates.push(d); } });
@@ -965,21 +1009,22 @@
   // ---------- data ----------
   async function load() {
     buildFilters(); renderAbout(); flyTheater('ukraine', true);
+    const hs = parseHash();
+    const qd = new URLSearchParams(location.search).get('date');
+    let startIdx = 0;
     try {
       const idx = await (await fetch('data/index.json', { cache: 'no-cache' })).json();
       state.dates = idx.dates.slice().sort();
       state.updated = idx.updated; renderUpdated(); setInterval(renderUpdated, 60000);
-      await Promise.all(state.dates.map(async (d) => { state.days[d] = await (await fetch('data/' + d + '.json', { cache: 'no-cache' })).json(); }));
+      const want = (qd && state.dates.includes(qd)) ? qd : (hs.date && state.dates.includes(hs.date) ? hs.date : state.dates[state.dates.length - 1]);
+      startIdx = state.dates.indexOf(want);
+      await ensureDays([state.dates[startIdx], state.dates[startIdx - 1]]);
     } catch (e) { toast('Could not load data: ' + e.message); return; }
     const sel = $('dateSel'); state.dates.forEach((d) => sel.add(new Option(fmtDate(d), d)));
     $('slider').max = state.dates.length - 1;
-    const qd = new URLSearchParams(location.search).get('date');
-    setDate(qd && state.dates.includes(qd) ? state.dates.indexOf(qd) : state.dates.length - 1);
+    setDate(startIdx);
     const qt = new URLSearchParams(location.search).get('theater');
     if (qt && THEATERS[qt]) { setTheater(qt, false); flyTheater(qt, true); }
-    await initTerrain();
-    rebuildMarkers();
-    const hs = parseHash();
     if (window.WarLayers) {
       warLayers = window.WarLayers.init(viewer, { toast: toast, onSiteOpen: function () { /* event card replaced */ } });
       if (isMobile()) warLayers.setSites(false);
@@ -1010,6 +1055,7 @@
     if (hs.date || hs.event || hs.view || hs.theater || hs.brief) await applyHash(hs);
     hashReady = true; writeHash();
     window.__ready = true;
+    requestAnimationFrame(() => setTimeout(initTerrain, 0));
   }
   window.__app = { checkForUpdate, setBrief, setPlaying, isPlaying: () => !!playT, buildHash, parseHash, openHit, hideChooser, viewer, state, selectEvent, setDate, setTheater, flyTheater, setTab, allEvents, layers: function () { return warLayers; }, front: function () { return warFront; }, sat: function () { return warSat; }, loc: function () { return warLoc; }, sectors: function () { return warSectors; }, orbatMap: function () { return warOrbatMap; } };
   load();
