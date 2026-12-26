@@ -1252,6 +1252,10 @@ h2.morehead.h-h3{margin:var(--s6) 0 var(--s3);font-size:.8125rem;letter-spacing:
 .gl .globe,.gl .globe .maplibregl-canvas-container,.gl .globe canvas{pointer-events:none;touch-action:pan-y}
 }
 
+/* Created with Grok wax seal in the footer brand column */
+.foot .foot-seal{display:block;width:160px;height:auto;margin:18px 0 2px 4px;transform:rotate(-6deg);pointer-events:none}
+@media (max-width:640px){.foot .foot-seal{width:116px;margin-top:14px}}
+
 /* ===== Homepage announcement ribbon. Copy the HTML block to reuse on other pages. ===== */
 .announce-ribbon{
   background:#0b1f3a;

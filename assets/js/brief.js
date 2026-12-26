@@ -144,7 +144,7 @@
     grid.className = "brief-foot-grid";
     grid.innerHTML =
       '<div class="foot-brand"><a class="brand" href="https://geoknightgis.com/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"> GeoKnight <b>GIS</b></a>' +
-      "<p>Custom analytics, visualization and maps · Jacksonville, FL · Serving clients anywhere</p></div>" +
+      "<p>Custom analytics, visualization and maps · Jacksonville, FL · Serving clients anywhere</p>\n<img class='foot-seal' src='/assets/brand/grok-seal-wax.webp' alt='Created with Grok — GeoKnight GIS seal' width='480' height='480' loading='lazy' decoding='async'></div>" +
       setCol +
       '<nav class="foot-col" aria-label="Company"><p class="foot-h">Company</p><a href="/work.html">Work</a><a href="/about.html">About</a><a href="/services.html">Services</a><a href="/partner.html">Partner with us</a><a href="/contact.html">Contact</a></nav>' +
       '<nav class="foot-col" aria-label="Legal"><p class="foot-h">Legal</p><a href="/privacy.html">Privacy</a><a href="/security.html">Data security</a><a href="/terms/">Terms</a><a href="/accessibility.html">Accessibility</a></nav>';
