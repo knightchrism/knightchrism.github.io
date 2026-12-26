@@ -18,7 +18,7 @@ const KM = 1 / 1000;
 
 // ---------- renderer ----------
 function webglOK() { try { const c = document.createElement('canvas'); return !!(c.getContext('webgl2') || c.getContext('webgl')); } catch (e) { return false; } }
-if (!webglOK()) { $('#loader').innerHTML = '<div class="fallback"><img src="../../assets/img/unique-maps/cape-canaveral-3d-default.png" width="1600" height="900" alt="Live 3D map preview of Cape Canaveral and Merritt Island, looking southeast over the Indian River and Banana River toward the Atlantic, with launch-complex markers."><p>This live 3D map needs a WebGL-capable browser.</p></div>'; throw new Error('no webgl'); }
+if (!webglOK()) { $('#loader').innerHTML = '<div class="fallback"><img src="../../assets/img/unique-maps/cape-canaveral-3d-default.webp" width="1600" height="900" alt="Live 3D map preview of Cape Canaveral and Merritt Island, looking southeast over the Indian River and Banana River toward the Atlantic, with launch-complex markers."><p>This live 3D map needs a WebGL-capable browser.</p></div>'; throw new Error('no webgl'); }
 const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, logarithmicDepthBuffer: true, preserveDrawingBuffer: MANUAL, powerPreference: 'high-performance' });
 renderer.setPixelRatio(Math.min(devicePixelRatio, MOBILE ? 1.5 : 2));
 renderer.setSize(innerWidth, innerHeight);
