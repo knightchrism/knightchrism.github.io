@@ -28,8 +28,8 @@
 /* Feed grid: 3 columns, tight gaps, square tiles */
 .ig-feed{background:#fff;padding:4px 0 64px}
 .ig-feed .wrap{max-width:980px}
-.ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}
-.ig-grid:empty{display:none}
+.ig-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;min-height:1120px}
+.ig-grid[hidden]{display:none}
 .ig-tile{position:relative;display:block;aspect-ratio:1/1;overflow:hidden;background:#e6e9ee;border:0;padding:0;cursor:pointer;width:100%}
 .ig-tile img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top;transition:transform .35s ease}
 .ig-tile-ov{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:10px;text-align:center;background:rgba(11,31,58,.78);color:#fff;opacity:0;transition:opacity .2s ease}
@@ -87,7 +87,7 @@ body.ig-lock{overflow:hidden}
 .ig-bio{grid-column:1/-1}
 .ig-highlights-row{gap:16px}
 .ig-hl{width:72px}.ig-hl-ring{width:62px;height:62px}.ig-hl-label{max-width:72px;font-size:.72rem}
-.ig-grid{gap:3px}
+.ig-grid{gap:3px;min-height:520px}
 .ig-modal{padding:0}
 .ig-post{grid-template-columns:1fr;grid-template-rows:minmax(0,52vh) minmax(0,1fr);width:100%;height:100%;border-radius:0}
 .ig-post-side{border-left:0}
