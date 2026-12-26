@@ -7,7 +7,9 @@
     note.textContent = 'New tools and demos added regularly.';
     const skip = document.querySelector('a.skip');
     const header = document.querySelector('header.nav, .nav');
-    if (skip && skip.parentNode) skip.after(note);
+    const ribbon = document.getElementById('announce-ribbon');
+    if (ribbon && ribbon.parentNode) ribbon.after(note);
+    else if (skip && skip.parentNode) skip.after(note);
     else if (header && header.parentNode) header.parentNode.insertBefore(note, header);
     else if (document.body) document.body.insertBefore(note, document.body.firstChild);
   }
