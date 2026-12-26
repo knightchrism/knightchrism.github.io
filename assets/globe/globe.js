@@ -24,28 +24,43 @@ const RAD = Math.PI / 180;
 // Today's clouds: VIIRS SNPP corrected-reflectance true color (NASA GIBS, public domain), yesterday UTC
 // (today's swaths are still filling in). Only bright cloud pixels are blended in, day side only.
 const CLOUD_DATE = new Date(Date.now() - 864e5).toISOString().slice(0, 10);
-const CLOUD_DATE2 = new Date(Date.now() - 2 * 864e5).toISOString().slice(0, 10);
 const VIIRS = d => GIBS + `VIIRS_SNPP_CorrectedReflectance_TrueColor/default/${d}/GoogleMapsCompatible_Level9/{z}/{y}/{x}.jpg`;
-// Live clouds: NOAA GOES-East ABI GeoColor via NASA GIBS (10-min cadence, CORS-open, no key). The newest time step
-// comes from GIBS DescribeDomains; tiles that fail fall back to yesterday's / the day before's VIIRS (as on main).
+// Live clouds: NOAA GOES-East ABI GeoColor via NASA GIBS (10-min cadence, CORS-open, no key).
+// Query GIBS DescribeDomains for both GOES-East and VIIRS so unavailable dates are never requested.
 const GOES = t => GIBS + `GOES-East_ABI_GeoColor/default/${t}/GoogleMapsCompatible_Level7/{z}/{y}/{x}.png`;
-let goesT = null; window.__cloud = { src: 'VIIRS', time: CLOUD_DATE };
+const MAX_CLOUD_Z = mobile ? 4 : 7;
+let goesT = null, viirsD = null; window.__cloud = { src: 'none', time: '' };
 async function latestGoes() {
   const now = Date.now(), iso = ms => new Date(ms).toISOString().slice(0, 19) + 'Z';
   const r = await fetch(GIBS + `1.0.0/GOES-East_ABI_GeoColor/default/GoogleMapsCompatible_Level7/all/${iso(now - 6 * 36e5)}--${iso(now + 6e5)}.xml`);
   if (!r.ok) throw new Error(r.status);
-  const dom = (await r.text()).match(/<Domain>([^<]*)<\/Domain>/); if (!dom) throw new Error('domain');
+  const dom = (await r.text()).match(/<Domain>([^<]+)<\/Domain>/); if (!dom) throw new Error('domain');
   const last = dom[1].split(',').pop().split('/'); return last[1] || last[0];
+}
+async function latestViirs() {
+  const now = Date.now(), d = ms => new Date(ms).toISOString().slice(0, 10);
+  const r = await fetch(GIBS + `1.0.0/VIIRS_SNPP_CorrectedReflectance_TrueColor/default/GoogleMapsCompatible_Level9/all/${d(now - 4 * 864e5)}--${d(now)}.xml`);
+  if (!r.ok) return null;
+  const dom = (await r.text()).match(/<Domain>([^<]+)<\/Domain>/); if (!dom) return null;
+  const last = dom[1].split(',').pop().split('/'); return (last[1] || last[0] || '').slice(0, 10) || null;
 }
 function cloudCredit() {
   const el = document.getElementById('cloudtime'); if (!el) return;
-  el.textContent = goesT ? `NOAA GOES-East GeoColor via NASA GIBS, ${goesT.slice(0, 10)} ${goesT.slice(11, 16)} UTC` : `NASA VIIRS via NASA GIBS, ${CLOUD_DATE}`;
+  el.textContent = goesT ? `NOAA GOES-East GeoColor via NASA GIBS, ${goesT.slice(0, 10)} ${goesT.slice(11, 16)} UTC` : (viirsD ? `NASA VIIRS via NASA GIBS, ${viirsD}` : 'NASA Blue Marble via NASA GIBS');
 }
-// Crispness: MapLibre picks tile zoom from CSS pixels, so on HiDPI screens we declare 128px tiles
-// (one zoom level deeper) so each 256px source tile maps ~1:1 onto device pixels. Capped by each
-// layer's native maxzoom (Blue/Black Marble z8, USGS z16) so nothing is blurrily overzoomed beyond that.
+const cloudInit = Promise.race([
+  (async () => {
+    try { goesT = await latestGoes(); window.__cloud = { src: 'GOES-East GeoColor', time: goesT }; }
+    catch (e) { goesT = null; }
+    try { viirsD = await latestViirs(); if (!goesT && viirsD) window.__cloud = { src: 'VIIRS', time: viirsD }; }
+    catch (e) { viirsD = null; }
+    cloudCredit();
+  })(),
+  new Promise(r => setTimeout(r, 1500))
+]);
+// Crispness on desktop HiDPI via 128px tiles; on phones keep 256px tiles to avoid 4x tile downloads.
 const DPR = Math.min(devicePixelRatio || 1, 2);
-const TS = DPR >= 1.5 ? 128 : 256;
+const TS = mobile ? 256 : (DPR >= 1.5 ? 128 : 256);
 
 // ---- Sun position (low-precision NOAA-style; ~0.1° accuracy, plenty for a terminator) ----
 function subsolar(date) {
@@ -89,7 +104,15 @@ const ctx = cv.getContext('2d', { willReadFrequently: true });
 
 maplibregl.addProtocol('daynight', async (params) => {
   const [z, x, y] = params.url.replace('daynight://', '').split('?')[0].split('/').map(Number);
-  const cloud = async () => (goesT && z <= 7 && await loadImg(fill(GOES(goesT), z, x, y))) || await loadImg(fill(VIIRS(CLOUD_DATE), z, x, y)) || await loadImg(fill(VIIRS(CLOUD_DATE2), z, x, y));
+  await cloudInit;
+  const nTiles = 2 ** z, lonW = x / nTiles * 360 - 180, lonE = (x + 1) / nTiles * 360 - 180;
+  const inGoes = lonE > -145 && lonW < -10 && (z < 2 || (y > 0 && y < nTiles - 1));
+  const cloud = async () => {
+    if (z > MAX_CLOUD_Z) return null;
+    if (goesT && inGoes) { const gi = await loadImg(fill(GOES(goesT), z, x, y)); if (gi) return gi; }
+    if (viirsD) return await loadImg(fill(VIIRS(viirsD), z, x, y));
+    return null;
+  };
   const [di, ni, ci] = await Promise.all([loadImg(fill(DAY, z, x, y)), loadImg(fill(NIGHT, z, x, y)), cloud()]);
   ctx.clearRect(0, 0, S, S);
   if (!di) throw new Error('tile');
@@ -226,14 +249,20 @@ function setMode(m) {
 }
 document.querySelectorAll('.sun-toggle button').forEach(b => b.addEventListener('click', () => setMode(b.dataset.mode)));
 // Real-time terminator: recomputed from current UTC every 60 s (moves ~0.25°/min, tiles cross-fade).
-setInterval(() => { if (mode === 'live' && !document.hidden) setSun(subsolar(new Date())); }, 60e3);
-// Refresh live clouds every 15 min while the tab is visible (new GOES step -> re-render the composite tiles).
+setInterval(() => { if (mode === 'live' && !document.hidden && window.__heroInView) setSun(subsolar(new Date())); }, 60e3);
+// Refresh live clouds every 15 min while the tab is visible (evict only cloud tiles, keep Blue/Black Marble cached).
 async function refreshClouds() {
-  try { const t = await latestGoes(); if (t !== goesT) { goesT = t; window.__cloud = { src: 'GOES-East GeoColor', time: t }; imgCache.clear(); setSun(sun); } }
-  catch (e) { window.__cloud = { src: 'VIIRS (GOES unavailable)', time: CLOUD_DATE }; }
+  try {
+    const t = await latestGoes();
+    if (t !== goesT) {
+      goesT = t; window.__cloud = { src: 'GOES-East GeoColor', time: t };
+      for (const k of imgCache.keys()) if (k.includes('GOES-East') || k.includes('CorrectedReflectance')) imgCache.delete(k);
+      setSun(sun);
+    }
+  } catch (e) { /* keep current cloud state */ }
   cloudCredit();
 }
-refreshClouds(); setInterval(() => { if (!document.hidden) refreshClouds(); }, 15 * 60e3);
+setInterval(() => { if (!document.hidden && window.__heroInView) refreshClouds(); }, 15 * 60e3);
 
 // ---- Shipping lanes: ILLUSTRATIVE, hand-drawn approximations of common routes off Florida.
 // Not AIS data; ship dots are decorative animation only. ----
@@ -295,9 +324,17 @@ if (lockTouch) {
 ['mousedown', 'touchstart', 'wheel', 'dragstart'].forEach(e => map.on(e, pause));
 ['mouseup', 'touchend', 'dragend'].forEach(e => map.on(e, resumeLater));
 
+let rafId = 0, settled = false;
+function startTick() {
+  if (!rafId && settled && !document.hidden && window.__heroInView) rafId = requestAnimationFrame(tick);
+}
+window.__onHeroViewChange = (vis) => { if (vis) startTick(); };
+document.addEventListener('visibilitychange', () => { if (!document.hidden) startTick(); });
 function tick(now) {
-  requestAnimationFrame(tick);
-  if (document.hidden || !window.__heroInView || now - lastPaint < FRAME) return;
+  rafId = 0;
+  if (document.hidden || !window.__heroInView) return;
+  rafId = requestAnimationFrame(tick);
+  if (now - lastPaint < FRAME) return;
   const dt = (last ? Math.min(0.1, (now - last) / 1000) : 0) * SP; window.__ovl && window.__ovl(now, dt); last = now; lastPaint = now;
   const ph = (now * SP / 2600) % 1;
   map.setPaintProperty('quake-ring', 'circle-radius', ring(['interpolate', ['linear'], ['get', 'mag'], 0, 3, 6, 8], 18, ph));
@@ -337,12 +374,11 @@ map.on('load', () => {
   });
   map.on('mouseenter', 'buoy-hit', () => { map.getCanvas().style.cursor = 'pointer'; });
   map.on('mouseleave', 'buoy-hit', () => { map.getCanvas().style.cursor = ''; });
-  let settled = false;
   const settle = () => {
     if (settled) return; settled = true;
     window.__mapLoaded = true;
     anchor = map.getCenter().toArray();
-    requestAnimationFrame(tick);
+    startTick();
   };
   const refit = () => {
     if (!settled || focused) return;
