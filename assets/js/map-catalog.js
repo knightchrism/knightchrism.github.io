@@ -119,6 +119,7 @@
   const mDate = document.getElementById("ig-post-date");
   const mView = document.getElementById("ig-view");
   const mShare = document.getElementById("ig-share");
+  const mHowTo = document.getElementById("ig-howto");
   const mStatus = document.getElementById("ig-share-status");
   const prevBtn = document.getElementById("ig-prev");
   const nextBtn = document.getElementById("ig-next");
@@ -143,6 +144,11 @@
     mDate.textContent = fmtDate(p.date);
     if (p.link) { mView.hidden = false; mView.href = p.link; } else { mView.hidden = true; }
     zoomBtn.hidden = !(p.link || p.zoom);
+    // Optional "How to" training link: shown only when the post defines howToUrl (same-site path).
+    if (mHowTo) {
+      if (p.howToUrl) { mHowTo.hidden = false; mHowTo.href = p.howToUrl; }
+      else { mHowTo.hidden = true; mHowTo.removeAttribute("href"); }
+    }
     prevBtn.hidden = view.length < 2;
     nextBtn.hidden = view.length < 2;
     mStatus.textContent = "";
@@ -264,12 +270,18 @@
   };
   window.addEventListener("hashchange", openFromHash);
 
+  // Only allow same-site paths (e.g. "/training/floridas-airports/"); anything else is ignored.
+  const safeHowTo = (u) => {
+    const v = u ? String(u).trim() : "";
+    return /^\/(?!\/)[A-Za-z0-9._~\/#?=&%-]*$/.test(v) ? v : "";
+  };
+
   const normalize = (raw) => {
     const list = Array.isArray(raw) ? raw : (raw && Array.isArray(raw.posts) ? raw.posts : []);
     return list.filter((p) => p && p.id && p.title && p.image).map((p) => ({
       id: slug(p.id), title: String(p.title), series: p.series ? String(p.series) : "",
       caption: p.caption ? String(p.caption) : "", tags: Array.isArray(p.tags) ? p.tags.map(String) : [],
-      image: String(p.image), link: p.link ? String(p.link) : "", zoom: p.zoom ? String(p.zoom) : "", date: p.date ? String(p.date) : ""
+      image: String(p.image), link: p.link ? String(p.link) : "", zoom: p.zoom ? String(p.zoom) : "", howToUrl: safeHowTo(p.howToUrl), date: p.date ? String(p.date) : ""
     }));
   };
 

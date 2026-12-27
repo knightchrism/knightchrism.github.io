@@ -1,0 +1,25 @@
+/* Training landing pages (review/map-catalog-howto-training). Navy #0b1f3a, gold #c9a227. */
+.tr-head{border-bottom:4px solid #c9a227}
+.tr-head h1{font-size:clamp(1.75rem,1.05rem + 3.1vw,3.4rem);max-width:22ch}
+.tr-head .lead{max-width:68ch}
+.tr-back{margin:0 0 14px}
+.tr-back a{color:#c9a227;font-weight:700;text-decoration:none}
+.tr-back a:hover{text-decoration:underline;text-decoration-color:#c9a227}
+.tr-eyebrow{color:#c9a227}
+.tr-band{padding:48px 0 64px}
+.tr-split{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:stretch}
+.tr-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-top:5px solid #c9a227;border-radius:var(--r);overflow:hidden;box-shadow:0 6px 24px rgba(11,31,58,.08)}
+.tr-preview{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:#0b1f3a}
+.tr-card-body{display:flex;flex-direction:column;flex:1;padding:22px 24px 26px}
+.tr-kicker{margin:0 0 6px;font-size:.78rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#0b1f3a}
+.tr-card h2{margin:0 0 10px;color:#0b1f3a}
+.tr-card p{line-height:1.6}
+.tr-primary{align-self:flex-start;margin-top:auto;background:#c9a227;border-color:#c9a227;color:#0b1f3a!important}
+.tr-primary:hover{background:#0b1f3a;border-color:#0b1f3a;color:#c9a227!important}
+.tr-downloads{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
+.tr-dl.btn-ghost{display:inline-flex;flex-direction:column;align-items:flex-start;gap:2px;color:#0b1f3a!important;border-color:#0b1f3a;border-radius:14px;padding:.55em 1.1em;max-width:100%}
+.tr-dl.btn-ghost:hover{background:#0b1f3a;color:#c9a227!important}
+.tr-meta{font-size:.8rem;font-weight:600;opacity:.85}
+.tr-foot-note{margin:32px 0 0;color:var(--mu)}
+@media (max-width:860px){.tr-split{grid-template-columns:1fr;gap:22px}.tr-band{padding:32px 0 48px}}
+@media (max-width:420px){.tr-card-body{padding:18px 16px 20px}.tr-downloads .btn{width:100%}.tr-primary{width:100%;text-align:center}}

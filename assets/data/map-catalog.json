@@ -30,7 +30,8 @@
       "image": "/assets/img/map-catalog/floridas-airports-thumb-800.webp",
       "link": "/assets/img/map-catalog/floridas-airports-1600.webp",
       "date": "",
-      "zoom": "/assets/img/map-catalog/zoom/floridas-airports.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/floridas-airports.dzi",
+      "howToUrl": "/training/floridas-airports/"
     },
     {
       "id": "floridas-power-grid",

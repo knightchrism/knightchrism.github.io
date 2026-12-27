@@ -133,3 +133,9 @@ body.gk-zoom-open{overflow:hidden}
 .ig-post-media img{cursor:zoom-in}
 @media (max-width:760px){.gk-zoom-title{font-size:.95rem;white-space:normal;line-height:1.2;overflow-wrap:anywhere}.gk-zoom-btn{min-width:40px;height:40px;padding:0 10px}.ig-zoom-open{right:8px;bottom:8px}}
 @media (prefers-reduced-motion:reduce){.gk-zoom-tile{transition:none}}
+
+/* Optional "How to" training button in the post modal (review/map-catalog-howto-training). Navy #0b1f3a, gold #c9a227. */
+.ig-howto.btn-ghost{color:#0b1f3a!important;border-color:#c9a227;background:#fff}
+.ig-howto.btn-ghost:hover{background:#c9a227;color:#0b1f3a!important}
+.ig-post-actions .btn{white-space:nowrap;max-width:100%}
+@media (max-width:420px){.ig-post-actions{gap:8px;padding:12px}.ig-post-actions .btn{padding:.6em 1em;font-size:.92rem}}

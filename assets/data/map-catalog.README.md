@@ -35,6 +35,7 @@ Add an object to the `posts` array (newest first is the usual order shown):
 | link    | no       | Where "View map" goes. If empty, the button is hidden. |
 | date    | no       | `YYYY-MM-DD`, shown under the caption. |
 | zoom    | no       | Path to a Deep Zoom `.dzi` file (WebP tiles in a `<name>_files/` folder beside it). When set, "View map", "Zoom in" and a click on the post image open the pan/zoom viewer with full-resolution tiles. When missing, the viewer shows the `link` image. |
+| howToUrl | no      | Same-site path to a training page for this map (e.g. /training/floridas-airports/). When set, a "How to" button appears in the post modal beside "View map" and "Share". When missing, the button is hidden. |
 
 Rules: public maps only. No login-only apps, no roof layer, no GitHub links, and no made-up stats.
 The profile stats ("N maps · N series") are counted from this file automatically.
