@@ -1,0 +1,154 @@
+/* Per-step feedback on training web guides. Navy #0b1f3a, gold #c9a227. */
+.gk-step-feedback {
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 18px 0 8px;
+  border: 1px solid #d9cfb8;
+  border-left: 4px solid #c9a227;
+  border-radius: 6px;
+  background: #fffdf8;
+  color: #0b1f3a;
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.45;
+}
+.gk-step-feedback *,
+.gk-step-feedback *::before,
+.gk-step-feedback *::after { box-sizing: border-box; }
+.gk-step-feedback > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 8px 12px;
+  color: #0b1f3a;
+  font-weight: 650;
+  font-size: 0.95rem;
+}
+.gk-step-feedback > summary::-webkit-details-marker { display: none; }
+.gk-step-feedback > summary::before {
+  content: "";
+  display: inline-block;
+  width: 0.45em;
+  height: 0.45em;
+  margin: 0 0.55em 0.12em 0.1em;
+  border-right: 2px solid #c9a227;
+  border-bottom: 2px solid #c9a227;
+  transform: rotate(-45deg);
+  vertical-align: middle;
+}
+.gk-step-feedback[open] > summary::before {
+  transform: rotate(45deg);
+  margin-bottom: 0.22em;
+}
+.gk-step-feedback > summary:focus-visible {
+  outline: 2px solid #c9a227;
+  outline-offset: 2px;
+}
+.gk-step-feedback-form {
+  padding: 4px 12px 14px;
+  border-top: 1px solid #e6dcc6;
+}
+.gk-step-feedback-context {
+  margin: 10px 0 8px;
+  color: #3d4a5c;
+  font-size: 0.9rem;
+}
+.gk-step-feedback-types {
+  margin: 0 0 10px;
+  padding: 0;
+  border: 0;
+  min-width: 0;
+}
+.gk-step-feedback-types legend {
+  padding: 0;
+  margin: 0 0 6px;
+  font-weight: 650;
+  color: #0b1f3a;
+}
+.gk-step-feedback-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+.gk-step-feedback-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #0b1f3a;
+  font-weight: 500;
+}
+.gk-step-feedback-options input { accent-color: #0b1f3a; }
+.gk-step-feedback label.gk-step-feedback-label {
+  display: block;
+  margin: 8px 0 4px;
+  font-weight: 650;
+  color: #0b1f3a;
+}
+.gk-step-feedback textarea,
+.gk-step-feedback input[type="email"] {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  margin: 0;
+  padding: 8px 10px;
+  border: 1px solid #cfc3a8;
+  border-radius: 4px;
+  background: #fff;
+  color: #1f2326;
+  font: inherit;
+}
+.gk-step-feedback textarea { min-height: 96px; resize: vertical; }
+.gk-step-feedback textarea:focus,
+.gk-step-feedback input[type="email"]:focus {
+  outline: 2px solid #c9a227;
+  outline-offset: 1px;
+  border-color: #0b1f3a;
+}
+.gk-step-feedback-hp {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+.gk-step-feedback-actions { margin-top: 12px; }
+.gk-step-feedback button[type="submit"] {
+  appearance: none;
+  border: 1px solid #c9a227;
+  background: #c9a227;
+  color: #0b1f3a;
+  font: inherit;
+  font-weight: 700;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.gk-step-feedback button[type="submit"]:hover { background: #0b1f3a; color: #c9a227; border-color: #0b1f3a; }
+.gk-step-feedback button[type="submit"]:disabled { opacity: 0.7; cursor: wait; }
+.gk-step-feedback button[type="submit"]:focus-visible { outline: 2px solid #0b1f3a; outline-offset: 2px; }
+.gk-step-feedback-status {
+  margin: 10px 0 0;
+  font-size: 0.92rem;
+}
+.gk-step-feedback-status[data-state="ok"] { color: #0b1f3a; font-weight: 650; }
+.gk-step-feedback-status[data-state="error"] { color: #0b1f3a; }
+.gk-step-feedback-status a { color: #0b1f3a; font-weight: 700; }
+@media (max-width: 480px) {
+  .gk-step-feedback { margin: 14px 0 6px; }
+  .gk-step-feedback > summary { padding: 8px 10px; font-size: 0.9rem; }
+  .gk-step-feedback-form { padding: 4px 10px 12px; }
+  .gk-step-feedback-options { flex-direction: column; gap: 6px; }
+}
+@media print {
+  .gk-step-feedback { display: none !important; }
+}
+
+/* Keep the guide pages from scrolling sideways on phones.
+   Wide tables, code blocks, and long links scroll or wrap inside the column. */
+@media (max-width: 720px) {
+  main { max-width: 100%; overflow-wrap: anywhere; }
+  main pre { max-width: 100%; overflow-x: auto; }
+  main table { display: block; max-width: 100%; overflow-x: auto; }
+  main img, main svg, main video { max-width: 100%; height: auto; }
+  main a { overflow-wrap: anywhere; word-break: break-word; }
+  .gk-step-feedback { max-width: 100%; }
+}
