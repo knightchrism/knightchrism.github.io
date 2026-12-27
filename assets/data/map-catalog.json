@@ -14,7 +14,8 @@
       "image": "/assets/img/map-catalog/floridas-bridges-thumb-800.webp",
       "link": "/assets/img/map-catalog/floridas-bridges-1600.webp",
       "date": "2026-12-27",
-      "zoom": "/assets/img/map-catalog/zoom/floridas-bridges.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/floridas-bridges.dzi",
+      "howToUrl": "/training/floridas-bridges/"
     },
     {
       "id": "floridas-airports",
