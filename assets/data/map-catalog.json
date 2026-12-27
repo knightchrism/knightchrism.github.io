@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "floridas-bridges",
+      "title": "Florida's Bridges, Causeways & Coastal Choke Points",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia, resvg) with Python data prep in EPSG:3087 from the FHWA National Bridge Inventory (June 2025 via USDOT/BTS NTAD), U.S. Census TIGER/Line 2024 state, county, and primary/secondary road layers, and Natural Earth 10m rivers, lakes, and bathymetry.",
+      "tags": [
+        "#florida",
+        "#bridges",
+        "#infrastructure",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/floridas-bridges-thumb-800.webp",
+      "link": "/assets/img/map-catalog/floridas-bridges-1600.webp",
+      "date": "2026-12-27",
+      "zoom": "/assets/img/map-catalog/zoom/floridas-bridges.dzi"
+    },
+    {
       "id": "floridas-airports",
       "title": "Florida's Airports & Passenger Flows",
       "series": "",
