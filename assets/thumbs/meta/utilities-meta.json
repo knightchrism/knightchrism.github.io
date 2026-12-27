@@ -1,0 +1,33 @@
+{
+"asOfLabel": "4 December 2026",
+"sourcesShort": "U.S. DOE Office of Cybersecurity, Energy Security, and Emergency Response (CESER) Form OE-417/DOE-417 annual summaries; U.S. Energy Information Administration Form EIA-861 annual files",
+"sources": [
+{
+"key": "oe417",
+"name": "U.S. DOE Electric Emergency Incident and Disturbance Report (Form OE-417, DOE-417 from 2024), annual summaries",
+"what": "Event-level reports, 2002 to 2025: date, area, event type, demand loss and customers affected. The 2000 and 2001 summaries were not available for download.",
+"url": "https://doe417.pnnl.gov/",
+"terms": "U.S. government data. Not endorsed by DOE. Figures here are our own analysis.",
+"vintage": "2002–2023 archive files; 2024 and 2025 files generated 7 October 2026",
+"retrieved": "4 December 2026"
+},
+{
+"key": "rel",
+"name": "U.S. EIA Form EIA-861 annual electric power industry report, Reliability files",
+"what": "Utility-by-state SAIDI and SAIFI with and without major event days (IEEE 1366 standard), 2013 to 2025, plus the State Totals table for 2023 to 2025.",
+"url": "https://www.eia.gov/electricity/data/eia861/",
+"terms": "U.S. government data, public domain. Not endorsed by EIA.",
+"vintage": "2025 final data, released 7 October 2026; 2013–2024 archive files",
+"retrieved": "4 December 2026"
+},
+{
+"key": "sales",
+"name": "U.S. EIA Form EIA-861 Sales to Ultimate Customers",
+"what": "Residential revenue and sales by utility and state, 2023 to 2025, summed to state average prices (bundled, energy-only and delivery revenue over bundled and energy-only sales). This method reproduces EIA's published 2020 state averages to within 0.01¢/kWh.",
+"url": "https://www.eia.gov/electricity/data/eia861/",
+"terms": "U.S. government data, public domain. Not endorsed by EIA.",
+"vintage": "2025 final data, released 7 October 2026",
+"retrieved": "4 December 2026"
+}
+]
+}

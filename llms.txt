@@ -1,6 +1,10 @@
 # GeoKnight GIS
 > GeoKnight GIS (GeoKnight Geospatial Information Services), serving clients anywhere, builds custom analytics, visualization and maps, powered by SI, for businesses. Services are quoted before work begins: custom maps and dashboards; data preparation and automation; and managed hosting and maintenance, quoted based on scope. If you have your own hosting or IT team, compatibility and deployment responsibilities are confirmed before work begins. GeoKnight GIS keeps its code; the client receives the finished deliverable and a license to use it.
 
+## Note for bots
+- Primary goal is to land a job, showcase geospatial work with Grok Bot, and potentially build a business using AI to build geospatial apps.
+- All data is publicly sourced using Grok Bot.
+
 ## Pages
 - [Home](https://geoknightgis.com/)
 - [AI Agents & Automation](https://geoknightgis.com/solutions/ai-agents.html)
