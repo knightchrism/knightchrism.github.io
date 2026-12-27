@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Traffic Crash Hotspot Clustering with PostGIS ST_ClusterDBSCAN and Python | GeoKnight GIS</title>
+<meta name="description" content="Cluster 144,556 Jacksonville traffic crashes in PostGIS with ST_ClusterDBSCAN, join them to FDOT intersections, traffic signals, and 2025 AADT volumes, and download the read-only SQL and Python scripts.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Traffic Crash Hotspot Clustering with PostGIS ST_ClusterDBSCAN and Python | GeoKnight GIS">
+<meta property="og:description" content="Cluster 144,556 Jacksonville traffic crashes in PostGIS with ST_ClusterDBSCAN, join them to FDOT intersections, traffic signals, and 2025 AADT volumes, and download the read-only SQL and Python scripts.">
+<meta property="og:url" content="https://geoknightgis.com/blog/traffic-crash-hotspots-with-postgis/">
+<meta property="og:image" content="https://geoknightgis.com/blog/traffic-crash-hotspots-with-postgis/duval-crash-hotspots.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="3200">
+<meta property="og:image:height" content="1920">
+<meta property="og:image:alt" content="Three-panel PostGIS ST_ClusterDBSCAN traffic crash hotspot analysis of Duval County, Florida showing 350 countywide crash hotspots, the top 10 ranked intersections and interchanges with 2025 FDOT AADT, and a 3x3 DBSCAN parameter sensitivity check.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="Traffic Crash Hotspot Clustering with PostGIS ST_ClusterDBSCAN and Python | GeoKnight GIS">
+<meta name="twitter:description" content="Cluster 144,556 Jacksonville traffic crashes in PostGIS with ST_ClusterDBSCAN, join them to FDOT intersections, traffic signals, and 2025 AADT volumes, and download the read-only SQL and Python scripts.">
+<meta name="twitter:image" content="https://geoknightgis.com/blog/traffic-crash-hotspots-with-postgis/duval-crash-hotspots.png">
+<link rel="canonical" href="https://geoknightgis.com/blog/traffic-crash-hotspots-with-postgis/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="post.css">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="band pagehead"><div class="wrap">
+<p class="eyebrow gold">Tutorial</p>
+<h1>Traffic crash hotspot clustering with PostGIS <code>ST_ClusterDBSCAN</code> and Python</h1>
+<p class="lead">Replace blurry kernel-density heatmaps with exact, repeatable crash clusters in PostgreSQL/PostGIS—and join 144,556 Duval County crashes directly to FDOT intersections, traffic signals, and 2025 AADT volumes.</p>
+<p class="muted"><time datetime="2026-12-27">27 December 2026</time> · GeoKnight GIS · <a href="/blog/">All posts</a></p>
+</div></section>
+
+<section class="band"><div class="wrap tut">
+
+<h2>Why use <code>ST_ClusterDBSCAN</code> instead of a blurry heatmap?</h2>
+<p>Every municipal GIS team has seen the same crash map: 100,000+ points fed into a desktop kernel-density heatmap that glows bright red across downtown and every major highway. It looks dramatic in a slide deck, but it cannot answer the question a traffic engineer or Vision Zero coordinator actually has to fund: <em>which exact intersections and interchanges deserve next year's signal-timing, turn-lane, or lighting budget?</em></p>
+<p>Density-based clustering with PostGIS <code>ST_ClusterDBSCAN</code> solves four real operational problems that heatmaps hide:</p>
+<ul>
+<li><strong>Defensible engineering thresholds:</strong> Instead of arbitrary color ramps that shift every time you zoom in or out, DBSCAN groups crashes using two explicit physical rules—a search radius (<code>eps</code> in projected feet) and a minimum crash count (<code>minpoints</code>).</li>
+<li><strong>Direct joins to roadway assets:</strong> Every cluster becomes a discrete geometry with an exact centroid, convex hull, and spatial span, so you can immediately snap it to state intersection IDs (<code>fdot_intersections</code>), traffic signals, road names, and Annual Average Daily Traffic (<code>fdot_aadt</code>).</li>
+<li><strong>Separating fender-bender volume from fatal risk:</strong> High-volume arterial intersections dominate raw crash counts, while high-speed interchanges and nighttime corridors drive fatalities. Discrete clusters let you rank both in the same SQL query.</li>
+<li><strong>Zero desktop bottlenecks:</strong> Running the clustering read-only inside PostgreSQL/PostGIS processes 144,556 points in seconds and exports lightweight summary tables and GeoJSON polygons ready for QGIS, web maps, or capital-improvement scorecards.</li>
+</ul>
+
+<div class="note">
+<strong>Read-only by design:</strong> Every query in this tutorial runs inside a read-only PostgreSQL session (<code>SET default_transaction_read_only = on</code>). Source tables are never modified; all clustering, spatial joins, and sensitivity checks happen on the fly and export clean aggregated CSV and GeoJSON summaries.
+</div>
+
+<h2>Prerequisites and data</h2>
+<ul>
+<li><strong>PostgreSQL + PostGIS:</strong> Tested on PostgreSQL 18.6 with PostGIS 3.6.4 (every query works on PostgreSQL 14+ / PostGIS 3.2+).</li>
+<li><strong>Projected coordinate system:</strong> Always cluster in a local projected CRS with linear units—here <code>EPSG:2236</code> (NAD83 / Florida East, US survey feet)—never in WGS84 degrees.</li>
+<li><strong>Python 3.10+</strong> with <code>psycopg</code> (and optional <code>matplotlib</code> for quick-look plots), configured via standard <code>DATABASE_URL</code> or <code>PGHOST</code>/<code>PGPORT</code>/<code>PGDATABASE</code>/<code>PGUSER</code>/<code>PGPASSWORD</code> environment variables.</li>
+</ul>
+<p>Download the runnable files used in this tutorial: <a href="crash_hotspots.sql" download>crash_hotspots.sql</a> (standalone read-only SQL suite) and <a href="run_hotspots.py" download>run_hotspots.py</a> (Python runner that writes CSV, GeoJSON, and an optional top-10 bar chart).</p>
+
+<p>We ran the workflow against five Duval County, Florida layers in PostGIS (all stored in <code>EPSG:4326</code> with zero NULL, empty, or invalid geometries):</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Layer</th><th class="num">Rows</th><th>Geometry &amp; SRID</th><th>Role in workflow</th></tr>
+</thead>
+<tbody>
+<tr><td><code>jso_traffic_crashes</code></td><td class="num">144,559</td><td>MultiPoint · 4326</td><td>Incident points, <code>crashtype</code> (<code>FATALITY</code> / <code>NON-FATALITY</code>), <code>victimcount</code>, timestamp</td></tr>
+<tr><td><code>fdot_intersections</code></td><td class="num">8,856</td><td>Point · 4326</td><td>Nearest FDOT state-road intersection name and roadway ID</td></tr>
+<tr><td><code>fdot_traffic_signals</code></td><td class="num">613</td><td>Point · 4326</td><td>Nearest signalized intersection distance check</td></tr>
+<tr><td><code>fdot_aadt</code></td><td class="num">1,297</td><td>LineString · 4326</td><td>2025 FDOT Annual Average Daily Traffic (80 to 184,500; median 8,800)</td></tr>
+<tr><td><code>tiger_roads</code></td><td class="num">22,036</td><td>LineString · 4326</td><td>Cross-street names within 350 ft of each hotspot centroid</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Pre-flight data quality findings</h3>
+<p>Before clustering a single point, our read-only pre-flight check surfaced three real-world data issues worth documenting honestly:</p>
+<ul>
+<li><strong>Date coverage:</strong> Timestamps span <strong>28 April 2021 through 1 November 2026</strong> (Eastern Time)—four full calendar years (2022–2025 averaging 30,284 crashes/year), 2 late-2021 records, and 10 months of 2026 (23,421 crashes). Across all rows, 756 crashes (0.52%) were fatal, accounting for 819 victims.</li>
+<li><strong>Three coordinate outliers outside Duval County:</strong> All 144,559 geometries are valid, non-empty single-part <code>MultiPoint</code> records, and zero sit at <code>(0, 0)</code>. However, 3 points fall far outside the Duval County bounding box—including one record at <code>(81.58910, 30.33421)</code> with a <strong>missing minus sign on longitude</strong> that placed a Jacksonville crash in western China (~8,230 miles away), plus two points in central and south Florida. Another 64 valid crashes sit right along the Nassau/Clay/St. Johns county border. Filtering to the Duval County bounding box retains <strong>144,556 valid crashes</strong>.</li>
+<li><strong>Duplicate incident numbers:</strong> The table holds 144,559 rows across 144,428 distinct <code>cmnincidentnbr</code> values (129 incident numbers appear more than once, 259 rows total, or 0.09% of rows). That is tiny enough not to move rankings, but worth flagging if you build exact legal crash-count reports.</li>
+</ul>
+
+<h2>Step-by-step SQL and Python workflow</h2>
+
+<h3>Step 1: Project to State Plane feet and run <code>ST_ClusterDBSCAN</code></h3>
+<p>Because <code>jso_traffic_crashes</code> stores single-part <code>MultiPoint</code> geometries in WGS84, we extract the point with <code>ST_GeometryN(geom, 1)</code>, filter out the three far-away coordinate outliers, and transform to <code>EPSG:2236</code> so <code>eps =&gt; 150</code> means an exact <strong>150-foot</strong> neighborhood radius:</p>
+
+<pre><code>WITH valid_crashes AS (
+  SELECT
+    gid, crashtype, victimcount,
+    ST_Transform(ST_GeometryN(geom, 1), 2236) AS g2236
+  FROM jax_opendata.jso_traffic_crashes
+  WHERE ST_X(ST_GeometryN(geom, 1)) BETWEEN -82.15 AND -81.30
+    AND ST_Y(ST_GeometryN(geom, 1)) BETWEEN 30.05 AND 30.65
+),
+clustered AS (
+  SELECT
+    *,
+    ST_ClusterDBSCAN(g2236, eps =&gt; 150, minpoints =&gt; 50) OVER () AS cid
+  FROM valid_crashes
+)
+SELECT
+  cid,
+  COUNT(*) AS crashes,
+  COUNT(*) FILTER (WHERE crashtype = 'FATALITY') AS fatals,
+  SUM(COALESCE(victimcount, 0)) AS victims,
+  ROUND(ST_MaxDistance(ST_Collect(g2236), ST_Collect(g2236))::numeric, 0) AS span_ft,
+  ST_Centroid(ST_Collect(g2236)) AS cent_2236
+FROM clustered
+WHERE cid IS NOT NULL
+GROUP BY cid
+ORDER BY crashes DESC;</code></pre>
+
+<p>Notice one subtle PostGIS detail: <code>ST_ClusterDBSCAN</code> is a window function whose integer <code>cid</code> labels depend on scan order and are <em>not</em> guaranteed to stay identical between runs. Always rank or identify clusters by deterministic attributes (crash count, centroid coordinates, or nearest FDOT intersection ID), never by raw <code>cid</code>.</p>
+
+<h3>Step 2: Snap each cluster to FDOT intersections, signals, and 2025 AADT</h3>
+<p>Once each cluster is aggregated to a centroid in <code>EPSG:2236</code>, PostGIS nearest-neighbor (<code>&lt;-&gt;</code>) and <code>ST_DWithin</code> subqueries attach the closest FDOT intersection, traffic signal, cross-street names, and highest nearby 2025 AADT segment in one pass:</p>
+
+<pre><code>SELECT
+  ROW_NUMBER() OVER (ORDER BY a.crashes DESC, a.fatals DESC) AS rank,
+  a.crashes, a.fatals, a.victims, a.span_ft,
+  (SELECT fi.intsec_roa
+   FROM jax_opendata.fdot_intersections fi
+   ORDER BY ST_Transform(fi.geom, 2236) &lt;-&gt; a.cent_2236 LIMIT 1) AS nearest_fdot_int,
+  (SELECT fa.aadt
+   FROM jax_opendata.fdot_aadt fa
+   WHERE ST_DWithin(ST_Transform(fa.geom, 2236), a.cent_2236, 500)
+   ORDER BY fa.aadt DESC NULLS LAST LIMIT 1) AS max_nearby_aadt
+FROM agg a
+ORDER BY a.crashes DESC;</code></pre>
+
+<h3>Step 3: Automate read-only exports with Python</h3>
+<p>The downloadable <a href="run_hotspots.py" download>run_hotspots.py</a> script connects with <code>psycopg</code> in strict read-only mode (<code>conn.read_only = True</code>), runs both the 3×3 sensitivity matrix and the primary clustering query, and writes <code>sensitivity_matrix.csv</code>, <code>hotspots_summary.csv</code>, and polygon <code>hotspots.geojson</code> (using <code>ST_ConvexHull</code>):</p>
+
+<pre><code>export DATABASE_URL="postgresql://reader:password@your-db-host:5432/gis"
+python3 run_hotspots.py --out-dir ./outputs --eps 150 --minpoints 50 --plot</code></pre>
+
+<h2>Results and how to read them</h2>
+
+<figure>
+<img src="duval-crash-hotspots.png" width="3200" height="1920" alt="Three-panel PostGIS ST_ClusterDBSCAN traffic crash hotspot analysis of Duval County, Florida showing 350 countywide crash hotspots, the top 10 ranked intersections and interchanges with 2025 FDOT AADT, and a 3x3 DBSCAN parameter sensitivity check.">
+<figcaption>Figure 1. Countywide Duval County crash hotspots at <code>eps = 150 ft</code>, <code>minpoints = 50</code> (350 clusters capturing 43,042 crashes), top 10 ranked intersections and interchanges with 2025 FDOT AADT, and the 3×3 <code>ST_ClusterDBSCAN</code> parameter sensitivity check.</figcaption>
+</figure>
+
+<p>At <code>eps = 150 ft</code> and <code>minpoints = 50</code>, PostGIS identifies <strong>350 discrete crash hotspot clusters</strong> across Duval County. Those 350 sites concentrate <strong>43,042 crashes (29.78% of all 144,556 valid crashes)</strong> and <strong>146 fatal crashes (164 victims)</strong> into compact footprints with a <strong>median spatial span of 482 ft</strong>—the exact scale of a major intersection and its turn-lane approaches.</p>
+
+<p>Cross-checking those 350 centroids against FDOT asset layers confirms how sharply DBSCAN locks onto real roadway infrastructure:</p>
+<ul>
+<li><strong>333 of 350 clusters (95.1%)</strong> sit within 250 ft of a mapped <code>fdot_intersections</code> point.</li>
+<li><strong>226 of 350 clusters (64.6%)</strong> sit within 250 ft of a mapped <code>fdot_traffic_signals</code> location.</li>
+<li><strong>340 of 350 clusters (97.1%)</strong> sit within 500 ft of a 2025 <code>fdot_aadt</code> traffic-volume segment.</li>
+</ul>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th class="num">Rank</th><th>Intersection / Interchange</th><th class="num">Crashes</th><th class="num">Fatal</th><th class="num">Span (ft)</th><th class="num">FDOT Dist (ft)</th><th class="num">2025 AADT</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">1</td><td>Blanding Blvd &amp; Youngerman Cir (SR-21)</td><td class="num">1,099</td><td class="num">0</td><td class="num">2,567</td><td class="num">75</td><td class="num">87,000</td></tr>
+<tr><td class="num">2</td><td>103rd St &amp; I-295 Interchange (SR-134)</td><td class="num">557</td><td class="num">3</td><td class="num">1,502</td><td class="num">30</td><td class="num">116,000</td></tr>
+<tr><td class="num">3</td><td>E Union St &amp; N Main St (SR-139 / US-17)</td><td class="num">548</td><td class="num">1</td><td class="num">1,183</td><td class="num">125</td><td class="num">30,500</td></tr>
+<tr><td class="num">4</td><td>W Union / W State St &amp; N Jefferson St</td><td class="num">535</td><td class="num">1</td><td class="num">1,040</td><td class="num">125</td><td class="num">28,500</td></tr>
+<tr><td class="num">5</td><td>Beach Blvd &amp; Southside Blvd (SR-212 / SR-115)</td><td class="num">491</td><td class="num">1</td><td class="num">1,438</td><td class="num">50</td><td class="num">60,500</td></tr>
+<tr><td class="num">6</td><td>Blanding Blvd &amp; Collins Rd (SR-21)</td><td class="num">416</td><td class="num">2</td><td class="num">861</td><td class="num">40</td><td class="num">38,500</td></tr>
+<tr><td class="num">7</td><td>Philips Hwy &amp; University Blvd W (US-1 / SR-109)</td><td class="num">413</td><td class="num">1</td><td class="num">1,045</td><td class="num">144</td><td class="num">50,000</td></tr>
+<tr><td class="num">8</td><td>W Bay St &amp; Broad St / Jefferson St (SR-228)</td><td class="num">359</td><td class="num">0</td><td class="num">884</td><td class="num">83</td><td class="num">24,500</td></tr>
+<tr><td class="num">9</td><td>103rd St &amp; Shindler Dr (SR-134)</td><td class="num">348</td><td class="num">1</td><td class="num">980</td><td class="num">164</td><td class="num">45,000</td></tr>
+<tr><td class="num">10</td><td>Arlington Expy &amp; Cesery Blvd (SR-115 / SR-109A)</td><td class="num">338</td><td class="num">1</td><td class="num">743</td><td class="num">70</td><td class="num">51,500</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>Two critical Vision Zero insights hidden by raw crash totals</h3>
+<ul>
+<li><strong>Volume hotspots are not the same as fatality hotspots:</strong> The #1 cluster by total crashes (Blanding Blvd &amp; Youngerman Cir, 1,099 crashes) recorded <strong>zero fatalities</strong>—a classic congested commercial arterial with heavy rear-end and lane-change volume. By contrast, the highest-fatality clusters are <strong>I-10 &amp; S McDuff Ave</strong> (203 crashes, <strong>5 fatal / 7 victims</strong>), <strong>I-295 &amp; Old St. Augustine Rd</strong> (147 crashes, <strong>4 fatal / 4 victims</strong>), <strong>103rd St &amp; I-295</strong> (557 crashes, 3 fatal), <strong>I-95 &amp; Bowden Rd / Spring Park Rd</strong> (157 crashes, 3 fatal), and <strong>Edgewood Ave W &amp; Cleveland Rd</strong> (70 crashes, 3 fatal).</li>
+<li><strong>Crashes peak at afternoon rush hour, but fatalities peak at night:</strong> Total crashes surge between <strong>3:00 and 5:59 PM ET</strong> (35,657 crashes, or 24.7% of the entire dataset, peaking at 12,200 in the 3 PM hour). Fatal crashes peak after dark—<strong>67 fatal crashes in the 9 PM hour alone</strong> and 52 in the 8 PM hour—with late-night hours (2:00–4:59 AM) carrying roughly a <strong>15× higher fatal share</strong> than the 3 PM commute.</li>
+</ul>
+
+<h2>Sensitivity check on <code>eps</code> and <code>minpoints</code></h2>
+<p>Every DBSCAN analysis lives or dies on parameter choice. Too small an <code>eps</code> splits a single wide interchange into four fragments; too large an <code>eps</code> triggers <em>single-linkage chaining</em>, merging miles of commercial strip into one giant blob. We tested nine combinations across <code>eps = 150, 250, 400 ft</code> and <code>minpoints = 25, 50, 100</code> on all 144,556 valid crashes:</p>
+
+<div class="tablewrap">
+<table class="fit">
+<thead>
+<tr><th class="num">eps (ft)</th><th class="num">minpoints</th><th class="num">Clusters</th><th class="num">Clustered Crashes</th><th class="num">% Clustered</th><th class="num">Fatal Crashes</th><th class="num">Max Cluster</th><th class="num">Median Cluster</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">150</td><td class="num">25</td><td class="num">796</td><td class="num">73,174</td><td class="num">50.62%</td><td class="num">270</td><td class="num">1,288</td><td class="num">54</td></tr>
+<tr><td class="num"><strong>150</strong></td><td class="num"><strong>50</strong></td><td class="num"><strong>350</strong></td><td class="num"><strong>43,042</strong></td><td class="num"><strong>29.78%</strong></td><td class="num"><strong>146</strong></td><td class="num"><strong>1,099</strong></td><td class="num"><strong>91</strong></td></tr>
+<tr><td class="num">150</td><td class="num">100</td><td class="num">88</td><td class="num">16,351</td><td class="num">11.31%</td><td class="num">56</td><td class="num">515</td><td class="num">164</td></tr>
+<tr><td class="num">250</td><td class="num">25</td><td class="num">629</td><td class="num">95,583</td><td class="num">66.12%</td><td class="num">379</td><td class="num">4,558</td><td class="num">57</td></tr>
+<tr><td class="num">250</td><td class="num">50</td><td class="num">399</td><td class="num">70,426</td><td class="num">48.72%</td><td class="num">252</td><td class="num">1,629</td><td class="num">109</td></tr>
+<tr><td class="num">250</td><td class="num">100</td><td class="num">165</td><td class="num">36,233</td><td class="num">25.07%</td><td class="num">105</td><td class="num">1,164</td><td class="num">184</td></tr>
+<tr><td class="num">400</td><td class="num">25</td><td class="num">460</td><td class="num">110,624</td><td class="num">76.53%</td><td class="num">472</td><td class="num">8,067</td><td class="num">64</td></tr>
+<tr><td class="num">400</td><td class="num">50</td><td class="num">328</td><td class="num">93,751</td><td class="num">64.85%</td><td class="num">370</td><td class="num">4,958</td><td class="num">130</td></tr>
+<tr><td class="num">400</td><td class="num">100</td><td class="num">209</td><td class="num">65,246</td><td class="num">45.14%</td><td class="num">210</td><td class="num">2,910</td><td class="num">207</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Look at the <code>Max Cluster</code> column: at <code>400 ft / 25 pts</code>, chaining merges urban corridors into an 8,067-crash mega-cluster, and even at <code>400 ft / 50 pts</code> the largest cluster hits 4,958 crashes. Stepping down to <strong><code>150 ft / 50 pts</code></strong> keeps individual intersections separated (median span 482 ft; only one wide interchange-adjacent strip exceeds 1,000 crashes) while still capturing nearly 30% of countywide crashes across a manageable 350-site priority list.</p>
+
+<h2>Limitations and what the numbers do not say</h2>
+<ul>
+<li><strong>Raw counts are not crash rates:</strong> Pairing each cluster with nearby 2025 FDOT AADT adds essential exposure context (notice how #3 E Union &amp; N Main logs 548 crashes on 30,500 AADT, while #2 103rd St &amp; I-295 logs 557 crashes on 116,000 AADT). However, FDOT AADT covers state-maintained corridors rather than every intersecting local street, so true crashes-per-million-entering-vehicles (MEV) rates require turning-movement counts on all four approaches.</li>
+<li><strong>Single-linkage chaining on dense arterials:</strong> Even at <code>eps = 150 ft</code>, closely spaced commercial driveways along Blanding Blvd near Youngerman Cir chain into a 2,567-ft corridor cluster (#1). If you need strict intersection-only counts, snap crashes directly to intersection polygons or use network-distance clustering along road centerlines.</li>
+<li><strong>Severity granularity and partial-year coverage:</strong> The public JSO feed classifies crashes as <code>FATALITY</code> or <code>NON-FATALITY</code> without separating incapacitating injuries (KABCO scale) from property-damage-only fender-benders, and 2026 runs through November 1 rather than a full calendar year.</li>
+<li><strong>Geocoding precision at multi-level interchanges:</strong> Highway ramp crashes are often snapped to the nearest cross-street or bridge overpass in dispatch records, so always inspect cluster polygons alongside aerial imagery before prescribing geometric fixes.</li>
+</ul>
+
+<h2>Credits</h2>
+<p>Built with PostgreSQL 18.6, PostGIS 3.6.4, Python, <code>psycopg</code>, and <code>matplotlib</code>. Public Duval County source datasets originate from the Jacksonville Sheriff's Office / City of Jacksonville Open Data, the Florida Department of Transportation (FDOT Intersections, Traffic Signals, and 2025 AADT), and U.S. Census Bureau TIGER/Line.</p>
+
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>
