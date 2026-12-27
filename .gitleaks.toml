@@ -1,0 +1,17 @@
+# gitleaks configuration for knightchrism.github.io
+# Keeps all default rules and adds one narrow allowlist entry.
+[extend]
+useDefault = true
+
+# The Web3Forms access key is a client-side form key that ships in public page
+# JavaScript by design (it only lets a browser submit the site's feedback form).
+# Allow only this exact value, and only in this one file. Any other key, or this
+# key in any other file, is still reported.
+[[rules]]
+id = "generic-api-key"
+
+[[rules.allowlists]]
+description = "Public Web3Forms access key in assets/js/training-step-feedback.js"
+condition = "AND"
+paths = ['''(^|/)assets/js/training-step-feedback\.js$''']
+regexes = ['''^1dbe6ff3-3837-4bf6-806f-6bb06a7e58e5$''']
