@@ -1136,6 +1136,19 @@ a.btn-call:hover {
   .cred-badges li{font-size:.7rem;letter-spacing:.02em;padding:.45em .7em}
 }
 
+/* About: founder quote under Experience */
+.founder-quote{display:grid;grid-template-columns:168px minmax(0,1fr);gap:28px;align-items:center;margin:2rem 0 0;padding:28px 32px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--gold);border-radius:var(--r);max-width:100%}
+.founder-quote img{width:168px;height:168px;max-width:100%;object-fit:cover;border-radius:50%;border:3px solid var(--navy);box-shadow:0 0 0 3px var(--gold);background:#fff}
+.founder-quote blockquote{margin:0;min-width:0}
+.founder-quote blockquote p{margin:0 0 .85rem;color:var(--navy);font-size:1.08rem;line-height:1.55}
+.founder-quote footer{margin:0;color:var(--mu);font-size:.95rem;font-weight:600;letter-spacing:.01em}
+@media (max-width:640px){
+  .founder-quote{grid-template-columns:1fr;justify-items:center;gap:18px;padding:22px 18px;margin-top:1.6rem}
+  .founder-quote img{width:140px;height:140px}
+  .founder-quote blockquote{width:100%}
+  .founder-quote blockquote p{font-size:1.02rem}
+}
+
 /* Site-wide development note */
 .devnote{background:#c9a227;color:#0b1f3a;text-align:center;font-size:.875rem;font-weight:600;line-height:1.4;padding:.4em .8em;letter-spacing:.01em}
 @media print{.devnote{display:none}}
