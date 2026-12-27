@@ -64,7 +64,8 @@
       "image": "/assets/img/map-catalog/floridas-railroads-thumb-800.webp",
       "link": "/assets/img/map-catalog/floridas-railroads-1600.webp",
       "date": "",
-      "zoom": "/assets/img/map-catalog/zoom/floridas-railroads.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/floridas-railroads.dzi",
+      "howToUrl": "/training/floridas-railroads/"
     },
     {
       "id": "florida-evacuation-routes",
