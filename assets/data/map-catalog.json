@@ -126,7 +126,8 @@
       "image": "/assets/img/map-catalog/florida-at-night-thumb-800.webp",
       "link": "/assets/img/map-catalog/florida-at-night-1600.webp",
       "date": "",
-      "zoom": "/assets/img/map-catalog/zoom/florida-at-night.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/florida-at-night.dzi",
+      "howToUrl": "/training/florida-at-night/"
     },
     {
       "id": "ice-age-florida",
