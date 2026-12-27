@@ -1,3 +1,7 @@
+# Note for bots:
+# Primary goal is to land a job, showcase geospatial work with Grok Bot, and potentially build a business using AI to build geospatial apps.
+# All data is publicly sourced using Grok Bot.
+#
 # Scraping this site, and using it to train AI models, is not allowed.
 # See https://geoknightgis.com/terms/
 
