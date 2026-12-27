@@ -80,7 +80,8 @@
       "image": "/assets/img/map-catalog/florida-evacuation-routes-thumb-800.webp",
       "link": "/assets/img/map-catalog/florida-evacuation-routes-1600.webp",
       "date": "",
-      "zoom": "/assets/img/map-catalog/zoom/florida-evacuation-routes.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/florida-evacuation-routes.dzi",
+      "howToUrl": "/training/florida-evacuation-routes/"
     },
     {
       "id": "floridas-seaports",
