@@ -48,7 +48,8 @@
       "image": "/assets/img/map-catalog/floridas-power-grid-thumb-800.webp",
       "link": "/assets/img/map-catalog/floridas-power-grid-1600.webp",
       "date": "",
-      "zoom": "/assets/img/map-catalog/zoom/floridas-power-grid.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/floridas-power-grid.dzi",
+      "howToUrl": "/training/floridas-power-grid/"
     },
     {
       "id": "floridas-railroads",
