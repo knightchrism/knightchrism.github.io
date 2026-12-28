@@ -14,7 +14,8 @@
       "image": "/assets/img/map-catalog/floridas-wireless-spine-thumb-800.webp",
       "link": "/assets/img/map-catalog/floridas-wireless-spine-1600.webp",
       "date": "2026-12-28",
-      "zoom": "/assets/img/map-catalog/zoom/floridas-wireless-spine.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/floridas-wireless-spine.dzi",
+      "howToUrl": "/training/floridas-wireless-spine/"
     },
     {
       "id": "floridas-wildlife-corridor",
