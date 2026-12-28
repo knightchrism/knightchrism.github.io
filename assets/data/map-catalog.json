@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "floridas-wireless-spine",
+      "title": "Florida's Wireless Spine: Cell Towers, Tall Masts & Microwave Backhaul",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia, resvg) with Python (GeoPandas, Shapely) data prep in EPSG:3087 from the FCC Weekly Antenna Structure Registration (ASR, Dec 27, 2026), FCC Weekly ULS Microwave Services (Dec 27, 2026), HIFLD Cellular Towers (Aug 2025), U.S. Census TIGER/Line 2024 state, county, and road layers, and Natural Earth 10m rivers, lakes, and bathymetry.",
+      "tags": [
+        "#florida",
+        "#telecommunications",
+        "#infrastructure",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/floridas-wireless-spine-thumb-800.webp",
+      "link": "/assets/img/map-catalog/floridas-wireless-spine-1600.webp",
+      "date": "2026-12-28",
+      "zoom": "/assets/img/map-catalog/zoom/floridas-wireless-spine.dzi"
+    },
+    {
       "id": "floridas-wildlife-corridor",
       "title": "Florida's Wildlife Corridor & Conservation Spine",
       "series": "",
