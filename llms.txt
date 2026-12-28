@@ -10,7 +10,7 @@
 - [Data Analytics](https://geoknightgis.com/solutions/data-analytics.html)
 - [Geospatial (GIS)](https://geoknightgis.com/solutions/geospatial.html)
 - [Map Catalog](https://geoknightgis.com/map-catalog.html): a visual feed of new custom maps by GeoKnight GIS
-- [Unique Maps](https://geoknightgis.com/solutions/unique-maps.html): fantasy and game-world maps, geologic block diagrams, the Cape Canaveral poster series, a 3D isometric destination map of the fictional Pelican Point Resort and Marina, and a real-world 3D isometric city and waterfront map of St. Augustine, Florida
+- [Unique Maps](https://geoknightgis.com/solutions/unique-maps.html): fantasy and game-world maps, geologic block diagrams, the Cape Canaveral poster series, a 3D isometric destination map of the fictional Pelican Point Resort and Marina, a real-world 3D isometric city and waterfront map of St. Augustine, Florida, and a real-world pictorial and isotype regional tourism map of Florida's First Coast
 - [Cape Canaveral in 3D](https://geoknightgis.com/geospatial/cape-canaveral-3d/): live 3D map of Cape Canaveral and Merritt Island with terrain, seafloor, launch corridors, Coast Guard hazard areas and sea-level rise
 - [Florida Coast Green Space Change, 2017–2026](https://geoknightgis.com/geospatial/florida-change/): green space lost to built or bare ground in 19 cities from Jacksonville to Ponce Inlet, from Sentinel-2 satellite comparisons
 - [Photogrammetry](https://geoknightgis.com/solutions/photogrammetry.html)
