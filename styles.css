@@ -946,7 +946,7 @@ html{font-size:16px}
   position:fixed;
   inset:0;
   z-index:200;
-  align-items:center;
+  align-items:flex-start;
   justify-content:center;
   padding:72px 16px 32px;
   overflow:auto;
@@ -960,7 +960,7 @@ html{font-size:16px}
   background:rgba(8,23,44,.97);
   z-index:-1;
 }
-.fmap-lightbox figure{margin:0;max-width:96vw;position:relative}
+.fmap-lightbox figure{margin:auto;max-width:96vw;position:relative}
 .fmap-lightbox img{
   display:block;
   max-width:96vw;
