@@ -160,7 +160,8 @@
       "image": "/assets/img/map-catalog/the-waters-of-florida-thumb-800.webp",
       "link": "/assets/img/map-catalog/the-waters-of-florida-1600.webp",
       "date": "",
-      "zoom": "/assets/img/map-catalog/zoom/the-waters-of-florida.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/the-waters-of-florida.dzi",
+      "howToUrl": "/training/the-waters-of-florida/"
     },
     {
       "id": "every-hurricane-since-1851",
