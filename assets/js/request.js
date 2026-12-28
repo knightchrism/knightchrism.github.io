@@ -55,7 +55,6 @@
     "Beneath Sinkhole Alley block diagram"
   ];
   var ANALYTICS = [
-    "Military Warfare History",
     "Cyber Security",
     "Real Estate & Property",
     "Utilities & Infrastructure",
