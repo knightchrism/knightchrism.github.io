@@ -144,7 +144,8 @@
       "image": "/assets/img/map-catalog/ice-age-florida-thumb-800.webp",
       "link": "/assets/img/map-catalog/ice-age-florida-1600.webp",
       "date": "",
-      "zoom": "/assets/img/map-catalog/zoom/ice-age-florida.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/ice-age-florida.dzi",
+      "howToUrl": "/training/ice-age-florida/"
     },
     {
       "id": "the-waters-of-florida",

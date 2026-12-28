@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://stats.geoknightgis.com; style-src 'self'; img-src 'self' data:; base-uri 'self'; form-action 'self'; connect-src 'self' https://stats.geoknightgis.com">
+<title>How to Build: Ice Age Florida | GeoKnight GIS</title>
+<meta name="description" content="How to build Ice Age Florida: follow the hands-on RustGIS 0.4.0 desktop workflow or the Python code-driven workflow.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="How to Build: Ice Age Florida | GeoKnight GIS">
+<meta property="og:description" content="How to build Ice Age Florida: follow the hands-on RustGIS 0.4.0 desktop workflow or the Python code-driven workflow.">
+<meta property="og:url" content="https://geoknightgis.com/training/ice-age-florida/">
+<meta property="og:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="GeoKnight GIS logo over a night-lights map.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="How to Build: Ice Age Florida | GeoKnight GIS">
+<meta name="twitter:description" content="How to build Ice Age Florida: follow the hands-on RustGIS 0.4.0 desktop workflow or the Python code-driven workflow.">
+<meta name="twitter:image" content="https://geoknightgis.com/assets/img/og-geoknight.png">
+<link rel="canonical" href="https://geoknightgis.com/training/ice-age-florida/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="icon" href="/favicon-192.png?v=3" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261226seal">
+<link rel="stylesheet" href="/assets/css/brief.css?v=20261204brief">
+<link rel="stylesheet" href="/assets/css/training.css?v=1">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-controls="dd-panel-resources" aria-current="true">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html" aria-current="page"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+
+<main id="main">
+<section class="pagehead tr-head"><div class="wrap">
+<p class="tr-back"><a href="/map-catalog.html#ice-age-florida">&larr; Back to Map Catalog</a></p>
+<p class="eyebrow tr-eyebrow">Map Catalog training</p>
+<h1>How to Build: Ice Age Florida</h1>
+<p class="lead">Follow either workflow for this map: the hands-on RustGIS 0.4.0 desktop workflow, or the Python code-driven workflow. Each one has a web guide, a printable PDF and a slide deck.</p>
+</div></section>
+
+<section class="band tr-band"><div class="wrap">
+<div class="tr-split">
+
+<article class="tr-card" aria-labelledby="tr-rustgis">
+<img class="tr-preview" src="/training/ice-age-florida/rustgis/rustgis_poster.png" alt="Ice Age Florida as built in RustGIS 0.4.0" width="1600" height="1067" loading="eager" decoding="async">
+<div class="tr-card-body">
+<p class="tr-kicker">No-code / minimal-code</p>
+<h2 id="tr-rustgis">RustGIS 0.4.0 Hands-On</h2>
+<p>Rebuilds the poster by hand in the RustGIS 0.4.0 desktop application, using minimal Python only to download and prepare the NOAA NCEI elevation layers. Covers the warm-parchment and seafoam shaded relief, the &minus;120 m and &minus;130 m isobaths, city and bathymetric labels, the native chart frame, legend, dual scale bars and compass rose, and the 36 &times; 24 inch print layout and export.</p>
+<a class="btn tr-primary" href="/training/ice-age-florida/rustgis/ice-age-florida-rustgis-training.html">Open the web guide <span aria-hidden="true">&rarr;</span></a>
+<div class="tr-downloads">
+<a class="btn btn-ghost tr-dl" href="/training/ice-age-florida/rustgis/ice-age-florida-rustgis-training.pdf" download>Printable PDF <span class="tr-meta">7 pp &middot; 7.5 MB</span></a>
+<a class="btn btn-ghost tr-dl" href="/training/ice-age-florida/rustgis/ice-age-florida-rustgis-training.pptx" download>PowerPoint deck <span class="tr-meta">19 slides with speaker notes &middot; 6.5 MB</span></a>
+</div>
+</div>
+</article>
+
+<article class="tr-card" aria-labelledby="tr-python">
+<img class="tr-preview" src="/training/ice-age-florida/python/ice-age-florida-final-1600.png" alt="The finished Ice Age Florida plate" width="1600" height="1070" loading="eager" decoding="async">
+<div class="tr-card-body">
+<p class="tr-kicker">Code-driven</p>
+<h2 id="tr-python">Python / Code-Driven</h2>
+<p>A step-by-step guide to the code-driven workflow. Python pulls the live NOAA NCEI DEM Global Mosaic, extracts the &minus;120 m and &minus;130 m isobaths, and computes ellipsoidal areas and east&ndash;west widths. The guide covers multi-zone topobathymetric hillshade, the Lambert Conformal Conic projection, and the 36 &times; 24 inch print layout.</p>
+<a class="btn tr-primary" href="/training/ice-age-florida/python/ice-age-florida-training.html">Open the web guide <span aria-hidden="true">&rarr;</span></a>
+<div class="tr-downloads">
+<a class="btn btn-ghost tr-dl" href="/training/ice-age-florida/python/ice-age-florida-training.pdf" download>Printable PDF <span class="tr-meta">7 pp &middot; 2.2 MB</span></a>
+<a class="btn btn-ghost tr-dl" href="/training/ice-age-florida/python/ice-age-florida-training.pptx" download>PowerPoint deck <span class="tr-meta">20 slides with speaker notes &middot; 2.0 MB</span></a>
+</div>
+</div>
+</article>
+
+</div>
+<p class="tr-foot-note">Want a custom map made for you? <a href="/contact.html">Contact GeoKnight GIS</a> or email <a href="mailto:info@geoknightgis.com">info@geoknightgis.com</a>.</p>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p>
+<img class="foot-seal" src="/assets/brand/grok-seal-wax.webp" alt="Created with Grok — GeoKnight GIS seal" width="480" height="480" loading="lazy" decoding="async"></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+<a href="/accessibility.html">Accessibility</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>
