@@ -1,6 +1,22 @@
 {
   "posts": [
     {
+      "id": "floridas-wildlife-corridor",
+      "title": "Florida's Wildlife Corridor & Conservation Spine",
+      "series": "",
+      "caption": "Built in Rust (tiny-skia, resvg) with Python (Shapely, Fiona) data prep in EPSG:3087 from the FDEP Office of Greenways & Trails Statutory Florida Wildlife Corridor (2021 Act), FNAI Florida Conservation Lands (FLMA, September 2026), U.S. Census TIGER/Line 2024 state, county, and primary/secondary road layers, and Natural Earth 10m rivers, lakes, and bathymetry.",
+      "tags": [
+        "#florida",
+        "#conservation",
+        "#wildlifecorridor",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/floridas-wildlife-corridor-thumb-800.webp",
+      "link": "/assets/img/map-catalog/floridas-wildlife-corridor-1600.webp",
+      "date": "2026-12-28",
+      "zoom": "/assets/img/map-catalog/zoom/floridas-wildlife-corridor.dzi"
+    },
+    {
       "id": "floridas-bridges",
       "title": "Florida's Bridges, Causeways & Coastal Choke Points",
       "series": "",
