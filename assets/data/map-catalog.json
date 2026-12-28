@@ -112,7 +112,8 @@
       "image": "/assets/img/map-catalog/wrecks-of-the-florida-coast-thumb-800.webp?v=2",
       "link": "/assets/img/map-catalog/wrecks-of-the-florida-coast-1600.webp?v=2",
       "date": "",
-      "zoom": "/assets/img/map-catalog/zoom/wrecks-of-the-florida-coast.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/wrecks-of-the-florida-coast.dzi",
+      "howToUrl": "/training/wrecks-of-the-florida-coast/"
     },
     {
       "id": "florida-at-night",
