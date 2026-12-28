@@ -175,7 +175,8 @@
       "image": "/assets/img/map-catalog/every-hurricane-since-1851-thumb-800.webp",
       "link": "/assets/img/map-catalog/every-hurricane-since-1851-1600.webp",
       "date": "",
-      "zoom": "/assets/img/map-catalog/zoom/every-hurricane-since-1851.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/every-hurricane-since-1851.dzi",
+      "howToUrl": "/training/every-hurricane-since-1851/"
     }
   ]
 }
