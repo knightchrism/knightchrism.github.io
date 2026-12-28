@@ -96,7 +96,8 @@
       "image": "/assets/img/map-catalog/floridas-seaports-thumb-800.webp",
       "link": "/assets/img/map-catalog/floridas-seaports-1600.webp",
       "date": "",
-      "zoom": "/assets/img/map-catalog/zoom/floridas-seaports.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/floridas-seaports.dzi",
+      "howToUrl": "/training/floridas-seaports/"
     },
     {
       "id": "wrecks-of-the-florida-coast",
