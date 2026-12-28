@@ -1,0 +1,67 @@
+/* Data Analytics chart frames only. Page chrome stays on the site navy/gold theme.
+   Scoped to body.da-light so the rest of geoknightgis.com is unchanged. */
+body.da-light .analytics-show .mil-card,
+body.da-light .analytics-show .sol-shot{
+  padding:0;
+  overflow:hidden;
+  background:#ffffff;
+  border:1px solid #e2e8f0;
+  border-radius:10px;
+  box-shadow:0 1px 2px rgba(15,23,42,.04);
+}
+body.da-light .analytics-show .mil-card h3,
+body.da-light .analytics-show .sol-shot>h3:first-child{
+  margin:0;
+  padding:12px 16px;
+  background:#ffffff;
+  border-bottom:1px solid #e2e8f0;
+  color:#0f172a;
+  font-size:1.05rem;
+}
+body.da-light .analytics-show .mil-card h3 a,
+body.da-light .analytics-show .sol-shot>h3:first-child a{
+  color:#0f172a;
+  text-decoration:none;
+}
+body.da-light .analytics-show .mil-card h3 a:hover,
+body.da-light .analytics-show .sol-shot>h3:first-child a:hover{
+  color:#2563eb;
+}
+body.da-light .analytics-show .mil-card .shot,
+body.da-light .analytics-show .sol-shot .shot{
+  display:block;
+  border-radius:0;
+  overflow:hidden;
+  background:#ffffff;
+  border-bottom:1px solid #e2e8f0;
+}
+body.da-light .analytics-show .mil-card .shot:after,
+body.da-light .analytics-show .sol-shot .shot:after{display:none}
+body.da-light .analytics-show .mil-card .shot img,
+body.da-light .analytics-show .sol-shot .shot img{
+  aspect-ratio:16/9;
+  width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+  background:#ffffff;
+}
+body.da-light .analytics-show .mil-card p.small{
+  margin:0;
+  padding:12px 16px 8px;
+  color:#475569;
+}
+body.da-light .analytics-show .mil-card .mil-open{
+  margin-top:auto;
+  padding:0 16px 16px;
+  font-weight:700;
+  color:#0b1f3a;
+  text-decoration:underline;
+  text-underline-offset:3px;
+}
+body.da-light .analytics-show .mil-card .mil-open:hover{
+  color:#0b1f3a;
+  text-decoration-color:#c9a227;
+}
+body.da-light .mil-credit{color:#64748b}

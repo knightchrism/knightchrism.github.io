@@ -1,5 +1,6 @@
 /* GeoKnight GIS research-brief layout for /analytics/* pages. Scoped to body.brief.
-   Loads after each set's dashboards.css. Navy #0b1f3a, gold #c9a227, headlines <= 64px. */
+   Loads after each set's dashboards.css. Brand chrome stays navy #0b1f3a and gold #c9a227.
+   Chart, figure, and table surfaces use the light-neutral IT palette. Headlines <= 64px. */
 @font-face{font-family:"Libre Baskerville";font-style:normal;font-weight:400 700;font-display:swap;src:url("/assets/fonts/libre-baskerville-latin.woff2") format("woff2")}
 body.brief{--serif:"Libre Baskerville",Georgia,"Times New Roman",serif;--ink:#1b2433;--alt:#f5f7fa;--hair:#e3e7ee;background:var(--alt);color:var(--ink)}
 
@@ -120,3 +121,71 @@ body.brief{--serif:"Libre Baskerville",Georgia,"Times New Roman",serif;--ink:#1b
 /* Created with Grok wax seal in the footer brand column */
 .foot .foot-seal{display:block;width:160px;height:auto;margin:18px 0 2px 4px;transform:rotate(-6deg);pointer-events:none}
 @media (max-width:640px){.foot .foot-seal{width:116px;margin-top:14px}}
+
+/* Chart, figure, and table surfaces: light-neutral IT, not navy/gold brand chrome */
+.brief .kpi,
+.brief .fig,
+.brief .figure,
+.brief figure,
+.brief .chart,
+.brief .plot,
+.brief .pick{
+  background:#ffffff;
+  border:1px solid #e2e8f0;
+  border-radius:10px;
+  color:#0f172a;
+  box-shadow:0 1px 2px rgba(15,23,42,.04);
+}
+.brief .fig,
+.brief .figure,
+.brief figure{overflow:hidden}
+.fig-bar{
+  background:#ffffff;
+  border-bottom:1px solid #e2e8f0;
+}
+.fig-bar h2{
+  font-family:var(--ui);
+  color:#0f172a;
+}
+.fig-tag{color:#0d9488}
+.fig-body{background:#ffffff;color:#0f172a}
+.fig-body .sub{color:#475569}
+.fig-src{
+  background:#f8fafc;
+  border-top:1px solid #e2e8f0;
+  color:#64748b;
+}
+.fig-src b{color:#0d9488}
+.brief .pick h2{
+  background:#ffffff;
+  border-bottom:1px solid #e2e8f0;
+  font-family:var(--ui);
+  color:#0f172a;
+}
+.brief .pick img{background:#ffffff}
+.brief .pick p{color:#475569}
+.brief .pick .go{color:#2563eb}
+.brief table{
+  width:100%;
+  border-collapse:collapse;
+  background:#ffffff;
+  color:#0f172a;
+  border:1px solid #e2e8f0;
+}
+.brief table th,
+.brief table td{
+  padding:.55em .75em;
+  border-bottom:1px solid #e2e8f0;
+  text-align:left;
+}
+.brief table th{
+  background:#f8fafc;
+  color:#0f172a;
+  font-weight:700;
+}
+.brief table td{color:#475569}
+.brief .chart,
+.brief .plot,
+.brief .fig img,
+.brief .figure img,
+.brief figure img{background:#ffffff}
