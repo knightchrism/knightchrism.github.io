@@ -14,7 +14,8 @@
       "image": "/assets/img/map-catalog/floridas-wildlife-corridor-thumb-800.webp",
       "link": "/assets/img/map-catalog/floridas-wildlife-corridor-1600.webp",
       "date": "2026-12-28",
-      "zoom": "/assets/img/map-catalog/zoom/floridas-wildlife-corridor.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/floridas-wildlife-corridor.dzi",
+      "howToUrl": "/training/floridas-wildlife-corridor/"
     },
     {
       "id": "floridas-bridges",
