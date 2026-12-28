@@ -1,0 +1,286 @@
+/* Light-neutral IT theme for solutions/data-analytics.html only.
+   Scoped to body.da-light so the rest of the site keeps navy/gold styling. */
+body.da-light{
+  --da-canvas:#f8fafc;
+  --da-card:#ffffff;
+  --da-ink:#0f172a;
+  --da-body:#475569;
+  --da-muted:#64748b;
+  --da-line:#e2e8f0;
+  --da-blue:#2563eb;
+  --da-blue-h:#1d4ed8;
+  --da-teal:#0d9488;
+  background:var(--da-canvas);
+  color:var(--da-ink);
+}
+body.da-light h1,
+body.da-light h2,
+body.da-light h3,
+body.da-light .card h3,
+body.da-light .work h3,
+body.da-light .sol-card h3{
+  font-family:var(--ui,"Inter",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif);
+  color:var(--da-ink);
+  letter-spacing:-.02em;
+}
+body.da-light a{color:var(--da-blue)}
+body.da-light a:hover{color:var(--da-blue-h);text-decoration-color:var(--da-blue)}
+body.da-light a:focus-visible,
+body.da-light .btn:focus-visible,
+body.da-light .analytics-tab:focus-visible,
+body.da-light .navtoggle:focus-visible,
+body.da-light .navdd-btn:focus-visible{
+  outline:3px solid var(--da-blue);
+  outline-offset:2px;
+}
+body.da-light .skip:focus{background:var(--da-blue);color:#fff}
+
+/* Development note */
+body.da-light .devnote{background:#eff6ff;color:#1e3a8a;border-bottom:1px solid #dbeafe}
+
+/* Header */
+body.da-light .nav{
+  background:#fff;
+  border-bottom:1px solid var(--da-line);
+}
+body.da-light .brand,
+body.da-light .brand:hover{color:var(--da-ink)}
+body.da-light .brand b{color:var(--da-blue)}
+body.da-light .nav nav a{color:var(--da-body)}
+body.da-light .nav nav a:hover,
+body.da-light .nav nav a[aria-current]{color:var(--da-ink);text-decoration-color:var(--da-blue)}
+body.da-light .navdd-btn{color:var(--da-body)}
+body.da-light .navdd-btn:hover,
+body.da-light .navdd.open .navdd-btn,
+body.da-light .navdd-btn[aria-expanded=true]{color:var(--da-ink)}
+body.da-light .navdd-btn[aria-current=true]{
+  color:var(--da-blue);
+  text-decoration-color:var(--da-blue);
+}
+body.da-light .navdd-panel{
+  background:#fff;
+  border:1px solid var(--da-line);
+  box-shadow:0 16px 40px rgba(15,23,42,.12);
+}
+body.da-light .nav nav a.navdd-item,
+body.da-light .nav nav a.navdd-item:hover,
+body.da-light .nav nav a.navdd-item:focus-visible,
+body.da-light .nav nav a.navdd-item[aria-current]{
+  color:var(--da-ink)!important;
+  text-decoration:none;
+}
+body.da-light .navdd-item:hover,
+body.da-light .navdd-item:focus-visible{background:#f1f5f9}
+body.da-light .navdd-item[aria-current=page] b{color:var(--da-blue)}
+body.da-light .navdd-txt span{text-decoration:none}
+body.da-light .navdd-ico{color:var(--da-teal)}
+body.da-light .navdd-txt b{color:var(--da-ink)}
+body.da-light .navdd-txt span{color:var(--da-muted)}
+body.da-light .nav .btn.nav-login{
+  color:var(--da-body)!important;
+}
+body.da-light .nav .btn.nav-login:hover{
+  color:var(--da-ink)!important;
+  text-decoration-color:var(--da-blue);
+}
+body.da-light .navtoggle span{background:var(--da-ink)}
+@media (max-width:1279.98px){
+  body.da-light .nav.has-toggle nav{
+    background:#fff;
+    border-bottom:1px solid var(--da-line);
+    box-shadow:0 12px 24px rgba(15,23,42,.08);
+  }
+  body.da-light .nav.has-toggle nav a{border-bottom-color:var(--da-line);color:var(--da-ink)}
+  body.da-light .nav.has-toggle nav .navdd-btn{
+    border-bottom-color:var(--da-line);
+    color:var(--da-ink);
+  }
+  body.da-light .nav.has-toggle nav .navdd-btn:hover,
+  body.da-light .nav.has-toggle nav .navdd.open .navdd-btn{color:var(--da-blue)}
+  body.da-light .nav.has-toggle nav .navdd-panel{
+    background:#f8fafc;
+    border-color:var(--da-line);
+  }
+  body.da-light .nav.has-toggle nav .btn-sm{border-color:var(--da-blue)}
+}
+
+/* Buttons */
+body.da-light .btn{
+  background:var(--da-blue);
+  color:#fff!important;
+  border-color:var(--da-blue);
+}
+body.da-light .btn:hover{background:var(--da-blue-h);border-color:var(--da-blue-h)}
+body.da-light .btn-ghost{
+  background:transparent;
+  color:var(--da-ink)!important;
+  border-color:#cbd5e1;
+}
+body.da-light .btn-ghost:hover{
+  background:#eff6ff;
+  color:var(--da-blue)!important;
+  border-color:var(--da-blue);
+}
+
+/* Hero and bands */
+body.da-light .sol-hero{
+  background:#fff;
+  color:var(--da-body);
+  border-bottom:1px solid var(--da-line);
+}
+body.da-light .sol-hero h1{color:var(--da-ink)}
+body.da-light .sol-hero .lead{color:var(--da-body)}
+body.da-light .sol-hero .btn-ghost{
+  color:var(--da-ink)!important;
+  border-color:#cbd5e1;
+}
+body.da-light .sol-hero .btn-ghost:hover{
+  color:var(--da-blue)!important;
+  border-color:var(--da-blue);
+  background:#eff6ff;
+}
+body.da-light .sol-hero a:hover{color:var(--da-blue)}
+body.da-light .eyebrow,
+body.da-light .eyebrow.gold,
+body.da-light .gold{color:var(--da-teal)!important}
+body.da-light .eyebrow::before,
+body.da-light .la-eyebrow::before{background:var(--da-teal)}
+body.da-light .band{background:var(--da-canvas)}
+body.da-light .band.alt{background:#fff}
+body.da-light .band.navy{
+  background:#fff;
+  color:var(--da-body);
+  border-top:1px solid var(--da-line);
+  border-bottom:1px solid var(--da-line);
+}
+body.da-light .band.navy h2{color:var(--da-ink)}
+body.da-light .band.navy .btn-ghost{
+  color:var(--da-ink)!important;
+  border-color:#cbd5e1;
+}
+body.da-light .band.navy a:hover{color:var(--da-blue);text-decoration-color:var(--da-blue)}
+body.da-light .muted{color:var(--da-muted)}
+body.da-light .lead{color:var(--da-body)}
+
+/* Cards, capability tiles, how-it-works */
+body.da-light .card,
+body.da-light .how li,
+body.da-light .sol-card{
+  background:var(--da-card);
+  border:1px solid var(--da-line);
+  box-shadow:0 1px 2px rgba(15,23,42,.04);
+}
+body.da-light .sol-grid > div.sol-card,
+body.da-light a.sol-card{border-top:3px solid var(--da-teal)}
+body.da-light .sol-card p{color:var(--da-body)}
+body.da-light .how li:before{
+  background:#eff6ff;
+  color:var(--da-blue);
+}
+body.da-light .how b{color:var(--da-ink)}
+body.da-light .how span{color:var(--da-body)}
+
+/* Analytics tabs */
+body.da-light .analytics-tablist-wrap{scrollbar-color:var(--da-blue) transparent}
+body.da-light .analytics-tab{
+  background:#fff;
+  border:1px solid var(--da-line);
+  color:var(--da-ink);
+  box-shadow:none;
+}
+body.da-light .analytics-tab:hover{
+  border-color:var(--da-blue);
+  color:var(--da-blue);
+}
+body.da-light .analytics-tab[aria-selected="true"]{
+  background:var(--da-blue);
+  border-color:var(--da-blue);
+  color:#fff;
+  box-shadow:none;
+}
+body.da-light .analytics-panel{
+  background:#fff;
+  border:1px solid var(--da-line);
+  box-shadow:0 1px 2px rgba(15,23,42,.04);
+}
+body.da-light .analytics-panel h3{color:var(--da-ink)}
+body.da-light .analytics-panel > p{color:var(--da-body)}
+body.da-light .analytics-soon{color:var(--da-muted)}
+body.da-light .analytics-types > .wrap > p:not(.eyebrow){color:var(--da-body)}
+
+/* Dashboard cards: white headers, hairline under the chart */
+body.da-light .sol-shot{border:1px solid var(--da-line);background:#fff}
+body.da-light .sol-shot>h3:first-child{
+  margin:0;
+  padding:12px 16px;
+  background:#fff;
+  border-bottom:1px solid var(--da-line);
+  font-size:1rem;
+  color:var(--da-ink);
+}
+body.da-light .sol-shot>h3:first-child a{color:var(--da-ink);text-decoration:none}
+body.da-light .sol-shot>h3:first-child a:hover{color:var(--da-blue)}
+body.da-light .sol-shot>.shot:first-child{border-bottom:1px solid var(--da-line)}
+body.da-light .analytics-show .mil-card{
+  padding:0;
+  background:#fff;
+  border:1px solid var(--da-line);
+  box-shadow:0 1px 2px rgba(15,23,42,.04);
+}
+body.da-light .analytics-show .mil-card h3{
+  margin:0;
+  padding:12px 16px;
+  font-size:1.05rem;
+  background:#fff;
+  border-bottom:1px solid var(--da-line);
+}
+body.da-light .analytics-show .mil-card .shot{
+  display:block;
+  border-radius:0;
+  overflow:hidden;
+  background:#fff;
+  border-bottom:1px solid var(--da-line);
+}
+body.da-light .analytics-show .mil-card .shot img{
+  aspect-ratio:16/9;
+  width:100%;
+  height:auto;
+  max-height:none;
+  object-fit:contain;
+  object-position:center;
+  background:#fff;
+}
+body.da-light .analytics-show .mil-card p.small{
+  margin:0;
+  padding:12px 16px 8px;
+  color:var(--da-body);
+}
+body.da-light .analytics-show .mil-card .mil-open{
+  margin-top:auto;
+  padding:0 16px 16px;
+  font-weight:700;
+  color:var(--da-blue);
+  text-decoration:none;
+}
+body.da-light .analytics-show .mil-card .mil-open:hover{color:var(--da-blue-h);text-decoration:underline}
+body.da-light .mil-credit{color:var(--da-muted)}
+body.da-light .more a{color:var(--da-blue);font-weight:600}
+
+/* Related work cards */
+body.da-light .work .pad h3 a{color:var(--da-ink)}
+body.da-light .work .pad h3 a:hover{color:var(--da-blue)}
+body.da-light .links a{color:var(--da-blue)}
+
+/* Footer */
+body.da-light .foot{
+  background:#fff;
+  color:var(--da-body);
+  border-top:1px solid var(--da-line);
+}
+body.da-light .foot a{color:var(--da-body)}
+body.da-light .foot a:hover{color:var(--da-blue)}
+body.da-light .foot .muted{color:var(--da-muted)}
+body.da-light .foot-h{color:var(--da-teal)}
+body.da-light .foot .brand,
+body.da-light .foot .brand:hover{color:var(--da-ink)}
+body.da-light .foot .brand b{color:var(--da-blue)}
