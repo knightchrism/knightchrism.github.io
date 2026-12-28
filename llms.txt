@@ -7,7 +7,6 @@
 
 ## Pages
 - [Home](https://geoknightgis.com/)
-- [AI Agents & Automation](https://geoknightgis.com/solutions/ai-agents.html)
 - [Data Analytics](https://geoknightgis.com/solutions/data-analytics.html)
 - [Geospatial (GIS)](https://geoknightgis.com/solutions/geospatial.html)
 - [Map Catalog](https://geoknightgis.com/map-catalog.html): a visual feed of new custom maps by GeoKnight GIS
