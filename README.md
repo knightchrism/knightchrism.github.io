@@ -40,6 +40,7 @@ The home hero is the 3D night globe restored from the live site (MapLibre GL 5.2
 
 ## Change log
 
+- 2026-12-28: Blog post, fire and EMS road-network drive times in Duval County with PostGIS and Python. AI-assisted; no secrets.
 - 2026-12-27: About page, founder quote and headshot at the bottom of the Experience section. AI-assisted; no secrets.
 - 2026-12-27: Blog post, traffic crash hotspot clustering in Duval County with PostGIS ST_ClusterDBSCAN and Python. AI-assisted; no secrets.
 - 2026-12-23: Blog post, spatial QA/QC of 1.53 million Duval County features with Python and PostGIS. AI-assisted; no secrets.

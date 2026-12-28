@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "categories": [
     {
       "key": "desktop",
@@ -300,7 +300,8 @@
         {"label": "Docs", "url": "https://postgis.net/documentation/"},
         {"label": "Workshop", "url": "https://postgis.net/workshops/postgis-intro/"},
         {"label": "Tutorial", "url": "https://geoknightgis.com/blog/spatial-qaqc-with-postgis/"},
-        {"label": "Crash hotspots", "url": "https://geoknightgis.com/blog/traffic-crash-hotspots-with-postgis/"}
+        {"label": "Crash hotspots", "url": "https://geoknightgis.com/blog/traffic-crash-hotspots-with-postgis/"},
+        {"label": "Fire drive times", "url": "https://geoknightgis.com/blog/fire-ems-drive-times-with-postgis/"}
       ],
       "credit": {"maintainer": "PostGIS developers", "license": "GPL-2.0-or-later"},
       "added": "2026-12-08"
