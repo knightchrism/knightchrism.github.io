@@ -39,6 +39,7 @@
 
     const fromHash = () => {
       const slug = decodeURIComponent((location.hash || "").replace(/^#/, "")).trim();
+      if (slug === "environment-water") return tabBySlug("environment");
       return slug ? tabBySlug(slug) || null : null;
     };
 
