@@ -12,7 +12,8 @@
       ],
       "image": "/assets/img/map-catalog/what-florida-grows-thumb-800.webp",
       "link": "/assets/img/map-catalog/what-florida-grows-1600.webp",
-      "date": "2026-12-29"
+      "date": "2026-12-29",
+      "zoom": "/assets/img/map-catalog/zoom/what-florida-grows.dzi"
     },
     {
       "id": "floridas-wireless-spine",
