@@ -165,7 +165,8 @@
       "description": "A ground-control application for planning and flying drone missions with PX4 and ArduPilot. It is used to plan sUAS mapping flights around airspace restrictions.",
       "links": [
         {"label": "Docs", "url": "https://docs.qgroundcontrol.com"},
-        {"label": "Source", "url": "https://github.com/mavlink/qgroundcontrol"}
+        {"label": "Source", "url": "https://github.com/mavlink/qgroundcontrol"},
+        {"label": "Drone preflight planner", "url": "https://geoknightgis.com/blog/drone-preflight-planner-with-postgis/"}
       ],
       "credit": {"maintainer": "QGroundControl contributors", "license": "Dual-licensed: Apache-2.0 or GPL-3.0"},
       "added": "2026-12-29"
@@ -314,7 +315,8 @@
         {"label": "Workshop", "url": "https://postgis.net/workshops/postgis-intro/"},
         {"label": "Tutorial", "url": "https://geoknightgis.com/blog/spatial-qaqc-with-postgis/"},
         {"label": "Crash hotspots", "url": "https://geoknightgis.com/blog/traffic-crash-hotspots-with-postgis/"},
-        {"label": "Fire drive times", "url": "https://geoknightgis.com/blog/fire-ems-drive-times-with-postgis/"}
+        {"label": "Fire drive times", "url": "https://geoknightgis.com/blog/fire-ems-drive-times-with-postgis/"},
+        {"label": "Drone preflight planner", "url": "https://geoknightgis.com/blog/drone-preflight-planner-with-postgis/"}
       ],
       "credit": {"maintainer": "PostGIS developers", "license": "GPL-2.0-or-later"},
       "added": "2026-12-08"
@@ -702,7 +704,8 @@
       "description": "A Python library for raster analysis, including slope, proximity, and viewshed. It is used for terrain and line-of-sight checks on 1 m USGS elevation models.",
       "links": [
         {"label": "Docs", "url": "https://xarray-spatial.readthedocs.io/"},
-        {"label": "Source", "url": "https://github.com/xarray-contrib/xarray-spatial"}
+        {"label": "Source", "url": "https://github.com/xarray-contrib/xarray-spatial"},
+        {"label": "Drone preflight planner", "url": "https://geoknightgis.com/blog/drone-preflight-planner-with-postgis/"}
       ],
       "credit": {"maintainer": "makepath", "license": "MIT"},
       "added": "2026-12-29"

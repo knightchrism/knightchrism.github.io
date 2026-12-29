@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drone Preflight Planner with PostGIS, xarray-spatial, and QGroundControl | GeoKnight GIS</title>
+<meta name="description" content="Screen FAA UASFM airspace ceilings, Digital Obstacle File towers, and 1 m USGS 3DEP terrain viewsheds in PostGIS and xarray-spatial, then export a terrain-following QGroundControl .plan mission.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Drone Preflight Planner with PostGIS, xarray-spatial, and QGroundControl | GeoKnight GIS">
+<meta property="og:description" content="Screen FAA UASFM airspace ceilings, Digital Obstacle File towers, and 1 m USGS 3DEP terrain viewsheds in PostGIS and xarray-spatial, then export a terrain-following QGroundControl .plan mission.">
+<meta property="og:url" content="https://geoknightgis.com/blog/drone-preflight-planner-with-postgis/">
+<meta property="og:image" content="https://geoknightgis.com/blog/drone-preflight-planner-with-postgis/duval-drone-preflight.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="2560">
+<meta property="og:image:height" content="1632">
+<meta property="og:image:alt" content="Three-panel drone preflight planning analysis of Duval County, Florida showing FAA UASFM airspace ceilings, Ed Austin Regional Park 90 ft AGL survey lines with a 50 m tower keep-out, and a terrain-following vs. fixed-altitude elevation profile.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="Drone Preflight Planner with PostGIS, xarray-spatial, and QGroundControl | GeoKnight GIS">
+<meta name="twitter:description" content="Screen FAA UASFM airspace ceilings, Digital Obstacle File towers, and 1 m USGS 3DEP terrain viewsheds in PostGIS and xarray-spatial, then export a terrain-following QGroundControl .plan mission.">
+<meta name="twitter:image" content="https://geoknightgis.com/blog/drone-preflight-planner-with-postgis/duval-drone-preflight.png">
+<link rel="canonical" href="https://geoknightgis.com/blog/drone-preflight-planner-with-postgis/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="post.css">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="pagehead band"><div class="wrap">
+<p class="eyebrow gold">Blog · Tutorial</p>
+<h1>Drone Preflight Planner with PostGIS, xarray-spatial, and QGroundControl</h1>
+<p class="lead">Checking a single launch coordinate before a Part 107 mapping mission misses ceiling drops across the polygon, unlit towers inside the boundary, and terrain relief that pushes fixed-altitude flights above FAA limits. Here is how to build a reproducible preflight planner using read-only PostGIS SQL, <code>xarray-spatial</code> on 1 m USGS 3DEP terrain, and a validated QGroundControl <code>.plan</code> export.</p>
+<p class="muted small">Published 29 Dec 2026 · 10 min read · <a href="/blog/">All posts</a></p>
+</div></section>
+
+<section class="band"><div class="wrap tut">
+
+<div class="note">
+<strong>Planning and educational workflow only — not flight authorization.</strong> This tutorial demonstrates spatial preflight screening and mission geometry. Before flying any unmanned aircraft, pilots must verify current FAA airspace authorizations and advisories through official sources (LAANC / B4UFLY, current FAA UAS Facility Maps, and live FAA NOTAMs and TFRs). The <code>fl_uas.active_tfrs</code> table used here is a point-in-time snapshot (5 records as of Dec 28, 2026) — Temporary Flight Restrictions change daily. Never operate in controlled or restricted airspace without the required FAA authorization.
+</div>
+
+<h2>Why build a spatial preflight planner?</h2>
+<p>Commercial Part 107 mapping pilots, land surveyors, roof and solar inspection crews, thermal inspection teams, construction progress mappers, and public-safety drone units all face the same operational bottleneck before a single rotor spins: turning a client's site polygon into a legal, obstacle-safe, battery-realistic flight plan.</p>
+<p>Having flown sUAS mapping and thermal inspection missions, the mistakes that derail field days rarely come from the aircraft itself—they come from treating airspace and terrain as single-point lookups:</p>
+<ul>
+<li><strong>The launch-point ceiling trap:</strong> A pilot checks the parking lot where they plan to launch, sees a 300 ft AGL FAA UAS Facility Map (UASFM) ceiling, and programs a 240 ft survey—without realizing 80% of the survey polygon crosses into an adjacent 100 ft AGL cell.</li>
+<li><strong>Unlit obstacles inside the grid:</strong> A standard lawnmower mission generator does not know that an unlit 136 ft communications tower stands inside the park boundary, rising 36 ft above the legal airspace ceiling.</li>
+<li><strong>The "flat Florida" terrain-following trap:</strong> Even modest coastal relief—just 28.6 ft across a single Jacksonville park—causes a fixed-altitude mission launched from the high side at 90 ft above home to climb to 118.4 ft AGL over low ground, violating a 100 ft ceiling across 90% of the site.</li>
+<li><strong>Unrealistic field bids:</strong> Dropping from a 240 ft AGL target down to a legally compliant 90 ft AGL ceiling more than doubles flight time and multiplies photo counts sevenfold. Catching that in PostGIS before quoting a job saves an unplanned second mobilization.</li>
+</ul>
+
+<figure>
+<img src="duval-drone-preflight.png" alt="Three-panel drone preflight analysis of Duval County and Ed Austin Regional Park showing FAA UASFM ceilings, 90 ft AGL survey lines with a 50 m tower keep-out, and terrain-following vs. fixed-altitude profiles" width="2560" height="1632" loading="eager">
+<figcaption><strong>Figure 1.</strong> (A) Duval County FAA UASFM ceiling grid, airports, NSUFR military restrictions, and tall obstacles; (B) Ed Austin Regional Park 90 ft AGL terrain-following survey grid over 1 m USGS 3DEP hillshade with the 100 ft / 300 ft ceiling split and 50 m keep-out around unlit tower OAS 12-230441; (C) SW-to-NE elevation transect showing why fixed-altitude flight from the high launch point violates the 100 ft ceiling across 90.1% of the park.</figcaption>
+</figure>
+
+<h2>Data sources and environment</h2>
+<p>Every spatial layer comes read-only from our master PostGIS database (<code>geoknight</code>), combining federal FAA airspace datasets, USGS elevation indexes, and City of Jacksonville public boundaries:</p>
+<ul>
+<li><strong>FAA UAS Facility Maps (<code>fl_uas.uasfm_grid</code>):</strong> 20,413 statewide ceiling cells (1,835 intersecting Duval County; map effective <code>12/24/2026</code>) with maximum auto-authorization AGL altitudes and LAANC flags.</li>
+<li><strong>FAA Digital Obstacle File (<code>fl_uas.dof_obstacles</code>):</strong> 45,695 statewide obstacles (643 in Duval County) with AGL/AMSL heights, structure type, lighting, and marking codes.</li>
+<li><strong>FAA Class Airspace, NSUFR, SUA, Airports, and TFR snapshot:</strong> <code>fl_uas.class_airspace</code> (237), <code>fl_uas.nsufr</code> (97), <code>fl_uas.special_use_airspace</code> (112), <code>fl_uas.airports</code> (938), and <code>fl_uas.active_tfrs</code> (5 snapshot records).</li>
+<li><strong>USGS 3DEP 1 m DEM catalog (<code>fl_base.raster_catalog</code>):</strong> 40 Cloud Optimized GeoTIFF (COG) tiles covering Duval County (<code>FL_Peninsular_FDEM_2018_D19_DRRA</code>, EPSG:26917, NAVD88 meters). Because the catalog stores public USGS S3 COG URLs, <code>rioxarray</code> reads only the ~1.4 km windowed clip around the survey site over HTTP.</li>
+<li><strong>Boundaries:</strong> U.S. Census TIGER/Line county polygon (<code>fl_base.tiger_county</code>) and City of Jacksonville public parks (<code>jax_opendata.coj_parks</code>).</li>
+</ul>
+<p>On the Python side, you need <code>rioxarray</code>, <code>xarray-spatial</code>, <code>shapely</code>, <code>pyproj</code>, and <code>matplotlib</code>.</p>
+
+<h2>Step 1: County-wide Duval airspace context in PostGIS</h2>
+<p>Before planning a single site, it helps to understand how much of Duval County actually sits under controlled airspace. Across Duval's <strong>917.82 sq mi</strong> (2,377.15 km²), <strong>55.6% (510.55 sq mi)</strong> falls inside FAA UASFM controlled-airspace grids around six towered or military airfields—Jacksonville International (<code>KJAX</code>, Class C), Jacksonville Executive at Craig (<code>KCRG</code>, Class D), Cecil Airport (<code>KVQQ</code>, Class D), NAS Jacksonville (<code>KNIP</code>, Class D), NS Mayport (<code>KNRB</code>, Class D/E4), and Whitehouse NOLF (<code>KNEN</code>, Class D)—leaving <strong>44.4% (407.27 sq mi)</strong> in uncontrolled Class G airspace.</p>
+
+<div class="tablewrap">
+<table class="fit">
+<thead>
+<tr><th>FAA UASFM Ceiling</th><th class="num">Grid Cells</th><th class="num">Area (sq mi)</th><th class="num">% of Duval</th><th>Governing Airfields</th></tr>
+</thead>
+<tbody>
+<tr><td>0 ft AGL (no auto LAANC)</td><td class="num">403</td><td class="num">114.17</td><td class="num">12.44%</td><td>CRG, JAX, NEN, NIP, NRB, VQQ</td></tr>
+<tr><td>50 ft AGL</td><td class="num">22</td><td class="num">6.28</td><td class="num">0.68%</td><td>CRG, NRB</td></tr>
+<tr><td>100 ft AGL</td><td class="num">228</td><td class="num">65.04</td><td class="num">7.09%</td><td>CRG, JAX, NEN, NIP, NRB</td></tr>
+<tr><td>150 ft AGL</td><td class="num">16</td><td class="num">4.57</td><td class="num">0.50%</td><td>CRG, NEN</td></tr>
+<tr><td>200 ft AGL</td><td class="num">276</td><td class="num">77.67</td><td class="num">8.46%</td><td>CRG, JAX, NEN, NIP, NRB, VQQ</td></tr>
+<tr><td>250 ft AGL</td><td class="num">54</td><td class="num">15.43</td><td class="num">1.68%</td><td>CRG, NEN, NIP</td></tr>
+<tr><td>300 ft AGL</td><td class="num">76</td><td class="num">21.42</td><td class="num">2.33%</td><td>CRG, JAX, NRB</td></tr>
+<tr><td>400 ft AGL</td><td class="num">760</td><td class="num">205.98</td><td class="num">22.44%</td><td>CRG, JAX, NEN, NIP, VQQ</td></tr>
+<tr><td>No UASFM grid (Class G)</td><td class="num">—</td><td class="num">407.27</td><td class="num">44.37%</td><td>Uncontrolled (400 ft Part 107 cap)</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>Three additional layers shape county-wide operations: <strong>13.16 sq mi (1.43%)</strong> of Duval is covered by 12 National Security UAS Flight Restriction (NSUFR) polygons over NAS Jacksonville, NS Mayport, MCSF Blount Island, Jacksonville ANGB, and USCG Cecil (zero Special Use Airspace polygons overlap Duval); <strong>643 FAA DOF obstacles</strong> sit inside the county, including <strong>189 at 200+ ft AGL</strong> and <strong>33 at 400+ ft AGL</strong> (tallest: a 1,061 ft AGL / 1,090 ft AMSL tower, <code>OAS 12-001496</code>); and the Dec 28, 2026 TFR snapshot captured one active security TFR in eastern Duval (NOTAM <code>6/5169</code>, Mayport, 1,200–3,000 ft, 70.81 sq mi).</p>
+
+<h2>Step 2: Selecting a teaching site — Ed Austin Regional Park</h2>
+<p>To test the planner against realistic constraints—without routing over military NSUFR zones—we queried <code>jax_opendata.coj_parks</code> for public regional parks outside NSUFR/SUA that straddle multiple UASFM ceilings and sit near tall DOF obstacles. <strong>Ed Austin Regional Park</strong> (11751 McCormick Road, <strong>140.12 acres / 56.70 ha</strong>) surfaced as an ideal benchmark:</p>
+<ul>
+<li><strong>Split airspace ceiling:</strong> The park sits inside <strong>KCRG Class D</strong> airspace (LAANC-enabled for Part 107 auto-authorization), split across four UASFM cells—<strong>80.3% (112.62 acres)</strong> under a <strong>100 ft AGL</strong> ceiling and <strong>19.7% (27.51 acres)</strong> along the northern strip under a <strong>300 ft AGL</strong> ceiling.</li>
+<li><strong>Unlit tower inside the boundary:</strong> FAA DOF record <code>OAS 12-230441</code>—an unlit, unmarked <strong>136 ft AGL</strong> (190 ft AMSL) tower—stands directly inside the park, 36 ft higher than our legal airspace ceiling.</li>
+<li><strong>Nearby perimeter hazards:</strong> Eleven additional DOF obstacles lie within 1 nautical mile (1,852 m), including a <strong>106 ft AGL transmission-line tower</strong> (<code>OAS 12-024273</code>) just <strong>39.7 m</strong> northeast of the boundary, plus towers at 141 m (125 ft AGL) and 1,340 m (185 ft AGL).</li>
+<li><strong>Clean of military/TFR overlap:</strong> Zero overlap with NSUFR or SUA. The Dec 28, 2026 Mayport TFR snapshot (NOTAM <code>6/5169</code>, floor 1,200 ft) passed 1,069 m east—close enough to underscore why daily NOTAM checks are mandatory.</li>
+</ul>
+
+<pre><code>-- Screen site UASFM ceilings and 1 nm DOF obstacles (read-only PostGIS)
+WITH site AS (
+  SELECT ST_Transform(geom, 32617) AS g32617, geom AS g4326
+  FROM jax_opendata.coj_parks
+  WHERE name = 'Ed Austin Regional Park'
+)
+SELECT u.ceiling_ft, u.apt1_icao, u.airspace_1, u.apt1_laanc,
+       ROUND((100.0 * ST_Area(ST_Intersection(ST_Transform(u.geom, 32617), s.g32617))
+              / ST_Area(s.g32617))::numeric, 1) AS pct_site
+FROM fl_uas.uasfm_grid u
+JOIN site s ON ST_Intersects(u.geom, s.g4326)
+ORDER BY u.ceiling_ft, pct_site DESC;</code></pre>
+
+<h2>Step 3: 1 m terrain analysis and viewshed with xarray-spatial</h2>
+<p>Querying <code>fl_base.raster_catalog</code> identifies two 1 m USGS 3DEP COG tiles covering Ed Austin Regional Park (<code>USGS_1M_17_x45y336</code> and <code>x45y337</code>, EPSG:26917). Clipping and merging the 1.4 km × 1.4 km window with <code>rioxarray</code> reveals ground elevations from <strong>10.55 m (34.6 ft)</strong> to <strong>19.25 m (63.2 ft) NAVD88</strong>—a total relief of <strong>8.71 m (28.6 ft)</strong>—with a mean slope of <strong>2.31°</strong> (95th percentile <strong>7.38°</strong>).</p>
+<p>We place the planned launch point on high, open ground inside the flyable area at <code>30.366932, -81.504597</code> (<strong>19.21 m / 63.0 ft NAVD88</strong>, more than 150 m from the 136 ft tower) and run <code>xarray-spatial</code>'s <code>slope</code>, <code>hillshade</code>, and <code>viewshed</code> at a 1.7 m pilot eye height:</p>
+
+<pre><code>import rioxarray as rxr
+from xrspatial import hillshade, slope, viewshed
+
+dem = rxr.open_rasterio("ed_austin_dem_1m.tif", masked=True).squeeze("band", drop=True)
+slp = slope(dem)
+hs  = hillshade(dem, azimuth=315, angle_altitude=45)
+
+# Bare-earth viewshed from launch point (1.7 m pilot eye height)
+vs_ground = viewshed(dem, x=launch_x, y=launch_y, observer_elev=1.7, target_elev=0.0)
+vs_air90  = viewshed(dem, x=launch_x, y=launch_y, observer_elev=1.7, target_elev=27.432)</code></pre>
+
+<p>On bare earth, the pilot can see <strong>53.7%</strong> of the park's ground surface from the launch point (gentle terrain rolls hide the other 46.3%), while bare-earth line of sight to the aircraft at <strong>90 ft AGL (27.43 m)</strong> reaches <strong>100.0%</strong> of the flyable area. Because a bare-earth DEM omits trees and buildings, this is a necessary terrain check rather than a substitute for on-site visual line of sight (VLOS) verification.</p>
+
+<h2>Step 4: Keep-outs, lawnmower grid, and the terrain-follow check</h2>
+<p>Because the governing UASFM ceiling across the polygon is <strong>100 ft AGL</strong>, we cap the mission at <strong>90 ft AGL (27.43 m)</strong>—leaving a 10 ft vertical safety buffer for barometric drift and waypoint interpolation. Before generating flight lines, we apply two horizontal safety constraints in <code>shapely</code>:</p>
+<ol>
+<li>A <strong>15 m (49 ft) inward setback</strong> from the park boundary to stay inside public property and add clearance from McCormick Road and the 106 ft transmission-line tower 39.7 m northeast.</li>
+<li>A <strong>50 m (164 ft) horizontal keep-out cylinder</strong> around every DOF obstacle exceeding 60 ft AGL—carving an exclusion hole around the unlit 136 ft tower (<code>OAS 12-230441</code>) and yielding <strong>126.59 flyable acres (51.23 ha)</strong>.</li>
+</ol>
+<p>For the mapping payload, we model a standard <strong>1-inch 20 MP mechanical-shutter camera</strong> (13.2 × 8.8 mm sensor, 5472 × 3648 px, 8.8 mm focal length) at <strong>80% front overlap</strong>, <strong>70% side overlap</strong>, and <strong>5.0 m/s</strong> cruise speed. At 90 ft AGL, each frame covers 41.15 × 27.43 m on the ground, giving a <strong>0.75 cm/px GSD</strong>, <strong>12.34 m</strong> line spacing, and a <strong>5.49 m</strong> photo trigger interval (~1.1 s per shot).</p>
+<p>Next comes the check that catches most pilots off guard. If we program a conventional <strong>fixed-altitude mission</strong> at 90 ft above our high launch point (63.0 ft + 90.0 ft = <strong>153.0 ft AMSL</strong>), actual height above ground climbs as the drone flies downslope—ranging from <strong>89.8 ft to 118.4 ft AGL</strong> and <strong>exceeding the 100 ft FAA ceiling across 90.1% of the park</strong>. Switching to <strong>terrain-following waypoints</strong>—sampling the 1 m DEM every ≤75 m along each flight line and baking exact AMSL altitudes (<code>MAV_FRAME_GLOBAL</code>) into the QGroundControl mission—pins actual AGL between <strong>82.9 ft and 96.8 ft AGL</strong> (99th percentile <strong>95.3 ft</strong>) with <strong>0.0% ceiling violations</strong> across all 45.01 km of flight path.</p>
+
+<h2>Step 5: Exporting a validated QGroundControl <code>.plan</code> file</h2>
+<p>The script writes a schema-compliant QGroundControl JSON mission (<code>fileType: "Plan"</code>, <code>version: 1</code>) containing <strong>671 mission items</strong> (takeoff, 5.0 m/s cruise speed, 5.49 m distance-based camera trigger, terrain-sampled AMSL waypoints, trigger stop, and Return to Launch), an inclusion geofence polygon matching the inset park boundary, and a <strong>50 m exclusion geofence circle</strong> centered on tower <code>OAS 12-230441</code>. Every straight-line transit between consecutive flight lines is verified to have <strong>zero intersections</strong> with the tower keep-out cylinder.</p>
+
+<h2>Results and mission sensitivity</h2>
+<p>To illustrate how airspace ceilings reshape field logistics, Table 2 compares four scenarios over the same 126.59-acre flyable footprint (assuming 25 usable survey minutes per battery):</p>
+
+<div class="tablewrap">
+<table class="fit">
+<thead>
+<tr><th>Scenario</th><th class="num">Altitude (AGL)</th><th class="num">GSD (cm/px)</th><th class="num">Lines</th><th class="num">Path (km)</th><th class="num">Photos</th><th class="num">Time (min)</th><th class="num">Batts</th><th>Airspace Status</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Baseline compliant (80/70)</strong></td><td class="num">90 ft</td><td class="num">0.75</td><td class="num">70</td><td class="num">45.01</td><td class="num">7,637</td><td class="num">153.5</td><td class="num">7</td><td>Compliant (≤100 ft LAANC)</td></tr>
+<tr><td>Lower overlap (75/65)</td><td class="num">90 ft</td><td class="num">0.75</td><td class="num">60</td><td class="num">39.89</td><td class="num">5,259</td><td class="num">136.0</td><td class="num">6</td><td>Compliant (≤100 ft LAANC)</td></tr>
+<tr><td>Split-zone (80/70)</td><td class="num">90 / 240 ft</td><td class="num">0.75 / 2.01</td><td class="num">62</td><td class="num">39.93</td><td class="num">6,395</td><td class="num">136.2</td><td class="num">6</td><td>Compliant (split LAANC)</td></tr>
+<tr><td>Unconstrained target (80/70)</td><td class="num">240 ft</td><td class="num">2.01</td><td class="num">26</td><td class="num">17.69</td><td class="num">1,080</td><td class="num">60.3</td><td class="num">3</td><td><strong>Non-compliant</strong> (80.3% &gt;100 ft)</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>The operational lesson is stark: aiming for a routine 2.0 cm/px ortho at 240 ft AGL looks like a 3-battery, 1-hour job—until the 100 ft KCRG UASFM cell turns it into a <strong>7-battery, 2.5-hour mission</strong> producing <strong>7.1× as many images</strong>. Splitting the northern 300 ft cell into a separate 240 ft sub-mission trims ~17 minutes and one battery, while relaxing overlap to 75/65 cuts photo volume by 31% (suitable for open turf, though 80/70 remains safer over trees).</p>
+
+<h2>Limitations and field verification</h2>
+<ul>
+<li><strong>Bare-earth DEM vs. surface clutter:</strong> USGS 3DEP 1 m DEMs represent bare earth. Trees, athletic-field light poles, power lines, and park pavilions do not appear in the viewshed or terrain profile. Always pair bare-earth planning with a Digital Surface Model (DSM) where available and an on-site visual walk before takeoff.</li>
+<li><strong>DOF reporting threshold:</strong> The FAA Digital Obstacle File primarily tracks structures ≥200 ft AGL or near airport surfaces; shorter towers, cranes, and utility lines can be absent.</li>
+<li><strong>Static TFR snapshot:</strong> Database tables cannot replace live FAA checks. Always verify LAANC, B4UFLY, and active NOTAMs/TFRs immediately before flight.</li>
+<li><strong>Operational rules:</strong> This workflow does not evaluate local park launch permits, Part 107 operations over people (14 CFR § 107.39), wind-driven battery derating, or airspace waivers.</li>
+</ul>
+
+<h2>Downloads and credits</h2>
+<p>Reproduce the entire screening and mission export workflow with your own PostGIS database (<code>DATABASE_URL</code>) and site polygon:</p>
+<ul>
+<li><a href="preflight.sql" download><code>preflight.sql</code></a> — Read-only PostGIS airspace, obstacle, and DEM catalog queries.</li>
+<li><a href="plan_survey.py" download><code>plan_survey.py</code></a> — End-to-end Python runner (<code>xarray-spatial</code> terrain/viewshed, lawnmower grid, QGroundControl &amp; KML export).</li>
+<li><a href="site-survey.plan" download><code>site-survey.plan</code></a> — Validated QGroundControl 90 ft AGL terrain-following mission with 50 m tower exclusion geofence.</li>
+<li><a href="site-survey.kml" download><code>site-survey.kml</code></a> — Survey flight lines, site boundary, launch point, and tower keep-out for Google Earth or QGIS.</li>
+</ul>
+<p class="small muted"><strong>Data credits:</strong> Federal Aviation Administration (UAS Facility Maps, Digital Obstacle File, Class Airspace, NSUFR, Airports, NOTAM/TFRs); U.S. Geological Survey 3D Elevation Program (3DEP 1 m DEM, <code>FL_Peninsular_FDEM_2018_D19_DRRA</code>); City of Jacksonville Open Data (COJ Parks); U.S. Census Bureau (TIGER/Line). Open-source tools: PostGIS, <code>rioxarray</code>, <code>xarray-spatial</code>, <code>Shapely</code>, <code>pyproj</code>, and QGroundControl mission schema.</p>
+
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>
