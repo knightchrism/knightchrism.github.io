@@ -3,7 +3,7 @@
 (function () {
   "use strict";
 
-  var DATA_URL = "/data/oss-gis-feed.json";
+  var DATA_URL = "/data/oss-gis-feed.json?v=20261229";
   var app = document.getElementById("oss-app");
   if (!app) return;
 

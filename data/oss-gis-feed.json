@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "categories": [
     {
       "key": "desktop",
@@ -156,6 +156,19 @@
       ],
       "credit": {"maintainer": "O. Conrad, V. Wichmann, and the SAGA team", "license": "LGPL for the API; GPL for the GUI, command line, and tools (see repository readme)"},
       "added": "2026-12-08"
+    },
+    {
+      "id": "qgroundcontrol",
+      "title": "QGroundControl",
+      "category": "desktop",
+      "tags": ["desktop", "suas", "mission-planning"],
+      "description": "A ground-control application for planning and flying drone missions with PX4 and ArduPilot. It is used to plan sUAS mapping flights around airspace restrictions.",
+      "links": [
+        {"label": "Docs", "url": "https://docs.qgroundcontrol.com"},
+        {"label": "Source", "url": "https://github.com/mavlink/qgroundcontrol"}
+      ],
+      "credit": {"maintainer": "QGroundControl contributors", "license": "Dual-licensed: Apache-2.0 or GPL-3.0"},
+      "added": "2026-12-29"
     },
     {
       "id": "leaflet",
@@ -351,6 +364,19 @@
       "added": "2026-12-08"
     },
     {
+      "id": "mobilitydb",
+      "title": "MobilityDB",
+      "category": "spatial-db",
+      "tags": ["postgresql", "postgis", "trajectories"],
+      "description": "A PostgreSQL and PostGIS extension for moving-object trajectories. It is used to analyze vessel or vehicle tracks over time.",
+      "links": [
+        {"label": "Homepage", "url": "https://mobilitydb.com"},
+        {"label": "Source", "url": "https://github.com/MobilityDB/MobilityDB"}
+      ],
+      "credit": {"maintainer": "MobilityDB contributors", "license": "PostgreSQL License"},
+      "added": "2026-12-29"
+    },
+    {
       "id": "geoserver",
       "title": "GeoServer",
       "category": "servers",
@@ -433,6 +459,19 @@
       "added": "2026-12-08"
     },
     {
+      "id": "photon",
+      "title": "Photon",
+      "category": "servers",
+      "tags": ["geocoding", "openstreetmap", "search"],
+      "description": "A self-hosted search-as-you-type geocoder built on OpenStreetMap data. It can be compared with the PostGIS TIGER geocoder when checking address quality.",
+      "links": [
+        {"label": "Demo", "url": "https://photon.komoot.io"},
+        {"label": "Source", "url": "https://github.com/komoot/photon"}
+      ],
+      "credit": {"maintainer": "komoot", "license": "Apache-2.0"},
+      "added": "2026-12-29"
+    },
+    {
       "id": "gdal",
       "title": "GDAL/OGR",
       "category": "processing",
@@ -501,6 +540,46 @@
       ],
       "credit": {"maintainer": "LocationTech / Eclipse Foundation", "license": "Dual-licensed: Eclipse Public License 2.0 and Eclipse Distribution License 1.0"},
       "added": "2026-12-08"
+    },
+    {
+      "id": "exactextract",
+      "title": "exactextract",
+      "category": "processing",
+      "tags": ["raster", "zonal-statistics", "polygons"],
+      "description": "A library for fast zonal statistics weighted by exact polygon coverage of raster cells. It is used to summarize storm-surge rasters by evacuation zone.",
+      "links": [
+        {"label": "Docs", "url": "https://isciences.github.io/exactextract/"},
+        {"label": "Source", "url": "https://github.com/isciences/exactextract"}
+      ],
+      "credit": {"maintainer": "ISciences", "license": "Apache-2.0"},
+      "added": "2026-12-29"
+    },
+    {
+      "id": "mapshaper",
+      "title": "mapshaper",
+      "category": "processing",
+      "tags": ["vector", "simplify", "command-line"],
+      "description": "A tool for simplifying, cleaning, and dissolving polygons while keeping shared boundaries. It is used to prepare historical land-cover maps for change analysis.",
+      "links": [
+        {"label": "Homepage", "url": "https://mapshaper.org"},
+        {"label": "Source", "url": "https://github.com/mbloch/mapshaper"},
+        {"label": "Docs", "url": "https://github.com/mbloch/mapshaper/wiki"}
+      ],
+      "credit": {"maintainer": "Matthew Bloch", "license": "MPL-2.0"},
+      "added": "2026-12-29"
+    },
+    {
+      "id": "splink",
+      "title": "Splink",
+      "category": "processing",
+      "tags": ["record-linkage", "deduplication", "postgresql"],
+      "description": "A library for probabilistic record linkage that can run on PostgreSQL. It is used to reconcile address datasets and remove duplicate facility records.",
+      "links": [
+        {"label": "Homepage", "url": "https://moj-analytical-services.github.io/splink/"},
+        {"label": "Source", "url": "https://github.com/moj-analytical-services/splink"}
+      ],
+      "credit": {"maintainer": "Ministry of Justice", "license": "MIT"},
+      "added": "2026-12-29"
     },
     {
       "id": "geopandas",
@@ -601,6 +680,71 @@
       ],
       "credit": {"maintainer": "Geoff Boeing", "license": "MIT"},
       "added": "2026-12-08"
+    },
+    {
+      "id": "pysal",
+      "title": "PySAL",
+      "category": "python-r",
+      "tags": ["python", "spatial-statistics", "regression"],
+      "description": "A Python library for spatial statistics and spatial regression. It can test how sea-level-rise exposure relates to Jacksonville home sale prices.",
+      "links": [
+        {"label": "Homepage", "url": "https://pysal.org/pysal/"},
+        {"label": "Source", "url": "https://github.com/pysal/pysal"}
+      ],
+      "credit": {"maintainer": "PySAL Developers", "license": "BSD-3-Clause"},
+      "added": "2026-12-29"
+    },
+    {
+      "id": "xarray-spatial",
+      "title": "xarray-spatial",
+      "category": "python-r",
+      "tags": ["python", "raster", "terrain"],
+      "description": "A Python library for raster analysis, including slope, proximity, and viewshed. It is used for terrain and line-of-sight checks on 1 m USGS elevation models.",
+      "links": [
+        {"label": "Docs", "url": "https://xarray-spatial.readthedocs.io/"},
+        {"label": "Source", "url": "https://github.com/xarray-contrib/xarray-spatial"}
+      ],
+      "credit": {"maintainer": "makepath", "license": "MIT"},
+      "added": "2026-12-29"
+    },
+    {
+      "id": "pysheds",
+      "title": "pysheds",
+      "category": "python-r",
+      "tags": ["python", "hydrology", "dem"],
+      "description": "A Python library for watershed delineation and flow direction from digital elevation models. It is used to find the upstream catchment of water-quality stations.",
+      "links": [
+        {"label": "Source", "url": "https://github.com/pysheds/pysheds"},
+        {"label": "Docs", "url": "https://github.com/pysheds/pysheds/blob/master/README.md"}
+      ],
+      "credit": {"maintainer": "pysheds contributors", "license": "GPL-3.0-or-later"},
+      "added": "2026-12-29"
+    },
+    {
+      "id": "momepy",
+      "title": "momepy",
+      "category": "python-r",
+      "tags": ["python", "morphology", "urban-form"],
+      "description": "A Python library that measures building, parcel, and street morphology. It is used to classify neighborhood urban form from parcels and zoning.",
+      "links": [
+        {"label": "Docs", "url": "https://docs.momepy.org"},
+        {"label": "Source", "url": "https://github.com/pysal/momepy"}
+      ],
+      "credit": {"maintainer": "PySAL Developers", "license": "BSD-3-Clause"},
+      "added": "2026-12-29"
+    },
+    {
+      "id": "city2graph",
+      "title": "city2graph",
+      "category": "python-r",
+      "tags": ["python", "graphs", "networks"],
+      "description": "A Python library that turns geospatial relations and networks into graphs. It is used to find critical bridges and rail crossings on evacuation routes.",
+      "links": [
+        {"label": "Homepage", "url": "https://city2graph.net"},
+        {"label": "Source", "url": "https://github.com/c2g-dev/city2graph"}
+      ],
+      "credit": {"maintainer": "City2Graph developers", "license": "BSD-3-Clause"},
+      "added": "2026-12-29"
     },
     {
       "id": "orfeo-toolbox",
@@ -733,6 +877,32 @@
       "added": "2026-12-08"
     },
     {
+      "id": "colmap",
+      "title": "COLMAP",
+      "category": "photogrammetry",
+      "tags": ["photogrammetry", "3d", "photos"],
+      "description": "Software for structure-from-motion and multi-view stereo reconstruction from photographs. It is used to process drone survey imagery and compare the result with lidar elevation.",
+      "links": [
+        {"label": "Homepage", "url": "https://colmap.github.io/"},
+        {"label": "Source", "url": "https://github.com/colmap/colmap"}
+      ],
+      "credit": {"maintainer": "COLMAP contributors", "license": "BSD-3-Clause"},
+      "added": "2026-12-29"
+    },
+    {
+      "id": "roofer",
+      "title": "Roofer",
+      "category": "photogrammetry",
+      "tags": ["lidar", "buildings", "3d"],
+      "description": "A tool that reconstructs LoD2.2 3D buildings from lidar and building footprints. It is used to build 3D city models for digital twins.",
+      "links": [
+        {"label": "Homepage", "url": "https://innovation.3dbag.nl/roofer/"},
+        {"label": "Source", "url": "https://github.com/3DBAG/roofer"}
+      ],
+      "credit": {"maintainer": "3DBAG", "license": "GPL-3.0"},
+      "added": "2026-12-29"
+    },
+    {
       "id": "osrm",
       "title": "OSRM",
       "category": "routing",
@@ -803,6 +973,32 @@
       ],
       "credit": {"maintainer": "OpenTripPlanner contributors", "license": "LGPL-3.0-or-later"},
       "added": "2026-12-08"
+    },
+    {
+      "id": "r5py",
+      "title": "r5py",
+      "category": "routing",
+      "tags": ["python", "transit", "travel-time"],
+      "description": "A Python library for transit, walking, and cycling travel-time matrices. It is used to measure JTA transit and walking access to parks and jobs.",
+      "links": [
+        {"label": "Docs", "url": "https://r5py.readthedocs.io"},
+        {"label": "Source", "url": "https://github.com/r5py/r5py"}
+      ],
+      "credit": {"maintainer": "r5py developers", "license": "GPL-3.0-or-later or MIT"},
+      "added": "2026-12-29"
+    },
+    {
+      "id": "pyvrp",
+      "title": "PyVRP",
+      "category": "routing",
+      "tags": ["routing", "vehicles", "python"],
+      "description": "A solver for vehicle routing with capacity limits and time windows. It is used to plan inspection routes or emergency-shelter supply runs.",
+      "links": [
+        {"label": "Homepage", "url": "https://pyvrp.org"},
+        {"label": "Source", "url": "https://github.com/PyVRP/PyVRP"}
+      ],
+      "credit": {"maintainer": "PyVRP contributors", "license": "MIT"},
+      "added": "2026-12-29"
     },
     {
       "id": "tippecanoe",
