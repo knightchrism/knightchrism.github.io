@@ -1,6 +1,20 @@
 {
   "posts": [
     {
+      "id": "what-florida-grows",
+      "title": "What Florida Grows",
+      "series": "",
+      "caption": "A statewide map of Florida agriculture: what grows where, from 30 m satellite crop classification. Cropland is from the USDA NASS 2025 Cropland Data Layer (30 m, via CropScape). Cattle and farm sales are from the USDA NASS 2022 Census of Agriculture, county tables. 2025 acreage by group: sugarcane 429,558 ac (Palm Beach #1 with 303,525 ac); peanuts and cotton 239,249 ac (Jackson #1); citrus 229,376 ac (Polk #1 with 52,475 ac, then Highlands); grains, corn, rice and field crops 171,525 ac; vegetables, fruit and tree crops 107,485 ac; sod 60,975 ac; strawberries 12,460 ac (83% in Hillsborough County, around Plant City); pasture and hay 6,400,083 ac; 7.74M ac total of cropland plus pasture. Cattle and calves: 1,574,057 head statewide (2022). Okeechobee leads with 157,001, then Polk with 109,225 and Osceola with 99,418. Market value of agricultural products sold: $10.22B (2022). Palm Beach leads with $1.25B, then Miami-Dade with $1.14B. Zoom insets: the Everglades Agricultural Area sugarcane belt, the Lake Wales Ridge citrus belt, Plant City strawberries, and Jackson County peanuts and cotton. Winter tomatoes and peppers aren't reliably separable at 30 m and fall under mixed vegetables. 36 x 24 in poster at 300 DPI. Projection EPSG:3087 (Florida GDL Albers). Built with Python (data prep) and a Rust tiny-skia/resvg rendering pipeline. Base layers: U.S. Census TIGER/Line 2024 and Natural Earth.",
+      "tags": [
+        "#florida",
+        "#agriculture",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/what-florida-grows-thumb-800.webp",
+      "link": "/assets/img/map-catalog/what-florida-grows-1600.webp",
+      "date": "2026-12-29"
+    },
+    {
       "id": "floridas-wireless-spine",
       "title": "Florida's Wireless Spine: Cell Towers, Tall Masts & Microwave Backhaul",
       "series": "",
