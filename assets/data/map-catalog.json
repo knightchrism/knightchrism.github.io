@@ -13,7 +13,8 @@
       "image": "/assets/img/map-catalog/floridas-lightning-belt-thumb-800.webp",
       "link": "/assets/img/map-catalog/floridas-lightning-belt-1600.webp",
       "date": "2026-12-31",
-      "zoom": "/assets/img/map-catalog/zoom/floridas-lightning-belt.dzi"
+      "zoom": "/assets/img/map-catalog/zoom/floridas-lightning-belt.dzi",
+      "howToUrl": "/training/floridas-lightning-belt/"
     },
     {
       "id": "what-florida-grows",
