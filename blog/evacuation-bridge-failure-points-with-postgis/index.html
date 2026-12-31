@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Which Bridges Would Cut Off a Jacksonville Hurricane Evacuation? | GeoKnight GIS</title>
+<meta name="description" content="Find single-point-of-failure evacuation bridges and barrier-island bottlenecks in Duval County, FL using PostGIS, Python, city2graph, and NetworkX across 672,350 addresses and 693 FDOT bridges.">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GeoKnight GIS">
+<meta property="og:title" content="Which Bridges Would Cut Off a Jacksonville Hurricane Evacuation? | GeoKnight GIS">
+<meta property="og:description" content="Find single-point-of-failure evacuation bridges and barrier-island bottlenecks in Duval County, FL using PostGIS, Python, city2graph, and NetworkX across 672,350 addresses and 693 FDOT bridges.">
+<meta property="og:url" content="https://geoknightgis.com/blog/evacuation-bridge-failure-points-with-postgis/">
+<meta property="og:image" content="https://geoknightgis.com/blog/evacuation-bridge-failure-points-with-postgis/duval-evac-bridges.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="2970">
+<meta property="og:image:height" content="1836">
+<meta property="og:image:alt" content="Three-panel hurricane evacuation bridge failure analysis of Duval County, Florida showing COJ evacuation zones, routes, FEMA shelters, top bridge delay bottlenecks, and Jacksonville Beaches four-bridge failure scenarios.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@GeoKnightGIS">
+<meta name="twitter:title" content="Which Bridges Would Cut Off a Jacksonville Hurricane Evacuation? | GeoKnight GIS">
+<meta name="twitter:description" content="Find single-point-of-failure evacuation bridges and barrier-island bottlenecks in Duval County, FL using PostGIS, Python, city2graph, and NetworkX across 672,350 addresses and 693 FDOT bridges.">
+<meta name="twitter:image" content="https://geoknightgis.com/blog/evacuation-bridge-failure-points-with-postgis/duval-evac-bridges.png">
+<link rel="canonical" href="https://geoknightgis.com/blog/evacuation-bridge-failure-points-with-postgis/">
+<meta name="theme-color" content="#0b1f3a">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico?v=3" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<link rel="stylesheet" href="/styles.css?v=20261217sd">
+<link rel="stylesheet" href="post.css">
+<script defer src="https://stats.geoknightgis.com/script.js" data-website-id="7f06cda6-da84-4d54-90c3-11f413e53f8d"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="wrap navin">
+<a class="brand" href="/index.html"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<nav aria-label="Main" id="mainnav">
+<div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-solutions" aria-expanded="false" aria-controls="dd-panel-solutions">Solutions<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-solutions" hidden><a class="navdd-item" href="/solutions/data-analytics.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg><span class="navdd-txt"><b>Data Analytics</b><span>Clean, check and analyze your data, then present it clearly.</span></span></a><a class="navdd-item" href="/solutions/geospatial.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11zM12 10.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg><span class="navdd-txt"><b>Geospatial (GIS)</b><span>Web maps, spatial analysis and GIS apps for your workflow.</span></span></a><a class="navdd-item" href="/solutions/unique-maps.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5l6-2.5 6 2.5 6-2.5V17.5L15 20l-6-2.5L3 20V6.5zM9 4v13.5M15 6.5V20"/></svg><span class="navdd-txt"><b>Unique Maps</b><span>Custom cartography, terrain maps, map sheets and 3D globes.</span></span></a><a class="navdd-item" href="/solutions/photogrammetry.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M3 8h4l1.5-2h7L17 8h4v11H3V8zM12 16.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z"/></svg><span class="navdd-txt"><b>Photogrammetry</b><span>Turn aerial photos into orthomosaics, 3D models and measurements.</span></span></a><a class="navdd-item" href="/solutions/deployable-gis.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 5h16v5H4V5zM4 12h16v5H4v-5zM7 7.5h.01M7 14.5h.01M4 19h16v1H4v-1z"/></svg><span class="navdd-txt"><b>Deployable GIS</b><span>On-site GIS servers and portable GIS drives, built for your data.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-work" aria-expanded="false" aria-controls="dd-panel-work">Work<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-work" hidden><a class="navdd-item" href="https://geoknightgis.com/georescue/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h9l2 3h5v8H4V7zM9 15l2-2.5 1.5 2 2-3.5 2.5 4"/></svg><span class="navdd-txt"><b>GeoRescue</b><span>Parcel data-quality audit with flagged issues and proposed repairs.</span></span></a><a class="navdd-item" href="/projects/jax-property/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V9l8-5 8 5v11M10 20v-6h4v6"/></svg><span class="navdd-txt"><b>Jax Property Intelligence</b><span>County parcels matched to flood zones and sales history in Jacksonville.</span></span></a><a class="navdd-item" href="/projects/sjrwmd-geodata-qc/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 14c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M4 19c2-3 3.5-3 5 0s3 3 5 0 3-3 5 0M12 5V3"/></svg><span class="navdd-txt"><b>SJRWMD QC</b><span>Quality checks on public water-monitoring station data.</span></span></a><a class="navdd-item" href="/map-sheets/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M7 3h7l5 5v13H7V3zM14 3v5h5M9 13h8M9 17h5"/></svg><span class="navdd-txt"><b>Map Sheets</b><span>Topographic-style map sheets for locations in the United States.</span></span></a><a class="navdd-item" href="/fantasy-maps/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3l2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2L12 3zM12 10.2a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6z"/></svg><span class="navdd-txt"><b>Fantasy Maps</b><span>Invented worlds: parchment, game, pictorial and atlas plates.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/jax-utility-network/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 2v6M12 16v6M8 8l-5 4 5 4M16 8l5 4-5 4"/></svg><span class="navdd-txt"><b>Jax Utility Network</b><span>Water, sewer and electric network traces on a Jacksonville map.</span></span></a><a class="navdd-item" href="https://geoknightgis.com/nearest-hospital-demo/" rel="noopener noreferrer"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 20V6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v14M9 20v-6h6v6M12 6v6M9 9h6"/></svg><span class="navdd-txt"><b>Nearest Hospital</b><span>Rank Jacksonville hospitals by real drive time, not a straight line.</span></span></a><a class="navdd-item" href="/projects/census-pipeline/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 8h6l2 3h8M4 16h4l2-3h10M4 8v8"/></svg><span class="navdd-txt"><b>Florida Market-Analysis Pipeline</b><span>Census figures prepared for all 67 Florida counties.</span></span></a><a class="navdd-item" href="/geospatial/st-johns-flood/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 3s5 6.2 5 9.5a5 5 0 0 1-10 0C7 9.2 12 3 12 3z"/></svg><span class="navdd-txt"><b>St. Johns flood tracker</b><span>November 2026 record flooding, seen by radar satellite.</span></span></a><a class="navdd-item" href="/work.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h10"/></svg><span class="navdd-txt"><b>All work samples</b><span>See the full set of demos and case studies.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-company" aria-expanded="false" aria-controls="dd-panel-company">Company<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-company" hidden><a class="navdd-item" href="/about.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM5 20a7 7 0 0 1 14 0"/></svg><span class="navdd-txt"><b>About</b><span>Who we are and how we work.</span></span></a><a class="navdd-item" href="/partner.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM16 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM4 20a4 4 0 0 1 8 0M12 20a4 4 0 0 1 8 0"/></svg><span class="navdd-txt"><b>Partner with us</b><span>Work with GeoKnight GIS on a shared project.</span></span></a><a class="navdd-item" href="/contact.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 6h16v12H4V6zM4 6l8 7 8-7"/></svg><span class="navdd-txt"><b>Contact</b><span>Send a short note or start a project.</span></span></a></div></div><div class="navdd"><button type="button" class="navdd-btn" id="dd-btn-resources" aria-expanded="false" aria-current="true" aria-controls="dd-panel-resources">Resources<svg class="navdd-chev" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M6 9l6 6 6-6"/></svg></button><div class="navdd-panel" id="dd-panel-resources" hidden><a class="navdd-item" href="/map-catalog.html"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4 7h16v11H4V7zM8 7V5h8v2M8 18v2h8v-2M8 11h8M8 14h5"/></svg><span class="navdd-txt"><b>Map Catalog</b><span>A visual feed of the custom maps we design.</span></span></a><a class="navdd-item" href="/open-source-gis/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M8 8l-4 4 4 4M16 8l4 4-4 4M13 6l-2 12"/></svg><span class="navdd-txt"><b>Open Source GIS</b><span>Open-source GIS tools and open map data we curate. We did not build them.</span></span></a><a class="navdd-item" href="/blog/"><svg class="navdd-ico" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M6 4h9l3 3v13H6V4zM15 4v3h3M8 11h8M8 15h6"/></svg><span class="navdd-txt"><b>Blog</b><span>Write-ups we have published, newest first.</span></span></a></div></div><a class="btn btn-sm" href="/request.html">Start a project</a><a class="btn btn-sm nav-login" href="https://globes.geoknightgis.com/login.html?next=/globes.html" rel="noopener noreferrer">Client Login</a>
+</nav>
+</div></header>
+<main id="main">
+<section class="pagehead band"><div class="wrap">
+<p class="eyebrow gold">Tutorial · PostGIS · Python · city2graph</p>
+<h1>Which bridges would cut off a Jacksonville hurricane evacuation?</h1>
+<p class="lead">Using PostGIS, Python, <code>city2graph</code>, and NetworkX to test 281 bridge crossings across 672,350 Duval County addresses—separating true single-point-of-failure cut-offs from massive detour bottlenecks.</p>
+<p class="muted">By Christopher Michael Knight · GeoKnight GIS · Jacksonville, FL · December 31, 2026</p>
+</div></section>
+
+<section class="band"><div class="wrap tut">
+
+<div class="note">
+<strong>Planning &amp; educational model only — not official evacuation guidance.</strong> This tutorial models static road-network topology and baseline speeds to study infrastructure vulnerability. It does not reflect live traffic, contraflow orders, bridge wind closures, storm surge timing, or which shelters are open for a given storm. Always follow official evacuation zones, orders, and open-shelter lists from the <a href="https://www.jaxready.com/" rel="noopener">City of Jacksonville / JaxReady</a>.
+</div>
+
+<h2>Why model evacuation bridge failure points?</h2>
+<p>Jacksonville is built around water. The St. Johns River splits the city north-south and east-west, the Intracoastal Waterway separates the Atlantic barrier islands from the mainland, and tidal creeks carve the Northeast side into peninsulas and islands. When a hurricane approaches Duval County, <strong>304,971 residential and commercial addresses</strong> (45.4% of the county) sit inside City of Jacksonville Evacuation Zones A through F—including <strong>93,575 addresses in Zones A and B</strong> and <strong>34,018 addresses east of the Intracoastal Waterway</strong> across Atlantic Beach, Neptune Beach, Jacksonville Beach, and Mayport.</p>
+
+<p>A static highway map shows dozens of routes out of town, which creates a dangerous illusion of redundancy. On a road network, losing a single bridge behaves in one of two very different ways—and both matter to different operational teams:</p>
+
+<ul>
+<li><strong>Emergency managers &amp; incident commanders:</strong> Knowing which spans are true topological cut-offs (zero inland detour) versus regional delay multipliers drives where to pre-stage high-water rescue units, when to activate contraflow, and which bridges need post-storm structural inspection first before re-entry opens.</li>
+<li><strong>FDOT &amp; municipal bridge inspection teams:</strong> Duval County has 693 FDOT bridge records across 663 unique structure IDs. Network criticality ranking pairs structural inspection priorities with the exact number of addresses—and Zone A–B evacuees—dependent on each span.</li>
+<li><strong>Hospitals, nursing homes &amp; EMS dispatchers:</strong> Facilities moving non-ambulatory patients hours before landfall need realistic detour margins if a primary river crossing (Buckman, Fuller Warren, Dames Point) or Intracoastal bridge closes early due to sustained winds or a crash.</li>
+<li><strong>Insurers &amp; catastrophe modelers:</strong> Post-event access disruption drives business interruption, loss-of-use claims, and delayed adjuster access—especially on single-road islands like Black Hammock Island (Cedar Point Rd) and the Fort George / Talbot Islands corridor (Heckscher Dr / SR 105).</li>
+<li><strong>Barrier-island &amp; coastal residents:</strong> Understanding that all 34,018 Duval addresses east of the Intracoastal Waterway funnel through just four crossings—Wonderwood, Atlantic Blvd, Beach Blvd, and J. Turner Butler Blvd—makes clear why waiting until the last few hours before bridge wind closures is a structural trap, not just a traffic inconvenience.</li>
+</ul>
+
+<figure>
+<img src="duval-evac-bridges.png" alt="Three-panel hurricane evacuation bridge failure analysis of Duval County, Florida showing COJ evacuation zones, routes, FEMA shelters, top bridge delay bottlenecks, and Jacksonville Beaches four-bridge failure scenarios." width="2970" height="1836">
+<figcaption>Duval County evacuation bridge criticality built from PostGIS and <code>city2graph</code>: (A) COJ Evacuation Zones A–F, Florida evacuation routes, 75 FEMA NSS shelters, and high-impact bridge crossings; (B) top bridge crossings ranked by added address-minutes to inland out-of-county exits, plus top zero-detour cut-offs; (C) Jacksonville Beaches four-bridge failure scenarios across 34,018 addresses east of the Intracoastal Waterway.</figcaption>
+</figure>
+
+<h2>Data &amp; prerequisites</h2>
+<p>Every layer in this analysis is queried <strong>read-only</strong> from our master PostGIS database (<code>geoknight</code>) in Florida East State Plane feet (<code>EPSG:2236</code>) so distances, buffers, and speeds are measured in true local survey feet. All six primary spatial tables passed <code>ST_IsValid()</code> with <strong>0 invalid geometries</strong>.</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>PostGIS Table</th><th class="num">Rows</th><th>Role in Analysis</th></tr>
+</thead>
+<tbody>
+<tr><td><code>flgis_fl_data.duval_addresses</code></td><td class="num">672,350</td><td>Valid in-Duval address points (out of 672,383 table rows) weighted onto road nodes</td></tr>
+<tr><td><code>jax_opendata.tiger_roads</code></td><td class="num">22,036</td><td>Duval street network; 21,726 motor-vehicle features (MTFCC S1100–S1740)</td></tr>
+<tr><td><code>jax_opendata.fdot_bridges</code></td><td class="num">693</td><td>FDOT bridge spans (663 unique structure IDs across 230 roadways; L/R/C sides)</td></tr>
+<tr><td><code>jax_opendata.fdot_rail_crossings</code></td><td class="num">118</td><td>FDOT at-grade rail crossings screened against designated evacuation routes</td></tr>
+<tr><td><code>fl_trans_state.evac_routes</code></td><td class="num">219</td><td>Florida designated evacuation routes within 1 mile of Duval County (4,824 statewide)</td></tr>
+<tr><td><code>jax_opendata.coj_evacuation_zones</code></td><td class="num">6</td><td>City of Jacksonville Evacuation Zones A through F</td></tr>
+<tr><td><code>fl_civic.fema_nss_emergency_shelters</code></td><td class="num">75</td><td>Duval FEMA NSS shelters (31,637 listed evacuation capacity; 78 more within 10 mi)</td></tr>
+<tr><td><code>jax_opendata.tiger_areawater</code></td><td class="num">3,535</td><td>Waterbodies used to tag river/creek/Intracoastal crossings and map context</td></tr>
+<tr><td><code>fl_base.tiger_county</code></td><td class="num">1</td><td>Duval County boundary (<code>GEOID 12031</code>) for clipping and inland county-line exits</td></tr>
+</tbody>
+</table>
+</div>
+
+<p>On the Python side, we use <code>geopandas</code> and <code>shapely</code> for spatial prep, <a href="https://github.com/c2g-dev/city2graph" rel="noopener"><code>city2graph</code></a> (BSD-3) to convert our noded GeoDataFrames into a validated NetworkX graph and strip isolated components, <code>networkx</code> for graph-theoretic cut-edge and articulation-point analysis, and <code>scipy.sparse.csgraph.dijkstra</code> for fast C-level multi-source shortest paths across 281 bridge-closure scenarios.</p>
+
+<h2>Step 1: Profile evacuation zones and shelters in PostGIS</h2>
+<p>Before building the road graph, we tag all 672,350 valid in-Duval addresses and all 75 Duval FEMA NSS shelters against the six City of Jacksonville evacuation zone polygons. Because coastal multipolygons contain tens of thousands of vertices, calling <code>ST_Subdivide(ST_MakeValid(geom), 256)</code> first keeps the indexed point-in-polygon join under a few seconds.</p>
+
+<pre><code>WITH sub_zones AS (
+    SELECT evac_type,
+           ST_Transform(ST_Subdivide(ST_MakeValid(geom), 256), 2236) AS geom_2236
+    FROM jax_opendata.coj_evacuation_zones
+),
+duval AS (
+    SELECT ST_Transform(geom, 2236) AS geom_2236
+    FROM fl_base.tiger_county WHERE geoid = '12031'
+)
+SELECT COALESCE(MIN(z.evac_type), 'OUTSIDE A-F') AS evac_zone,
+       COUNT(*) AS addresses
+FROM flgis_fl_data.duval_addresses a
+JOIN duval d ON ST_Intersects(a.geom_state_plane, d.geom_2236)
+LEFT JOIN sub_zones z ON ST_Intersects(a.geom_state_plane, z.geom_2236)
+WHERE a.geom_state_plane IS NOT NULL AND ST_IsValid(a.geom_state_plane)
+GROUP BY a."OGC_FID";</code></pre>
+
+<p>That overlay immediately reveals the county's exposure profile: <strong>62,789 addresses in Zone A</strong> (9.34%), <strong>30,786 in Zone B</strong> (4.58%), <strong>88,110 in Zone C</strong> (13.10%), <strong>73,496 in Zone D</strong> (10.93%), <strong>45,295 in Zone E</strong> (6.74%), <strong>4,495 in Zone F</strong> (0.67%), and <strong>367,379 outside Zones A–F</strong> (54.64%). Overlaying the 75 Duval FEMA NSS shelters shows <strong>48 outside Zones A–F</strong>, 20 in Zones C–E (10 in C, 5 in D, 5 in E), and <strong>7 inside Zones A–B</strong> (3 in Zone A, 4 in Zone B)—underscoring why static shelter inventories should never be mistaken for storm-specific open shelters.</p>
+
+<h2>Step 2: Build and validate the road graph with <code>city2graph</code></h2>
+<p>To route every Duval address cleanly, we filter <code>tiger_roads</code> to motor-vehicle classes (<code>S1100</code> at 55 mph, <code>S1200</code> at 35 mph, <code>S1630</code> ramps at 30 mph, <code>S1400</code> local and <code>S1640</code> service drives at 25 mph, and <code>S1740</code> private roads at 15 mph), split each LineString into vertex-pair segments, and snap endpoints onto a 1-foot grid in <code>EPSG:2236</code>. We then hand the noded intersection and segment GeoDataFrames to <code>city2graph</code> to construct the NetworkX graph, remove disconnected fragments, and validate topology:</p>
+
+<pre><code>import city2graph as c2g
+import networkx as nx
+
+G_raw = c2g.gdf_to_nx(
+    nodes_gdf, edges_gdf,
+    keep_geom=False, multigraph=False, directed=False,
+)
+G = c2g.remove_isolated_components(G_raw, as_nx=True)
+c2g.validate_nx(G)
+
+cut_edges = list(nx.bridges(G))
+art_points = list(nx.articulation_points(G))</code></pre>
+
+<p>From 200,715 raw nodes and 212,747 edges, <code>city2graph.remove_isolated_components()</code> keeps the giant connected component of <strong>198,745 nodes and 210,772 edges</strong> (dropping 1,970 isolated dead-end fragments). Running NetworkX's topological checks finds <strong>60,045 graph cut edges</strong> (including <strong>2,083 along designated Florida evacuation routes</strong>) and <strong>57,795 articulation points</strong>. Snapping all 672,350 Duval addresses to their nearest road node yields a median snap distance of <strong>127.7 ft</strong> (P95: 658.6 ft).</p>
+
+<p><em>Honest tooling note:</em> <code>city2graph</code> handled the GeoDataFrame-to-NetworkX construction, isolated-component pruning, and graph validation cleanly. For the 281 × 3 repeated multi-source shortest-path simulations across 198,745 nodes, we exported the validated graph into a <code>scipy.sparse.csr_matrix</code> and ran C-level <code>csgraph.dijkstra</code>, cutting the full 843-run simulation loop to <strong>25.7 seconds</strong>.</p>
+
+<h2>Step 3: Match FDOT bridges without grabbing underpasses</h2>
+<p>Matching bridge centerlines onto a street graph has two classic geospatial traps:</p>
+<ol>
+<li><strong>Perpendicular underpasses:</strong> A simple spatial buffer around an overpass grabs the cross-street running underneath it. We require every matched road edge's midpoint to fall within the bridge buffer <em>and</em> align within <strong>35 degrees</strong> of the bridge's bearing.</li>
+<li><strong>Twin divided-highway carriageways:</strong> FDOT stores dual spans as separate rows (<code>road_side = 'L'</code> and <code>'R'</code>), and TIGER draws parallel divided carriageways up to ~125 ft apart. If you only disable one span, an undirected shortest-path solver routes right across the adjacent span. We match spans ≥300 ft with a <strong>150-ft aligned buffer</strong> (85 ft for shorter spans) and group co-located spans on the same roadway (within 400 ft) or within 120 ft into a single <strong>physical bridge crossing</strong>.</li>
+</ol>
+
+<p>That pipeline matches <strong>592 of 693 FDOT bridge records (85.4%)</strong> into <strong>358 physical bridge crossings</strong>, of which <strong>281 crossings</strong> sit on designated evacuation routes or cross mapped waterbodies. (The remaining 14.6% unmatched records are predominantly private/non-TIGER access spans, rail/pedestrian structures, or newly built interchange ramps not yet in the TIGER vintage.)</p>
+
+<h2>Step 4: Define true inland evacuation destinations</h2>
+<p>One subtle geography trap emerged during our first diagnostic pass: if you define "out-of-county exit" as <em>any</em> evacuation route crossing the Duval border, residents on Jacksonville Beach route one mile south on A1A into Ponte Vedra Beach (still on the barrier island in St. Johns County!), and Fort George Island residents route north across the Nassau River onto Amelia Island. Similarly, the dune ridge along 3rd Street in Jacksonville Beach sits in COJ Zone C, so "reaching outside Zones A–B" without a mainland check lets a beach resident drive three blocks inland without ever crossing the Intracoastal Waterway.</p>
+
+<p>To measure real hurricane escape, we evaluate three complementary targets:</p>
+<ul>
+<li><strong>Mainland Safety (outside Zones A–B &amp; west of the Intracoastal):</strong> Tested for the <strong>93,466 addresses</strong> in COJ Zones A–B or on the Beaches barrier island (baseline median: <strong>1.33 min</strong>, P90: <strong>7.10 min</strong>).</li>
+<li><strong>Inland Out-of-County Evacuation Exits:</strong> 353 county-line nodes on inland Florida evacuation routes (I-10 W, I-95 N/S, US 1 N/S, US 17 N/S, US 90 W, US 301, SR 13, SR 21, SR 23, SR 115, SR 121, SR 228—excluding coastal A1A, SR 203, and SR 105). Tested for all <strong>672,350 Duval addresses</strong> (baseline median: <strong>12.76 min</strong>, P90: <strong>20.92 min</strong>).</li>
+<li><strong>Nearest Mainland FEMA NSS Shelter (outside Zones A–B):</strong> 68 mainland shelters across 57 unique road nodes (baseline median: <strong>4.11 min</strong>, P90: <strong>9.26 min</strong>).</li>
+</ul>
+
+<h2>Results: Topological cut-offs vs. regional delay bottlenecks</h2>
+
+<h3>1. True single-point-of-failure cut-offs (zero inland detour)</h3>
+<p>Removing each of the 281 crossings one at a time isolates the bridges where a single closure leaves entire communities with <strong>no mainland road route out of Duval County</strong>:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Bridge Crossing</th><th>Water / Corridor</th><th class="num">Cut Off (Inland Exit)</th><th class="num">Zone A–B Delay (addr-min)</th><th>Operational Failure Mode</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>Heckscher Dr / SR 105</strong> (<code>720568, 720569</code>)</td><td>San Carlos Creek</td><td class="num">1,490</td><td class="num">24,109</td><td>Severs Fort George &amp; Talbot Islands from mainland Duval &amp; all Duval shelters (north coastal A1A only)</td></tr>
+<tr><td><strong>Heckscher Dr / SR 105</strong> (<code>720059</code>)</td><td>Browns Creek</td><td class="num">1,079</td><td class="num">12,617</td><td>Second sequential choke point on the same single-road spine</td></tr>
+<tr><td><strong>Cedar Point Rd</strong> (<code>724131</code>)</td><td>Black Hammock Island</td><td class="num">993</td><td class="num">0 (cut off)</td><td>Total dead-end isolation: 993 addresses (992 in Zones A–B) lose every inland &amp; shelter path</td></tr>
+<tr><td><strong>I-295 / SR 9A interchange</strong> (<code>720527, 720528</code>)</td><td>Limited-access corridor</td><td class="num">974</td><td class="num">0</td><td>Disconnects local frontage/enclave graph pocket</td></tr>
+<tr><td><strong>Heckscher Dr / SR 105</strong> (<code>720060</code>)</td><td>Clapboard Creek</td><td class="num">865</td><td class="num">7,540</td><td>Third sequential choke point along SR 105</td></tr>
+<tr><td><strong>Atlantic Blvd / SR 10</strong> (<code>720044, 720690</code>)</td><td>Intracoastal Waterway</td><td class="num">369</td><td class="num">87,968</td><td>Cuts off island/approach pocket &amp; triggers #1 coastal escape detour (19,092 A–B addrs)</td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>2. Largest countywide evacuation detour bottlenecks</h3>
+<p>Across the St. Johns River (seven crossings) and major expressways, losing a single span rarely isolates an entire quadrant—instead, it dumps tens of thousands of evacuees onto long detours:</p>
+
+<div class="tablewrap">
+<table>
+<thead>
+<tr><th>Bridge Crossing (FDOT IDs)</th><th>Water / Corridor</th><th class="num">Affected Addrs (Exit)</th><th class="num">Added Delay (addr-min)</th><th class="num">Max Detour</th><th class="num">Shelter Switch</th></tr>
+</thead>
+<tbody>
+<tr><td><strong>J. Turner Butler Blvd</strong> (<code>720449, 720450</code>)</td><td>SR 202 West Viaduct</td><td class="num">188,268</td><td class="num">736,499</td><td class="num">+8.3 min</td><td class="num">—</td></tr>
+<tr><td><strong>J. Turner Butler Blvd</strong> (<code>720448</code>)</td><td>SR 202 Mid Span</td><td class="num">184,459</td><td class="num">480,176</td><td class="num">+5.1 min</td><td class="num">—</td></tr>
+<tr><td><strong>New Kings Rd / US 1 N</strong> (<code>720662, 720663</code>)</td><td>NW Corridor to Nassau</td><td class="num">77,553</td><td class="num">438,555</td><td class="num">+28.9 min</td><td class="num">—</td></tr>
+<tr><td><strong>Henry H. Buckman Brg</strong> (<code>720249, 720343</code>)</td><td>I-295 / St. Johns River</td><td class="num">41,771</td><td class="num">82,452</td><td class="num">+4.0 min</td><td class="num">6,606</td></tr>
+<tr><td><strong>J. Turner Butler Blvd</strong> (<code>720442, 720509</code>)</td><td>SR 202 / Intracoastal</td><td class="num">17,314</td><td class="num">62,413</td><td class="num">+13.6 min</td><td class="num">8,696</td></tr>
+<tr><td><strong>Fuller Warren Bridge</strong> (<code>720627–720633</code>)</td><td>I-95 / St. Johns River</td><td class="num">45,604</td><td class="num">51,119</td><td class="num">+2.5 min</td><td class="num">194</td></tr>
+<tr><td><strong>Dames Point Bridge</strong> (<code>720518</code>)</td><td>I-295 / St. Johns River</td><td class="num">10,737</td><td class="num">40,183</td><td class="num">+11.7 min</td><td class="num">2,056</td></tr>
+<tr><td><strong>Atlantic Blvd / SR 10</strong> (<code>720044, 720690</code>)</td><td>Intracoastal Waterway</td><td class="num">12,065</td><td class="num">22,340*</td><td class="num">+13.4 min</td><td class="num">20,111</td></tr>
+<tr><td><strong>Hart Bridge / SR 228</strong> (<code>720107</code> grp)</td><td>St. Johns River</td><td class="num">4,864</td><td class="num">3,690</td><td class="num">+2.1 min</td><td class="num">34</td></tr>
+<tr><td><strong>Beach Blvd / US 90</strong> (<code>720729, 720730</code>)</td><td>Intracoastal Waterway</td><td class="num">2,736</td><td class="num">2,740†</td><td class="num">+9.8 min</td><td class="num">2,853</td></tr>
+</tbody>
+</table>
+</div>
+<p class="muted">*Atlantic Blvd ICW adds <strong>87,968 address-minutes</strong> for Zone A–B &amp; Beaches mainland escape (19,092 addresses)—the #1 coastal escape bottleneck in Duval County—and forces 20,111 addresses to switch their nearest mainland shelter. †Beach Blvd ICW adds <strong>15,471 address-minutes</strong> (7,179 addresses) for Zone A–B &amp; Beaches mainland escape. Note also that the downtown St. Johns River bridges (Mathews, Main St, Acosta) show modest single-closure delays because the four downtown spans sit within two miles of each other and absorb one another's baseline free-flow traffic—though not real-world hurricane congestion.</p>
+
+<h3>3. Jacksonville Beaches: four bridges for 34,018 addresses</h3>
+<p>Disabling all four Intracoastal Waterway bridges simultaneously isolates exactly <strong>34,018 Duval County addresses</strong> (9,430 road nodes) east of the Intracoastal. Testing progressive one-, two-, three-, and four-bridge closures shows how steeply evacuation times climb once redundancy erodes:</p>
+
+<div class="tablewrap">
+<table class="fit">
+<thead>
+<tr><th>Intracoastal Scenario</th><th class="num">Cut Off</th><th class="num">Med. to Mainland</th><th class="num">P90 to Mainland</th><th class="num">Added Delay (addr-min)</th></tr>
+</thead>
+<tbody>
+<tr><td>Baseline (All 4 ICW bridges open)</td><td class="num">0</td><td class="num">5.92 min</td><td class="num">8.05 min</td><td class="num">0</td></tr>
+<tr><td>1 fails: Wonderwood Bridge closed</td><td class="num">0</td><td class="num">5.92 min</td><td class="num">8.10 min</td><td class="num">113</td></tr>
+<tr><td>1 fails: Beach Blvd (US 90) closed</td><td class="num">108</td><td class="num">6.53 min</td><td class="num">8.56 min</td><td class="num">15,471</td></tr>
+<tr><td>1 fails: J. Turner Butler Blvd (SR 202) closed</td><td class="num">3</td><td class="num">6.53 min</td><td class="num">9.17 min</td><td class="num">21,134</td></tr>
+<tr><td>1 fails: Atlantic Blvd (SR 10) closed</td><td class="num">369</td><td class="num">9.15 min</td><td class="num">12.38 min</td><td class="num">87,968</td></tr>
+<tr><td>2 fail: Atlantic Blvd + JTB closed</td><td class="num">372</td><td class="num">9.78 min</td><td class="num">12.38 min</td><td class="num">109,101</td></tr>
+<tr><td>2 fail: Wonderwood + Atlantic Blvd closed</td><td class="num">369</td><td class="num">9.72 min</td><td class="num">15.87 min</td><td class="num">130,993</td></tr>
+<tr><td>3 fail: Only Beach Blvd open</td><td class="num">372</td><td class="num">10.29 min</td><td class="num">15.87 min</td><td class="num">152,126</td></tr>
+<tr><td><strong>All 4 ICW bridges closed</strong></td><td class="num"><strong>34,018</strong></td><td class="num"><strong>Cut off</strong></td><td class="num"><strong>Cut off</strong></td><td class="num"><strong>100% isolated</strong></td></tr>
+</tbody>
+</table>
+</div>
+
+<h3>4. Shelters and at-grade rail crossings</h3>
+<ul>
+<li><strong>Bridge-dependent shelter access:</strong> Removing all matched FDOT bridges simultaneously prevents <strong>49,531 Duval addresses</strong> from reaching <em>any</em> mainland FEMA NSS shelter outside Zones A–B, and forces another <strong>177,919 addresses</strong> onto longer routes.</li>
+<li><strong>At-grade rail crossings on evacuation routes:</strong> <strong>30 of 118 FDOT rail crossings (25.4%)</strong> sit within 100 ft of a designated Duval evacuation route—including multiple crossings along US 1, US 17, US 90, SR 105 (Heckscher Dr), SR 13, SR 228, and SR 134 (Timuquana Rd). Unlike bridge failures, rail blockages are temporary, but a stopped freight train on a single-spine corridor like Heckscher Dr or US 90 acts like a sudden, unannounced link closure.</li>
+</ul>
+
+<h2>Sensitivity check: bridge-matching tolerance &amp; speed scaling</h2>
+<p>Every spatial network model hides sensitivity in its snapping and speed assumptions. Testing both exposed an important modeling lesson:</p>
+<ul>
+<li><strong>Bridge-to-edge match tolerance (75 ft vs. 150 ft):</strong> On our first run using a tight 75-ft buffer, 586 of 693 bridges (84.6%) matched—yet the <strong>Henry H. Buckman Bridge (I-295)</strong> showed only 2 affected addresses. Inspecting the raw TIGER geometry revealed why: the Buckman Bridge's parallel divided carriageway sits <strong>122.7 ft</strong> from the matched FDOT span, so the 75-ft buffer disabled only one direction while traffic silently crossed the twin span. Widening the aligned buffer to <strong>150 ft for spans ≥300 ft</strong> (while tightening angular alignment to 35°) increased the match rate to <strong>592/693 (85.4%)</strong> and captured both Buckman carriageways—revealing its true <strong>41,771 affected addresses</strong> and <strong>82,452 added address-minutes</strong>.</li>
+<li><strong>Uniform speed sensitivity (±20%):</strong> Scaling all MTFCC speeds down by 20% (congested pre-storm flow) increases countywide median exit time from <strong>12.76 min to 15.95 min</strong> (P90: 20.92 to 26.15 min) and scales all added address-minutes by 1.25×; scaling speeds up by 20% reduces median exit time to <strong>10.63 min</strong> (0.83×). Critically, topological cut-off counts and the relative ranking of critical bridges remain 100% invariant.</li>
+</ul>
+
+<h2>What these numbers do not say (limitations)</h2>
+<ul>
+<li><strong>Free-flow topology, not traffic simulation:</strong> Dijkstra measures shortest-path travel time at fixed MTFCC speeds without vehicle volume, lane capacity, merge queues, traffic signals, or FDOT contraflow plans. In a real Category 3+ evacuation, closing one downtown St. Johns River bridge or one Intracoastal span creates severe queue spillback on the remaining open bridges that multiplies actual delay far beyond free-flow detour minutes.</li>
+<li><strong>TIGER topology and grade separation:</strong> U.S. Census TIGER centerlines are undirected and occasionally share vertices at overpasses where no physical turn exists, or omit brand-new ramps. Our 35° angular filter prevents underpass false matches, and 14.6% of FDOT bridge records (mostly private/non-TIGER spans) did not match a motor-vehicle TIGER edge.</li>
+<li><strong>County-boundary truncation:</strong> The road graph covers Duval County only. Residents on the Beaches could drive south on A1A into St. Johns County to cross the Intracoastal at Palm Valley (CR 210), and Fort George Island residents could drive north across the Nassau River into Nassau County—both of which add substantial distance and still leave evacuees on coastal barrier islands until they reach an inland bridge.</li>
+<li><strong>FEMA NSS shelter status:</strong> The FEMA National Shelter System database lists candidate facilities and nominal capacities (31,637 in Duval), not which shelters the City of Jacksonville opens for any specific storm. Seven listed Duval facilities sit inside Zones A–B. Always check <a href="https://www.jaxready.com/" rel="noopener">JaxReady</a> for open shelters.</li>
+<li><strong>Storm surge &amp; wind closures not modeled dynamically:</strong> High-rise bridges (Dames Point, Buckman, Mathews, Hart, Intracoastal spans) close to traffic when sustained winds reach operational thresholds well before landfall, and low-lying approaches (like Heckscher Dr and Cedar Point Rd) can flood early under NOAA SLOSH surge. Sampling NOAA SLOSH rasters against bridge approaches is a natural next step.</li>
+</ul>
+
+<h2>Downloads</h2>
+<ul>
+<li><a href="evac_bridges.sql" download>evac_bridges.sql</a> — Read-only PostGIS SQL queries (geometry audit, <code>ST_Subdivide</code> zone-address overlay, shelter screening, rail crossings, and longest Duval spans).</li>
+<li><a href="run_evac_bridges.py" download>run_evac_bridges.py</a> — End-to-end Python runner using <code>DATABASE_URL</code>, <code>city2graph</code>, <code>networkx</code>, and <code>scipy.sparse.csgraph</code>.</li>
+<li><a href="duval-evac-bridges.png" download>duval-evac-bridges.png</a> — High-resolution three-panel figure (2970 × 1836 PNG).</li>
+</ul>
+
+<h2>Data sources &amp; credits</h2>
+<p>All spatial data are public-domain or open government datasets queried from GeoKnight GIS's master PostGIS database: Florida Department of Transportation (FDOT) Bridges and Rail Crossings via City of Jacksonville Open Data; Florida Division of Emergency Management / Statewide Evacuation Routes; City of Jacksonville Evacuation Zones (A–F); Duval County Address Points (FLGIS / COJ); U.S. Census Bureau TIGER/Line Roads, Area Water, and County Boundaries; and FEMA National Shelter System (NSS) Facilities. Built with PostGIS, Python, <a href="https://github.com/c2g-dev/city2graph" rel="noopener">city2graph</a> (BSD-3), NetworkX, GeoPandas, Shapely, and SciPy.</p>
+
+<p><a href="/blog/">← Back to all GeoKnight GIS write-ups</a></p>
+
+</div></section>
+</main>
+<footer class="foot"><div class="wrap footin">
+<div><a class="brand" href="/"><img class="brand-logo" src="/assets/img/logo-mark-light.svg" alt="" width="32" height="40"><span>GeoKnight <b>GIS</b></span></a>
+<p class="muted">Custom analytics, visualization and maps · Veteran-owned · Serving clients anywhere</p></div>
+<nav aria-label="Solutions"><p class="foot-h">Solutions</p>
+<a href="/solutions/data-analytics.html">Data Analytics</a>
+<a href="/solutions/geospatial.html">Geospatial</a>
+<a href="/solutions/unique-maps.html">Unique Maps</a>
+<a href="/solutions/photogrammetry.html">Photogrammetry</a>
+<a href="/solutions/deployable-gis.html">Deployable GIS</a>
+</nav>
+<nav aria-label="Footer"><p class="foot-h">Company</p>
+<a href="/work.html">Work</a>
+<a href="/about.html">About</a>
+<a href="/partner.html">Partner with us</a>
+<a href="/contact.html">Contact</a>
+<a href="/services.html">Services</a>
+</nav>
+<nav aria-label="Resources"><p class="foot-h">Resources</p>
+<a href="/map-catalog.html">Map Catalog</a>
+<a href="/open-source-gis/">Open Source GIS</a>
+<a href="/blog/">Blog</a>
+</nav>
+<nav aria-label="Legal"><p class="foot-h">Legal</p>
+<a href="/privacy.html">Privacy</a>
+<a href="/security.html">Data security</a>
+<a href="/terms/">Terms</a>
+</nav>
+<p class="small insured">Fully insured: professional liability (E&amp;O) and general liability.</p>
+<p class="muted small">© <span id="yr">2026</span> GeoKnight GIS</p>
+</div></footer>
+<script src="/assets/js/year.js" defer></script>
+<script src="/assets/js/nav.js?v=20261208cat" defer></script>
+</body>
+</html>

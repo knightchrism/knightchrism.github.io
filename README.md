@@ -40,6 +40,7 @@ The home hero is the 3D night globe restored from the live site (MapLibre GL 5.2
 
 ## Change log
 
+- 2026-12-31: Blog post, which Jacksonville bridges would cut off a hurricane evacuation, with PostGIS and city2graph. AI-assisted; no secrets.
 - 2026-12-29: Blog post, drone preflight planner with PostGIS, xarray-spatial, and QGroundControl. AI-assisted; no secrets.
 - 2026-12-29: Added 15 open-source GIS projects to the Open-Source GIS feed. AI-assisted; no secrets.
 - 2026-12-28: Blog post, fire and EMS road-network drive times in Duval County with PostGIS and Python. AI-assisted; no secrets.
