@@ -1,6 +1,6 @@
 {
   "title": "Open-Source GIS Feed",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "categories": [
     {
       "key": "desktop",
@@ -316,7 +316,8 @@
         {"label": "Tutorial", "url": "https://geoknightgis.com/blog/spatial-qaqc-with-postgis/"},
         {"label": "Crash hotspots", "url": "https://geoknightgis.com/blog/traffic-crash-hotspots-with-postgis/"},
         {"label": "Fire drive times", "url": "https://geoknightgis.com/blog/fire-ems-drive-times-with-postgis/"},
-        {"label": "Drone preflight planner", "url": "https://geoknightgis.com/blog/drone-preflight-planner-with-postgis/"}
+        {"label": "Drone preflight planner", "url": "https://geoknightgis.com/blog/drone-preflight-planner-with-postgis/"},
+        {"label": "Evacuation bridge failure points", "url": "https://geoknightgis.com/blog/evacuation-bridge-failure-points-with-postgis/"}
       ],
       "credit": {"maintainer": "PostGIS developers", "license": "GPL-2.0-or-later"},
       "added": "2026-12-08"
@@ -744,7 +745,8 @@
       "description": "A Python library that turns geospatial relations and networks into graphs. It is used to find critical bridges and rail crossings on evacuation routes.",
       "links": [
         {"label": "Homepage", "url": "https://city2graph.net"},
-        {"label": "Source", "url": "https://github.com/c2g-dev/city2graph"}
+        {"label": "Source", "url": "https://github.com/c2g-dev/city2graph"},
+        {"label": "Evacuation bridge failure points", "url": "https://geoknightgis.com/blog/evacuation-bridge-failure-points-with-postgis/"}
       ],
       "credit": {"maintainer": "City2Graph developers", "license": "BSD-3-Clause"},
       "added": "2026-12-29"
