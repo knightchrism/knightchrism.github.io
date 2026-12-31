@@ -1,6 +1,21 @@
 {
   "posts": [
     {
+      "id": "floridas-lightning-belt",
+      "title": "Florida's Lightning Belt",
+      "series": "",
+      "caption": "A statewide map of where lightning strikes Florida, the lightning capital of the U.S., from 10 years of cloud-to-ground flash counts. Lightning data: NOAA NCEI Severe Weather Data Inventory (SWDI), National Lightning Detection Network (NLDN) 0.1-degree daily flash tiles, 2016-2025. Impacts: NOAA NCEI Storm Events Database, Florida lightning events, 2016-2025. 10,367,329 cloud-to-ground flashes over Florida land in 10 years, about 1.04 million per year, an average of 6.87 flashes per km2 per year. Densest grid cell: 12.02 flashes per km2 per year in Collier County (near 26.1N, 81.6W), nearly tied with a cell in Orange County at 11.94. Top counties by flash density (flashes/km2/yr): Orange 9.20, Seminole 9.20, Lee 9.19, Collier 9.15, Charlotte 9.05. Collier has the most total flashes, about 49,856 per year. Season: 71.9% of flashes fall in June-August; July alone is 28.5%. Storm Events 2016-2025: 380 lightning events, 50 direct deaths, 154 direct injuries. Pinellas (47) and Duval (46) reported the most events. Zoom insets: the I-4 \"Lightning Alley\" corridor in Central Florida and the Southwest Florida sea-breeze zone. 36 x 24 in poster at 300 DPI. Projection EPSG:3087 (Florida GDL Albers). Built with Python (data prep) and a Rust tiny-skia/resvg rendering pipeline. Base layers: U.S. Census cartographic boundary files 2024 (state, county), TIGER/Line 2024 roads, and Natural Earth (lakes, rivers, bathymetry).",
+      "tags": [
+        "#florida",
+        "#lightning",
+        "#custommaps"
+      ],
+      "image": "/assets/img/map-catalog/floridas-lightning-belt-thumb-800.webp",
+      "link": "/assets/img/map-catalog/floridas-lightning-belt-1600.webp",
+      "date": "2026-12-31",
+      "zoom": "/assets/img/map-catalog/zoom/floridas-lightning-belt.dzi"
+    },
+    {
       "id": "what-florida-grows",
       "title": "What Florida Grows",
       "series": "",
